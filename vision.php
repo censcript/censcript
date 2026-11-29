@@ -628,17 +628,8 @@
 <programme start="20261129073000 +0000" stop="20261129093000 +0000" channel="ANTV.vision">
 <title>Sayali</title>
 </programme>
-<programme start="20261129093000 +0000" stop="20261129104500 +0000" channel="ANTV.vision">
-<title>Suami Pengganti</title>
-</programme>
-<programme start="20261129104500 +0000" stop="20261129131500 +0000" channel="ANTV.vision">
-<title>Satria Bergitar</title>
-</programme>
 <programme start="20261129131500 +0000" stop="20261129150000 +0000" channel="ANTV.vision">
 <title>Alas Roban The Series</title>
-</programme>
-<programme start="20261129150000 +0000" stop="20261129170000 +0000" channel="ANTV.vision">
-<title>Godzilla</title>
 </programme>
 <programme start="20261129170000 +0000" stop="20261129183000 +0000" channel="ANTV.vision">
 <title>Point Of No Return</title>
@@ -702,12 +693,6 @@
 </programme>
 <programme start="20261129103000 +0000" stop="20261129113000 +0000" channel="RTV.vision">
 <title>Adit Sopo Jarwo</title>
-</programme>
-<programme start="20261129113000 +0000" stop="20261129133000 +0000" channel="RTV.vision">
-<title>Boonie Bears: Back To Earth</title>
-</programme>
-<programme start="20261129133000 +0000" stop="20261129143000 +0000" channel="RTV.vision">
-<title>Shinbi&#039;s House</title>
 </programme>
 <programme start="20261129143000 +0000" stop="20261129150000 +0000" channel="RTV.vision">
 <title>BOBA (Bombastis Banget)</title>
@@ -1270,9 +1255,6 @@
 <programme start="20261129140000 +0000" stop="20261129150000 +0000" channel="BTV.vision">
 <title>Monster Jam</title>
 </programme>
-<programme start="20261129150000 +0000" stop="20261129163000 +0000" channel="BTV.vision">
-<title>TCR World Tour Macau</title>
-</programme>
 <programme start="20261129163000 +0000" stop="20261129170000 +0000" channel="BTV.vision">
 <title>Supercar Championship</title>
 </programme>
@@ -1402,44 +1384,14 @@
 <programme start="20261129080000 +0000" stop="20261129080300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
 </programme>
-<programme start="20261129080300 +0000" stop="20261129090000 +0000" channel="TVRI.vision">
-<title>Kabayan Milenial</title>
-</programme>
 <programme start="20261129090000 +0000" stop="20261129090300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
-</programme>
-<programme start="20261129090300 +0000" stop="20261129093000 +0000" channel="TVRI.vision">
-<title>Spot Check</title>
-</programme>
-<programme start="20261129093000 +0000" stop="20261129100000 +0000" channel="TVRI.vision">
-<title>Extra Time Cinta Konsekuensi</title>
 </programme>
 <programme start="20261129100000 +0000" stop="20261129100300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
 </programme>
-<programme start="20261129100300 +0000" stop="20261129110000 +0000" channel="TVRI.vision">
-<title>Buah Hatiku Sayang</title>
-</programme>
-<programme start="20261129110000 +0000" stop="20261129120000 +0000" channel="TVRI.vision">
-<title>Berita Petang</title>
-</programme>
-<programme start="20261129120000 +0000" stop="20261129123000 +0000" channel="TVRI.vision">
-<title>Sobat Milenial</title>
-</programme>
-<programme start="20261129123000 +0000" stop="20261129130000 +0000" channel="TVRI.vision">
-<title>Playlist</title>
-</programme>
-<programme start="20261129130000 +0000" stop="20261129140000 +0000" channel="TVRI.vision">
-<title>TVRI Klasik: Pondokan</title>
-</programme>
-<programme start="20261129140000 +0000" stop="20261129143000 +0000" channel="TVRI.vision">
-<title>Dunia Dalam Berita</title>
-</programme>
 <programme start="20261129143000 +0000" stop="20261129163000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
-</programme>
-<programme start="20261129163000 +0000" stop="20261129170000 +0000" channel="TVRI.vision">
-<title>Berita Malam</title>
 </programme>
 <programme start="20261129170000 +0000" stop="20261129190000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
@@ -1497,4 +1449,52 @@
 </programme>
 <programme start="20261129070500 +0000" stop="20261129083000 +0000" channel="MDTV.vision">
 <title>Laper Mata</title>
+</programme>
+<programme start="20261129083000 +0000" stop="20261129100500 +0000" channel="MDTV.vision">
+<title>Masak Gesss!!!</title>
+</programme>
+<programme start="20261129100500 +0000" stop="20261129105500 +0000" channel="MDTV.vision">
+<title>Marisol</title>
+</programme>
+<programme start="20261129105500 +0000" stop="20261129120000 +0000" channel="MDTV.vision">
+<title>Cinta Paulina</title>
+</programme>
+<programme start="20261129120000 +0000" stop="20261129130000 +0000" channel="MDTV.vision">
+<title>Dendam Terindah</title>
+</programme>
+<programme start="20261129130000 +0000" stop="20261129140000 +0000" channel="MDTV.vision">
+<title>Suara Hati</title>
+</programme>
+<programme start="20261129140000 +0000" stop="20261129152500 +0000" channel="MDTV.vision">
+<title>Preman In Love</title>
+</programme>
+<programme start="20261129152500 +0000" stop="20261129165500 +0000" channel="MDTV.vision">
+<title>Jatanras</title>
+</programme>
+<programme start="20261129165500 +0000" stop="20261129174500 +0000" channel="MDTV.vision">
+<title>Customs Protection</title>
+</programme>
+<programme start="20261129174500 +0000" stop="20261129190000 +0000" channel="MDTV.vision">
+<title>MDTV</title>
+</programme>
+<programme start="20261129190000 +0000" stop="20261129194500 +0000" channel="MDTV.vision">
+<title>MDTV</title>
+</programme>
+<programme start="20261129194500 +0000" stop="20261129205000 +0000" channel="MDTV.vision">
+<title>MDTV</title>
+</programme>
+<programme start="20261129205000 +0000" stop="20261129230000 +0000" channel="MDTV.vision">
+<title>MDTV</title>
+</programme>
+<programme start="20261129230000 +0000" stop="20261129235000 +0000" channel="MDTV.vision">
+<title>MDTV</title>
+</programme>
+<programme start="20261129235000 +0000" stop="20261130010500 +0000" channel="MDTV.vision">
+<title>MDTV</title>
+</programme>
+<programme start="20261130010500 +0000" stop="20261130015500 +0000" channel="MDTV.vision">
+<title>MDTV</title>
+</programme>
+<programme start="20261130015500 +0000" stop="20261130025500 +0000" channel="MDTV.vision">
+<title>MDTV</title>
 </programme>
