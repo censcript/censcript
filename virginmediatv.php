@@ -1420,8 +1420,14 @@
 <programme start="20261129130000 +0000" stop="20261129170000 +0000" channel="ITV4_HD.virginmediatv">
     <title>Live: Players Championship Finals - Day 3</title>
 </programme>
-<programme start="20261129170000 +0000" stop="20261129180000 +0000" channel="ITV4_HD.virginmediatv">
+<programme start="20261129170000 +0000" stop="20261129172000 +0000" channel="ITV4_HD.virginmediatv">
     <title>Junk and Disorderly - Episode 6</title>
+</programme>
+<programme start="20261129172000 +0000" stop="20261129173000 +0000" channel="ITV4_HD.virginmediatv">
+    <title>Snooker v Darts</title>
+</programme>
+<programme start="20261129173000 +0000" stop="20261129180000 +0000" channel="ITV4_HD.virginmediatv">
+    <title>River Monsters - Amazon Assassins</title>
 </programme>
 <programme start="20261128234000 +0000" stop="20261129001000 +0000" channel="Comedy_Extra.virginmediatv">
     <title>Friends - The One With Ross&#039;s Grant</title>
@@ -4138,16 +4144,16 @@
 <programme start="20261129110000 +0000" stop="20261129121500 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>Live: MotoGP - Valencia Grand Prix: Moto2 Race</title>
 </programme>
-<programme start="20261129121500 +0000" stop="20261129150000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
+<programme start="20261129121500 +0000" stop="20261129152000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>Live: MotoGP - Valencia Grand Prix: MotoGP Race</title>
 </programme>
-<programme start="20261129150000 +0000" stop="20261129151500 +0000" channel="TNT_Sports_2_HD.virginmediatv">
+<programme start="20261129152000 +0000" stop="20261129154500 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>MotoGP Rewind - Portuguese Grand Prix</title>
 </programme>
-<programme start="20261129151500 +0000" stop="20261129170000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
+<programme start="20261129154500 +0000" stop="20261129173000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>Live: FIS World Cup Alpine Skiing - Killington: Women&#039;s Slalom, 1st Run</title>
 </programme>
-<programme start="20261129170000 +0000" stop="20261129180000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
+<programme start="20261129173000 +0000" stop="20261129183000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>International T20 Cricket - 4th T20: Australia v England</title>
 </programme>
 <programme start="20261129000000 +0000" stop="20261129010000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
@@ -4171,20 +4177,14 @@
 <programme start="20261129044500 +0000" stop="20261129070000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
     <title>Live: Australia Championship Supercars - Race 37: Adelaide Grand Final</title>
 </programme>
-<programme start="20261129120000 +0000" stop="20261129123000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
-    <title>The Breakdown - Northampton</title>
+<programme start="20261129080000 +0000" stop="20261129123000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
+    <title>Live: International T20 Cricket - 4th T20: Australia v England</title>
 </programme>
 <programme start="20261129123000 +0000" stop="20261129130000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
     <title>Inside Serie A - Matchday 13</title>
 </programme>
-<programme start="20261129130000 +0000" stop="20261129163000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
+<programme start="20261129130000 +0000" stop="20261129181500 +0000" channel="TNT_Sports_3_HD.virginmediatv">
     <title>Live: UK Championship Snooker - Round 1</title>
-</programme>
-<programme start="20261129163000 +0000" stop="20261129173000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
-    <title>UEFA Champions League Highlights Show - Matchday 5: Wednesday</title>
-</programme>
-<programme start="20261129173000 +0000" stop="20261129183000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
-    <title>MotoGP Awards</title>
 </programme>
 <programme start="20261129000000 +0000" stop="20261129003000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
     <title>FIS World Cup Alpine Skiing - Killington: Women&#039;s Giant Slalom, 1st Run</title>
@@ -5587,7 +5587,7 @@
 <programme start="20261128185800 +0000" stop="20261129025800 +0000" channel="CBBC.virginmediatv">
     <title>This is CBBC!</title>
 </programme>
-<programme start="20261129025800 +0000" stop="20261129070000 +0000" channel="CBBC.virginmediatv">
+<programme start="20261129025800 +0000" stop="20261129060000 +0000" channel="CBBC.virginmediatv">
     <title>This is CBBC!</title>
 </programme>
 <programme start="20261129115000 +0000" stop="20261129122000 +0000" channel="CBBC.virginmediatv">

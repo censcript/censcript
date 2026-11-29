@@ -106,10 +106,13 @@
   <programme start="20261201224200 +0000" stop="20261202003500 +0000" channel="Jednotka.webtv.sk">
     <title lang="id">Ťažký rok</title>
   </programme>
-  <programme start="20261130230000 +0000" stop="20261130230100 +0000" channel="Dvojka.webtv.sk">
+  <programme start="20261130210000 +0000" stop="20261130230200 +0000" channel="Dvojka.webtv.sk">
+    <title lang="id">Hon</title>
+  </programme>
+  <programme start="20261130230200 +0000" stop="20261130230300 +0000" channel="Dvojka.webtv.sk">
     <title lang="id">Hymna SR</title>
   </programme>
-  <programme start="20261130230100 +0000" stop="20261130235000 +0000" channel="Dvojka.webtv.sk">
+  <programme start="20261130230300 +0000" stop="20261130235000 +0000" channel="Dvojka.webtv.sk">
     <title lang="id">Správy</title>
   </programme>
   <programme start="20261130235000 +0000" stop="20261130235600 +0000" channel="Dvojka.webtv.sk">
