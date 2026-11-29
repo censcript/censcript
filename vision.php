@@ -622,12 +622,6 @@
 <programme start="20261128230000 +0000" stop="20261129003000 +0000" channel="ANTV.vision">
 <title>Radha Mohan</title>
 </programme>
-<programme start="20261129003000 +0000" stop="20261129030000 +0000" channel="ANTV.vision">
-<title>Thugs Of Hindostan</title>
-</programme>
-<programme start="20261129030000 +0000" stop="20261129060000 +0000" channel="ANTV.vision">
-<title>Pyaar To Hona Hi Tha</title>
-</programme>
 <programme start="20261129060000 +0000" stop="20261129073000 +0000" channel="ANTV.vision">
 <title>Jhanak</title>
 </programme>
@@ -690,9 +684,6 @@
 </programme>
 <programme start="20261129010000 +0000" stop="20261129013000 +0000" channel="RTV.vision">
 <title>Yaiba Samurai Legend</title>
-</programme>
-<programme start="20261129013000 +0000" stop="20261129020000 +0000" channel="RTV.vision">
-<title>Cerita Anak Indonesia Yoo Yoo</title>
 </programme>
 <programme start="20261129020000 +0000" stop="20261129033000 +0000" channel="RTV.vision">
 <title>Adit Sopo Jarwo</title>
@@ -1390,12 +1381,6 @@
 <programme start="20261129000000 +0000" stop="20261129010000 +0000" channel="TVRI.vision">
 <title>Jendela Negeri</title>
 </programme>
-<programme start="20261129010000 +0000" stop="20261129013000 +0000" channel="TVRI.vision">
-<title>Feature LKBN Antara</title>
-</programme>
-<programme start="20261129013000 +0000" stop="20261129030000 +0000" channel="TVRI.vision">
-<title>Misa Minggu</title>
-</programme>
 <programme start="20261129030000 +0000" stop="20261129030300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
 </programme>
@@ -1407,12 +1392,6 @@
 </programme>
 <programme start="20261129040000 +0000" stop="20261129040300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
-</programme>
-<programme start="20261129040300 +0000" stop="20261129043000 +0000" channel="TVRI.vision">
-<title>Anak Indonesia</title>
-</programme>
-<programme start="20261129043000 +0000" stop="20261129050000 +0000" channel="TVRI.vision">
-<title>Belajar Bersama Matematika</title>
 </programme>
 <programme start="20261129050000 +0000" stop="20261129060000 +0000" channel="TVRI.vision">
 <title>Berita Siang</title>
@@ -1497,4 +1476,25 @@
 </programme>
 <programme start="20261129000500 +0000" stop="20261129010500 +0000" channel="MDTV.vision">
 <title>AADD: Ada Apa Dengan Dunia</title>
+</programme>
+<programme start="20261129010500 +0000" stop="20261129020000 +0000" channel="MDTV.vision">
+<title>Fakta +62 Weekend</title>
+</programme>
+<programme start="20261129020000 +0000" stop="20261129025500 +0000" channel="MDTV.vision">
+<title>Sensasihot</title>
+</programme>
+<programme start="20261129025500 +0000" stop="20261129040000 +0000" channel="MDTV.vision">
+<title>Main Drama Casting</title>
+</programme>
+<programme start="20261129040000 +0000" stop="20261129050500 +0000" channel="MDTV.vision">
+<title>SUCI</title>
+</programme>
+<programme start="20261129050500 +0000" stop="20261129060000 +0000" channel="MDTV.vision">
+<title>Resep Chef Devina</title>
+</programme>
+<programme start="20261129060000 +0000" stop="20261129070500 +0000" channel="MDTV.vision">
+<title>Makan Enak</title>
+</programme>
+<programme start="20261129070500 +0000" stop="20261129083000 +0000" channel="MDTV.vision">
+<title>Laper Mata</title>
 </programme>

@@ -3572,22 +3572,22 @@
     <episode-num system="xmltv_ns">0.14.</episode-num>
     <episode-num system="onscreen">S1E15</episode-num>
   </programme>
-  <programme start="20261129070500 +0000" stop="20261129073500 +0000" channel="tvbjade.unifitv">
+  <programme start="20261129070500 +0000" stop="20261129080500 +0000" channel="tvbjade.unifitv">
+    <title lang="en">Walking the Charity Journey with TWGHs</title>
+    <desc lang="en">This live star-studded gala brings together top singers, TV artistes, and Cantonese opera masters to raise funds for TWGHs' medical, education, and community services. Performers take on exciting variety acts and daring stunts—including high-altitude abseiling and motorcycle fire-ring jumps—while viewers in Hong Kong and overseas can donate live via phone hotlines and digital platforms.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261129080500 +0000" stop="20261129093500 +0000" channel="tvbjade.unifitv">
+    <title lang="en">Airport Voice Music Competition</title>
+    <desc lang="en">While Hong Kong International Airport helps millions of travelers fulfill their journeys, this competition gives a stage to the roughly 75,000 dedicated staff working across the airport community—many of whom harbor a passion for singing behind their everyday duties. Following preliminary auditions held in September 2026 with over 200 aviation industry participants, eight finalists advance to a grand live showcase. Seated as "first-class VIPs," a panel of celebrity judges selects the champion, first runner-up, and second runner-up, while the live audience votes for the Audience's Favorite Voice Award.</desc>
+    <category lang="en">Entertainment</category>
+  </programme>
+  <programme start="20261129093500 +0000" stop="20261129100500 +0000" channel="tvbjade.unifitv">
     <title lang="en">News Magazine 2026</title>
     <desc lang="en">"News Perspective" is a weekly program featuring in-depth coverage of notable news stories from Hong Kong and around the world. It focuses on social issues that matter most to Hong Kong residents and invites people from various sectors, scholars, and experts to discuss and analyze the underlying causes and developments.</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.46.</episode-num>
     <episode-num system="onscreen">S1E47</episode-num>
-  </programme>
-  <programme start="20261129073500 +0000" stop="20261129090500 +0000" channel="tvbjade.unifitv">
-    <title lang="en">Airport Voice Music Competition</title>
-    <desc lang="en">While Hong Kong International Airport helps millions of travelers fulfill their journeys, this competition gives a stage to the roughly 75,000 dedicated staff working across the airport community—many of whom harbor a passion for singing behind their everyday duties. Following preliminary auditions held in September 2026 with over 200 aviation industry participants, eight finalists advance to a grand live showcase. Seated as "first-class VIPs," a panel of celebrity judges selects the champion, first runner-up, and second runner-up, while the live audience votes for the Audience's Favorite Voice Award.</desc>
-    <category lang="en">Entertainment</category>
-  </programme>
-  <programme start="20261129090500 +0000" stop="20261129100500 +0000" channel="tvbjade.unifitv">
-    <title lang="en">Walking the Charity Journey with TWGHs</title>
-    <desc lang="en">This live star-studded gala brings together top singers, TV artistes, and Cantonese opera masters to raise funds for TWGHs' medical, education, and community services. Performers take on exciting variety acts and daring stunts—including high-altitude abseiling and motorcycle fire-ring jumps—while viewers in Hong Kong and overseas can donate live via phone hotlines and digital platforms.</desc>
-    <category lang="en">Entertainment</category>
   </programme>
   <programme start="20261129100500 +0000" stop="20261129103500 +0000" channel="tvbjade.unifitv">
     <title lang="en">Dolce Vita 2022</title>

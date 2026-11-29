@@ -4129,10 +4129,10 @@
 <programme start="20261129040000 +0000" stop="20261129043000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>FIS World Cup Alpine Skiing - Killington: Women&#039;s Giant Slalom, 2nd Run</title>
 </programme>
-<programme start="20261129043000 +0000" stop="20261129050000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
-    <title>FIS World Cup Alpine Skiing - Copper Mountain: Super G</title>
+<programme start="20261129043000 +0000" stop="20261129044500 +0000" channel="TNT_Sports_2_HD.virginmediatv">
+    <title>TNT Sports Reload - Episode 47</title>
 </programme>
-<programme start="20261129050000 +0000" stop="20261129063000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
+<programme start="20261129044500 +0000" stop="20261129063000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>Live: FIS World Cup Snowboarding - Snow Ruyi: Mixed Team Parallel Giant Slalom</title>
 </programme>
 <programme start="20261129110000 +0000" stop="20261129121500 +0000" channel="TNT_Sports_2_HD.virginmediatv">
@@ -4193,7 +4193,7 @@
     <title>FIS World Cup Alpine Skiing - Killington: Women&#039;s Giant Slalom, 2nd Run</title>
 </programme>
 <programme start="20261129010000 +0000" stop="20261129013000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
-    <title>FIS World Cup Alpine Skiing - Copper Mountain: Super G</title>
+    <title>The Breakdown</title>
 </programme>
 <programme start="20261129013000 +0000" stop="20261129023000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
     <title>Premiership Women&#039;s Rugby - Trailfinders v Harlequins</title>

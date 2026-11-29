@@ -15172,11 +15172,11 @@
   <programme start="20261201035500 +0000" stop="20261201040000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">Weather</title>
   </programme>
-  <programme start="20261201040000 +0000" stop="20261201041500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News Flash</title>
+  <programme start="20261201040000 +0000" stop="20261201045000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Soldiers of Hate</title>
   </programme>
-  <programme start="20261201041500 +0000" stop="20261201050000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Document</title>
+  <programme start="20261201045000 +0000" stop="20261201050000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
   </programme>
   <programme start="20261201050000 +0000" stop="20261201053000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News</title>
@@ -17933,7 +17933,7 @@
     <title lang="id">La volta buona</title>
   </programme>
   <programme start="20261201150000 +0000" stop="20261201154500 +0000" channel="Rai Uno.webtv.sk">
-    <title lang="id">Il paradiso delle signore XI (62)</title>
+    <title lang="id">Il paradiso delle signore XI (61)</title>
   </programme>
   <programme start="20261201154500 +0000" stop="20261201155500 +0000" channel="Rai Uno.webtv.sk">
     <title lang="id">Tg1</title>
@@ -18075,6 +18075,249 @@
   </programme>
   <programme start="20261201221000 +0000" stop="20261201230000 +0000" channel="Rai Tre.webtv.sk">
     <title lang="id">Dottori in corsia VII (1)</title>
+  </programme>
+  <programme start="20261130230000 +0000" stop="20261130233000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The Heat</title>
+  </programme>
+  <programme start="20261130233000 +0000" stop="20261201000000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201000000 +0000" stop="20261201010000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Global Business</title>
+  </programme>
+  <programme start="20261201010000 +0000" stop="20261201013000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201013000 +0000" stop="20261201020000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">China 24</title>
+  </programme>
+  <programme start="20261201020000 +0000" stop="20261201023000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201023000 +0000" stop="20261201030000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">World Insight With Tian Wei</title>
+  </programme>
+  <programme start="20261201030000 +0000" stop="20261201031500 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201031500 +0000" stop="20261201033000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Sports Scene</title>
+  </programme>
+  <programme start="20261201033000 +0000" stop="20261201040000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The Hub With Wang Guan</title>
+  </programme>
+  <programme start="20261201040000 +0000" stop="20261201050000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Global Watch</title>
+  </programme>
+  <programme start="20261201050000 +0000" stop="20261201051500 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201051500 +0000" stop="20261201053000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Sports Scene</title>
+  </programme>
+  <programme start="20261201053000 +0000" stop="20261201060000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Rediscovering China</title>
+  </programme>
+  <programme start="20261201060000 +0000" stop="20261201063000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201063000 +0000" stop="20261201070000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The Heat</title>
+  </programme>
+  <programme start="20261201070000 +0000" stop="20261201073000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201073000 +0000" stop="20261201080000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Sports Scene</title>
+  </programme>
+  <programme start="20261201080000 +0000" stop="20261201081500 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201081500 +0000" stop="20261201090000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Global Business</title>
+  </programme>
+  <programme start="20261201090000 +0000" stop="20261201093000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201093000 +0000" stop="20261201100000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The Vibe</title>
+  </programme>
+  <programme start="20261201100000 +0000" stop="20261201101500 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201101500 +0000" stop="20261201110000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Africa Live</title>
+  </programme>
+  <programme start="20261201110000 +0000" stop="20261201113000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Asia Today</title>
+  </programme>
+  <programme start="20261201113000 +0000" stop="20261201120000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Dialogue</title>
+  </programme>
+  <programme start="20261201120000 +0000" stop="20261201121500 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201121500 +0000" stop="20261201130000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">China 24</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261201133000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Global Business</title>
+  </programme>
+  <programme start="20261201133000 +0000" stop="20261201140000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The Hub With Wang Guan</title>
+  </programme>
+  <programme start="20261201140000 +0000" stop="20261201143000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201143000 +0000" stop="20261201150000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">World Insight With Tian Wei</title>
+  </programme>
+  <programme start="20261201150000 +0000" stop="20261201153000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201153000 +0000" stop="20261201160000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The Vibe</title>
+  </programme>
+  <programme start="20261201160000 +0000" stop="20261201170000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Global Business</title>
+  </programme>
+  <programme start="20261201170000 +0000" stop="20261201180000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Africa Live</title>
+  </programme>
+  <programme start="20261201180000 +0000" stop="20261201190000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Global Business</title>
+  </programme>
+  <programme start="20261201190000 +0000" stop="20261201193000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201193000 +0000" stop="20261201200000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">World Insight With Tian Wei</title>
+  </programme>
+  <programme start="20261201200000 +0000" stop="20261201203000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201203000 +0000" stop="20261201210000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Dialogue</title>
+  </programme>
+  <programme start="20261201210000 +0000" stop="20261201213000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Global Business</title>
+  </programme>
+  <programme start="20261201213000 +0000" stop="20261201220000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The Hub With Wang Guan</title>
+  </programme>
+  <programme start="20261201220000 +0000" stop="20261201223000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">The World Today</title>
+  </programme>
+  <programme start="20261201223000 +0000" stop="20261201230000 +0000" channel="CGTN.webtv.sk">
+    <title lang="id">Rediscovering China</title>
+  </programme>
+  <programme start="20261130230000 +0000" stop="20261130233000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Along the Silk Road (1)</title>
+  </programme>
+  <programme start="20261130233000 +0000" stop="20261201000000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Beneath the Sails (1)</title>
+  </programme>
+  <programme start="20261201000000 +0000" stop="20261201010000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Gourmets Alive II 1/2</title>
+  </programme>
+  <programme start="20261201010000 +0000" stop="20261201013000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Xizang Rhapsody (1)</title>
+  </programme>
+  <programme start="20261201013000 +0000" stop="20261201020000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">The New Stories of Zhejiang (1)</title>
+  </programme>
+  <programme start="20261201020000 +0000" stop="20261201030000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Aerial China II (1)</title>
+  </programme>
+  <programme start="20261201030000 +0000" stop="20261201033000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Records of Crested Ibis (1)</title>
+  </programme>
+  <programme start="20261201033000 +0000" stop="20261201040000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Through Thick and Thin (1)</title>
+  </programme>
+  <programme start="20261201040000 +0000" stop="20261201050000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">The Horse: A Companion That Shaped the World</title>
+  </programme>
+  <programme start="20261201050000 +0000" stop="20261201053000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Along the Silk Road (1)</title>
+  </programme>
+  <programme start="20261201053000 +0000" stop="20261201060000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Beneath the Sails (1)</title>
+  </programme>
+  <programme start="20261201060000 +0000" stop="20261201070000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Gourmets Alive II 1/2</title>
+  </programme>
+  <programme start="20261201070000 +0000" stop="20261201073000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Xizang Rhapsody (1)</title>
+  </programme>
+  <programme start="20261201073000 +0000" stop="20261201080000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">The New Stories of Zhejiang (1)</title>
+  </programme>
+  <programme start="20261201080000 +0000" stop="20261201090000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Aerial China II (1)</title>
+  </programme>
+  <programme start="20261201090000 +0000" stop="20261201093000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Records of Crested Ibis (1)</title>
+  </programme>
+  <programme start="20261201093000 +0000" stop="20261201100000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Through Thick and Thin (1)</title>
+  </programme>
+  <programme start="20261201100000 +0000" stop="20261201110000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">The Horse: A Companion That Shaped the World</title>
+  </programme>
+  <programme start="20261201110000 +0000" stop="20261201113000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Along the Silk Road (1)</title>
+  </programme>
+  <programme start="20261201113000 +0000" stop="20261201120000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Beneath the Sails (1)</title>
+  </programme>
+  <programme start="20261201120000 +0000" stop="20261201130000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Gourmets Alive II 1/2</title>
+  </programme>
+  <programme start="20261201130000 +0000" stop="20261201133000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Xizang Rhapsody (1)</title>
+  </programme>
+  <programme start="20261201133000 +0000" stop="20261201140000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">The New Stories of Zhejiang (1)</title>
+  </programme>
+  <programme start="20261201140000 +0000" stop="20261201150000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Aerial China II (1)</title>
+  </programme>
+  <programme start="20261201150000 +0000" stop="20261201153000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Records of Crested Ibis (1)</title>
+  </programme>
+  <programme start="20261201153000 +0000" stop="20261201160000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Through Thick and Thin (1)</title>
+  </programme>
+  <programme start="20261201160000 +0000" stop="20261201170000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">The Horse: A Companion That Shaped the World</title>
+  </programme>
+  <programme start="20261201170000 +0000" stop="20261201173000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Along the Silk Road (1)</title>
+  </programme>
+  <programme start="20261201173000 +0000" stop="20261201180000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Beneath the Sails (1)</title>
+  </programme>
+  <programme start="20261201180000 +0000" stop="20261201190000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Gourmets Alive II 1/2</title>
+  </programme>
+  <programme start="20261201190000 +0000" stop="20261201193000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Xizang Rhapsody (1)</title>
+  </programme>
+  <programme start="20261201193000 +0000" stop="20261201200000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">The New Stories of Zhejiang (1)</title>
+  </programme>
+  <programme start="20261201200000 +0000" stop="20261201210000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Aerial China II (2)</title>
+  </programme>
+  <programme start="20261201210000 +0000" stop="20261201213000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Records of Crested Ibis (2)</title>
+  </programme>
+  <programme start="20261201213000 +0000" stop="20261201220000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">Through Thick and Thin (2)</title>
+  </programme>
+  <programme start="20261201220000 +0000" stop="20261201230000 +0000" channel="CGTN Documentary.webtv.sk">
+    <title lang="id">The New Yimeng (1)</title>
   </programme>
   <programme start="20261130230000 +0000" stop="20261201050000 +0000" channel="Óčko.webtv.sk">
     <title lang="id">ÓČKO FLIRT</title>
