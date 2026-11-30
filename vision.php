@@ -832,9 +832,6 @@
 <programme start="20261130133000 +0000" stop="20261130154500 +0000" channel="Bali TV.vision">
 <title>Bali TV</title>
 </programme>
-<programme start="20261129230000 +0000" stop="20261130002800 +0000" channel="Originals.vision">
-<title>Runt</title>
-</programme>
 <programme start="20261130002800 +0000" stop="20261130020300 +0000" channel="Originals.vision">
 <title>Legendary Voyages</title>
 </programme>
@@ -843,9 +840,6 @@
 </programme>
 <programme start="20261130021200 +0000" stop="20261130022100 +0000" channel="Originals.vision">
 <title>73 Questions With D. Radcliffe</title>
-</programme>
-<programme start="20261130022100 +0000" stop="20261130035600 +0000" channel="Originals.vision">
-<title>First Snow</title>
 </programme>
 <programme start="20261130035600 +0000" stop="20261130040400 +0000" channel="Originals.vision">
 <title>73 Questions With Hailey Bieber</title>
@@ -919,15 +913,6 @@
 <programme start="20261130163200 +0000" stop="20261130175800 +0000" channel="Originals.vision">
 <title>Kill Switch</title>
 </programme>
-<programme start="20261129234100 +0000" stop="20261130013600 +0000" channel="Buddy Star.vision">
-<title>Escape From Planet Earth</title>
-</programme>
-<programme start="20261130013600 +0000" stop="20261130032200 +0000" channel="Buddy Star.vision">
-<title>Space Racers (Buddy Star)</title>
-</programme>
-<programme start="20261130032200 +0000" stop="20261130053300 +0000" channel="Buddy Star.vision">
-<title>Pokémon: Lucario and the Mystery of Mew (Buddy Star)</title>
-</programme>
 <programme start="20261130053300 +0000" stop="20261130072800 +0000" channel="Buddy Star.vision">
 <title>House Of Wonder</title>
 </programme>
@@ -985,15 +970,6 @@
 <programme start="20261129231700 +0000" stop="20261130012100 +0000" channel="Superrix.vision">
 <title>Deadly Secrets: The Confession</title>
 </programme>
-<programme start="20261130012100 +0000" stop="20261130031200 +0000" channel="Superrix.vision">
-<title>12 Dogs Of Christmas: Rescue</title>
-</programme>
-<programme start="20261130031200 +0000" stop="20261130051600 +0000" channel="Superrix.vision">
-<title>Kimberly</title>
-</programme>
-<programme start="20261130051600 +0000" stop="20261130065800 +0000" channel="Superrix.vision">
-<title>A Trace Of Danger</title>
-</programme>
 <programme start="20261130065800 +0000" stop="20261130083500 +0000" channel="Superrix.vision">
 <title>Christmas At The Holly Hotel</title>
 </programme>
@@ -1014,12 +990,6 @@
 </programme>
 <programme start="20261129230800 +0000" stop="20261130005700 +0000" channel="Cineedge.vision">
 <title>Death Squad</title>
-</programme>
-<programme start="20261130005700 +0000" stop="20261130024900 +0000" channel="Cineedge.vision">
-<title>Repeater</title>
-</programme>
-<programme start="20261130024900 +0000" stop="20261130044500 +0000" channel="Cineedge.vision">
-<title>Rogue Warfare: Death Of Nation</title>
 </programme>
 <programme start="20261130044500 +0000" stop="20261130064000 +0000" channel="Cineedge.vision">
 <title>Fast Vengeance</title>
@@ -1084,9 +1054,6 @@
 <programme start="20261130020000 +0000" stop="20261130043000 +0000" channel="Hits Movies.vision">
 <title>All Quiet On The Western Front</title>
 </programme>
-<programme start="20261130043000 +0000" stop="20261130063000 +0000" channel="Hits Movies.vision">
-<title>Ice Castles</title>
-</programme>
 <programme start="20261130063000 +0000" stop="20261130093000 +0000" channel="Hits Movies.vision">
 <title>The English Patient</title>
 </programme>
@@ -1108,15 +1075,6 @@
 <programme start="20261130002000 +0000" stop="20261130015000 +0000" channel="Celestial Movies.vision">
 <title>Jealousy</title>
 </programme>
-<programme start="20261130015000 +0000" stop="20261130031500 +0000" channel="Celestial Movies.vision">
-<title>Out Of The Dark</title>
-</programme>
-<programme start="20261130031500 +0000" stop="20261130044500 +0000" channel="Celestial Movies.vision">
-<title>Maybe It&#039;s Love</title>
-</programme>
-<programme start="20261130044500 +0000" stop="20261130061500 +0000" channel="Celestial Movies.vision">
-<title>Skyline Cruisers</title>
-</programme>
 <programme start="20261130061500 +0000" stop="20261130075500 +0000" channel="Celestial Movies.vision">
 <title>Doubles Cause Troubles</title>
 </programme>
@@ -1137,18 +1095,6 @@
 </programme>
 <programme start="20261130155500 +0000" stop="20261130173000 +0000" channel="Celestial Movies.vision">
 <title>Face To Face</title>
-</programme>
-<programme start="20261129234500 +0000" stop="20261130012000 +0000" channel="CCM.vision">
-<title>The Web Of Death</title>
-</programme>
-<programme start="20261130012000 +0000" stop="20261130024500 +0000" channel="CCM.vision">
-<title>Tales Of Larceny</title>
-</programme>
-<programme start="20261130024500 +0000" stop="20261130043000 +0000" channel="CCM.vision">
-<title>One Way Only</title>
-</programme>
-<programme start="20261130043000 +0000" stop="20261130060000 +0000" channel="CCM.vision">
-<title>The Enchanting Ghost</title>
 </programme>
 <programme start="20261130060000 +0000" stop="20261130074000 +0000" channel="CCM.vision">
 <title>Tales Of A Eunuch</title>
@@ -1204,18 +1150,6 @@
 <programme start="20261201111500 +0000" stop="20261201130000 +0000" channel="CCM.vision">
 <title>Inside The Forbidden City</title>
 </programme>
-<programme start="20261129221000 +0000" stop="20261130001500 +0000" channel="TVN Movies.vision">
-<title>A Melody To Remember</title>
-</programme>
-<programme start="20261130001500 +0000" stop="20261130022500 +0000" channel="TVN Movies.vision">
-<title>The Book Of Fish</title>
-</programme>
-<programme start="20261130022500 +0000" stop="20261130043000 +0000" channel="TVN Movies.vision">
-<title>Love 911</title>
-</programme>
-<programme start="20261130043000 +0000" stop="20261130064500 +0000" channel="TVN Movies.vision">
-<title>Veteran</title>
-</programme>
 <programme start="20261130064500 +0000" stop="20261130083500 +0000" channel="TVN Movies.vision">
 <title>Cafe Midnight (tvN Movies)</title>
 </programme>
@@ -1234,14 +1168,8 @@
 <programme start="20261130160500 +0000" stop="20261130181500 +0000" channel="TVN Movies.vision">
 <title>Best Friend</title>
 </programme>
-<programme start="20261129230000 +0000" stop="20261130013000 +0000" channel="Zee Bioskop.vision">
-<title>Fukrey 3</title>
-</programme>
 <programme start="20261130013000 +0000" stop="20261130020000 +0000" channel="Zee Bioskop.vision">
 <title>Song Fillers</title>
-</programme>
-<programme start="20261130020000 +0000" stop="20261130050000 +0000" channel="Zee Bioskop.vision">
-<title>Gangubai Kathiawadi</title>
 </programme>
 <programme start="20261130050000 +0000" stop="20261130080000 +0000" channel="Zee Bioskop.vision">
 <title>Bawaal</title>
@@ -1497,4 +1425,76 @@
 </programme>
 <programme start="20261130132000 +0000" stop="20261130133000 +0000" channel="Kids TV.vision">
 <title>Dunia Laluna</title>
+</programme>
+<programme start="20261130133000 +0000" stop="20261130135000 +0000" channel="Kids TV.vision">
+<title>Barbie Dreamtopia</title>
+</programme>
+<programme start="20261130135000 +0000" stop="20261130140000 +0000" channel="Kids TV.vision">
+<title>Laluna S3</title>
+</programme>
+<programme start="20261130140000 +0000" stop="20261130143000 +0000" channel="Kids TV.vision">
+<title>Enchantimals</title>
+</programme>
+<programme start="20261130143000 +0000" stop="20261130150000 +0000" channel="Kids TV.vision">
+<title>Go Buster</title>
+</programme>
+<programme start="20261130150000 +0000" stop="20261130160000 +0000" channel="Kids TV.vision">
+<title>Jagoan Bola Go Go Go!</title>
+</programme>
+<programme start="20261130160000 +0000" stop="20261130163000 +0000" channel="Kids TV.vision">
+<title>Entong Animasi</title>
+</programme>
+<programme start="20261130163000 +0000" stop="20261130170000 +0000" channel="Kids TV.vision">
+<title>Kiko S4</title>
+</programme>
+<programme start="20261129233100 +0000" stop="20261130000500 +0000" channel="Moonbug.vision">
+<title>Little Angel</title>
+</programme>
+<programme start="20261130000500 +0000" stop="20261130003500 +0000" channel="Moonbug.vision">
+<title>CoComelon</title>
+</programme>
+<programme start="20261130003500 +0000" stop="20261130005900 +0000" channel="Moonbug.vision">
+<title>CoComelon</title>
+</programme>
+<programme start="20261130005900 +0000" stop="20261130013000 +0000" channel="Moonbug.vision">
+<title>Oddbods</title>
+</programme>
+<programme start="20261130013000 +0000" stop="20261130015900 +0000" channel="Moonbug.vision">
+<title>Oddbods</title>
+</programme>
+<programme start="20261130015900 +0000" stop="20261130023100 +0000" channel="Moonbug.vision">
+<title>Dance Party</title>
+</programme>
+<programme start="20261130023100 +0000" stop="20261130030000 +0000" channel="Moonbug.vision">
+<title>CoComelon</title>
+</programme>
+<programme start="20261130030000 +0000" stop="20261130033300 +0000" channel="Moonbug.vision">
+<title>Gecko&#039;s Garage Classics</title>
+</programme>
+<programme start="20261130033300 +0000" stop="20261130040100 +0000" channel="Moonbug.vision">
+<title>Gecko&#039;s Garage Classics</title>
+</programme>
+<programme start="20261130040100 +0000" stop="20261130042600 +0000" channel="Moonbug.vision">
+<title>Little Angel</title>
+</programme>
+<programme start="20261130042600 +0000" stop="20261130045800 +0000" channel="Moonbug.vision">
+<title>Little Angel</title>
+</programme>
+<programme start="20261130045800 +0000" stop="20261130053300 +0000" channel="Moonbug.vision">
+<title>ARPO</title>
+</programme>
+<programme start="20261130053300 +0000" stop="20261130060000 +0000" channel="Moonbug.vision">
+<title>ARPO</title>
+</programme>
+<programme start="20261130060000 +0000" stop="20261130063200 +0000" channel="Moonbug.vision">
+<title>Si Kriwil</title>
+</programme>
+<programme start="20261130063200 +0000" stop="20261130070000 +0000" channel="Moonbug.vision">
+<title>Si Kriwil</title>
+</programme>
+<programme start="20261130070000 +0000" stop="20261130072900 +0000" channel="Moonbug.vision">
+<title>Morphle Classics</title>
+</programme>
+<programme start="20261130072900 +0000" stop="20261130080000 +0000" channel="Moonbug.vision">
+<title>Morphle Classics</title>
 </programme>

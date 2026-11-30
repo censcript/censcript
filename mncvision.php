@@ -400,11 +400,14 @@
 <programme start="20261130060000 +0000" stop="20261130073000 +0000" channel="ANTV.mncvision">
     <title>Jhanak</title>
 </programme>
-<programme start="20261130073000 +0000" stop="20261130093000 +0000" channel="ANTV.mncvision">
+<programme start="20261130073000 +0000" stop="20261130090000 +0000" channel="ANTV.mncvision">
     <title>Sayali</title>
 </programme>
-<programme start="20261130093000 +0000" stop="20261130120000 +0000" channel="ANTV.mncvision">
+<programme start="20261130090000 +0000" stop="20261130100000 +0000" channel="ANTV.mncvision">
     <title>Suami Pengganti</title>
+</programme>
+<programme start="20261130100000 +0000" stop="20261130120000 +0000" channel="ANTV.mncvision">
+    <title>Jaka Swara</title>
 </programme>
 <programme start="20261130120000 +0000" stop="20261130131500 +0000" channel="ANTV.mncvision">
     <title>Pursuit Of Jade</title>
@@ -1156,29 +1159,26 @@
 <programme start="20261129195500 +0000" stop="20261129220000 +0000" channel="beIN Sports 2.mncvision">
     <title>LaLiga 2026/27: RSO Vs SEV (L)</title>
 </programme>
-<programme start="20261129220000 +0000" stop="20261129223000 +0000" channel="beIN Sports 2.mncvision">
-    <title>UCI World Tour Highlights 2026</title>
-</programme>
-<programme start="20261129223000 +0000" stop="20261129230000 +0000" channel="beIN Sports 2.mncvision">
-    <title>Games Of The Future 2026</title>
-</programme>
-<programme start="20261129230000 +0000" stop="20261130003000 +0000" channel="beIN Sports 2.mncvision">
+<programme start="20261129220000 +0000" stop="20261129233000 +0000" channel="beIN Sports 2.mncvision">
     <title>Premier Padel 2026: Mexico (L)</title>
 </programme>
-<programme start="20261130003000 +0000" stop="20261130020000 +0000" channel="beIN Sports 2.mncvision">
+<programme start="20261129233000 +0000" stop="20261130010000 +0000" channel="beIN Sports 2.mncvision">
     <title>Premier Padel 2026: Mexico (L)</title>
 </programme>
-<programme start="20261130020000 +0000" stop="20261130033000 +0000" channel="beIN Sports 2.mncvision">
+<programme start="20261130010000 +0000" stop="20261130023000 +0000" channel="beIN Sports 2.mncvision">
+    <title>Premier Padel 2026: Mexico (L)</title>
+</programme>
+<programme start="20261130023000 +0000" stop="20261130040000 +0000" channel="beIN Sports 2.mncvision">
+    <title>Premier Padel 2026: Mexico (L)</title>
+</programme>
+<programme start="20261130040000 +0000" stop="20261130053000 +0000" channel="beIN Sports 2.mncvision">
     <title>AO Asia-Pacific Wildcard 2027</title>
 </programme>
-<programme start="20261130033000 +0000" stop="20261130052000 +0000" channel="beIN Sports 2.mncvision">
+<programme start="20261130053000 +0000" stop="20261130072000 +0000" channel="beIN Sports 2.mncvision">
     <title>Super Lig 2026/27: FEN Vs ERZ</title>
 </programme>
-<programme start="20261130052000 +0000" stop="20261130071000 +0000" channel="beIN Sports 2.mncvision">
-    <title>Super Lig 2026/27: ALA Vs KON</title>
-</programme>
-<programme start="20261130071000 +0000" stop="20261130073500 +0000" channel="beIN Sports 2.mncvision">
-    <title>HSBC SVNS Series 2027</title>
+<programme start="20261130072000 +0000" stop="20261130073500 +0000" channel="beIN Sports 2.mncvision">
+    <title>Roland Garros Match HL 2025</title>
 </programme>
 <programme start="20261130073500 +0000" stop="20261130080000 +0000" channel="beIN Sports 2.mncvision">
     <title>HSBC SVNS Series 2027</title>
@@ -1234,29 +1234,26 @@
 <programme start="20261129195500 +0000" stop="20261129220000 +0000" channel="beIN Sports 2 HD.mncvision">
     <title>LaLiga 2026/27: RSO Vs SEV (L)</title>
 </programme>
-<programme start="20261129220000 +0000" stop="20261129223000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>UCI World Tour Highlights 2026</title>
-</programme>
-<programme start="20261129223000 +0000" stop="20261129230000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>Games Of The Future 2026</title>
-</programme>
-<programme start="20261129230000 +0000" stop="20261130003000 +0000" channel="beIN Sports 2 HD.mncvision">
+<programme start="20261129220000 +0000" stop="20261129233000 +0000" channel="beIN Sports 2 HD.mncvision">
     <title>Premier Padel 2026: Mexico (L)</title>
 </programme>
-<programme start="20261130003000 +0000" stop="20261130020000 +0000" channel="beIN Sports 2 HD.mncvision">
+<programme start="20261129233000 +0000" stop="20261130010000 +0000" channel="beIN Sports 2 HD.mncvision">
     <title>Premier Padel 2026: Mexico (L)</title>
 </programme>
-<programme start="20261130020000 +0000" stop="20261130033000 +0000" channel="beIN Sports 2 HD.mncvision">
+<programme start="20261130010000 +0000" stop="20261130023000 +0000" channel="beIN Sports 2 HD.mncvision">
+    <title>Premier Padel 2026: Mexico (L)</title>
+</programme>
+<programme start="20261130023000 +0000" stop="20261130040000 +0000" channel="beIN Sports 2 HD.mncvision">
+    <title>Premier Padel 2026: Mexico (L)</title>
+</programme>
+<programme start="20261130040000 +0000" stop="20261130053000 +0000" channel="beIN Sports 2 HD.mncvision">
     <title>AO Asia-Pacific Wildcard 2027</title>
 </programme>
-<programme start="20261130033000 +0000" stop="20261130052000 +0000" channel="beIN Sports 2 HD.mncvision">
+<programme start="20261130053000 +0000" stop="20261130072000 +0000" channel="beIN Sports 2 HD.mncvision">
     <title>Super Lig 2026/27: FEN Vs ERZ</title>
 </programme>
-<programme start="20261130052000 +0000" stop="20261130071000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>Super Lig 2026/27: ALA Vs KON</title>
-</programme>
-<programme start="20261130071000 +0000" stop="20261130073500 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>HSBC SVNS Series 2027</title>
+<programme start="20261130072000 +0000" stop="20261130073500 +0000" channel="beIN Sports 2 HD.mncvision">
+    <title>Roland Garros Match HL 2025</title>
 </programme>
 <programme start="20261130073500 +0000" stop="20261130080000 +0000" channel="beIN Sports 2 HD.mncvision">
     <title>HSBC SVNS Series 2027</title>
@@ -2999,7 +2996,7 @@
     <title>Eco India: Breaking The cycle</title>
 </programme>
 <programme start="20261130023000 +0000" stop="20261130030000 +0000" channel="DW English.mncvision">
-    <title>Best Of DW Podcasts</title>
+    <title>Under The Baobab: South Africa</title>
 </programme>
 <programme start="20261130030000 +0000" stop="20261130030200 +0000" channel="DW English.mncvision">
     <title>DW News</title>
@@ -3020,7 +3017,7 @@
     <title>Global Us: What Connects Us All</title>
 </programme>
 <programme start="20261130044500 +0000" stop="20261130050000 +0000" channel="DW English.mncvision">
-    <title>Reporter: On Location</title>
+    <title>Reporter: Inside Gen Z</title>
 </programme>
 <programme start="20261130050000 +0000" stop="20261130050200 +0000" channel="DW English.mncvision">
     <title>DW News</title>
@@ -3035,7 +3032,7 @@
     <title>DW News</title>
 </programme>
 <programme start="20261130060200 +0000" stop="20261130061500 +0000" channel="DW English.mncvision">
-    <title>Sports Life: Challenges</title>
+    <title>Sports Life: Sports Instead...</title>
 </programme>
 <programme start="20261130061500 +0000" stop="20261130063000 +0000" channel="DW English.mncvision">
     <title>Shift: Living In Digital Age</title>
@@ -4705,44 +4702,44 @@
 <programme start="20261129200000 +0000" stop="20261129213000 +0000" channel="Indosiar.mncvision">
     <title>Rich And Famous</title>
 </programme>
-<programme start="20261129213000 +0000" stop="20261129230000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+<programme start="20261129213000 +0000" stop="20261129223000 +0000" channel="Indosiar.mncvision">
+    <title>Fokus Pagi</title>
 </programme>
-<programme start="20261129230000 +0000" stop="20261130000000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+<programme start="20261129223000 +0000" stop="20261130000000 +0000" channel="Indosiar.mncvision">
+    <title>Merangkai Kisah Indah</title>
 </programme>
 <programme start="20261130000000 +0000" stop="20261130013000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>Kakak Iparku Adalah Benalu</title>
 </programme>
 <programme start="20261130013000 +0000" stop="20261130030000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>Pernikahan Yang Berselimut Dusta</title>
 </programme>
 <programme start="20261130030000 +0000" stop="20261130040000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>Kiss Pagi</title>
 </programme>
 <programme start="20261130040000 +0000" stop="20261130043000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>Patroli Siang</title>
 </programme>
 <programme start="20261130043000 +0000" stop="20261130050000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>Fokus Siang</title>
 </programme>
 <programme start="20261130050000 +0000" stop="20261130063000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>Suamiku Pintar Menutupi Aibnya</title>
 </programme>
 <programme start="20261130063000 +0000" stop="20261130080000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>Kesalahan Di Balik Pernikahan</title>
 </programme>
 <programme start="20261130080000 +0000" stop="20261130100000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>Tak Rela Berbagi, Meskipun...</title>
 </programme>
 <programme start="20261130100000 +0000" stop="20261130120000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>Merangkai Kisah Indah</title>
 </programme>
 <programme start="20261130120000 +0000" stop="20261130160000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>D&#039;Academy S8</title>
 </programme>
 <programme start="20261130160000 +0000" stop="20261130163000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>The Medallion</title>
 </programme>
 <programme start="20261129183000 +0000" stop="20261129200000 +0000" channel="Indosiar HD.mncvision">
     <title>Detective Chen</title>
@@ -4750,44 +4747,44 @@
 <programme start="20261129200000 +0000" stop="20261129213000 +0000" channel="Indosiar HD.mncvision">
     <title>Rich And Famous</title>
 </programme>
-<programme start="20261129213000 +0000" stop="20261129230000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+<programme start="20261129213000 +0000" stop="20261129223000 +0000" channel="Indosiar HD.mncvision">
+    <title>Fokus Pagi</title>
 </programme>
-<programme start="20261129230000 +0000" stop="20261130000000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+<programme start="20261129223000 +0000" stop="20261130000000 +0000" channel="Indosiar HD.mncvision">
+    <title>Merangkai Kisah Indah</title>
 </programme>
 <programme start="20261130000000 +0000" stop="20261130013000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>Kakak Iparku Adalah Benalu</title>
 </programme>
 <programme start="20261130013000 +0000" stop="20261130030000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>Pernikahan Yang Berselimut Dusta</title>
 </programme>
 <programme start="20261130030000 +0000" stop="20261130040000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>Kiss Pagi</title>
 </programme>
 <programme start="20261130040000 +0000" stop="20261130043000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>Patroli Siang</title>
 </programme>
 <programme start="20261130043000 +0000" stop="20261130050000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>Fokus Siang</title>
 </programme>
 <programme start="20261130050000 +0000" stop="20261130063000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>Suamiku Pintar Menutupi Aibnya</title>
 </programme>
 <programme start="20261130063000 +0000" stop="20261130080000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>Kesalahan Di Balik Pernikahan</title>
 </programme>
 <programme start="20261130080000 +0000" stop="20261130100000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>Tak Rela Berbagi, Meskipun...</title>
 </programme>
 <programme start="20261130100000 +0000" stop="20261130120000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>Merangkai Kisah Indah</title>
 </programme>
 <programme start="20261130120000 +0000" stop="20261130160000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>D&#039;Academy S8</title>
 </programme>
 <programme start="20261130160000 +0000" stop="20261130163000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>The Medallion</title>
 </programme>
 <programme start="20261129181500 +0000" stop="20261129190000 +0000" channel="iNews.mncvision">
     <title>Breaking News</title>
@@ -5777,64 +5774,67 @@
     <title>Coastal Africa S1, Ep 1</title>
 </programme>
 <programme start="20261129174500 +0000" stop="20261129190000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+    <title>86</title>
 </programme>
 <programme start="20261129190000 +0000" stop="20261129194500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+    <title>Inilah Kisahnya</title>
 </programme>
-<programme start="20261129194500 +0000" stop="20261129205000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261129194500 +0000" stop="20261129204500 +0000" channel="MDTV.mncvision">
+    <title>Di Balik Mitos</title>
 </programme>
-<programme start="20261129205000 +0000" stop="20261129230000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261129204500 +0000" stop="20261129230500 +0000" channel="MDTV.mncvision">
+    <title>Top Spot</title>
 </programme>
-<programme start="20261129230000 +0000" stop="20261129235000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261129230500 +0000" stop="20261129235500 +0000" channel="MDTV.mncvision">
+    <title>Menjemput Berkah</title>
 </programme>
-<programme start="20261129235000 +0000" stop="20261130010500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261129235500 +0000" stop="20261130010500 +0000" channel="MDTV.mncvision">
+    <title>Keajaiban Dunia</title>
 </programme>
 <programme start="20261130010500 +0000" stop="20261130015500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+    <title>Fakta +62</title>
 </programme>
-<programme start="20261130015500 +0000" stop="20261130025500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261130015500 +0000" stop="20261130025000 +0000" channel="MDTV.mncvision">
+    <title>SensasiHot</title>
 </programme>
-<programme start="20261130025500 +0000" stop="20261130040000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261130025000 +0000" stop="20261130045000 +0000" channel="MDTV.mncvision">
+    <title>SUCI</title>
 </programme>
-<programme start="20261130040000 +0000" stop="20261130050000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261130045000 +0000" stop="20261130054000 +0000" channel="MDTV.mncvision">
+    <title>Marimar</title>
 </programme>
-<programme start="20261130050000 +0000" stop="20261130060000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261130054000 +0000" stop="20261130065500 +0000" channel="MDTV.mncvision">
+    <title>Makan Enak</title>
 </programme>
-<programme start="20261130060000 +0000" stop="20261130073000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261130065500 +0000" stop="20261130080000 +0000" channel="MDTV.mncvision">
+    <title>Laper Mata</title>
 </programme>
-<programme start="20261130073000 +0000" stop="20261130090500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261130080000 +0000" stop="20261130090000 +0000" channel="MDTV.mncvision">
+    <title>Masak Gesss!!!</title>
 </programme>
-<programme start="20261130090500 +0000" stop="20261130104000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261130090000 +0000" stop="20261130101000 +0000" channel="MDTV.mncvision">
+    <title>Main Drama Casting</title>
 </programme>
-<programme start="20261130104000 +0000" stop="20261130120500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261130101000 +0000" stop="20261130110000 +0000" channel="MDTV.mncvision">
+    <title>Marisol</title>
 </programme>
-<programme start="20261130120500 +0000" stop="20261130130000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261130110000 +0000" stop="20261130120000 +0000" channel="MDTV.mncvision">
+    <title>Cinta Paulina</title>
+</programme>
+<programme start="20261130120000 +0000" stop="20261130130000 +0000" channel="MDTV.mncvision">
+    <title>Dendam Terindah</title>
 </programme>
 <programme start="20261130130000 +0000" stop="20261130140000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+    <title>Suara Hati</title>
 </programme>
-<programme start="20261130140000 +0000" stop="20261130152000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261130140000 +0000" stop="20261130145500 +0000" channel="MDTV.mncvision">
+    <title>Keluarga Yang Tak Dirindukan</title>
 </programme>
-<programme start="20261130152000 +0000" stop="20261130163000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261130145500 +0000" stop="20261130154500 +0000" channel="MDTV.mncvision">
+    <title>Fakta +62 Malam</title>
 </programme>
-<programme start="20261130163000 +0000" stop="20261129170000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261130154500 +0000" stop="20261130161500 +0000" channel="MDTV.mncvision">
+    <title>Jatanras</title>
 </programme>
 <programme start="20261129170000 +0000" stop="20261129170500 +0000" channel="Metro TV.mncvision">
     <title>Headline News</title>
@@ -8194,8 +8194,11 @@
 <programme start="20261129190000 +0000" stop="20261129210000 +0000" channel="Sportstars.mncvision">
     <title>Best Of Badminton</title>
 </programme>
-<programme start="20261129210000 +0000" stop="20261129230000 +0000" channel="Sportstars.mncvision">
+<programme start="20261129210000 +0000" stop="20261129220000 +0000" channel="Sportstars.mncvision">
     <title>The Championship Wimbledon</title>
+</programme>
+<programme start="20261129220000 +0000" stop="20261129230000 +0000" channel="Sportstars.mncvision">
+    <title>FIM MotoMini World Series</title>
 </programme>
 <programme start="20261129230000 +0000" stop="20261129233000 +0000" channel="Sportstars.mncvision">
     <title>Golden Fit</title>
@@ -8206,11 +8209,20 @@
 <programme start="20261130000000 +0000" stop="20261130003000 +0000" channel="Sportstars.mncvision">
     <title>Sportrivia</title>
 </programme>
-<programme start="20261130003000 +0000" stop="20261130023000 +0000" channel="Sportstars.mncvision">
+<programme start="20261130003000 +0000" stop="20261130010000 +0000" channel="Sportstars.mncvision">
     <title>V-League Women</title>
 </programme>
-<programme start="20261130023000 +0000" stop="20261130043000 +0000" channel="Sportstars.mncvision">
+<programme start="20261130010000 +0000" stop="20261130013000 +0000" channel="Sportstars.mncvision">
+    <title>MotoGP Inside The Fluo VR46</title>
+</programme>
+<programme start="20261130013000 +0000" stop="20261130023000 +0000" channel="Sportstars.mncvision">
+    <title>Mubadala Abu Dhabi Sail GP</title>
+</programme>
+<programme start="20261130023000 +0000" stop="20261130030000 +0000" channel="Sportstars.mncvision">
     <title>V-League Men</title>
+</programme>
+<programme start="20261130030000 +0000" stop="20261130043000 +0000" channel="Sportstars.mncvision">
+    <title>Mubadala Abu Dhabi Sail GP</title>
 </programme>
 <programme start="20261130043000 +0000" stop="20261130050000 +0000" channel="Sportstars.mncvision">
     <title>Golden Fit</title>
@@ -8218,11 +8230,20 @@
 <programme start="20261130050000 +0000" stop="20261130053000 +0000" channel="Sportstars.mncvision">
     <title>iNews Sport</title>
 </programme>
-<programme start="20261130053000 +0000" stop="20261130073000 +0000" channel="Sportstars.mncvision">
+<programme start="20261130053000 +0000" stop="20261130060500 +0000" channel="Sportstars.mncvision">
     <title>Best Of Badminton</title>
 </programme>
-<programme start="20261130073000 +0000" stop="20261130093000 +0000" channel="Sportstars.mncvision">
+<programme start="20261130060500 +0000" stop="20261130073000 +0000" channel="Sportstars.mncvision">
+    <title>FIA FR World Cup, Macau</title>
+</programme>
+<programme start="20261130073000 +0000" stop="20261130080000 +0000" channel="Sportstars.mncvision">
     <title>V-League Women</title>
+</programme>
+<programme start="20261130080000 +0000" stop="20261130090000 +0000" channel="Sportstars.mncvision">
+    <title>2026 MotoGP Of Valencia</title>
+</programme>
+<programme start="20261130090000 +0000" stop="20261130093000 +0000" channel="Sportstars.mncvision">
+    <title>2026 MotoGP Of Valencia</title>
 </programme>
 <programme start="20261130093000 +0000" stop="20261130100000 +0000" channel="Sportstars.mncvision">
     <title>Golden Fit</title>
@@ -8239,8 +8260,11 @@
 <programme start="20261130130000 +0000" stop="20261130133000 +0000" channel="Sportstars.mncvision">
     <title>Sports Today</title>
 </programme>
-<programme start="20261130133000 +0000" stop="20261130160000 +0000" channel="Sportstars.mncvision">
+<programme start="20261130133000 +0000" stop="20261130140000 +0000" channel="Sportstars.mncvision">
     <title>The Championship Wimbledon</title>
+</programme>
+<programme start="20261130140000 +0000" stop="20261130160000 +0000" channel="Sportstars.mncvision">
+    <title>FIM MotoMini World Series</title>
 </programme>
 <programme start="20261130160000 +0000" stop="20261130163000 +0000" channel="Sportstars.mncvision">
     <title>Triton Poker SHRS</title>

@@ -174,25 +174,25 @@
     <title lang="id">Liputan 6 Pagi</title>
     <icon src="https://thumbor.prod.vidiocdn.com/TU0JVjSw8srrF_L7wqEtyaKj63A=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/382358/3bec7e.jpg"/>
   </programme>
-  <programme channel="204" start="20261129230000 +0000" stop="20261130000200 +0000">
+  <programme channel="204" start="20261129230000 +0000" stop="20261130000300 +0000">
     <title lang="id">Hot Shot</title>
     <icon src="https://thumbor.prod.vidiocdn.com/GYmeH7x3PXYQQVxHKcqc4u2C_4k=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/382433/e64ad9.jpg"/>
   </programme>
-  <programme channel="204" start="20261130000200 +0000" stop="20261130010100 +0000">
+  <programme channel="204" start="20261130000300 +0000" stop="20261130010300 +0000">
     <title lang="id">Pop Up !</title>
     <icon src="https://thumbor.prod.vidiocdn.com/VcfbBB4bQe7l0SeSjx3IkhFVl18=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5468274/e32db8.jpg"/>
   </programme>
-  <programme channel="204" start="20261130010100 +0000" stop="20261130024600 +0000">
+  <programme channel="204" start="20261130010300 +0000" stop="20261130024900 +0000">
     <title lang="id">FTV Pagi Spesial: Diamor, Cintaku Padamu Si Pencuri Motor</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nKGKGzdTr7WTq_yDJ5Y4U0bjhwI=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5468280/773690.jpg"/>
   </programme>
-  <programme channel="204" start="20261130024600 +0000" stop="20261130044400 +0000">
+  <programme channel="204" start="20261130024900 +0000" stop="20261130044500 +0000">
     <title lang="id">FTV Pagi: Cukup Dollar Aja Yang Naik Cintamu Jangan</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/W1q0Cd81zbydPZQtMQcIph6CCmw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5468281/3d5a00.jpg"/>
   </programme>
-  <programme channel="204" start="20261130044400 +0000" stop="20261130052000 +0000">
+  <programme channel="204" start="20261130044500 +0000" stop="20261130052000 +0000">
     <title lang="id">Liputan 6 Siang</title>
     <icon src="https://thumbor.prod.vidiocdn.com/IGI8qDFSLfdIxthSscvzj-ea41s=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/382359/6232e3.jpg"/>
   </programme>
@@ -259,17 +259,17 @@
   </programme>
   <programme channel="204" start="20261201000000 +0000" stop="20261201010000 +0000">
     <title lang="id">Pop Up !</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/KRZsfZLM_G0RhOkRw9-Auz0mVfQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417889/f58dc5.jpg"/>
   </programme>
   <programme channel="204" start="20261201010000 +0000" stop="20261201030000 +0000">
     <title lang="id">FTV Pagi Spesial: Jadi Bos Jangan Galak Galak, Gak Bahaya Ta</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/dab36i69SZMIXqJ67DDbqhFl13E=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5468325/af2218.jpg"/>
   </programme>
   <programme channel="204" start="20261201030000 +0000" stop="20261201050000 +0000">
     <title lang="id">FTV Pagi: Sedia Aku Sebelum Kamu Turun Ke Medan</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/IQZpAPvU5Fy8OFutB00xbQ0M1qQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5468326/acb04c.jpg"/>
   </programme>
   <programme channel="204" start="20261201050000 +0000" stop="20261201053000 +0000">
     <title lang="id">Liputan 6 Siang</title>
@@ -339,7 +339,7 @@
   </programme>
   <programme channel="204" start="20261202000000 +0000" stop="20261202010000 +0000">
     <title lang="id">Pop Up !</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/KRZsfZLM_G0RhOkRw9-Auz0mVfQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417889/f58dc5.jpg"/>
   </programme>
   <programme channel="204" start="20261202010000 +0000" stop="20261202030000 +0000">
     <title lang="id">FTV Pagi Spesial: Perawat Cinta Cantiknya Gak Ada Obat</title>
@@ -408,7 +408,7 @@
   </programme>
   <programme channel="204" start="20261203000000 +0000" stop="20261203010000 +0000">
     <title lang="id">Pop Up !</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/KRZsfZLM_G0RhOkRw9-Auz0mVfQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417889/f58dc5.jpg"/>
   </programme>
   <programme channel="204" start="20261203010000 +0000" stop="20261203030000 +0000">
     <title lang="id">FTV Pagi Spesial: Mencintaimu Sama Dengan Horor</title>
@@ -478,7 +478,7 @@
   </programme>
   <programme channel="204" start="20261204000000 +0000" stop="20261204010000 +0000">
     <title lang="id">Pop Up !</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/KRZsfZLM_G0RhOkRw9-Auz0mVfQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417889/f58dc5.jpg"/>
   </programme>
   <programme channel="204" start="20261204010000 +0000" stop="20261204030000 +0000">
     <title lang="id">FTV Pagi Spesial: Dari Wibu Jadi With You</title>
@@ -558,7 +558,7 @@
   </programme>
   <programme channel="204" start="20261205000000 +0000" stop="20261205010000 +0000">
     <title lang="id">Pop Up !</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/KRZsfZLM_G0RhOkRw9-Auz0mVfQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417889/f58dc5.jpg"/>
   </programme>
   <programme channel="204" start="20261205010000 +0000" stop="20261205030000 +0000">
     <title lang="id">FTV Pagi Spesial: Cinta Dua Wajah</title>
@@ -705,47 +705,47 @@
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/ZQ5Dd8lRauUDvrNZ72LS6msMVGY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5469893/c2df02.png"/>
   </programme>
-  <programme channel="205" start="20261129213000 +0000" stop="20261129223000 +0000">
+  <programme channel="205" start="20261129213000 +0000" stop="20261129222700 +0000">
     <title lang="id">Fokus Pagi</title>
     <desc lang="id">Berita Lengkap Dan Terkini Dari Dalam Dan Luar Negeri Seputar Isu Politik, Ekonomi, Hukum, Kriminal, Sosial Budaya, Olahraga, Dan Lain-Lain.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261129223000 +0000" stop="20261130000000 +0000">
+  <programme channel="205" start="20261129222700 +0000" stop="20261129234500 +0000">
     <title lang="id">Merangkai Kisah Indah</title>
     <desc lang="id">Mega Series Terbaru Raden Rakha Dan Basmalah Gralind Di Indosiar Merangkai Kisah Indah Tayang Setiap Hari, Mulai Senin, 14 Juli 2025 Pukul 17:00 Wib. Kisah Derita Mutiara Yang Mencari Orangtua Kandungnya Karena Sewaktu Bayi Ditukar Oleh Ibu Angkatnya. Nasib Membawa Dirinya Bertemu Dengan Keluarga Yang Tanpa Dia Ketahui Adalah Orangtua Kandungnya Dan Juga Bertemu Kenzo. Apakah Kenzo Dan Mutiara Akan Berjodoh? Dibintangi Raden Rakha, Basmalah Gralind, Panji Saputra, Tsania Marwa, Gita Sinaga, Vayala Maulidina, Washifa, Haura Lathifa, Dan Emiliano Cortizo. Saksikan Mega Series Terbaru Indosiar : Merangkai Kisah Indah, Tayang Setiap Hari, Mulai Senin, 14 Juli 2025 Pukul 17:00 WIB Hanya Di Indosiar.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/WIl2jiaTLEzHnNAo61AGzfdEXh8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/389747/fc3ce1.jpg"/>
   </programme>
-  <programme channel="205" start="20261130000000 +0000" stop="20261130013000 +0000">
+  <programme channel="205" start="20261129234500 +0000" stop="20261130011800 +0000">
     <title lang="id">Kisah Nyata Pagi: Kakak Iparku Adalah Benalu</title>
     <desc lang="id">FTV Yang Diambil Dari Kisah Kehidupan Sehari-Hari Pemirsa Yang Penuh Intrik, Konflik Dan Pengkhianatan Untuk Memberikan Berbagai Pelajaran Hidup.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261130013000 +0000" stop="20261130030000 +0000">
+  <programme channel="205" start="20261130011800 +0000" stop="20261130024500 +0000">
     <title lang="id">Kisah Nyata Pagi: Pernikahan Yang Berselimut Dusta</title>
     <desc lang="id">FTV Yang Diambil Dari Kisah Kehidupan Sehari-Hari Pemirsa Yang Penuh Intrik, Konflik Dan Pengkhianatan Untuk Memberikan Berbagai Pelajaran Hidup.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261130030000 +0000" stop="20261130040000 +0000">
+  <programme channel="205" start="20261130024500 +0000" stop="20261130034500 +0000">
     <title lang="id">Kiss Pagi</title>
     <desc lang="id">Berita Ter-Hot Dan Terupdate Seputar Artis Ternama Tanah Air Yang Dikemas Secara Lugas Dan Menarik. Saksikan Setiap Hari Senin &amp; Selasa Pukul 08.00-10.30 Wib, Hanya Di Indosiar</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261130040000 +0000" stop="20261130043000 +0000">
+  <programme channel="205" start="20261130034500 +0000" stop="20261130041500 +0000">
     <title lang="id">Patroli Siang</title>
     <desc lang="id">Berita Terkini Seputar Peristiwa Kriminal, Tindak Kejahatan, Orang Hilang, Hingga Bencana Alam.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261130043000 +0000" stop="20261130050000 +0000">
+  <programme channel="205" start="20261130041500 +0000" stop="20261130044500 +0000">
     <title lang="id">Fokus Siang</title>
     <desc lang="id">Program Berita Aktual Dan Terkini Tentang Berbagai Isu Di Tanah Air, Meliputi Politik, Ekonomi, Hukum, Sosial, Budaya, Olah Raga, Dan Lain-Lain.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261130050000 +0000" stop="20261130063000 +0000">
+  <programme channel="205" start="20261130044500 +0000" stop="20261130061500 +0000">
     <title lang="id">Kisah Nyata Siang: Suamiku Pintar Menutupi Aibnya</title>
     <desc lang="id">FTV Yang Diambil Dari Kisah Kehidupan Sehari-Hari Pemirsa Yang Penuh Intrik, Konflik Dan Pengkhianatan Untuk Memberikan Berbagai Pelajaran Hidup. Saksikan Setiap Hari Pukul 13.30 Wib, Hanya Di Indosiar.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261130063000 +0000" stop="20261130080000 +0000">
+  <programme channel="205" start="20261130061500 +0000" stop="20261130080000 +0000">
     <title lang="id">Kisah Nyata: Kesalahan Di Balik Pernikahan Seumur Jagung</title>
     <desc lang="id">FTV Yang Diambil Dari Kisah Kehidupan Sehari-Hari Pemirsa Yang Penuh Intrik, Konflik Dan Pengkhianatan Untuk Memberikan Berbagai Pelajaran Hidup.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
@@ -753,24 +753,24 @@
   <programme channel="205" start="20261130080000 +0000" stop="20261130100000 +0000">
     <title lang="id">Kisah Nyata Sore Spesial: Tak Rela Berbagi, Meskipun Harus Menghancurkan Satu Keluarga</title>
     <desc lang="id">FTV Yang Diambil Dari Kisah Kehidupan Sehari-Hari Pemirsa Yang Penuh Intrik, Konflik Dan Pengkhianatan Untuk Memberikan Berbagai Pelajaran Hidup.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/POKBncbvai-GYiNQHoijshAUE-A=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5469244/e801cb.png"/>
   </programme>
   <programme channel="205" start="20261130100000 +0000" stop="20261130120000 +0000">
     <title lang="id">Merangkai Kisah Indah</title>
     <desc lang="id">Mega Series Terbaru Raden Rakha Dan Basmalah Gralind Di Indosiar Merangkai Kisah Indah Tayang Setiap Hari, Mulai Senin, 14 Juli 2025 Pukul 17:00 Wib. Kisah Derita Mutiara Yang Mencari Orangtua Kandungnya Karena Sewaktu Bayi Ditukar Oleh Ibu Angkatnya. Nasib Membawa Dirinya Bertemu Dengan Keluarga Yang Tanpa Dia Ketahui Adalah Orangtua Kandungnya Dan Juga Bertemu Kenzo. Apakah Kenzo Dan Mutiara Akan Berjodoh? Dibintangi Raden Rakha, Basmalah Gralind, Panji Saputra, Tsania Marwa, Gita Sinaga, Vayala Maulidina, Washifa, Haura Lathifa, Dan Emiliano Cortizo. Saksikan Mega Series Terbaru Indosiar : Merangkai Kisah Indah, Tayang Setiap Hari, Mulai Senin, 14 Juli 2025 Pukul 17:00 WIB Hanya Di Indosiar.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/WIl2jiaTLEzHnNAo61AGzfdEXh8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/389747/fc3ce1.jpg"/>
   </programme>
-  <programme channel="205" start="20261130120000 +0000" stop="20261130160000 +0000">
-    <title lang="id">D'Academy 8</title>
+  <programme channel="205" start="20261130120000 +0000" stop="20261130172500 +0000">
+    <title lang="id">D'Academy 8 : Top 8 Result Malam Kedua</title>
     <desc lang="id">D'Academy 8</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/_WpWqTqdhHX9e5kMXlV8cR-SpN8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/408946/b479f0.jpg"/>
   </programme>
-  <programme channel="205" start="20261130160000 +0000" stop="20261130180000 +0000">
-    <title lang="id">Mega Film Asia: The Medallion</title>
-    <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/u2ZAQHZ1PeQQ5UGi9nOoEiBzJK8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5469250/3d73b0.png"/>
+  <programme channel="205" start="20261130120000 +0000" stop="20261130172500 +0000">
+    <title lang="id">D'Academy 8 : Top 8 Result Malam Kedua</title>
+    <desc lang="id">D'Academy 8</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/_WpWqTqdhHX9e5kMXlV8cR-SpN8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/408946/b479f0.jpg"/>
   </programme>
-  <programme channel="205" start="20261130160000 +0000" stop="20261130180000 +0000">
+  <programme channel="205" start="20261130172500 +0000" stop="20261130180000 +0000">
     <title lang="id">Mega Film Asia: The Medallion</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/u2ZAQHZ1PeQQ5UGi9nOoEiBzJK8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5469250/3d73b0.png"/>
@@ -778,12 +778,12 @@
   <programme channel="205" start="20261130180000 +0000" stop="20261130200000 +0000">
     <title lang="id">Mega Film Asia: Armour Of God</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/TCJNl7PuAplPDrWPT4JJVYju3q4=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5469251/7e36be.png"/>
   </programme>
   <programme channel="205" start="20261130200000 +0000" stop="20261130213000 +0000">
     <title lang="id">Mega Film Asia: Loving You</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/6tGwk1JiuSLuk1Jb0HhA3r9ITT4=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5469252/159393.png"/>
   </programme>
   <programme channel="205" start="20261130213000 +0000" stop="20261130230000 +0000">
     <title lang="id">Fokus Pagi</title>
@@ -836,19 +836,19 @@
     <icon src="https://thumbor.prod.vidiocdn.com/WIl2jiaTLEzHnNAo61AGzfdEXh8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/389747/fc3ce1.jpg"/>
   </programme>
   <programme channel="205" start="20261201120000 +0000" stop="20261201160000 +0000">
-    <title lang="id">D'Academy 8</title>
+    <title lang="id">D'academy 8 : Top 7 Show Malam Pertama</title>
     <desc lang="id">D'Academy 8</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/_WpWqTqdhHX9e5kMXlV8cR-SpN8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/408946/b479f0.jpg"/>
   </programme>
   <programme channel="205" start="20261201160000 +0000" stop="20261201180000 +0000">
     <title lang="id">Mega Film Asia: Tiger Cage</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_5toM4zsvG7RgYS2cMBg82iO3VY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5469257/209f2d.png"/>
   </programme>
   <programme channel="205" start="20261201160000 +0000" stop="20261201180000 +0000">
     <title lang="id">Mega Film Asia: Tiger Cage</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_5toM4zsvG7RgYS2cMBg82iO3VY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5469257/209f2d.png"/>
   </programme>
   <programme channel="205" start="20261201180000 +0000" stop="20261201193000 +0000">
     <title lang="id">Mega Film Asia: Armour Of God Ii</title>
@@ -1355,69 +1355,9 @@
     <desc lang="id">UNGKAP</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261201024500 +0000" stop="20261201040000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261201040000 +0000" stop="20261201050000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261201050000 +0000" stop="20261201060000 +0000">
+  <programme channel="206" start="20261201024500 +0000" stop="20261201160000 +0000">
     <title lang="id">Tercyduk</title>
     <desc lang="id">TERCYDUK</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261201060000 +0000" stop="20261201070000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261201070000 +0000" stop="20261201080000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261201080000 +0000" stop="20261201090000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261201090000 +0000" stop="20261201100000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261201100000 +0000" stop="20261201110000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261201110000 +0000" stop="20261201120000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261201120000 +0000" stop="20261201130000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261201130000 +0000" stop="20261201140000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261201140000 +0000" stop="20261201150000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261201150000 +0000" stop="20261201160000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
   <programme channel="206" start="20261201160000 +0000" stop="20261201181400 +0000">
@@ -1465,64 +1405,8 @@
     <desc lang="id">UNGKAP</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261202024500 +0000" stop="20261202040000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261202040000 +0000" stop="20261202050000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261202050000 +0000" stop="20261202060000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261202060000 +0000" stop="20261202070000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261202070000 +0000" stop="20261202080000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261202080000 +0000" stop="20261202090000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261202090000 +0000" stop="20261202100000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261202100000 +0000" stop="20261202110000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261202110000 +0000" stop="20261202120000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261202120000 +0000" stop="20261202130000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261202130000 +0000" stop="20261202140000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261202140000 +0000" stop="20261202150000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
+  <programme channel="206" start="20261202024500 +0000" stop="20261202150000 +0000">
+    <title lang="id">Tercyduk</title>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
   <programme channel="206" start="20261202150000 +0000" stop="20261202165700 +0000">
@@ -1575,64 +1459,8 @@
     <desc lang="id">UNGKAP</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261203024500 +0000" stop="20261203040000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261203040000 +0000" stop="20261203050000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261203050000 +0000" stop="20261203060000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261203060000 +0000" stop="20261203070000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261203070000 +0000" stop="20261203080000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261203080000 +0000" stop="20261203090000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261203090000 +0000" stop="20261203100000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261203100000 +0000" stop="20261203110000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261203110000 +0000" stop="20261203120000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261203120000 +0000" stop="20261203130000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261203130000 +0000" stop="20261203140000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261203140000 +0000" stop="20261203150000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
+  <programme channel="206" start="20261203024500 +0000" stop="20261203150000 +0000">
+    <title lang="id">Tercyduk</title>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
   <programme channel="206" start="20261203150000 +0000" stop="20261203172900 +0000">
@@ -1670,14 +1498,8 @@
     <desc lang="id">BISIK PAGI</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261204004500 +0000" stop="20261204020000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261204020000 +0000" stop="20261204030000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
+  <programme channel="206" start="20261204004500 +0000" stop="20261204030000 +0000">
+    <title lang="id">Tercyduk</title>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
   <programme channel="206" start="20261204030000 +0000" stop="20261204035700 +0000">
@@ -1685,59 +1507,9 @@
     <desc lang="id">UNGKAP</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261204035700 +0000" stop="20261204054500 +0000">
+  <programme channel="206" start="20261204035700 +0000" stop="20261204160000 +0000">
     <title lang="id">Tercyduk</title>
     <desc lang="id">TERCYDUK</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261204054500 +0000" stop="20261204070000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261204070000 +0000" stop="20261204080000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261204080000 +0000" stop="20261204090000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261204090000 +0000" stop="20261204100000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261204100000 +0000" stop="20261204110000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261204110000 +0000" stop="20261204120000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261204120000 +0000" stop="20261204130000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261204130000 +0000" stop="20261204140000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261204140000 +0000" stop="20261204150000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261204150000 +0000" stop="20261204160000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
   <programme channel="206" start="20261204160000 +0000" stop="20261204180000 +0000">
@@ -1775,64 +1547,8 @@
     <desc lang="id">BISIK PAGI</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261205004500 +0000" stop="20261205020000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261205020000 +0000" stop="20261205030000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261205030000 +0000" stop="20261205040000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261205040000 +0000" stop="20261205050100 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261205050100 +0000" stop="20261205060000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261205060000 +0000" stop="20261205070100 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261205070100 +0000" stop="20261205080000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261205080000 +0000" stop="20261205090000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261205090000 +0000" stop="20261205100100 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261205100100 +0000" stop="20261205110000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261205110000 +0000" stop="20261205120000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261205120000 +0000" stop="20261205130000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
+  <programme channel="206" start="20261205004500 +0000" stop="20261205130000 +0000">
+    <title lang="id">Tercyduk</title>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
   <programme channel="206" start="20261205130000 +0000" stop="20261205143000 +0000">
@@ -1880,27 +1596,7 @@
     <desc lang="id">BISIK PAGI</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261206004500 +0000" stop="20261206024500 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261206024500 +0000" stop="20261206044500 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261206044500 +0000" stop="20261206064500 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261206064500 +0000" stop="20261206090000 +0000">
-    <title lang="id">Jteam Cup Anniversary 3 (LIVE)</title>
-    <desc lang="id">JTEAM CUP ANNIVERSARY 3 (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261206090000 +0000" stop="20261206095400 +0000">
+  <programme channel="206" start="20261206004500 +0000" stop="20261206095400 +0000">
     <title lang="id">Tercyduk</title>
     <desc lang="id">TERCYDUK</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
@@ -3133,42 +2829,138 @@
     <title lang="id">Bioskop Trans TV</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
+  <programme channel="783" start="20261129170000 +0000" stop="20261129183000 +0000">
+    <title lang="id">Kabar Petang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261129183000 +0000" stop="20261129200000 +0000">
+    <title lang="id">Apa Kabar Indonesia Malam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261129200000 +0000" stop="20261129203000 +0000">
+    <title lang="id">Kabar Utama</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261129203000 +0000" stop="20261129210000 +0000">
+    <title lang="id">Kabar Arena Pagi</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261129210000 +0000" stop="20261129230000 +0000">
+    <title lang="id">Kabar Pagi</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261129230000 +0000" stop="20261129233000 +0000">
+    <title lang="id">Kabar Arena Pagi</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261129233000 +0000" stop="20261130013000 +0000">
+    <title lang="id">Apa Kabar Indonesia Pagi</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130013000 +0000" stop="20261130023000 +0000">
+    <title lang="id">Hidup Sehat</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130023000 +0000" stop="20261130030000 +0000">
+    <title lang="id">Kabar Arena Pagi</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130030000 +0000" stop="20261130040000 +0000">
+    <title lang="id">Kabar Utama</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130040000 +0000" stop="20261130053000 +0000">
+    <title lang="id">Kabar Siang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130053000 +0000" stop="20261130070000 +0000">
+    <title lang="id">Apa Kabar Indonesia Siang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130070000 +0000" stop="20261130073000 +0000">
+    <title lang="id">Hidup Sehat</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130073000 +0000" stop="20261130080000 +0000">
+    <title lang="id">Indonesia Plus</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130080000 +0000" stop="20261130090000 +0000">
+    <title lang="id">Kabar Merah Putih</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130090000 +0000" stop="20261130110000 +0000">
+    <title lang="id">Kabar Petang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/aU1EflAdynPpnGWRKkCfbaGNUJU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5471014/6486fe.png"/>
+  </programme>
+  <programme channel="783" start="20261130110000 +0000" stop="20261130130000 +0000">
+    <title lang="id">Apa Kabar Indonesia Malam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130130000 +0000" stop="20261130140000 +0000">
+    <title lang="id">Kabar Utama</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130140000 +0000" stop="20261130150000 +0000">
+    <title lang="id">Fakta</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130150000 +0000" stop="20261130153000 +0000">
+    <title lang="id">Kabar Arena Malam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130153000 +0000" stop="20261130163000 +0000">
+    <title lang="id">Kabar Utama</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130163000 +0000" stop="20261130170000 +0000">
+    <title lang="id">Kabar Petang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130163000 +0000" stop="20261130170000 +0000">
+    <title lang="id">Kabar Petang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
+  <programme channel="783" start="20261130170000 +0000" stop="20261130180000 +0000">
+    <title lang="id">Kabar Petang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
   <programme channel="782" start="20261129150000 +0000" stop="20261129170000 +0000">
     <title lang="id">Mega Hollywood : Godzilla</title>
     <desc lang="id">Mega Hollywood : Godzilla</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261129170000 +0000" stop="20261129183000 +0000">
+  <programme channel="782" start="20261129170000 +0000" stop="20261129191300 +0000">
     <title lang="id">Bioskop Asia : Point Of No Return (A.K.A Young And Go)</title>
     <desc lang="id">Bioskop Asia : Point Of No Return (A.K.A Young And Go)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261129183000 +0000" stop="20261129190000 +0000">
+  <programme channel="782" start="20261129191300 +0000" stop="20261129200400 +0000">
     <title lang="id">Garis Tangan</title>
     <desc lang="id">Garis Tangan</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261129193000 +0000" stop="20261129203000 +0000">
+  <programme channel="782" start="20261129200400 +0000" stop="20261129212500 +0000">
     <title lang="id">Karma</title>
     <desc lang="id">Karma</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261129203000 +0000" stop="20261129213000 +0000">
+  <programme channel="782" start="20261129212500 +0000" stop="20261129221500 +0000">
     <title lang="id">Bikin Mewek</title>
     <desc lang="id">Bikin Mewek</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261129213000 +0000" stop="20261129230000 +0000">
+  <programme channel="782" start="20261129221500 +0000" stop="20261129230200 +0000">
     <title lang="id">Hati Ke Hati Bersama Mamah Dedeh</title>
     <desc lang="id">Hati Ke Hati Bersama Mamah Dedeh</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261129230000 +0000" stop="20261130023000 +0000">
+  <programme channel="782" start="20261129230200 +0000" stop="20261130024000 +0000">
     <title lang="id">Radha Mohan</title>
     <desc lang="id">Radha Mohan</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/drsWhF9ueNK3aVHnzWZYhxDwvOs=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/388099/2eb962.jpg"/>
   </programme>
-  <programme channel="782" start="20261130023000 +0000" stop="20261130060000 +0000">
+  <programme channel="782" start="20261130024000 +0000" stop="20261130060000 +0000">
     <title lang="id">Mega Bollywood : Chori Chori Chupke Chupke</title>
     <desc lang="id">Mega Bollywood : Chori Chori Chupke Chupke</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nEK21sd1zf0Lj--3DqVGDSe6G7k=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5462396/1a8be6.png"/>
@@ -3666,7 +3458,7 @@
   </programme>
   <programme channel="777" start="20261129210500 +0000" stop="20261129220500 +0000">
     <title lang="id">Showbizz</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/oA2ryXzO_k7kOcAhTdtU8c0_5DY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/777/metro-tv-2eba56.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/mjdSAXJBG8SgWuNWLgAwHctuLcM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/image/source/95735/80206f.jpg"/>
   </programme>
   <programme channel="777" start="20261129220500 +0000" stop="20261129230500 +0000">
     <title lang="id">Top News</title>
@@ -4186,7 +3978,7 @@
   </programme>
   <programme channel="777" start="20261205060000 +0000" stop="20261205070500 +0000">
     <title lang="id">Khazanah Islam</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/oA2ryXzO_k7kOcAhTdtU8c0_5DY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/777/metro-tv-2eba56.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/M6arPeJLJC5hIYX-8JCHuNBiWao=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/image/source/95723/74bbb5.png"/>
   </programme>
   <programme channel="777" start="20261205070500 +0000" stop="20261205083000 +0000">
     <title lang="id">Metro Siang</title>
@@ -4242,7 +4034,7 @@
   </programme>
   <programme channel="777" start="20261205200500 +0000" stop="20261205210500 +0000">
     <title lang="id">Khazanah Islam</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/oA2ryXzO_k7kOcAhTdtU8c0_5DY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/777/metro-tv-2eba56.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/M6arPeJLJC5hIYX-8JCHuNBiWao=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/image/source/95723/74bbb5.png"/>
   </programme>
   <programme channel="777" start="20261205210500 +0000" stop="20261205230500 +0000">
     <title lang="id">Top News</title>
@@ -5732,6 +5524,118 @@
     <title lang="id">Berita Malam</title>
     <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
   </programme>
+  <programme channel="6441" start="20261129170000 +0000" stop="20261129210000 +0000">
+    <title lang="id">TVRI Program</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261129210000 +0000" stop="20261129213000 +0000">
+    <title lang="id">Jejak Islam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261129213000 +0000" stop="20261129230000 +0000">
+    <title lang="id">Serambi Islami</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261129230000 +0000" stop="20261130000000 +0000">
+    <title lang="id">Berita Pagi</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130000000 +0000" stop="20261130010000 +0000">
+    <title lang="id">Jendela Negeri</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130010000 +0000" stop="20261130020000 +0000">
+    <title lang="id">Bersama Perempuan</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130020000 +0000" stop="20261130023000 +0000">
+    <title lang="id">Sepiring Rasa</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130023000 +0000" stop="20261130030000 +0000">
+    <title lang="id">Mimbar Agama Katolik</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130030000 +0000" stop="20261130033000 +0000">
+    <title lang="id">Pesona Indonesia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130033000 +0000" stop="20261130040000 +0000">
+    <title lang="id">Inspirasi Indonesia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130040000 +0000" stop="20261130050000 +0000">
+    <title lang="id">Seblak Show</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130050000 +0000" stop="20261130060000 +0000">
+    <title lang="id">Berita Siang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130060000 +0000" stop="20261130080000 +0000">
+    <title lang="id">TVRI Program</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130080000 +0000" stop="20261130090000 +0000">
+    <title lang="id">Bincang Olahraga</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130090000 +0000" stop="20261130093000 +0000">
+    <title lang="id">Ragam Kain Nusantara</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130093000 +0000" stop="20261130100000 +0000">
+    <title lang="id">Ngulik Negeri</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130100000 +0000" stop="20261130103000 +0000">
+    <title lang="id">Tekno Tani</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130103000 +0000" stop="20261130110000 +0000">
+    <title lang="id">Jejak Pembangunan</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130110000 +0000" stop="20261130120000 +0000">
+    <title lang="id">Berita Petang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130120000 +0000" stop="20261130130000 +0000">
+    <title lang="id">Indonesia Bicara</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130130000 +0000" stop="20261130133000 +0000">
+    <title lang="id">Pesona Indonesia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130133000 +0000" stop="20261130140000 +0000">
+    <title lang="id">Inspirasi Indonesia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130140000 +0000" stop="20261130143000 +0000">
+    <title lang="id">Dunia Dalam Berita</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130143000 +0000" stop="20261130150000 +0000">
+    <title lang="id">Jelajah Kopi</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130150000 +0000" stop="20261130153000 +0000">
+    <title lang="id">Monitor Olahraga</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130153000 +0000" stop="20261130163000 +0000">
+    <title lang="id">COD - Canda of The Day</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130163000 +0000" stop="20261130170000 +0000">
+    <title lang="id">Berita Malam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261130163000 +0000" stop="20261130170000 +0000">
+    <title lang="id">Berita Malam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
   <programme channel="6165" start="20261129163000 +0000" stop="20261129173000 +0000">
     <title lang="id">Supercar Championship</title>
     <desc lang="id">Kejuaran Balap Mobil, Bersifat Ekstrim Yang Di Sajikan Dengan Kompetisi Tahunan</desc>
@@ -7159,7 +7063,7 @@
   </programme>
   <programme channel="875" start="20261129230500 +0000" stop="20261129235500 +0000">
     <title lang="id">Menjemput Berkah</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/4Czw1-Pd6U37CKeatnuB7yB0wm8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/875/mdtv-ff5756.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/OqDuF-UgBPvEV6P_3jhdSBC2siA=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/image/source/93736/a37c9e.png"/>
   </programme>
   <programme channel="875" start="20261129235500 +0000" stop="20261130010500 +0000">
     <title lang="id">Keajaiban Dunia</title>
@@ -7251,7 +7155,7 @@
   </programme>
   <programme channel="875" start="20261130230500 +0000" stop="20261130235000 +0000">
     <title lang="id">Menjemput Berkah</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/4Czw1-Pd6U37CKeatnuB7yB0wm8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/875/mdtv-ff5756.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/OqDuF-UgBPvEV6P_3jhdSBC2siA=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/image/source/93736/a37c9e.png"/>
   </programme>
   <programme channel="875" start="20261130235000 +0000" stop="20261201010500 +0000">
     <title lang="id">Keajaiban Dunia</title>
@@ -7343,7 +7247,7 @@
   </programme>
   <programme channel="875" start="20261201230500 +0000" stop="20261201235500 +0000">
     <title lang="id">Menjemput Berkah</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/4Czw1-Pd6U37CKeatnuB7yB0wm8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/875/mdtv-ff5756.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/OqDuF-UgBPvEV6P_3jhdSBC2siA=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/image/source/93736/a37c9e.png"/>
   </programme>
   <programme channel="875" start="20261201235500 +0000" stop="20261202010500 +0000">
     <title lang="id">Keajaiban Dunia</title>
@@ -7431,7 +7335,7 @@
   </programme>
   <programme channel="875" start="20261202230500 +0000" stop="20261202235500 +0000">
     <title lang="id">Menjemput Berkah</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/4Czw1-Pd6U37CKeatnuB7yB0wm8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/875/mdtv-ff5756.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/OqDuF-UgBPvEV6P_3jhdSBC2siA=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/image/source/93736/a37c9e.png"/>
   </programme>
   <programme channel="875" start="20261202235500 +0000" stop="20261203010500 +0000">
     <title lang="id">Aadd (Ada Apa Dengan Dunia)</title>
@@ -7519,7 +7423,7 @@
   </programme>
   <programme channel="875" start="20261203230500 +0000" stop="20261203235500 +0000">
     <title lang="id">Menjemput Berkah</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/4Czw1-Pd6U37CKeatnuB7yB0wm8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/875/mdtv-ff5756.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/OqDuF-UgBPvEV6P_3jhdSBC2siA=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/image/source/93736/a37c9e.png"/>
   </programme>
   <programme channel="875" start="20261203235500 +0000" stop="20261204010500 +0000">
     <title lang="id">Aadd (Ada Apa Dengan Dunia)</title>
@@ -13538,20 +13442,15 @@
     <desc lang="id">COVENTRY CITY vs IPSWICH TOWN</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/IL9iR4zOR2RhBXo3fgRZEI0eA8k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9182/champions-tv-5-829fa0.png"/>
   </programme>
-  <programme channel="9182" start="20261202170000 +0000" stop="20261202190000 +0000">
+  <programme channel="9182" start="20261202170000 +0000" stop="20261202193000 +0000">
     <title lang="id">Fulham vs Bournemouth : Premier League 2026/27</title>
     <desc lang="id">FULHAM vs BOURNEMOUTH</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/IL9iR4zOR2RhBXo3fgRZEI0eA8k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9182/champions-tv-5-829fa0.png"/>
   </programme>
-  <programme channel="9182" start="20261202190000 +0000" stop="20261202213000 +0000">
-    <title lang="id">Liverpool vs Sunderland : [LIVE] Premier League 2026/27</title>
-    <desc lang="id">LIVERPOOL vs SUNDERLAND</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/IL9iR4zOR2RhBXo3fgRZEI0eA8k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9182/champions-tv-5-829fa0.png"/>
-  </programme>
-  <programme channel="9182" start="20261202213000 +0000" stop="20261202220000 +0000">
-    <title lang="id">Eps 12 : Netbusters 2026/27</title>
-    <desc lang="id">EPS 12</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/IL9iR4zOR2RhBXo3fgRZEI0eA8k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9182/champions-tv-5-829fa0.png"/>
+  <programme channel="9182" start="20261202193000 +0000" stop="20261202220000 +0000">
+    <title lang="id">Liverpool vs Sunderland - Premier League</title>
+    <desc lang="id">The Reds siap menebar ancaman ke barisan pertahanan Sunderland di Anfield!</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/kVObch8MKR2K-2gnlGsqVbiv0Io=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5470968/e7d930.jpg"/>
   </programme>
   <programme channel="9182" start="20261202220000 +0000" stop="20261202223000 +0000">
     <title lang="id">Highlight - Matchday 12 : Ligue 1 Prancis 2026/27</title>
@@ -13996,7 +13895,7 @@
     <desc lang="id">Young Africans vs MC Alger</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/xiN-u5MIG7jgOVE2tB_TUIynz7k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6317/bein-3-616b1c.jpg"/>
   </programme>
-  <programme channel="6317" start="20261130180000 +0000" stop="20261130200000 +0000">
+  <programme channel="6317" start="20261130175500 +0000" stop="20261130200000 +0000">
     <title lang="id">Besiktas vs Galatasaray - Trendyol Super Lig</title>
     <desc lang="id">Derby Istanbul akan tersaji saat Kara Kartallar menjamu Cimbom di Tupras Stadium!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NziYanEnbd3aVfctI9kPAaW7c0w=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5470712/0cfd37.jpg"/>
@@ -14606,11 +14505,11 @@
     <desc lang="id">Nonton dan saksikan duel sengit I Lariani kontra I Bianconeri di Giuseppe Sinigaglia!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/pXyGFYdr4LsCj2aZJPJvfZjym6A=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5463919/c8a400.jpg"/>
   </programme>
-  <programme channel="6786" start="20261129214200 +0000" stop="20261130003000 +0000">
-    <title lang="id">NFL 2026/27</title>
+  <programme channel="6786" start="20261129214200 +0000" stop="20261130003800 +0000">
+    <title lang="id">Seattle Seahawks at San Francisco 49ers : NFL 2026/27 (Join In Progress)</title>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261130003000 +0000" stop="20261130010000 +0000">
+  <programme channel="6786" start="20261130003800 +0000" stop="20261130010000 +0000">
     <title lang="id">NFL Extra 2026/27</title>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
@@ -14658,26 +14557,26 @@
     <desc lang="id">ROMA vs MONZA</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261130170000 +0000" stop="20261130173000 +0000">
+  <programme channel="6786" start="20261130170000 +0000" stop="20261130171500 +0000">
     <title lang="id">2 : Made in Italy</title>
     <desc lang="id">2</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261130173000 +0000" stop="20261130193000 +0000">
+  <programme channel="6786" start="20261130171500 +0000" stop="20261130193600 +0000">
     <title lang="id">Lecce vs Atalanta - Serie A</title>
     <desc lang="id">Nonton streaming pertandingan seru Lecce vs Atalanta - Serie A. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/EUHaYVP7qcCjSWlWjf1HUjxVPDM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5470708/e43965.jpg"/>
   </programme>
-  <programme channel="6786" start="20261130194500 +0000" stop="20261130214500 +0000">
+  <programme channel="6786" start="20261130193600 +0000" stop="20261130215000 +0000">
     <title lang="id">Cagliari vs Milan - Serie A</title>
     <desc lang="id">Isolani siap menjamu Rossoneri di Unipol Domus demi amankan poin penuh!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/HOP3zCrR4D2s5RCC6Eov1SBZ9w0=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5470709/8a6cfa.jpg"/>
   </programme>
-  <programme channel="6786" start="20261130224000 +0000" stop="20261130230000 +0000">
+  <programme channel="6786" start="20261130215000 +0000" stop="20261130220000 +0000">
     <title lang="id">Filler</title>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261130230000 +0000" stop="20261201010000 +0000">
+  <programme channel="6786" start="20261130220000 +0000" stop="20261201010000 +0000">
     <title lang="id">Kansas City Chiefs @ Buffalo Bills : NFL 2026/27</title>
     <desc lang="id">Kansas City Chiefs @ Buffalo Bills</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
@@ -14686,18 +14585,14 @@
     <title lang="id">Filler NFL</title>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261201011500 +0000" stop="20261201042000 +0000">
+  <programme channel="6786" start="20261201010500 +0000" stop="20261201043000 +0000">
     <title lang="id">Carolina Panthers vs Tampa Bay Buccaneers - NFL</title>
     <desc lang="id">Nonton streaming pertandingan seru Carolina Panthers vs Tampa Bay Buccaneers - NFL. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/1uxC2Ylk6Bi0OFWI1o0C6HWVZfY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5470710/c9a5e7.jpg"/>
   </programme>
-  <programme channel="6786" start="20261201042000 +0000" stop="20261201043000 +0000">
-    <title lang="id">Filler NFL</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
-  </programme>
   <programme channel="6786" start="20261201043000 +0000" stop="20261201063000 +0000">
-    <title lang="id">CAGLIAR vs MILAN : Serie A 2026/27</title>
-    <desc lang="id">CAGLIAR vs MILAN</desc>
+    <title lang="id">CAGLIARI vs MILAN : Serie A 2026/27</title>
+    <desc lang="id">CAGLIARI vs MILAN</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
   <programme channel="6786" start="20261201063000 +0000" stop="20261201083000 +0000">
@@ -14861,8 +14756,8 @@
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
   <programme channel="6786" start="20261203130000 +0000" stop="20261203150000 +0000">
-    <title lang="id">CAGLIAR vs MILAN : Serie A 2026/27</title>
-    <desc lang="id">CAGLIAR vs MILAN</desc>
+    <title lang="id">CAGLIARI vs MILAN : Serie A 2026/27</title>
+    <desc lang="id">CAGLIARI vs MILAN</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
   <programme channel="6786" start="20261203150000 +0000" stop="20261203170000 +0000">
@@ -14904,16 +14799,12 @@
     <title lang="id">Filler NFL</title>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261204010500 +0000" stop="20261204042000 +0000">
-    <title lang="id">Kansas City Chiefs @ Los Angeles Rams : [LIVE] NFL 2026/27</title>
-    <desc lang="id">Kansas City Chiefs @ Los Angeles Rams</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  <programme channel="6786" start="20261204010500 +0000" stop="20261204043500 +0000">
+    <title lang="id">Kansas City Chiefs vs Los Angeles Rams - NFL</title>
+    <desc lang="id">Nonton streaming pertandingan seru Kansas City Chiefs vs Los Angeles Rams - NFL. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/a41ejdaKplH9StbGGZkOj_AkpP8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5470959/2d0a44.jpg"/>
   </programme>
-  <programme channel="6786" start="20261204042000 +0000" stop="20261204043000 +0000">
-    <title lang="id">Filler NFL</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
-  </programme>
-  <programme channel="6786" start="20261204043000 +0000" stop="20261204063000 +0000">
+  <programme channel="6786" start="20261204043500 +0000" stop="20261204063000 +0000">
     <title lang="id">INTER vs GENOA : Serie A 2026/27</title>
     <desc lang="id">INTER vs GENOA</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
@@ -14939,13 +14830,13 @@
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
   <programme channel="6786" start="20261204150000 +0000" stop="20261204170000 +0000">
-    <title lang="id">CAGLIAR vs MILAN : Serie A 2026/27</title>
-    <desc lang="id">CAGLIAR vs MILAN</desc>
+    <title lang="id">CAGLIARI vs MILAN : Serie A 2026/27</title>
+    <desc lang="id">CAGLIARI vs MILAN</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
   <programme channel="6786" start="20261204150000 +0000" stop="20261204170000 +0000">
-    <title lang="id">CAGLIAR vs MILAN : Serie A 2026/27</title>
-    <desc lang="id">CAGLIAR vs MILAN</desc>
+    <title lang="id">CAGLIARI vs MILAN : Serie A 2026/27</title>
+    <desc lang="id">CAGLIARI vs MILAN</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
   <programme channel="6786" start="20261204170000 +0000" stop="20261204190000 +0000">
@@ -15151,27 +15042,12 @@
     <desc lang="id">Documentary</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
   </programme>
-  <programme channel="17875" start="20261129230000 +0000" stop="20261130020000 +0000">
+  <programme channel="17875" start="20261129230000 +0000" stop="20261130073000 +0000">
     <title lang="id">Mexico Major Premier Padel - Finals</title>
     <desc lang="id">Nonton streaming pertandingan seru Mexico Major Premier Padel - Finals. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/n3njm0zBYeqCskUBMXzXmC-O6Dg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5468887/9060b7.png"/>
   </programme>
-  <programme channel="17875" start="20261130020000 +0000" stop="20261130033000 +0000">
-    <title lang="id">Women's Singles Final : Australian Open Asia-Pacific Wildcard Play-off 2027</title>
-    <desc lang="id">Women's Singles Final</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
-  </programme>
-  <programme channel="17875" start="20261130033000 +0000" stop="20261130052000 +0000">
-    <title lang="id">Fenerbahce vs Erzurumspor : Super Lig 2026/27</title>
-    <desc lang="id">Fenerbahce vs Erzurumspor</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
-  </programme>
-  <programme channel="17875" start="20261130052000 +0000" stop="20261130071000 +0000">
-    <title lang="id">Alanyaspor vs Konyaspor : Super Lig 2026/27</title>
-    <desc lang="id">Alanyaspor vs Konyaspor</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
-  </programme>
-  <programme channel="17875" start="20261130071000 +0000" stop="20261130073500 +0000">
+  <programme channel="17875" start="20261130073000 +0000" stop="20261130073500 +0000">
     <title lang="id">5th Place SF2 - Dubai Day 2, Men : HSBC SVNS Series 2027</title>
     <desc lang="id">5th Place SF2 - Dubai Day 2, Men</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
@@ -16135,12 +16011,12 @@
     <desc lang="id">Nonton streaming pertandingan seru Atlanta Falcons vs Minnesota Vikings - NFL. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/PWkBPi-yjvUKkeQ66LvwGMNM0dc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5469754/bf0905.jpg"/>
   </programme>
-  <programme channel="6686" start="20261129211500 +0000" stop="20261130005500 +0000">
+  <programme channel="6686" start="20261129211500 +0000" stop="20261130003800 +0000">
     <title lang="id">Seattle Seahawks vs San Francisco 49ers - NFL</title>
     <desc lang="id">Nonton streaming pertandingan seru Seattle Seahawks vs San Francisco 49ers - NFL. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/Eow4pnQBEWt3ym2PnBeWukgGxms=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5469755/a40ad0.jpg"/>
   </programme>
-  <programme channel="6686" start="20261130005500 +0000" stop="20261130023000 +0000">
+  <programme channel="6686" start="20261130003800 +0000" stop="20261130023000 +0000">
     <title lang="id">PEC ZWOLLE vs AZ ALKMAAR - DUTCH LEAGUE EREDIVISIE 2026/27</title>
     <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
   </programme>
@@ -16890,10 +16766,10 @@
     <title lang="id">Filler</title>
     <icon src="https://thumbor.prod.vidiocdn.com/nlnibO0uAP7jbvzqilD2waGzXjs=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9183/champions-tv-6-646d1e.png"/>
   </programme>
-  <programme channel="9183" start="20261202194500 +0000" stop="20261202222000 +0000">
-    <title lang="id">Newcastle United vs Manchester United : [LIVE] Premier League 2026/27</title>
-    <desc lang="id">Newcastle United vs Manchester United</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/nlnibO0uAP7jbvzqilD2waGzXjs=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9183/champions-tv-6-646d1e.png"/>
+  <programme channel="9183" start="20261202194500 +0000" stop="20261202221500 +0000">
+    <title lang="id">Newcastle vs Man Utd - Premier League</title>
+    <desc lang="id">Bertandang ke Newcastle, sanggupkah The Red Devils amankan poin penuh?</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/JvYqRWQSi3gbNwteZQJudIzzXj0=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5470975/a0fe01.jpg"/>
   </programme>
   <programme channel="9183" start="20261202222000 +0000" stop="20261202223000 +0000">
     <title lang="id">Filler</title>
@@ -18457,61 +18333,61 @@
     <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
   </programme>
   <programme channel="17139" start="20261130173000 +0000" stop="20261130180000 +0000">
-    <title lang="id">MW 5 : 2026/27 ALM Weekly Highlights</title>
-    <desc lang="id">Catch the best of the A-League Men action each week, featuring the top goals, standout performances and key moments from Australia's premier men's football competition.</desc>
+    <title lang="id">Women's Highlights : 2026 Dubai T100</title>
+    <desc lang="id">40 of the world's best female and male professional triathletes battle over 8 breakneck 100km races in iconic locations around the globe in a bid to be crowned the T100 World Champions.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
   </programme>
-  <programme channel="17139" start="20261130180000 +0000" stop="20261130200000 +0000">
-    <title lang="id">Rd 2 Black Mamba Aces vs Konjac Zero Phoenix Force : 2026 PYCL, Philippines S2</title>
-    <desc lang="id">The Philippines' top pickleball talents battle in the Pickle Yard Conference League, as franchise teams compete in fast-paced action for the Season 2 championship.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
-  </programme>
-  <programme channel="17139" start="20261130200000 +0000" stop="20261130220000 +0000">
-    <title lang="id">Rd 2 Cartivo Movers vs Dentacare Pearly Whites : 2026 PYCL, Philippines S2</title>
-    <desc lang="id">The Philippines' top pickleball talents battle in the Pickle Yard Conference League, as franchise teams compete in fast-paced action for the Season 2 championship.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
-  </programme>
-  <programme channel="17139" start="20261130220000 +0000" stop="20261201000000 +0000">
-    <title lang="id">Rd 2 Gfoxx Paragons vs Dream Skin Radiants : 2026 PYCL, Philippines S2</title>
-    <desc lang="id">The Philippines' top pickleball talents battle in the Pickle Yard Conference League, as franchise teams compete in fast-paced action for the Season 2 championship.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
-  </programme>
-  <programme channel="17139" start="20261201000000 +0000" stop="20261201020000 +0000">
+  <programme channel="17139" start="20261130180000 +0000" stop="20261130193000 +0000">
     <title lang="id">Rd 2 Cebuana Lhuillier Gems vs Thrifty Drivers : 2026 PYCL, Philippines S2</title>
     <desc lang="id">The Philippines' top pickleball talents battle in the Pickle Yard Conference League, as franchise teams compete in fast-paced action for the Season 2 championship.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
   </programme>
-  <programme channel="17139" start="20261201020000 +0000" stop="20261201040000 +0000">
+  <programme channel="17139" start="20261130193000 +0000" stop="20261130210000 +0000">
+    <title lang="id">Rd 2 Black Mamba Aces vs Konjac Zero Phoenix Force : 2026 PYCL, Philippines S2</title>
+    <desc lang="id">The Philippines' top pickleball talents battle in the Pickle Yard Conference League, as franchise teams compete in fast-paced action for the Season 2 championship.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
+  </programme>
+  <programme channel="17139" start="20261130210000 +0000" stop="20261130230000 +0000">
+    <title lang="id">Rd 2 Thrifty Drivers vs Cartivo Movers : 2026 PYCL, Philippines S2</title>
+    <desc lang="id">The Philippines' top pickleball talents battle in the Pickle Yard Conference League, as franchise teams compete in fast-paced action for the Season 2 championship.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
+  </programme>
+  <programme channel="17139" start="20261130230000 +0000" stop="20261201010000 +0000">
+    <title lang="id">Rd 2 Gfoxx Paragons vs Dream Skin Radiants : 2026 PYCL, Philippines S2</title>
+    <desc lang="id">The Philippines' top pickleball talents battle in the Pickle Yard Conference League, as franchise teams compete in fast-paced action for the Season 2 championship.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
+  </programme>
+  <programme channel="17139" start="20261201010000 +0000" stop="20261201030000 +0000">
     <title lang="id">Detroit vs Atlanta : Women's Team Golf League S1</title>
     <desc lang="id">The world's top LPGA stars compete in WTGL, a new indoor team golf league combining virtual and physical play in a technology-driven format, where strategy and teamwork are key to victory.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
   </programme>
-  <programme channel="17139" start="20261201040000 +0000" stop="20261201043000 +0000">
+  <programme channel="17139" start="20261201030000 +0000" stop="20261201033000 +0000">
     <title lang="id">Highlights Ep 1 : EWC 2026: Rise Above</title>
     <desc lang="id">The world's top eSports players and clubs battle across multiple game titles, showcasing elite skill, strategy, and determination on the global stage.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
   </programme>
-  <programme channel="17139" start="20261201043000 +0000" stop="20261201063000 +0000">
+  <programme channel="17139" start="20261201033000 +0000" stop="20261201053000 +0000">
     <title lang="id">Central Coast Mariners vs Auckland FC : A-League Men 26/27 MW 6</title>
     <desc lang="id">Top flight men's soccer returns in the A-League Men's new season. Catch every moment on SPOTV NOW as 12 teams compete in the regular season with top 4 advancing to a single-game knockout.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
   </programme>
-  <programme channel="17139" start="20261201063000 +0000" stop="20261201070000 +0000">
+  <programme channel="17139" start="20261201053000 +0000" stop="20261201060000 +0000">
     <title lang="id">Highlights Ep 2 : EWC 2026: Rise Above</title>
     <desc lang="id">The world's top eSports players and clubs battle across multiple game titles, showcasing elite skill, strategy, and determination on the global stage.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
   </programme>
-  <programme channel="17139" start="20261201070000 +0000" stop="20261201083000 +0000">
+  <programme channel="17139" start="20261201060000 +0000" stop="20261201073000 +0000">
     <title lang="id">Race 35 : 2026 Supercars: bp Adelaide Grand Final</title>
     <desc lang="id">Supercars delivers exhilarating and accessible motorsports-led entertainment to engaged and passionate fans.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
   </programme>
-  <programme channel="17139" start="20261201083000 +0000" stop="20261201103000 +0000">
+  <programme channel="17139" start="20261201073000 +0000" stop="20261201100000 +0000">
     <title lang="id">Race 36 : 2026 Supercars: bp Adelaide Grand Final</title>
     <desc lang="id">Supercars delivers exhilarating and accessible motorsports-led entertainment to engaged and passionate fans.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
   </programme>
-  <programme channel="17139" start="20261201103000 +0000" stop="20261201123000 +0000">
+  <programme channel="17139" start="20261201100000 +0000" stop="20261201123000 +0000">
     <title lang="id">Race 37 : 2026 Supercars: bp Adelaide Grand Final</title>
     <desc lang="id">Supercars delivers exhilarating and accessible motorsports-led entertainment to engaged and passionate fans.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
@@ -18956,50 +18832,50 @@
     <desc lang="id">The 2026 MotoGP sees 22 of the world's best riders battle on 1000cc prototype machines, delivering over 250hp and reaching speeds of 360kph across 22 thrilling Grands Prix in 18 countries.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261130140000 +0000" stop="20261130193000 +0000">
-    <title lang="id">160cc &amp; 190cc : 2026 FIM MotoMini World Series Final, Valencia</title>
-    <desc lang="id">Young riders from around the world compete in the 2026 FIM MotoMini World Series Final, showcasing their talent and racing skills in a battle for the title.</desc>
+  <programme channel="17140" start="20261130180000 +0000" stop="20261130190000 +0000">
+    <title lang="id">WEL Stuttgart Highlights : 26/27 FEI Jumping World Cup</title>
+    <desc lang="id">Top European show jumpers compete in the Longines FEI Jumping World Cup Western European League, battling for points and a place in the World Cup Final.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261130140000 +0000" stop="20261130193000 +0000">
-    <title lang="id">160cc &amp; 190cc : 2026 FIM MotoMini World Series Final, Valencia</title>
-    <desc lang="id">Young riders from around the world compete in the 2026 FIM MotoMini World Series Final, showcasing their talent and racing skills in a battle for the title.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
-  </programme>
-  <programme channel="17140" start="20261130193000 +0000" stop="20261130224500 +0000">
+  <programme channel="17140" start="20261130190000 +0000" stop="20261130220500 +0000">
     <title lang="id">Free Practice 1 : 2026 MotoGP Rd 22 Motul Grand Prix of Valencia</title>
     <desc lang="id">The 2026 MotoGP sees 22 of the world's best riders battle on 1000cc prototype machines, delivering over 250hp and reaching speeds of 360kph across 22 thrilling Grands Prix in 18 countries.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261130224500 +0000" stop="20261201020000 +0000">
+  <programme channel="17140" start="20261130220500 +0000" stop="20261201012000 +0000">
     <title lang="id">Practice : 2026 MotoGP Rd 22 Motul Grand Prix of Valencia</title>
     <desc lang="id">The 2026 MotoGP sees 22 of the world's best riders battle on 1000cc prototype machines, delivering over 250hp and reaching speeds of 360kph across 22 thrilling Grands Prix in 18 countries.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261201020000 +0000" stop="20261201051500 +0000">
+  <programme channel="17140" start="20261201012000 +0000" stop="20261201045000 +0000">
     <title lang="id">Free Practice 2/Qualifying : 2026 MotoGP Rd 22 Motul Grand Prix of Valencia</title>
     <desc lang="id">The 2026 MotoGP sees 22 of the world's best riders battle on 1000cc prototype machines, delivering over 250hp and reaching speeds of 360kph across 22 thrilling Grands Prix in 18 countries.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261201051500 +0000" stop="20261201083000 +0000">
+  <programme channel="17140" start="20261201045000 +0000" stop="20261201082500 +0000">
     <title lang="id">Qualifying/Sprint : 2026 MotoGP Rd 22 Motul Grand Prix of Valencia</title>
     <desc lang="id">The 2026 MotoGP sees 22 of the world's best riders battle on 1000cc prototype machines, delivering over 250hp and reaching speeds of 360kph across 22 thrilling Grands Prix in 18 countries.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261201083000 +0000" stop="20261201122000 +0000">
-    <title lang="id">Session 1 : Valencia MotoGP 2027 Official Test</title>
-    <desc lang="id">MotoGP riders take to the track at Circuit Ricardo Tormo in Valencia for the first official test ahead of the 2027 season, debuting the new 850cc bikes and preparing for a new era of racing.</desc>
+  <programme channel="17140" start="20261201082500 +0000" stop="20261201085000 +0000">
+    <title lang="id">Ep6 : 2026 MotoGP Factory Floor: the Red Bull KTM vlog</title>
+    <desc lang="id">Follow Red Bull KTM Factory Racing and riders Pedro Acosta and Brad Binder through the 2026 MotoGP season, with a unique perspective and exclusive behind-the-scenes access from each race weekend.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
+  <programme channel="17140" start="20261201085000 +0000" stop="20261201122000 +0000">
+    <title lang="id">Valencia MotoGP 2027 Official Test - Session 1</title>
+    <desc lang="id">Nonton streaming pertandingan seru Valencia MotoGP 2027 Official Test - Session 1. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/-abTqzQ2nQfHI5ssOWmxd-w_0Y8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5470961/d3f8f8.jpg"/>
+  </programme>
   <programme channel="17140" start="20261201122000 +0000" stop="20261201132000 +0000">
-    <title lang="id">MotoGP Awards 2026</title>
-    <desc lang="id">Celebrating the standout riders, teams and memorable achievements of the MotoGP season, as the year's best are honoured across the premier class of motorcycle racing.</desc>
+    <title lang="id">Highlights : 2026 MotoGP Rd 22 Motul Grand Prix of Valencia</title>
+    <desc lang="id">The 2026 MotoGP sees 22 of the world's best riders battle on 1000cc prototype machines, delivering over 250hp and reaching speeds of 360kph across 22 thrilling Grands Prix in 18 countries.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
   <programme channel="17140" start="20261201132000 +0000" stop="20261201163000 +0000">
-    <title lang="id">Session 2 : Valencia MotoGP 2027 Official Test</title>
-    <desc lang="id">MotoGP riders take to the track at Circuit Ricardo Tormo in Valencia for the first official test ahead of the 2027 season, debuting the new 850cc bikes and preparing for a new era of racing.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
+    <title lang="id">Valencia MotoGP 2027 Official Test - Session 2</title>
+    <desc lang="id">Nonton streaming pertandingan seru Valencia MotoGP 2027 Official Test - Session 2. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/eYuqYl9nyVmbqP5cssjnx5SPMTg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5470962/0b6206.jpg"/>
   </programme>
   <programme channel="17140" start="20261201163000 +0000" stop="20261201180000 +0000">
     <title lang="id">Day 1 Race : SailGP S6: Mubadala Abu Dhabi Sail Grand Prix</title>
@@ -19011,19 +18887,14 @@
     <desc lang="id">Adrenaline-fueled races, legendary global locations, rival national teams and record-breaking speeds. SailGP is the most exciting racing on water - Powered By Nature.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261201180000 +0000" stop="20261201193000 +0000">
+  <programme channel="17140" start="20261201180000 +0000" stop="20261201200000 +0000">
     <title lang="id">Day 2 Race : SailGP S6: Mubadala Abu Dhabi Sail Grand Prix</title>
     <desc lang="id">Adrenaline-fueled races, legendary global locations, rival national teams and record-breaking speeds. SailGP is the most exciting racing on water - Powered By Nature.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261201193000 +0000" stop="20261201203000 +0000">
+  <programme channel="17140" start="20261201200000 +0000" stop="20261201210000 +0000">
     <title lang="id">Rd 7 Miami : E1 World Championship 2026 HLs</title>
     <desc lang="id">Immerse in the UIM E1 World Championship presented by PIF, a realm where relentless innovation, marine preservation, and exhilarating races converge, unveiling a new chapter in water sports.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
-  </programme>
-  <programme channel="17140" start="20261201203000 +0000" stop="20261201210000 +0000">
-    <title lang="id">Ep7 : 2026 MotoGP Factory Floor: the Red Bull KTM vlog</title>
-    <desc lang="id">Follow Red Bull KTM Factory Racing and riders Pedro Acosta and Brad Binder through the 2026 MotoGP season, with a unique perspective and exclusive behind-the-scenes access from each race weekend.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
   <programme channel="17140" start="20261201210000 +0000" stop="20261201220000 +0000">
@@ -19051,17 +18922,17 @@
     <desc lang="id">Expect sheer emotion, state-of-the-art technology and incredible drama as elite athletes fly cutting-edge wingsailed catamarans in thrilling close-to-shore races in iconic venues across the globe.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261202130000 +0000" stop="20261202140000 +0000">
+  <programme channel="17140" start="20261202130000 +0000" stop="20261202135500 +0000">
     <title lang="id">Highlights : SailGP S6: Mubadala Abu Dhabi Sail Grand Prix</title>
     <desc lang="id">Adrenaline-fueled races, legendary global locations, rival national teams and record-breaking speeds. SailGP is the most exciting racing on water - Powered By Nature.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261202140000 +0000" stop="20261202170000 +0000">
+  <programme channel="17140" start="20261202135500 +0000" stop="20261202170000 +0000">
     <title lang="id">Western European League, Madrid (ESP) : 2026/27 Longines FEI Jumping World Cup</title>
     <desc lang="id">Top European show jumpers compete in the Longines FEI Jumping World Cup Western European League, battling for points and a place in the World Cup Final.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261202140000 +0000" stop="20261202170000 +0000">
+  <programme channel="17140" start="20261202135500 +0000" stop="20261202170000 +0000">
     <title lang="id">Western European League, Madrid (ESP) : 2026/27 Longines FEI Jumping World Cup</title>
     <desc lang="id">Top European show jumpers compete in the Longines FEI Jumping World Cup Western European League, battling for points and a place in the World Cup Final.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
@@ -19101,22 +18972,22 @@
     <desc lang="id">The 2026 MotoGP sees 22 of the world's best riders battle on 1000cc prototype machines, delivering over 250hp and reaching speeds of 360kph across 22 thrilling Grands Prix in 18 countries.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261203113000 +0000" stop="20261203130000 +0000">
+  <programme channel="17140" start="20261203113000 +0000" stop="20261203132000 +0000">
     <title lang="id">Day 2 Race : SailGP S6: Mubadala Abu Dhabi Sail Grand Prix</title>
     <desc lang="id">Adrenaline-fueled races, legendary global locations, rival national teams and record-breaking speeds. SailGP is the most exciting racing on water - Powered By Nature.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261203130000 +0000" stop="20261203140000 +0000">
+  <programme channel="17140" start="20261203132000 +0000" stop="20261203141000 +0000">
     <title lang="id">Rd 7 Miami : E1 World Championship 2026 HLs</title>
     <desc lang="id">Immerse in the UIM E1 World Championship presented by PIF, a realm where relentless innovation, marine preservation, and exhilarating races converge, unveiling a new chapter in water sports.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261203140000 +0000" stop="20261203151500 +0000">
+  <programme channel="17140" start="20261203141000 +0000" stop="20261203152500 +0000">
     <title lang="id">Round 19 Race : 2026 FIA TCR World Tour, Macau</title>
     <desc lang="id">Top touring car drivers compete across global circuits, delivering close racing, intense battles, and high-speed action in a world-class championship.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
   </programme>
-  <programme channel="17140" start="20261203151500 +0000" stop="20261203164500 +0000">
+  <programme channel="17140" start="20261203152500 +0000" stop="20261203164500 +0000">
     <title lang="id">Round 20 Race : 2026 FIA TCR World Tour, Macau</title>
     <desc lang="id">Top touring car drivers compete across global circuits, delivering close racing, intense battles, and high-speed action in a world-class championship.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/tojestAwAO68csFmWUKKu_cqa84=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17140/spotv-2-c8e8ac.jpg"/>
@@ -19349,7 +19220,7 @@
   <programme channel="6362" start="20261129220000 +0000" stop="20261129230000 +0000">
     <title lang="id">Walking Through the Village</title>
     <desc lang="id">Actor Gu Bon-seung shows the warmth and purity of life in the village along the river, and presents how new history was made and became one's memory.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/PT0LQo0qQ7O_RDowPb8Uvz6Dtdg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6362/tvn-40a16d.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/HQ8ToC6yjdK9FI5GsSef6krV0Yw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/image/source/97184/c78fb1.jpg"/>
   </programme>
   <programme channel="6362" start="20261129230000 +0000" stop="20261129231500 +0000">
     <title lang="id">You Can Cook With Sam Kim</title>
@@ -19549,7 +19420,7 @@
   <programme channel="6362" start="20261201235000 +0000" stop="20261202005000 +0000">
     <title lang="id">Walking Through the Village</title>
     <desc lang="id">Actor Gu Bon-seung shows the warmth and purity of life in the village along the river, and presents how new history was made and became one's memory.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/PT0LQo0qQ7O_RDowPb8Uvz6Dtdg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6362/tvn-40a16d.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/HQ8ToC6yjdK9FI5GsSef6krV0Yw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/image/source/97184/c78fb1.jpg"/>
   </programme>
   <programme channel="6362" start="20261202005000 +0000" stop="20261202030000 +0000">
     <title lang="id">Undercover Chef: Friends from Afar</title>
@@ -19639,7 +19510,7 @@
   <programme channel="6362" start="20261202220000 +0000" stop="20261202230000 +0000">
     <title lang="id">Walking Through the Village</title>
     <desc lang="id">Actor Gu Bon-seung shows the warmth and purity of life in the village along the river, and presents how new history was made and became one's memory.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/PT0LQo0qQ7O_RDowPb8Uvz6Dtdg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6362/tvn-40a16d.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/HQ8ToC6yjdK9FI5GsSef6krV0Yw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/image/source/97184/c78fb1.jpg"/>
   </programme>
   <programme channel="6362" start="20261202230000 +0000" stop="20261203011000 +0000">
     <title lang="id">Europe Outside Your Tent: Romantic Italy</title>
@@ -19844,7 +19715,7 @@
   <programme channel="6362" start="20261204234500 +0000" stop="20261205004500 +0000">
     <title lang="id">Walking Through the Village</title>
     <desc lang="id">Actor Gu Bon-seung shows the warmth and purity of life in the village along the river, and presents how new history was made and became one's memory.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/PT0LQo0qQ7O_RDowPb8Uvz6Dtdg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6362/tvn-40a16d.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/HQ8ToC6yjdK9FI5GsSef6krV0Yw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/image/source/97184/c78fb1.jpg"/>
   </programme>
   <programme channel="6362" start="20261205004500 +0000" stop="20261205010000 +0000">
     <title lang="id">You Can Cook With Sam Kim</title>
@@ -19884,7 +19755,7 @@
   <programme channel="6362" start="20261205094000 +0000" stop="20261205104000 +0000">
     <title lang="id">Walking Through the Village</title>
     <desc lang="id">Actor Gu Bon-seung shows the warmth and purity of life in the village along the river, and presents how new history was made and became one's memory.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/PT0LQo0qQ7O_RDowPb8Uvz6Dtdg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6362/tvn-40a16d.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/HQ8ToC6yjdK9FI5GsSef6krV0Yw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/image/source/97184/c78fb1.jpg"/>
   </programme>
   <programme channel="6362" start="20261205104000 +0000" stop="20261205120000 +0000">
     <title lang="id">Sixth Sense: B-side</title>

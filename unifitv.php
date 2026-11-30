@@ -15711,7 +15711,7 @@
   <channel id="spotv2.unifitv">
     <display-name>SPOTV2</display-name>
   </channel>
-  <programme start="20261129141500 +0000" stop="20261129164500 +0000" channel="spotv2.unifitv">
+  <programme start="20261129142500 +0000" stop="20261129164500 +0000" channel="spotv2.unifitv">
     <title lang="en">(L) 2026/27 Longines FEI Jumping World Cup - Western European League, Madrid (ESP)</title>
     <desc lang="en">Top European show jumpers compete in the Longines FEI Jumping World Cup Western European League, battling for points and a place in the World Cup Final.</desc>
     <category lang="en">Extreme Sports</category>
@@ -15776,7 +15776,7 @@
     <desc lang="en">The 2026 MotoGP sees 22 of the world's best riders battle on 1000cc prototype machines, delivering over 250hp and reaching speeds of 360kph across 22 thrilling Grands Prix in 18 countries.</desc>
     <category lang="en">Motorsports</category>
   </programme>
-  <programme start="20261130140000 +0000" stop="20261130193000 +0000" channel="spotv2.unifitv">
+  <programme start="20261130140000 +0000" stop="20261130180000 +0000" channel="spotv2.unifitv">
     <title lang="en">2026 FIM MotoMini World Series Final, Valencia - 160cc &amp; 190cc</title>
     <desc lang="en">Young riders from around the world compete in the 2026 FIM MotoMini World Series Final, showcasing their talent and racing skills in a battle for the title.</desc>
     <category lang="en">Motorsports</category>
