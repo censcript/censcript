@@ -9550,88 +9550,88 @@
   <programme start="20261202035000 +0000" stop="20261202040000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Hlasiťákovi III (22)</title>
   </programme>
-  <programme start="20261202040000 +0000" stop="20261202042500 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202040000 +0000" stop="20261202042000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Spongebob v kalhotách XII (256)</title>
   </programme>
-  <programme start="20261202042500 +0000" stop="20261202044500 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202042000 +0000" stop="20261202044500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Spongebob v kalhotách XII (257)</title>
   </programme>
-  <programme start="20261202044500 +0000" stop="20261202050000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202044500 +0000" stop="20261202045500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Spongebob v kalhotách XIII (286)</title>
   </programme>
-  <programme start="20261202050000 +0000" stop="20261202052500 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202045500 +0000" stop="20261202052000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Patrikova hvězdná show II (8)</title>
   </programme>
-  <programme start="20261202052500 +0000" stop="20261202053500 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202052000 +0000" stop="20261202053000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Show Patricka Hvězdice I (18)</title>
   </programme>
-  <programme start="20261202053500 +0000" stop="20261202060000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202053000 +0000" stop="20261202055500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Marsupilami I (23)</title>
   </programme>
-  <programme start="20261202060000 +0000" stop="20261202062000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202055500 +0000" stop="20261202062000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Hlasiťákovi VI (14)</title>
   </programme>
-  <programme start="20261202062000 +0000" stop="20261202064500 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202062000 +0000" stop="20261202064000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Hlasiťákovi I (12)</title>
   </programme>
-  <programme start="20261202064500 +0000" stop="20261202071000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202064000 +0000" stop="20261202070500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Hlasiťákovi I (13)</title>
   </programme>
-  <programme start="20261202071000 +0000" stop="20261202073000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202070500 +0000" stop="20261202072500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Hlasiťákovi I (14)</title>
   </programme>
-  <programme start="20261202073000 +0000" stop="20261202075000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202072500 +0000" stop="20261202075000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Spongebob v kalhotách XIII (286)</title>
   </programme>
   <programme start="20261202075000 +0000" stop="20261202080000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Spongebob v kalhotách XI (224)</title>
   </programme>
-  <programme start="20261202080000 +0000" stop="20261202081500 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202080000 +0000" stop="20261202081000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Neznámy pořad VI (2)</title>
   </programme>
-  <programme start="20261202081500 +0000" stop="20261202082500 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202081000 +0000" stop="20261202082500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">The Patrick Star Show V (10)</title>
   </programme>
-  <programme start="20261202082500 +0000" stop="20261202084000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202082500 +0000" stop="20261202083500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Patrikova hvězdná show IV (7)</title>
   </programme>
-  <programme start="20261202084000 +0000" stop="20261202090500 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202083500 +0000" stop="20261202090000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Marsupilami I (1)</title>
   </programme>
-  <programme start="20261202090500 +0000" stop="20261202093000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202090000 +0000" stop="20261202092500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Hlasiťákovi X (8)</title>
   </programme>
-  <programme start="20261202093000 +0000" stop="20261202095000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202092500 +0000" stop="20261202094500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Hlasiťákovi IX (11)</title>
   </programme>
-  <programme start="20261202095000 +0000" stop="20261202100000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202094500 +0000" stop="20261202100000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Spongebob v kalhotách XIV (294)</title>
   </programme>
-  <programme start="20261202100000 +0000" stop="20261202103000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202100000 +0000" stop="20261202102500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Spongebob v kalhotách XVI (329)</title>
   </programme>
-  <programme start="20261202103000 +0000" stop="20261202105000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202102500 +0000" stop="20261202104500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Thundermanovi v utajení I (7)</title>
   </programme>
-  <programme start="20261202105000 +0000" stop="20261202111500 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202104500 +0000" stop="20261202111000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Nebezpečná síla III (7)</title>
   </programme>
-  <programme start="20261202111500 +0000" stop="20261202113500 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202111000 +0000" stop="20261202113500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Henry Nebezpečný I (23)</title>
   </programme>
-  <programme start="20261202113500 +0000" stop="20261202120000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202113500 +0000" stop="20261202115500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Henry Nebezpečný I (26)</title>
   </programme>
-  <programme start="20261202120000 +0000" stop="20261202122000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202115500 +0000" stop="20261202122000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Ta holka Lay Lay II (15)</title>
   </programme>
   <programme start="20261202122000 +0000" stop="20261202124500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Hlasiťákovi VI (22)</title>
   </programme>
-  <programme start="20261202124500 +0000" stop="20261202131000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202124500 +0000" stop="20261202130500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Hlasiťákovi VI (23)</title>
   </programme>
-  <programme start="20261202131000 +0000" stop="20261202133000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202130500 +0000" stop="20261202133000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Hlasiťákovi V (16)</title>
   </programme>
   <programme start="20261202133000 +0000" stop="20261202134000 +0000" channel="Nickelodeon.webtv.sk">
@@ -9646,25 +9646,25 @@
   <programme start="20261202141500 +0000" stop="20261202144000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Hlasiťákovi VII (18)</title>
   </programme>
-  <programme start="20261202144000 +0000" stop="20261202145500 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202144000 +0000" stop="20261202145000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Hlasiťákovi V (7)</title>
   </programme>
-  <programme start="20261202145500 +0000" stop="20261202151500 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202145000 +0000" stop="20261202151500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Hlasiťákovi VI (25)</title>
   </programme>
-  <programme start="20261202151500 +0000" stop="20261202154000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202151500 +0000" stop="20261202153500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Marsupilami I (1)</title>
   </programme>
-  <programme start="20261202154000 +0000" stop="20261202160000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202153500 +0000" stop="20261202160000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Spongebob v kalhotách XV (318)</title>
   </programme>
-  <programme start="20261202160000 +0000" stop="20261202161500 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202160000 +0000" stop="20261202161000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Neznámy pořad VI (2)</title>
   </programme>
-  <programme start="20261202161500 +0000" stop="20261202163000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202161000 +0000" stop="20261202162500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">The Patrick Star Show V (10)</title>
   </programme>
-  <programme start="20261202163000 +0000" stop="20261202165000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202162500 +0000" stop="20261202165000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Spongebob v kalhotách XVI (327)</title>
   </programme>
   <programme start="20261202165000 +0000" stop="20261202170000 +0000" channel="Nickelodeon.webtv.sk">
@@ -9688,10 +9688,10 @@
   <programme start="20261202185000 +0000" stop="20261202191500 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Henry Nebezpečný IV (15)</title>
   </programme>
-  <programme start="20261202191500 +0000" stop="20261202193500 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202191500 +0000" stop="20261202194000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Henry Nebezpečný IV (16)</title>
   </programme>
-  <programme start="20261202193500 +0000" stop="20261202200000 +0000" channel="Nickelodeon.webtv.sk">
+  <programme start="20261202194000 +0000" stop="20261202200000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Nebezpečná síla III (4)</title>
   </programme>
   <programme start="20261202200000 +0000" stop="20261202202500 +0000" channel="Nickelodeon.webtv.sk">
@@ -9718,49 +9718,49 @@
   <programme start="20261202224500 +0000" stop="20261202231000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Spongebob Squarepants XVIII (347)</title>
   </programme>
-  <programme start="20261201225000 +0000" stop="20261201231000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261201225000 +0000" stop="20261201231500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Příběhy želv ninja II (9)</title>
   </programme>
-  <programme start="20261201231000 +0000" stop="20261201233000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261201231500 +0000" stop="20261201233500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Transformers: Pozemská jiskra III (6)</title>
   </programme>
-  <programme start="20261201233000 +0000" stop="20261201235000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261201233500 +0000" stop="20261201235500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Monster High II (14)</title>
   </programme>
-  <programme start="20261201235000 +0000" stop="20261202001000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261201235500 +0000" stop="20261202001500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Nej a Nejnejka I (8)</title>
   </programme>
-  <programme start="20261202001000 +0000" stop="20261202003500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261202001500 +0000" stop="20261202003500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Nej a Nejnejka I (9)</title>
   </programme>
-  <programme start="20261202003500 +0000" stop="20261202005500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261202003500 +0000" stop="20261202005000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Nej a Nejnejka I (10)</title>
   </programme>
-  <programme start="20261202005500 +0000" stop="20261202011500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261202005000 +0000" stop="20261202011000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Harvey Zobák II (19)</title>
   </programme>
-  <programme start="20261202011500 +0000" stop="20261202013500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261202011000 +0000" stop="20261202013500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Wallykazam! I (11)</title>
   </programme>
-  <programme start="20261202013500 +0000" stop="20261202020000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261202013500 +0000" stop="20261202015500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Top Wing: ptačí kadeti I (10)</title>
   </programme>
-  <programme start="20261202020000 +0000" stop="20261202022000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261202015500 +0000" stop="20261202021500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Avatar: Legenda o Aangovi II (9)</title>
   </programme>
-  <programme start="20261202022000 +0000" stop="20261202024500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261202021500 +0000" stop="20261202024000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VII (145)</title>
   </programme>
-  <programme start="20261202024500 +0000" stop="20261202025500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261202024000 +0000" stop="20261202025000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VI (110)</title>
   </programme>
-  <programme start="20261202025500 +0000" stop="20261202031500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261202025000 +0000" stop="20261202031500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VII (146)</title>
   </programme>
-  <programme start="20261202031500 +0000" stop="20261202034000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261202031500 +0000" stop="20261202033500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VII (147)</title>
   </programme>
-  <programme start="20261202034000 +0000" stop="20261202040000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261202033500 +0000" stop="20261202040000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VII (148)</title>
   </programme>
   <programme start="20261202040000 +0000" stop="20261202042000 +0000" channel="Nicktoons.webtv.sk">
@@ -16095,6 +16095,222 @@
   </programme>
   <programme start="20261202224500 +0000" stop="20261202234000 +0000" channel="TVP Polonia.webtv.sk">
     <title lang="id">Sekielski wieczorowa pora (45)</title>
+  </programme>
+  <programme start="20261201224500 +0000" stop="20261201233000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Уцілілі (1) (1)</title>
+  </programme>
+  <programme start="20261201233000 +0000" stop="20261202020000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261202020000 +0000" stop="20261202030000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Небо. Унікальні кадри роботи українських пілотів</title>
+  </programme>
+  <programme start="20261202030000 +0000" stop="20261202040000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20261202040000 +0000" stop="20261202041000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261202041000 +0000" stop="20261202042500 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Pеальна історія</title>
+  </programme>
+  <programme start="20261202042500 +0000" stop="20261202050000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20261202050000 +0000" stop="20261202053000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261202053000 +0000" stop="20261202060000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20261202060000 +0000" stop="20261202061000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261202061000 +0000" stop="20261202080000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261202080000 +0000" stop="20261202081000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261202081000 +0000" stop="20261202084000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">ФронтNews</title>
+  </programme>
+  <programme start="20261202084000 +0000" stop="20261202090000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20261202090000 +0000" stop="20261202093000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Спеціальний репортаж</title>
+  </programme>
+  <programme start="20261202093000 +0000" stop="20261202100000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Ваші гроші</title>
+  </programme>
+  <programme start="20261202100000 +0000" stop="20261202101000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261202101000 +0000" stop="20261202110000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261202110000 +0000" stop="20261202114500 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Уцілілі (3) (3)</title>
+  </programme>
+  <programme start="20261202114500 +0000" stop="20261202120000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Цікава історія</title>
+  </programme>
+  <programme start="20261202120000 +0000" stop="20261202121000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261202121000 +0000" stop="20261202131500 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261202131500 +0000" stop="20261202134000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20261202134000 +0000" stop="20261202140000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Винуватці війни</title>
+  </programme>
+  <programme start="20261202140000 +0000" stop="20261202143000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261202143000 +0000" stop="20261202160000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261202160000 +0000" stop="20261202161500 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Антизомбі</title>
+  </programme>
+  <programme start="20261202161500 +0000" stop="20261202163000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Громадянська оборона</title>
+  </programme>
+  <programme start="20261202163000 +0000" stop="20261202164000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261202164000 +0000" stop="20261202174000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261202174000 +0000" stop="20261202180000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Pеальна історія</title>
+  </programme>
+  <programme start="20261202180000 +0000" stop="20261202190000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261202190000 +0000" stop="20261202193000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261202193000 +0000" stop="20261202203000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261202203000 +0000" stop="20261202204000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261202204000 +0000" stop="20261202215000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Хочу жити</title>
+  </programme>
+  <programme start="20261202215000 +0000" stop="20261202220000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261202220100 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Гімн України</title>
+  </programme>
+  <programme start="20261202220100 +0000" stop="20261202224500 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20261202224500 +0000" stop="20261202233000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Уцілілі (2) (2)</title>
+  </programme>
+  <programme start="20261201220000 +0000" stop="20261202000000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Відбудова</title>
+  </programme>
+  <programme start="20261202000000 +0000" stop="20261202003000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Подкаст FM Галичина</title>
+  </programme>
+  <programme start="20261202003000 +0000" stop="20261202010000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Київ сьогодні</title>
+  </programme>
+  <programme start="20261202010000 +0000" stop="20261202020000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">СвітОгляд з Євгеном Магдою</title>
+  </programme>
+  <programme start="20261202020000 +0000" stop="20261202023000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Київ сьогодні</title>
+  </programme>
+  <programme start="20261202023000 +0000" stop="20261202030000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Подкаст FM Галичина</title>
+  </programme>
+  <programme start="20261202030000 +0000" stop="20261202033000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Київ сьогодні</title>
+  </programme>
+  <programme start="20261202033000 +0000" stop="20261202050000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Історії людей поруч</title>
+  </programme>
+  <programme start="20261202050000 +0000" stop="20261202051000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Новини</title>
+  </programme>
+  <programme start="20261202051000 +0000" stop="20261202060000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Український фокус: Pанок</title>
+  </programme>
+  <programme start="20261202060000 +0000" stop="20261202061000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Новини</title>
+  </programme>
+  <programme start="20261202061000 +0000" stop="20261202070000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Український фокус: Pанок</title>
+  </programme>
+  <programme start="20261202070000 +0000" stop="20261202070100 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Хвилина мовчання</title>
+  </programme>
+  <programme start="20261202070100 +0000" stop="20261202071000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Новини</title>
+  </programme>
+  <programme start="20261202071000 +0000" stop="20261202080000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Український фокус: Pанок</title>
+  </programme>
+  <programme start="20261202080000 +0000" stop="20261202081000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Новини</title>
+  </programme>
+  <programme start="20261202081000 +0000" stop="20261202101000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Український фокус: Вечір</title>
+  </programme>
+  <programme start="20261202101000 +0000" stop="20261202103000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Варшава - Київ. Про головне</title>
+  </programme>
+  <programme start="20261202103000 +0000" stop="20261202111000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Український фокус</title>
+  </programme>
+  <programme start="20261202111000 +0000" stop="20261202121000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Євроінтеграція з Юрієм Фізером</title>
+  </programme>
+  <programme start="20261202121000 +0000" stop="20261202130000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Точка зору</title>
+  </programme>
+  <programme start="20261202130000 +0000" stop="20261202150000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Європейці з Лесею Вакулюк</title>
+  </programme>
+  <programme start="20261202150000 +0000" stop="20261202160000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Гарячі питання</title>
+  </programme>
+  <programme start="20261202160000 +0000" stop="20261202161000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Новини</title>
+  </programme>
+  <programme start="20261202161000 +0000" stop="20261202170000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Український фокус: Вечір</title>
+  </programme>
+  <programme start="20261202170000 +0000" stop="20261202171000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Новини</title>
+  </programme>
+  <programme start="20261202171000 +0000" stop="20261202180000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Український фокус: Вечір</title>
+  </programme>
+  <programme start="20261202180000 +0000" stop="20261202190500 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">BBC News Україна</title>
+  </programme>
+  <programme start="20261202190500 +0000" stop="20261202200000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Тепер головне</title>
+  </programme>
+  <programme start="20261202200000 +0000" stop="20261202210000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Свобода Live</title>
+  </programme>
+  <programme start="20261202210000 +0000" stop="20261202220000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Гарячі питання</title>
+  </programme>
+  <programme start="20261202220000 +0000" stop="20261203000000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Євроінтеграція з Юрієм Фізером</title>
   </programme>
   <programme start="20261201230000 +0000" stop="20261201233000 +0000" channel="Current Time.webtv.sk">
     <title lang="id">Лицом к событию</title>

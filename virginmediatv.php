@@ -1387,13 +1387,16 @@
 <programme start="20261130022000 +0000" stop="20261130032000 +0000" channel="BBC_FOUR_HD.virginmediatv">
     <title>Being the Brontës</title>
 </programme>
-<programme start="20261130032000 +0000" stop="20261130072000 +0000" channel="BBC_FOUR_HD.virginmediatv">
+<programme start="20261130032000 +0000" stop="20261130040000 +0000" channel="BBC_FOUR_HD.virginmediatv">
     <title>This Is BBC Four</title>
 </programme>
-<programme start="20261130112000 +0000" stop="20261130152000 +0000" channel="BBC_FOUR_HD.virginmediatv">
+<programme start="20261130040000 +0000" stop="20261130080000 +0000" channel="BBC_FOUR_HD.virginmediatv">
     <title>This Is BBC Four</title>
 </programme>
-<programme start="20261130152000 +0000" stop="20261130190000 +0000" channel="BBC_FOUR_HD.virginmediatv">
+<programme start="20261130120000 +0000" stop="20261130160000 +0000" channel="BBC_FOUR_HD.virginmediatv">
+    <title>This Is BBC Four</title>
+</programme>
+<programme start="20261130160000 +0000" stop="20261130190000 +0000" channel="BBC_FOUR_HD.virginmediatv">
     <title>This Is BBC Four</title>
 </programme>
 <programme start="20261130000000 +0000" stop="20261130003000 +0000" channel="TLC_HD.virginmediatv">
@@ -2383,20 +2386,11 @@
 <programme start="20261130140000 +0000" stop="20261130143000 +0000" channel="BBC_News_24.virginmediatv">
     <title>BBC News Now</title>
 </programme>
-<programme start="20261130143000 +0000" stop="20261130144500 +0000" channel="BBC_News_24.virginmediatv">
-    <title>Business Today - NYSE Opening Bell</title>
+<programme start="20261130143000 +0000" stop="20261130153000 +0000" channel="BBC_News_24.virginmediatv">
+    <title>BBC News</title>
 </programme>
-<programme start="20261130144500 +0000" stop="20261130150000 +0000" channel="BBC_News_24.virginmediatv">
-    <title>BBC News Now</title>
-</programme>
-<programme start="20261130150000 +0000" stop="20261130153000 +0000" channel="BBC_News_24.virginmediatv">
-    <title>Verified Live</title>
-</programme>
-<programme start="20261130153000 +0000" stop="20261130160000 +0000" channel="BBC_News_24.virginmediatv">
-    <title>Verified Live</title>
-</programme>
-<programme start="20261130160000 +0000" stop="20261130163000 +0000" channel="BBC_News_24.virginmediatv">
-    <title>Verified Live</title>
+<programme start="20261130153000 +0000" stop="20261130163000 +0000" channel="BBC_News_24.virginmediatv">
+    <title>BBC News</title>
 </programme>
 <programme start="20261130163000 +0000" stop="20261130164500 +0000" channel="BBC_News_24.virginmediatv">
     <title>Business Today</title>
@@ -4211,7 +4205,7 @@
     <title>The Premier League Show - Episode 165</title>
 </programme>
 <programme start="20261129173000 +0000" stop="20261130003000 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
-    <title>NFL RedZone - Episode 21</title>
+    <title>NFL RedZone - Episode 9</title>
 </programme>
 <programme start="20261130003000 +0000" stop="20261130004500 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
     <title>Darts Gold - 2012 Grand Slam Final</title>
@@ -4351,10 +4345,13 @@
 <programme start="20261130054500 +0000" stop="20261130064500 +0000" channel="Racing_UK.virginmediatv">
     <title>Racing Replay</title>
 </programme>
-<programme start="20261130114500 +0000" stop="20261130121500 +0000" channel="Racing_UK.virginmediatv">
+<programme start="20261130113000 +0000" stop="20261130133000 +0000" channel="Racing_UK.virginmediatv">
+    <title>Racing Greats - Barry Geraghty</title>
+</programme>
+<programme start="20261130133000 +0000" stop="20261130140000 +0000" channel="Racing_UK.virginmediatv">
     <title>Mark Your Card</title>
 </programme>
-<programme start="20261130121500 +0000" stop="20261130180000 +0000" channel="Racing_UK.virginmediatv">
+<programme start="20261130140000 +0000" stop="20261130180000 +0000" channel="Racing_UK.virginmediatv">
     <title>Live: Racing</title>
 </programme>
 <programme start="20261130000000 +0000" stop="20261130011500 +0000" channel="Racing_TV_HD.virginmediatv">
@@ -4375,10 +4372,13 @@
 <programme start="20261130054500 +0000" stop="20261130064500 +0000" channel="Racing_TV_HD.virginmediatv">
     <title>Racing Replay</title>
 </programme>
-<programme start="20261130114500 +0000" stop="20261130121500 +0000" channel="Racing_TV_HD.virginmediatv">
+<programme start="20261130113000 +0000" stop="20261130133000 +0000" channel="Racing_TV_HD.virginmediatv">
+    <title>Racing Greats - Barry Geraghty</title>
+</programme>
+<programme start="20261130133000 +0000" stop="20261130140000 +0000" channel="Racing_TV_HD.virginmediatv">
     <title>Mark Your Card</title>
 </programme>
-<programme start="20261130121500 +0000" stop="20261130180000 +0000" channel="Racing_TV_HD.virginmediatv">
+<programme start="20261130140000 +0000" stop="20261130180000 +0000" channel="Racing_TV_HD.virginmediatv">
     <title>Live: Racing</title>
 </programme>
 <programme start="20261130000000 +0000" stop="20261130003000 +0000" channel="MUTV.virginmediatv">
@@ -4496,7 +4496,7 @@
     <title>Premier League Review - Episode 12</title>
 </programme>
 <programme start="20261130130000 +0000" stop="20261130163000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
-    <title>Live: UK Championship Snooker - Round 1</title>
+    <title>Live: UK Championship Snooker - Round 1: Wu Yize v Michael Holt</title>
 </programme>
 <programme start="20261130163000 +0000" stop="20261130173000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
     <title>A-League Men - Central Coast Mariners v Auckland FC</title>
@@ -4565,7 +4565,7 @@
     <title>FEI World Cup Jumping - Arcadia</title>
 </programme>
 <programme start="20261130130000 +0000" stop="20261130163000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
-    <title>Live: UK Championship Snooker - Round 1</title>
+    <title>Live: UK Championship Snooker - Round 1: Ali Carter v Ding Junhui</title>
 </programme>
 <programme start="20261130163000 +0000" stop="20261130170000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
     <title>UCI Cyclo-Cross World Cup - Ostrava: Women&#039;s Race</title>
@@ -4633,11 +4633,14 @@
 <programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
     <title>Asian Le Mans Series Motor Racing - 4 Hours of Le Castellet: Race 2</title>
 </programme>
-<programme start="20261129230000 +0000" stop="20261130010000 +0000" channel="Premier_Sports_1_HD.virginmediatv">
-    <title>LaLiga - Real Club Deportivo de A Coruña v Barcelona</title>
+<programme start="20261129232500 +0000" stop="20261130010000 +0000" channel="Premier_Sports_1_HD.virginmediatv">
+    <title>Live: Liga Profesional de Fútbol - Quarter-Final: Boca Juniors v Gimnasia La Plata</title>
 </programme>
-<programme start="20261130010000 +0000" stop="20261130030000 +0000" channel="Premier_Sports_1_HD.virginmediatv">
+<programme start="20261130010000 +0000" stop="20261130023000 +0000" channel="Premier_Sports_1_HD.virginmediatv">
     <title>LaLiga - Real Sociedad v Sevilla FC</title>
+</programme>
+<programme start="20261130023000 +0000" stop="20261130030000 +0000" channel="Premier_Sports_1_HD.virginmediatv">
+    <title>Football&#039;s Greatest - Episode 5</title>
 </programme>
 <programme start="20261130030000 +0000" stop="20261130050000 +0000" channel="Premier_Sports_1_HD.virginmediatv">
     <title>LaLiga - Celta Vigo v Villarreal</title>
@@ -5102,7 +5105,7 @@
     <title>The Premier League Show - Episode 165</title>
 </programme>
 <programme start="20261129173000 +0000" stop="20261130003000 +0000" channel="Sky_Sports_Mix.virginmediatv">
-    <title>NFL RedZone - Episode 21</title>
+    <title>NFL RedZone - Episode 9</title>
 </programme>
 <programme start="20261130003000 +0000" stop="20261130004500 +0000" channel="Sky_Sports_Mix.virginmediatv">
     <title>Darts Gold - 2012 Grand Slam Final</title>
@@ -6688,20 +6691,23 @@
 <programme start="20261130173000 +0000" stop="20261130180000 +0000" channel="Cartoonito.virginmediatv">
     <title>Batwheels - Bat-Light Blow-Out; Kitty&#039;s Sleepover</title>
 </programme>
-<programme start="20261129233000 +0000" stop="20261130003000 +0000" channel="MTV.virginmediatv">
+<programme start="20261129233500 +0000" stop="20261130004000 +0000" channel="MTV.virginmediatv">
     <title>Tattoo Fixers - Episode 11</title>
 </programme>
-<programme start="20261130003000 +0000" stop="20261130013000 +0000" channel="MTV.virginmediatv">
+<programme start="20261130004000 +0000" stop="20261130014000 +0000" channel="MTV.virginmediatv">
     <title>Tattoo Fixers - Episode 13</title>
 </programme>
-<programme start="20261130013000 +0000" stop="20261130022000 +0000" channel="MTV.virginmediatv">
+<programme start="20261130014000 +0000" stop="20261130024000 +0000" channel="MTV.virginmediatv">
     <title>Tattoo Fixers - Episode 14</title>
 </programme>
-<programme start="20261130022000 +0000" stop="20261130031000 +0000" channel="MTV.virginmediatv">
+<programme start="20261130024000 +0000" stop="20261130031000 +0000" channel="MTV.virginmediatv">
     <title>Tattoo Fixers - Valentine&#039;s Special</title>
 </programme>
-<programme start="20261130031000 +0000" stop="20261130040000 +0000" channel="MTV.virginmediatv">
+<programme start="20261130031000 +0000" stop="20261130033500 +0000" channel="MTV.virginmediatv">
     <title>Catfish UK - Tasheeka &amp; Aaron</title>
+</programme>
+<programme start="20261130033500 +0000" stop="20261130040000 +0000" channel="MTV.virginmediatv">
+    <title>Awkward. - Over the Hump</title>
 </programme>
 <programme start="20261130040000 +0000" stop="20261130060000 +0000" channel="MTV.virginmediatv">
     <title>Teleshopping</title>
@@ -7730,13 +7736,13 @@
     <title>Le dessous des cartes</title>
 </programme>
 <programme start="20261130020600 +0000" stop="20261130030000 +0000" channel="TV5.virginmediatv">
-    <title>De Terry Fox à aujourd&#039;hui</title>
+    <title>De Terry Fox à aujourd&#039;hui - Episode 3</title>
 </programme>
 <programme start="20261130030000 +0000" stop="20261130040000 +0000" channel="TV5.virginmediatv">
     <title>Le 23h</title>
 </programme>
 <programme start="20261130040000 +0000" stop="20261130042200 +0000" channel="TV5.virginmediatv">
-    <title>Un si grand soleil</title>
+    <title>Un si grand soleil - Episode 21</title>
 </programme>
 <programme start="20261130042200 +0000" stop="20261130042900 +0000" channel="TV5.virginmediatv">
     <title>Petits curieux, grands écrans</title>
@@ -7778,10 +7784,10 @@
     <title>Rassemblance</title>
 </programme>
 <programme start="20261130150000 +0000" stop="20261130151100 +0000" channel="TV5.virginmediatv">
-    <title>Les Trois Bricochons</title>
+    <title>Les Trois Bricochons - Episode 23</title>
 </programme>
 <programme start="20261130151100 +0000" stop="20261130152300 +0000" channel="TV5.virginmediatv">
-    <title>Gbassman</title>
+    <title>Gbassman - Isis</title>
 </programme>
 <programme start="20261130152300 +0000" stop="20261130154500 +0000" channel="TV5.virginmediatv">
     <title>Les aventures fantastiques de Sacré Cœur - The Mummy Awakens</title>
@@ -7793,7 +7799,7 @@
     <title>Le Point</title>
 </programme>
 <programme start="20261130165600 +0000" stop="20261130170000 +0000" channel="TV5.virginmediatv">
-    <title>Un Pays, Un Livre</title>
+    <title>Un Pays, Un Livre - Episode 24</title>
 </programme>
 <programme start="20261130170000 +0000" stop="20261130172700 +0000" channel="TV5.virginmediatv">
     <title>64&#039; actu</title>
