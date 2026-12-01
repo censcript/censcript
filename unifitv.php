@@ -15728,19 +15728,19 @@
     <desc lang="en">The official global Padel tour. Catch world's top players battle it out across the globe.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261201000000 +0000" stop="20261201003000 +0000" channel="beinsports2.unifitv">
+  <programme start="20261201000000 +0000" stop="20261201013000 +0000" channel="beinsports2.unifitv">
+    <title lang="en">Premier Padel - Mexico Major Day 7 Final - Women (L)</title>
+    <desc lang="en">The official global Padel tour. Catch world's top players battle it out across the globe.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261201013000 +0000" stop="20261201020000 +0000" channel="beinsports2.unifitv">
     <title lang="en">Premier Padel Highlights - Paris Major</title>
     <desc lang="en">Highlights of the Premier Padel Tour 2026</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261201003000 +0000" stop="20261201020000 +0000" channel="beinsports2.unifitv">
-    <title lang="en">SailGP - Abu Dhabi, UAE Day 1</title>
-    <desc lang="en">SailGP is the most exciting racing on water. Adrenaline-fueled races, legendary global locations, rival national teams and record-breaking speeds.</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <programme start="20261201020000 +0000" stop="20261201033000 +0000" channel="beinsports2.unifitv">
-    <title lang="en">AO Asia-Pacific Wildcard Play-off - Men's Single's Final</title>
-    <desc lang="en">Catch top players from the Asia-Pacific region compete for a coveted Australian Open main draw wildcard.</desc>
+    <title lang="en">Premier Padel - Mexico Major Day 7 Final - Men (L)</title>
+    <desc lang="en">The official global Padel tour. Catch world's top players battle it out across the globe.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261201033000 +0000" stop="20261201052000 +0000" channel="beinsports2.unifitv">
@@ -15819,7 +15819,7 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261201143000 +0000" stop="20261201160000 +0000" channel="beinsports2.unifitv">
-    <title lang="en">AO Asia-Pacific Wildcard Play-off - Women's Singles Final</title>
+    <title lang="en">AO Asia-Pacific Wildcard Play-off - Women's Singles Final Shi v Ma</title>
     <desc lang="en">Catch top players from the Asia-Pacific region compete for a coveted Australian Open main draw wildcard.</desc>
     <category lang="en">Sports</category>
   </programme>

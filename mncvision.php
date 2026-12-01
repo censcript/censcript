@@ -179,7 +179,7 @@
     <title>News (L)</title>
 </programme>
 <programme start="20261201113000 +0000" stop="20261201120000 +0000" channel="Al Jazeera English.mncvision">
-    <title>Inside Story</title>
+    <title>Talk To Al Jazeera</title>
 </programme>
 <programme start="20261201120000 +0000" stop="20261201130000 +0000" channel="Al Jazeera English.mncvision">
     <title>Witness: Reframing Morocco</title>
@@ -403,14 +403,11 @@
 <programme start="20261201023000 +0000" stop="20261201060000 +0000" channel="ANTV.mncvision">
     <title>Krrish</title>
 </programme>
-<programme start="20261201060000 +0000" stop="20261201073000 +0000" channel="ANTV.mncvision">
+<programme start="20261201060000 +0000" stop="20261201080000 +0000" channel="ANTV.mncvision">
     <title>Jhanak</title>
 </programme>
-<programme start="20261201073000 +0000" stop="20261201090000 +0000" channel="ANTV.mncvision">
+<programme start="20261201080000 +0000" stop="20261201100000 +0000" channel="ANTV.mncvision">
     <title>Sayali</title>
-</programme>
-<programme start="20261201090000 +0000" stop="20261201100000 +0000" channel="ANTV.mncvision">
-    <title>Suami Pengganti</title>
 </programme>
 <programme start="20261201100000 +0000" stop="20261201120000 +0000" channel="ANTV.mncvision">
     <title>Raja Dangdut</title>
@@ -419,7 +416,7 @@
     <title>Pursuit Of Jade</title>
 </programme>
 <programme start="20261201131500 +0000" stop="20261201150000 +0000" channel="ANTV.mncvision">
-    <title>Alas Roban The Series</title>
+    <title>Alas Roban: Yang Hilang Tak...</title>
 </programme>
 <programme start="20261201150000 +0000" stop="20261201153000 +0000" channel="ANTV.mncvision">
     <title>Tiger Cage 3</title>
@@ -3223,96 +3220,7 @@
 <programme start="20261201050000 +0000" stop="20261201053000 +0000" channel="EURONEWS.mncvision">
     <title>Wake Up Europe</title>
 </programme>
-<programme start="20261130170000 +0000" stop="20261130190000 +0000" channel="Fight Sports.mncvision">
-    <title>Mega Fights S1, Ep 46</title>
-</programme>
-<programme start="20261130190000 +0000" stop="20261130193000 +0000" channel="Fight Sports.mncvision">
-    <title>BWF Martial Arts S11, Ep 4</title>
-</programme>
-<programme start="20261130193000 +0000" stop="20261130200000 +0000" channel="Fight Sports.mncvision">
-    <title>Wide World Of Fights S3, Ep 8</title>
-</programme>
-<programme start="20261130200000 +0000" stop="20261130203000 +0000" channel="Fight Sports.mncvision">
-    <title>Knockouts!: Calzaghe Vs Jones</title>
-</programme>
-<programme start="20261130203000 +0000" stop="20261130210000 +0000" channel="Fight Sports.mncvision">
-    <title>FS Grand Sumo S13, Ep 5</title>
-</programme>
-<programme start="20261130210000 +0000" stop="20261130213000 +0000" channel="Fight Sports.mncvision">
-    <title>Judo For The World S1, Ep 8</title>
-</programme>
-<programme start="20261130213000 +0000" stop="20261130220000 +0000" channel="Fight Sports.mncvision">
-    <title>MMA 30 S1, Ep 5</title>
-</programme>
-<programme start="20261130220000 +0000" stop="20261130230000 +0000" channel="Fight Sports.mncvision">
-    <title>FS MMA: Emelianenko Vs Linland</title>
-</programme>
-<programme start="20261130230000 +0000" stop="20261201010000 +0000" channel="Fight Sports.mncvision">
-    <title>Mega Fights S1, Ep 46</title>
-</programme>
-<programme start="20261201010000 +0000" stop="20261201013000 +0000" channel="Fight Sports.mncvision">
-    <title>BWF Martial Arts S11, Ep 4</title>
-</programme>
-<programme start="20261201013000 +0000" stop="20261201020000 +0000" channel="Fight Sports.mncvision">
-    <title>Wide World Of Fights S3, Ep 8</title>
-</programme>
-<programme start="20261201020000 +0000" stop="20261201023000 +0000" channel="Fight Sports.mncvision">
-    <title>Knockouts!: Calzaghe Vs Jones</title>
-</programme>
-<programme start="20261201023000 +0000" stop="20261201030000 +0000" channel="Fight Sports.mncvision">
-    <title>FS Grand Sumo S13, Ep 5</title>
-</programme>
-<programme start="20261201030000 +0000" stop="20261201033000 +0000" channel="Fight Sports.mncvision">
-    <title>Judo For The World S1, Ep 8</title>
-</programme>
-<programme start="20261201033000 +0000" stop="20261201040000 +0000" channel="Fight Sports.mncvision">
-    <title>MMA 30 S1, Ep 5</title>
-</programme>
-<programme start="20261201040000 +0000" stop="20261201050000 +0000" channel="Fight Sports.mncvision">
-    <title>FS MMA: Emelianenko Vs Linland</title>
-</programme>
-<programme start="20261201050000 +0000" stop="20261201070000 +0000" channel="Fight Sports.mncvision">
-    <title>Mega Fights S1, Ep 46</title>
-</programme>
-<programme start="20261201070000 +0000" stop="20261201073000 +0000" channel="Fight Sports.mncvision">
-    <title>BWF Martial Arts S11, Ep 4</title>
-</programme>
-<programme start="20261201073000 +0000" stop="20261201080000 +0000" channel="Fight Sports.mncvision">
-    <title>Wide World Of Fights S3, Ep 8</title>
-</programme>
-<programme start="20261201080000 +0000" stop="20261201083000 +0000" channel="Fight Sports.mncvision">
-    <title>Knockouts!: Calzaghe Vs Jones</title>
-</programme>
-<programme start="20261201083000 +0000" stop="20261201090000 +0000" channel="Fight Sports.mncvision">
-    <title>FS Grand Sumo S13, Ep 5</title>
-</programme>
-<programme start="20261201090000 +0000" stop="20261201093000 +0000" channel="Fight Sports.mncvision">
-    <title>Judo For The World S1, Ep 8</title>
-</programme>
-<programme start="20261201093000 +0000" stop="20261201100000 +0000" channel="Fight Sports.mncvision">
-    <title>MMA 30 S1, Ep 5</title>
-</programme>
-<programme start="20261201100000 +0000" stop="20261201110000 +0000" channel="Fight Sports.mncvision">
-    <title>FS MMA: Emelianenko Vs Linland</title>
-</programme>
-<programme start="20261201110000 +0000" stop="20261201133000 +0000" channel="Fight Sports.mncvision">
-    <title>Mega Fights S1, Ep 8</title>
-</programme>
-<programme start="20261201133000 +0000" stop="20261201140000 +0000" channel="Fight Sports.mncvision">
-    <title>XMA S1, Ep 2</title>
-</programme>
-<programme start="20261201140000 +0000" stop="20261201143000 +0000" channel="Fight Sports.mncvision">
-    <title>Knockouts!: Floyd Vs Marquez</title>
-</programme>
-<programme start="20261201143000 +0000" stop="20261201150000 +0000" channel="Fight Sports.mncvision">
-    <title>FS Grand Sumo S14, Ep 1</title>
-</programme>
-<programme start="20261201150000 +0000" stop="20261201160000 +0000" channel="Fight Sports.mncvision">
-    <title>WCK: Vergara Vs Thai Ngan Le</title>
-</programme>
-<programme start="20261201160000 +0000" stop="20261201163000 +0000" channel="Fight Sports.mncvision">
-    <title>FS MMA: Eskiev Vs Ruchala</title>
-</programme>
+Error: Unable to fetch data. HTTP Status Code: 522
 <programme start="20261130170000 +0000" stop="20261130180000 +0000" channel="FOX News.mncvision">
     <title>Outnumbered</title>
 </programme>
@@ -5577,72 +5485,6 @@
 </programme>
 <programme start="20261201163500 +0000" stop="20261130170500 +0000" channel="Love Nature HD.mncvision">
     <title>Coastal Africa S1, Ep 2</title>
-</programme>
-<programme start="20261130171000 +0000" stop="20261130175500 +0000" channel="MDTV.mncvision">
-    <title>Customs Protection</title>
-</programme>
-<programme start="20261130175500 +0000" stop="20261130190000 +0000" channel="MDTV.mncvision">
-    <title>86</title>
-</programme>
-<programme start="20261130190000 +0000" stop="20261130194500 +0000" channel="MDTV.mncvision">
-    <title>Inilah Kisahnya</title>
-</programme>
-<programme start="20261130194500 +0000" stop="20261130205000 +0000" channel="MDTV.mncvision">
-    <title>Di Balik Mitos</title>
-</programme>
-<programme start="20261130205000 +0000" stop="20261130230500 +0000" channel="MDTV.mncvision">
-    <title>Top Spot</title>
-</programme>
-<programme start="20261130230500 +0000" stop="20261130235000 +0000" channel="MDTV.mncvision">
-    <title>Menjemput Berkah</title>
-</programme>
-<programme start="20261130235000 +0000" stop="20261201010500 +0000" channel="MDTV.mncvision">
-    <title>Keajaiban Dunia</title>
-</programme>
-<programme start="20261201010500 +0000" stop="20261201020000 +0000" channel="MDTV.mncvision">
-    <title>Fakta +62</title>
-</programme>
-<programme start="20261201020000 +0000" stop="20261201025500 +0000" channel="MDTV.mncvision">
-    <title>SensasiHot</title>
-</programme>
-<programme start="20261201025500 +0000" stop="20261201045500 +0000" channel="MDTV.mncvision">
-    <title>SUCI</title>
-</programme>
-<programme start="20261201045500 +0000" stop="20261201054500 +0000" channel="MDTV.mncvision">
-    <title>Marimar</title>
-</programme>
-<programme start="20261201054500 +0000" stop="20261201070000 +0000" channel="MDTV.mncvision">
-    <title>Makan Enak</title>
-</programme>
-<programme start="20261201070000 +0000" stop="20261201080000 +0000" channel="MDTV.mncvision">
-    <title>Laper Mata</title>
-</programme>
-<programme start="20261201080000 +0000" stop="20261201090000 +0000" channel="MDTV.mncvision">
-    <title>Masak Gesss!!!</title>
-</programme>
-<programme start="20261201090000 +0000" stop="20261201100500 +0000" channel="MDTV.mncvision">
-    <title>Main Drama Casting</title>
-</programme>
-<programme start="20261201100500 +0000" stop="20261201110000 +0000" channel="MDTV.mncvision">
-    <title>Marisol</title>
-</programme>
-<programme start="20261201110000 +0000" stop="20261201120000 +0000" channel="MDTV.mncvision">
-    <title>Cinta Paulina</title>
-</programme>
-<programme start="20261201120000 +0000" stop="20261201130000 +0000" channel="MDTV.mncvision">
-    <title>Dendam Terindah</title>
-</programme>
-<programme start="20261201130000 +0000" stop="20261201140000 +0000" channel="MDTV.mncvision">
-    <title>Suara Hati</title>
-</programme>
-<programme start="20261201140000 +0000" stop="20261201150500 +0000" channel="MDTV.mncvision">
-    <title>Keluarga Yang Tak Dirindukan</title>
-</programme>
-<programme start="20261201150500 +0000" stop="20261201161500 +0000" channel="MDTV.mncvision">
-    <title>Jatanras</title>
-</programme>
-<programme start="20261201161500 +0000" stop="20261201164500 +0000" channel="MDTV.mncvision">
-    <title>Customs Protection</title>
 </programme>
 <programme start="20261130170000 +0000" stop="20261130170500 +0000" channel="Metro TV.mncvision">
     <title>Metro TV</title>
