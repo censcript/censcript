@@ -451,8 +451,11 @@
 <programme start="20261204130000 +0000" stop="20261204171500 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Live: UK Championship Snooker - Day 7</title>
 </programme>
-<programme start="20261204171500 +0000" stop="20261204180000 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261204171500 +0000" stop="20261204173000 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Flog It! - Huddersfield 32</title>
+</programme>
+<programme start="20261204173000 +0000" stop="20261204180000 +0000" channel="BBC_TWO_HD.virginmediatv">
+    <title>Flog It! - Monmouth</title>
 </programme>
 <programme start="20261203233000 +0000" stop="20261204003500 +0000" channel="Virgin_Media_One_+1.virginmediatv">
     <title>I&#039;m A Celebrity... Unpacked - Episode 18</title>
@@ -4453,8 +4456,11 @@
 <programme start="20261204130000 +0000" stop="20261204163000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
     <title>Live: UK Championship Snooker - Quarter-Final: Judd Trump v Ronnie O&#039;Sullivan</title>
 </programme>
-<programme start="20261204163000 +0000" stop="20261204183000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
+<programme start="20261204163000 +0000" stop="20261204174000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
     <title>Test Cricket - New Zealand v India: 2nd Test Review</title>
+</programme>
+<programme start="20261204174000 +0000" stop="20261204183000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
+    <title>Ally&#039;s Social Club - Ronnie O&#039;Sullivan</title>
 </programme>
 <programme start="20261204000000 +0000" stop="20261204003000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
     <title>International League T20 - Gulf Giants v Abu Dhabi Knight Riders</title>
