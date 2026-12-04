@@ -136,6 +136,12 @@
 <programme start="20261204050000 +0000" stop="20261204090000 +0000" channel="GTV.vision">
 <title>Kiko</title>
 </programme>
+<programme start="20261204090000 +0000" stop="20261204103000 +0000" channel="GTV.vision">
+<title>Film Keluarga</title>
+</programme>
+<programme start="20261204103000 +0000" stop="20261204120000 +0000" channel="GTV.vision">
+<title>Film Keluarga</title>
+</programme>
 <programme start="20261204120000 +0000" stop="20261204133000 +0000" channel="GTV.vision">
 <title>Film Keluarga</title>
 </programme>
@@ -606,9 +612,6 @@
 </programme>
 <programme start="20261204080000 +0000" stop="20261204100000 +0000" channel="ANTV.vision">
 <title>Sayali</title>
-</programme>
-<programme start="20261204100000 +0000" stop="20261204120000 +0000" channel="ANTV.vision">
-<title>Nada-Nada Rindu</title>
 </programme>
 <programme start="20261204120000 +0000" stop="20261204131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
@@ -1303,29 +1306,17 @@
 <programme start="20261203230300 +0000" stop="20261204003000 +0000" channel="BTV.vision">
 <title>Jalan Dakwah</title>
 </programme>
-<programme start="20261204003000 +0000" stop="20261204010000 +0000" channel="BTV.vision">
-<title>Pecah Telur</title>
-</programme>
-<programme start="20261204010000 +0000" stop="20261204010500 +0000" channel="BTV.vision">
-<title>Berita Satu Terkini</title>
-</programme>
-<programme start="20261204010500 +0000" stop="20261204011500 +0000" channel="BTV.vision">
+<programme start="20261204003000 +0000" stop="20261204011500 +0000" channel="BTV.vision">
 <title>Pecah Telur</title>
 </programme>
 <programme start="20261204011500 +0000" stop="20261204014500 +0000" channel="BTV.vision">
 <title>Kuyliner</title>
 </programme>
-<programme start="20261204014500 +0000" stop="20261204020000 +0000" channel="BTV.vision">
-<title>Masak Ala Devina Hermawan</title>
-</programme>
-<programme start="20261204020000 +0000" stop="20261204020500 +0000" channel="BTV.vision">
-<title>Berita Satu Terkini</title>
-</programme>
-<programme start="20261204020500 +0000" stop="20261204023000 +0000" channel="BTV.vision">
+<programme start="20261204014500 +0000" stop="20261204023000 +0000" channel="BTV.vision">
 <title>Masak Ala Devina Hermawan</title>
 </programme>
 <programme start="20261204023000 +0000" stop="20261204030000 +0000" channel="BTV.vision">
-<title>Investor Market Today</title>
+<title>Ketulusan Hati</title>
 </programme>
 <programme start="20261204030000 +0000" stop="20261204033000 +0000" channel="BTV.vision">
 <title>Jendela Nusantara</title>
@@ -1334,85 +1325,46 @@
 <title>Indonesia Update: Ekspos</title>
 </programme>
 <programme start="20261204040000 +0000" stop="20261204050000 +0000" channel="BTV.vision">
+<title>Jendela Dunia</title>
+</programme>
+<programme start="20261204050000 +0000" stop="20261204070000 +0000" channel="BTV.vision">
 <title>Berita Satu Siang</title>
 </programme>
-<programme start="20261204050000 +0000" stop="20261204050500 +0000" channel="BTV.vision">
-<title>Berita Satu Terkini</title>
-</programme>
-<programme start="20261204050500 +0000" stop="20261204060000 +0000" channel="BTV.vision">
-<title>Berita Satu Siang</title>
-</programme>
-<programme start="20261204060000 +0000" stop="20261204063000 +0000" channel="BTV.vision">
-<title>Jalan Dakwah</title>
-</programme>
-<programme start="20261204063000 +0000" stop="20261204073000 +0000" channel="BTV.vision">
+<programme start="20261204070000 +0000" stop="20261204073000 +0000" channel="BTV.vision">
 <title>Pecah Telur</title>
 </programme>
-<programme start="20261204073000 +0000" stop="20261204080000 +0000" channel="BTV.vision">
-<title>Jendela Dunia</title>
+<programme start="20261204073000 +0000" stop="20261204090000 +0000" channel="BTV.vision">
+<title>Jalan Dakwah</title>
 </programme>
-<programme start="20261204080000 +0000" stop="20261204083000 +0000" channel="BTV.vision">
-<title>Berita Kriminal</title>
-</programme>
-<programme start="20261204083000 +0000" stop="20261204090000 +0000" channel="BTV.vision">
-<title>Berita Satu Sore (L)</title>
-</programme>
-<programme start="20261204090000 +0000" stop="20261204090500 +0000" channel="BTV.vision">
-<title>Berita Satu Terkini</title>
-</programme>
-<programme start="20261204090500 +0000" stop="20261204100000 +0000" channel="BTV.vision">
-<title>Berita Satu Sore</title>
-</programme>
-<programme start="20261204100000 +0000" stop="20261204103000 +0000" channel="BTV.vision">
-<title>Berita Merah Putih</title>
-</programme>
-<programme start="20261204103000 +0000" stop="20261204120000 +0000" channel="BTV.vision">
+<programme start="20261204090000 +0000" stop="20261204110000 +0000" channel="BTV.vision">
 <title>Berita Satu Utama</title>
+</programme>
+<programme start="20261204110000 +0000" stop="20261204120000 +0000" channel="BTV.vision">
+<title>Berita Satu Malam</title>
 </programme>
 <programme start="20261204120000 +0000" stop="20261204130000 +0000" channel="BTV.vision">
-<title>Berita Satu Malam</title>
-</programme>
-<programme start="20261204130000 +0000" stop="20261204140000 +0000" channel="BTV.vision">
 <title>Jendela Dunia</title>
 </programme>
-<programme start="20261204140000 +0000" stop="20261204150000 +0000" channel="BTV.vision">
+<programme start="20261204130000 +0000" stop="20261204143000 +0000" channel="BTV.vision">
 <title>Berita Satu Utama</title>
 </programme>
-<programme start="20261204150000 +0000" stop="20261204160000 +0000" channel="BTV.vision">
+<programme start="20261204143000 +0000" stop="20261204153000 +0000" channel="BTV.vision">
 <title>Berita Satu Malam</title>
 </programme>
-<programme start="20261204160000 +0000" stop="20261204170000 +0000" channel="BTV.vision">
+<programme start="20261204153000 +0000" stop="20261204160000 +0000" channel="BTV.vision">
 <title>Mitos Tengah Malam</title>
 </programme>
-<programme start="20261204170000 +0000" stop="20261204174500 +0000" channel="BTV.vision">
+<programme start="20261204160000 +0000" stop="20261204170000 +0000" channel="BTV.vision">
 <title>UIPM 2026</title>
 </programme>
-<programme start="20261204174500 +0000" stop="20261204182700 +0000" channel="BTV.vision">
-<title>TCR World Tour</title>
-</programme>
-<programme start="20261204182700 +0000" stop="20261204183000 +0000" channel="BTV.vision">
+<programme start="20261204170000 +0000" stop="20261204170300 +0000" channel="BTV.vision">
 <title>Tanah Airku</title>
 </programme>
-<programme start="20261204183000 +0000" stop="20261204190000 +0000" channel="BTV.vision">
-<title>Saksi Mata</title>
+<programme start="20261204170300 +0000" stop="20261204210000 +0000" channel="BTV.vision">
+<title>Sign Off</title>
 </programme>
-<programme start="20261204190000 +0000" stop="20261204193000 +0000" channel="BTV.vision">
-<title>Indonesia Update: Ekspos</title>
-</programme>
-<programme start="20261204193000 +0000" stop="20261204200000 +0000" channel="BTV.vision">
-<title>Berita Kriminal</title>
-</programme>
-<programme start="20261204200000 +0000" stop="20261204203000 +0000" channel="BTV.vision">
-<title>Berita Satu Sore</title>
-</programme>
-<programme start="20261204203000 +0000" stop="20261204210000 +0000" channel="BTV.vision">
-<title>Berita Satu Malam</title>
-</programme>
-<programme start="20261204210000 +0000" stop="20261204213000 +0000" channel="BTV.vision">
+<programme start="20261204210000 +0000" stop="20261204220000 +0000" channel="BTV.vision">
 <title>Berita Satu Utama</title>
-</programme>
-<programme start="20261204213000 +0000" stop="20261204220000 +0000" channel="BTV.vision">
-<title>Spot On</title>
 </programme>
 <programme start="20261204220000 +0000" stop="20261204230000 +0000" channel="BTV.vision">
 <title>Berita Satu Pagi</title>
@@ -1423,59 +1375,44 @@
 <programme start="20261204230300 +0000" stop="20261205003000 +0000" channel="BTV.vision">
 <title>Jalan Dakwah</title>
 </programme>
-<programme start="20261205003000 +0000" stop="20261205010000 +0000" channel="BTV.vision">
-<title>Pecah Telur</title>
-</programme>
-<programme start="20261205010000 +0000" stop="20261205010500 +0000" channel="BTV.vision">
-<title>Berita Satu Terkini</title>
-</programme>
-<programme start="20261205010500 +0000" stop="20261205011500 +0000" channel="BTV.vision">
+<programme start="20261205003000 +0000" stop="20261205011500 +0000" channel="BTV.vision">
 <title>Pecah Telur</title>
 </programme>
 <programme start="20261205011500 +0000" stop="20261205014500 +0000" channel="BTV.vision">
 <title>Kuyliner</title>
 </programme>
-<programme start="20261205014500 +0000" stop="20261205020000 +0000" channel="BTV.vision">
-<title>Galeri Rasa</title>
-</programme>
-<programme start="20261205020000 +0000" stop="20261205020500 +0000" channel="BTV.vision">
-<title>Berita Satu Terkini</title>
-</programme>
-<programme start="20261205020500 +0000" stop="20261205023000 +0000" channel="BTV.vision">
-<title>YTTA (Yang Tips-Tips Aja)</title>
+<programme start="20261205014500 +0000" stop="20261205023000 +0000" channel="BTV.vision">
+<title>Masak Ala Devina Hermawan</title>
 </programme>
 <programme start="20261205023000 +0000" stop="20261205033000 +0000" channel="BTV.vision">
-<title>Monster Jam</title>
+<title>Galeri Rasa</title>
 </programme>
-<programme start="20261205033000 +0000" stop="20261205040000 +0000" channel="BTV.vision">
+<programme start="20261205033000 +0000" stop="20261205043000 +0000" channel="BTV.vision">
 <title>Cuan Iki</title>
 </programme>
-<programme start="20261205040000 +0000" stop="20261205053000 +0000" channel="BTV.vision">
+<programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="BTV.vision">
+<title>Jendela Dunia</title>
+</programme>
+<programme start="20261205050000 +0000" stop="20261205070000 +0000" channel="BTV.vision">
 <title>Berita Satu Siang</title>
 </programme>
-<programme start="20261205053000 +0000" stop="20261205063000 +0000" channel="BTV.vision">
-<title>Jalan Dakwah</title>
-</programme>
-<programme start="20261205063000 +0000" stop="20261205073000 +0000" channel="BTV.vision">
+<programme start="20261205070000 +0000" stop="20261205073000 +0000" channel="BTV.vision">
 <title>Pecah Telur</title>
 </programme>
-<programme start="20261205073000 +0000" stop="20261205080000 +0000" channel="BTV.vision">
-<title>Meja Redaksi</title>
+<programme start="20261205073000 +0000" stop="20261205090000 +0000" channel="BTV.vision">
+<title>Jalan Dakwah</title>
 </programme>
-<programme start="20261205080000 +0000" stop="20261205083000 +0000" channel="BTV.vision">
-<title>Berita Kriminal</title>
-</programme>
-<programme start="20261205083000 +0000" stop="20261205100000 +0000" channel="BTV.vision">
-<title>Berita Satu Sore (L)</title>
-</programme>
-<programme start="20261205100000 +0000" stop="20261205104500 +0000" channel="BTV.vision">
+<programme start="20261205090000 +0000" stop="20261205100000 +0000" channel="BTV.vision">
 <title>Dunia Binatang</title>
 </programme>
-<programme start="20261205104500 +0000" stop="20261205113000 +0000" channel="BTV.vision">
-<title>Dunia Alam</title>
-</programme>
-<programme start="20261205113000 +0000" stop="20261205120000 +0000" channel="BTV.vision">
+<programme start="20261205100000 +0000" stop="20261205103000 +0000" channel="BTV.vision">
 <title>Persona</title>
+</programme>
+<programme start="20261205103000 +0000" stop="20261205110000 +0000" channel="BTV.vision">
+<title>Meja Redaksi</title>
+</programme>
+<programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="BTV.vision">
+<title>Berita Satu Malam</title>
 </programme>
 <programme start="20261204000000 +0000" stop="20261204003000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
@@ -1496,5 +1433,68 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261204043000 +0000" stop="20261204060000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204060000 +0000" stop="20261204080000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204080000 +0000" stop="20261204080300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204080300 +0000" stop="20261204100000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204100000 +0000" stop="20261204100300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204100300 +0000" stop="20261204103000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204103000 +0000" stop="20261204110000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204110000 +0000" stop="20261204120000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204120000 +0000" stop="20261204130000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204130000 +0000" stop="20261204140000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204140000 +0000" stop="20261204143000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204143000 +0000" stop="20261204153000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204153000 +0000" stop="20261204160000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204160000 +0000" stop="20261204164500 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204164500 +0000" stop="20261204170000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204170000 +0000" stop="20261204190000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204190000 +0000" stop="20261204193000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204193000 +0000" stop="20261204200000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204200000 +0000" stop="20261204204500 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204204500 +0000" stop="20261204210000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204210000 +0000" stop="20261204230000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261204230000 +0000" stop="20261204233000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>

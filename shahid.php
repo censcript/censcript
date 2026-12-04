@@ -1,6 +1,90 @@
     <programme start="20261204000000 +0000" stop="20261205235959 +0000" channel="388566.shahid">
         <title>TV guide is not available</title>
     </programme>
+    <programme start="20261204000000 +0000" stop="20261204005139 +0000" channel="989622.shahid">
+        <title>Short Wa Fanela Wa Cap</title>
+    </programme>
+    <programme start="20261204005139 +0000" stop="20261204030145 +0000" channel="989622.shahid">
+        <title>Abu Ali</title>
+    </programme>
+    <programme start="20261204030145 +0000" stop="20261204050734 +0000" channel="989622.shahid">
+        <title>Teer Enta</title>
+    </programme>
+    <programme start="20261204050734 +0000" stop="20261204060027 +0000" channel="989622.shahid">
+        <title>Anakeed Season 1 Episode 5</title>
+    </programme>
+    <programme start="20261204060027 +0000" stop="20261204075433 +0000" channel="989622.shahid">
+        <title>Short Wa Fanela Wa Cap</title>
+    </programme>
+    <programme start="20261204075433 +0000" stop="20261204100440 +0000" channel="989622.shahid">
+        <title>Abu Ali</title>
+    </programme>
+    <programme start="20261204100440 +0000" stop="20261204121028 +0000" channel="989622.shahid">
+        <title>Teer Enta</title>
+    </programme>
+    <programme start="20261204121028 +0000" stop="20261204130321 +0000" channel="989622.shahid">
+        <title>Anakeed Season 1 Episode 5</title>
+    </programme>
+    <programme start="20261204130321 +0000" stop="20261204145729 +0000" channel="989622.shahid">
+        <title>Short Wa Fanela Wa Cap</title>
+    </programme>
+    <programme start="20261204145729 +0000" stop="20261204160259 +0000" channel="989622.shahid">
+        <title>Anakeed Season 1 Episode 24</title>
+    </programme>
+    <programme start="20261204160259 +0000" stop="20261204183123 +0000" channel="989622.shahid">
+        <title>Wahed Min El Nas</title>
+    </programme>
+    <programme start="20261204183123 +0000" stop="20261204204147 +0000" channel="989622.shahid">
+        <title>La Tarago&#039; Wa La Esteslam: El Qabda El Damiya</title>
+    </programme>
+    <programme start="20261204204147 +0000" stop="20261204223949 +0000" channel="989622.shahid">
+        <title>Amir El Behar</title>
+    </programme>
+    <programme start="20261204223949 +0000" stop="20261204234520 +0000" channel="989622.shahid">
+        <title>Anakeed Season 1 Episode 24</title>
+    </programme>
+    <programme start="20261204234520 +0000" stop="20261205021344 +0000" channel="989622.shahid">
+        <title>Wahed Min El Nas</title>
+    </programme>
+    <programme start="20261205021344 +0000" stop="20261205042408 +0000" channel="989622.shahid">
+        <title>La Tarago&#039; Wa La Esteslam: El Qabda El Damiya</title>
+    </programme>
+    <programme start="20261205042408 +0000" stop="20261205062209 +0000" channel="989622.shahid">
+        <title>Amir El Behar</title>
+    </programme>
+    <programme start="20261205062209 +0000" stop="20261205072739 +0000" channel="989622.shahid">
+        <title>Anakeed Season 1 Episode 24</title>
+    </programme>
+    <programme start="20261205072739 +0000" stop="20261205095604 +0000" channel="989622.shahid">
+        <title>Wahed Min El Nas</title>
+    </programme>
+    <programme start="20261205095604 +0000" stop="20261205120628 +0000" channel="989622.shahid">
+        <title>La Tarago&#039; Wa La Esteslam: El Qabda El Damiya</title>
+    </programme>
+    <programme start="20261205120628 +0000" stop="20261205140430 +0000" channel="989622.shahid">
+        <title>Amir El Behar</title>
+    </programme>
+    <programme start="20261205140430 +0000" stop="20261205150621 +0000" channel="989622.shahid">
+        <title>Anakeed Season 1 Episode 25</title>
+    </programme>
+    <programme start="20261205150621 +0000" stop="20261205165345 +0000" channel="989622.shahid">
+        <title>Shagee&#039; El Cima</title>
+    </programme>
+    <programme start="20261205165345 +0000" stop="20261205183550 +0000" channel="989622.shahid">
+        <title>Adrenalin</title>
+    </programme>
+    <programme start="20261205183550 +0000" stop="20261205203254 +0000" channel="989622.shahid">
+        <title>Wesh Egram</title>
+    </programme>
+    <programme start="20261205203254 +0000" stop="20261205213445 +0000" channel="989622.shahid">
+        <title>Anakeed Season 1 Episode 25</title>
+    </programme>
+    <programme start="20261205213445 +0000" stop="20261205232209 +0000" channel="989622.shahid">
+        <title>Shagee&#039; El Cima</title>
+    </programme>
+    <programme start="20261205232209 +0000" stop="20261205235959 +0000" channel="989622.shahid">
+        <title>Adrenalin</title>
+    </programme>
     <programme start="20261204000000 +0000" stop="20261204001500 +0000" channel="49923122575716.shahid">
         <title>Stiletto Season 1 Episode 65</title>
     </programme>
@@ -202,89 +286,365 @@
     <programme start="20261205053400 +0000" stop="20261205235959 +0000" channel="49923122575716.shahid">
         <title>TV guide is not available</title>
     </programme>
-    <programme start="20261204000000 +0000" stop="20261204005139 +0000" channel="989622.shahid">
-        <title>Short Wa Fanela Wa Cap</title>
+    <programme start="20261204000000 +0000" stop="20261204005000 +0000" channel="862837.shahid">
+        <title>Al Irtidad Sharqan - Episode 2109</title>
     </programme>
-    <programme start="20261204005139 +0000" stop="20261204030145 +0000" channel="989622.shahid">
-        <title>Abu Ali</title>
+    <programme start="20261204005000 +0000" stop="20261204010000 +0000" channel="862837.shahid">
+        <title>Abaad Maa Arfad S3 - Episode 20</title>
     </programme>
-    <programme start="20261204030145 +0000" stop="20261204050734 +0000" channel="989622.shahid">
-        <title>Teer Enta</title>
+    <programme start="20261204010000 +0000" stop="20261204015000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
     </programme>
-    <programme start="20261204050734 +0000" stop="20261204060027 +0000" channel="989622.shahid">
-        <title>Anakeed Season 1 Episode 5</title>
+    <programme start="20261204015000 +0000" stop="20261204020000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
     </programme>
-    <programme start="20261204060027 +0000" stop="20261204075433 +0000" channel="989622.shahid">
-        <title>Short Wa Fanela Wa Cap</title>
+    <programme start="20261204020000 +0000" stop="20261204020500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq</title>
     </programme>
-    <programme start="20261204075433 +0000" stop="20261204100440 +0000" channel="989622.shahid">
-        <title>Abu Ali</title>
+    <programme start="20261204020500 +0000" stop="20261204025500 +0000" channel="862837.shahid">
+        <title>Jalsat Al Masaa&#039; - Episode 1575</title>
     </programme>
-    <programme start="20261204100440 +0000" stop="20261204121028 +0000" channel="989622.shahid">
-        <title>Teer Enta</title>
+    <programme start="20261204025500 +0000" stop="20261204030000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
     </programme>
-    <programme start="20261204121028 +0000" stop="20261204130321 +0000" channel="989622.shahid">
-        <title>Anakeed Season 1 Episode 5</title>
+    <programme start="20261204030000 +0000" stop="20261204030500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq</title>
     </programme>
-    <programme start="20261204130321 +0000" stop="20261204145729 +0000" channel="989622.shahid">
-        <title>Short Wa Fanela Wa Cap</title>
+    <programme start="20261204030500 +0000" stop="20261204035500 +0000" channel="862837.shahid">
+        <title>Da&#039;erat Asharq - Episode 1569</title>
     </programme>
-    <programme start="20261204145729 +0000" stop="20261204160259 +0000" channel="989622.shahid">
-        <title>Anakeed Season 1 Episode 24</title>
+    <programme start="20261204035500 +0000" stop="20261204040000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
     </programme>
-    <programme start="20261204160259 +0000" stop="20261204183123 +0000" channel="989622.shahid">
-        <title>Wahed Min El Nas</title>
+    <programme start="20261204040000 +0000" stop="20261204040500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq</title>
     </programme>
-    <programme start="20261204183123 +0000" stop="20261204204147 +0000" channel="989622.shahid">
-        <title>La Tarago&#039; Wa La Esteslam: El Qabda El Damiya</title>
+    <programme start="20261204040500 +0000" stop="20261204045500 +0000" channel="862837.shahid">
+        <title>Sharq Gharb - Episode 11569</title>
     </programme>
-    <programme start="20261204204147 +0000" stop="20261204223949 +0000" channel="989622.shahid">
-        <title>Amir El Behar</title>
+    <programme start="20261204045500 +0000" stop="20261204050000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
     </programme>
-    <programme start="20261204223949 +0000" stop="20261204234520 +0000" channel="989622.shahid">
-        <title>Anakeed Season 1 Episode 24</title>
+    <programme start="20261204050000 +0000" stop="20261204050500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq</title>
     </programme>
-    <programme start="20261204234520 +0000" stop="20261205021344 +0000" channel="989622.shahid">
-        <title>Wahed Min El Nas</title>
+    <programme start="20261204050500 +0000" stop="20261204053000 +0000" channel="862837.shahid">
+        <title>Taqreer Asia - Episode 140</title>
     </programme>
-    <programme start="20261205021344 +0000" stop="20261205042408 +0000" channel="989622.shahid">
-        <title>La Tarago&#039; Wa La Esteslam: El Qabda El Damiya</title>
+    <programme start="20261204053000 +0000" stop="20261204055500 +0000" channel="862837.shahid">
+        <title>Tech Plus S4 - Episode 4</title>
     </programme>
-    <programme start="20261205042408 +0000" stop="20261205062209 +0000" channel="989622.shahid">
-        <title>Amir El Behar</title>
+    <programme start="20261204055500 +0000" stop="20261204060000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
     </programme>
-    <programme start="20261205062209 +0000" stop="20261205072739 +0000" channel="989622.shahid">
-        <title>Anakeed Season 1 Episode 24</title>
+    <programme start="20261204060000 +0000" stop="20261204075000 +0000" channel="862837.shahid">
+        <title>The Asia Trade - Episode 639</title>
     </programme>
-    <programme start="20261205072739 +0000" stop="20261205095604 +0000" channel="989622.shahid">
-        <title>Wahed Min El Nas</title>
+    <programme start="20261204075000 +0000" stop="20261204080000 +0000" channel="862837.shahid">
+        <title>Abaad Maa Arfad S3 - Episode 20</title>
     </programme>
-    <programme start="20261205095604 +0000" stop="20261205120628 +0000" channel="989622.shahid">
-        <title>La Tarago&#039; Wa La Esteslam: El Qabda El Damiya</title>
+    <programme start="20261204080000 +0000" stop="20261204080500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
     </programme>
-    <programme start="20261205120628 +0000" stop="20261205140430 +0000" channel="989622.shahid">
-        <title>Amir El Behar</title>
+    <programme start="20261204080500 +0000" stop="20261204085500 +0000" channel="862837.shahid">
+        <title>Al Gharb Al Amrici, Al Tarikh Al Mansi</title>
     </programme>
-    <programme start="20261205140430 +0000" stop="20261205150621 +0000" channel="989622.shahid">
-        <title>Anakeed Season 1 Episode 25</title>
+    <programme start="20261204085500 +0000" stop="20261204090000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
     </programme>
-    <programme start="20261205150621 +0000" stop="20261205165345 +0000" channel="989622.shahid">
-        <title>Shagee&#039; El Cima</title>
+    <programme start="20261204090000 +0000" stop="20261204095000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
     </programme>
-    <programme start="20261205165345 +0000" stop="20261205183550 +0000" channel="989622.shahid">
-        <title>Adrenalin</title>
+    <programme start="20261204095000 +0000" stop="20261204100000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
     </programme>
-    <programme start="20261205183550 +0000" stop="20261205203254 +0000" channel="989622.shahid">
-        <title>Wesh Egram</title>
+    <programme start="20261204100000 +0000" stop="20261204105000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
     </programme>
-    <programme start="20261205203254 +0000" stop="20261205213445 +0000" channel="989622.shahid">
-        <title>Anakeed Season 1 Episode 25</title>
+    <programme start="20261204105000 +0000" stop="20261204110000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
     </programme>
-    <programme start="20261205213445 +0000" stop="20261205232209 +0000" channel="989622.shahid">
-        <title>Shagee&#039; El Cima</title>
+    <programme start="20261204110000 +0000" stop="20261204115000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
     </programme>
-    <programme start="20261205232209 +0000" stop="20261205235959 +0000" channel="989622.shahid">
-        <title>Adrenalin</title>
+    <programme start="20261204115000 +0000" stop="20261204120000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261204120000 +0000" stop="20261204125000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261204125000 +0000" stop="20261204130000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261204130000 +0000" stop="20261204133000 +0000" channel="862837.shahid">
+        <title>Tahdethat Al Souq</title>
+    </programme>
+    <programme start="20261204133000 +0000" stop="20261204140000 +0000" channel="862837.shahid">
+        <title>Taqa Plus - Episode 266</title>
+    </programme>
+    <programme start="20261204140000 +0000" stop="20261204154000 +0000" channel="862837.shahid">
+        <title>Weekend Al Qahira S3 - Episode 53</title>
+    </programme>
+    <programme start="20261204154000 +0000" stop="20261204154500 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261204154500 +0000" stop="20261204155000 +0000" channel="862837.shahid">
+        <title>Hakaya wa nas - Episode 299</title>
+    </programme>
+    <programme start="20261204155000 +0000" stop="20261204160000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261204160000 +0000" stop="20261204165000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261204165000 +0000" stop="20261204170000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261204170000 +0000" stop="20261204173000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261204173000 +0000" stop="20261204175500 +0000" channel="862837.shahid">
+        <title>Al Aswaq Al Americia - Episode 269</title>
+    </programme>
+    <programme start="20261204175500 +0000" stop="20261204180000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261204180000 +0000" stop="20261204185000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261204185000 +0000" stop="20261204190000 +0000" channel="862837.shahid">
+        <title>Asharq Cinema - Episode 201</title>
+    </programme>
+    <programme start="20261204190000 +0000" stop="20261204195000 +0000" channel="862837.shahid">
+        <title>Jalsat Al Masaa&#039; - Episode 1576</title>
+    </programme>
+    <programme start="20261204195000 +0000" stop="20261204195500 +0000" channel="862837.shahid">
+        <title>Lelnajah Qessa S2 - Episode 15</title>
+    </programme>
+    <programme start="20261204195500 +0000" stop="20261204200000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261204200000 +0000" stop="20261204200500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261204200500 +0000" stop="20261204205500 +0000" channel="862837.shahid">
+        <title>Daifey Ma&#039;a Moataz El Demerdash - Episode 142</title>
+    </programme>
+    <programme start="20261204205500 +0000" stop="20261204210000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261204210000 +0000" stop="20261204214500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261204214500 +0000" stop="20261204215000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261204215000 +0000" stop="20261204220000 +0000" channel="862837.shahid">
+        <title>Asharq Cinema - Episode 201</title>
+    </programme>
+    <programme start="20261204220000 +0000" stop="20261204220500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261204220500 +0000" stop="20261204225000 +0000" channel="862837.shahid">
+        <title>Ala Al Houdod - Episode 303</title>
+    </programme>
+    <programme start="20261204225000 +0000" stop="20261204230000 +0000" channel="862837.shahid">
+        <title>Asharq Cinema - Episode 201</title>
+    </programme>
+    <programme start="20261204230000 +0000" stop="20261204235000 +0000" channel="862837.shahid">
+        <title>Alwan Asharq - Episode 2209</title>
+    </programme>
+    <programme start="20261204235000 +0000" stop="20261205000000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205000000 +0000" stop="20261205005000 +0000" channel="862837.shahid">
+        <title>Al Irtidad Sharqan - Episode 2110</title>
+    </programme>
+    <programme start="20261205005000 +0000" stop="20261205005500 +0000" channel="862837.shahid">
+        <title>Hakaya wa nas - Episode 298</title>
+    </programme>
+    <programme start="20261205005500 +0000" stop="20261205010000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205010000 +0000" stop="20261205015000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205015000 +0000" stop="20261205015500 +0000" channel="862837.shahid">
+        <title>Lelnajah Qessa S2 - Episode 15</title>
+    </programme>
+    <programme start="20261205015500 +0000" stop="20261205020000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205020000 +0000" stop="20261205022500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq</title>
+    </programme>
+    <programme start="20261205022500 +0000" stop="20261205025500 +0000" channel="862837.shahid">
+        <title>Taqa Plus - Episode 266</title>
+    </programme>
+    <programme start="20261205025500 +0000" stop="20261205030000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205030000 +0000" stop="20261205030500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq</title>
+    </programme>
+    <programme start="20261205030500 +0000" stop="20261205035500 +0000" channel="862837.shahid">
+        <title>Daifey Ma&#039;a Moataz El Demerdash - Episode 142</title>
+    </programme>
+    <programme start="20261205035500 +0000" stop="20261205040000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205040000 +0000" stop="20261205040500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq</title>
+    </programme>
+    <programme start="20261205040500 +0000" stop="20261205045000 +0000" channel="862837.shahid">
+        <title>Ala Al Houdod - Episode 303</title>
+    </programme>
+    <programme start="20261205045000 +0000" stop="20261205050000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205050000 +0000" stop="20261205050500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq</title>
+    </programme>
+    <programme start="20261205050500 +0000" stop="20261205055500 +0000" channel="862837.shahid">
+        <title>Henry Kissinger - Episode 2</title>
+    </programme>
+    <programme start="20261205055500 +0000" stop="20261205060000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205060000 +0000" stop="20261205060500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq</title>
+    </programme>
+    <programme start="20261205060500 +0000" stop="20261205065000 +0000" channel="862837.shahid">
+        <title>Taqreer Washington - Episode 197</title>
+    </programme>
+    <programme start="20261205065000 +0000" stop="20261205070000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205070000 +0000" stop="20261205073000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205073000 +0000" stop="20261205080000 +0000" channel="862837.shahid">
+        <title>Tech Plus S4 - Episode 4</title>
+    </programme>
+    <programme start="20261205080000 +0000" stop="20261205085000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205085000 +0000" stop="20261205090000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205090000 +0000" stop="20261205090500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205090500 +0000" stop="20261205095500 +0000" channel="862837.shahid">
+        <title>Asharq Business Week - Episode 87</title>
+    </programme>
+    <programme start="20261205095500 +0000" stop="20261205100000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205100000 +0000" stop="20261205105000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205105000 +0000" stop="20261205110000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205110000 +0000" stop="20261205115000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205115000 +0000" stop="20261205120000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205120000 +0000" stop="20261205125000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205125000 +0000" stop="20261205130000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205130000 +0000" stop="20261205130500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205130500 +0000" stop="20261205135500 +0000" channel="862837.shahid">
+        <title>Daifey Ma&#039;a Moataz El Demerdash - Episode 142</title>
+    </programme>
+    <programme start="20261205135500 +0000" stop="20261205140000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205140000 +0000" stop="20261205140500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205140500 +0000" stop="20261205145500 +0000" channel="862837.shahid">
+        <title>Asharq Business Week - Episode 88</title>
+    </programme>
+    <programme start="20261205145500 +0000" stop="20261205150000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205150000 +0000" stop="20261205153000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205153000 +0000" stop="20261205160000 +0000" channel="862837.shahid">
+        <title>Tech Plus S4 - Episode 4</title>
+    </programme>
+    <programme start="20261205160000 +0000" stop="20261205165000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205165000 +0000" stop="20261205170000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205170000 +0000" stop="20261205170500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205170500 +0000" stop="20261205175500 +0000" channel="862837.shahid">
+        <title>Ketab Asrar America - Episode 5</title>
+    </programme>
+    <programme start="20261205175500 +0000" stop="20261205180000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205180000 +0000" stop="20261205185000 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205185000 +0000" stop="20261205190000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205190000 +0000" stop="20261205192500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205192500 +0000" stop="20261205193000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205193000 +0000" stop="20261205200000 +0000" channel="862837.shahid">
+        <title>Tech Plus S4 - Episode 5</title>
+    </programme>
+    <programme start="20261205200000 +0000" stop="20261205200500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205200500 +0000" stop="20261205205000 +0000" channel="862837.shahid">
+        <title>Taqreer Washington - Episode 197</title>
+    </programme>
+    <programme start="20261205205000 +0000" stop="20261205210000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205210000 +0000" stop="20261205214500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205214500 +0000" stop="20261205220000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205220000 +0000" stop="20261205220500 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
+    </programme>
+    <programme start="20261205220500 +0000" stop="20261205225000 +0000" channel="862837.shahid">
+        <title>Ma&#039;a Wa Ded - Episode 300</title>
+    </programme>
+    <programme start="20261205225000 +0000" stop="20261205230000 +0000" channel="862837.shahid">
+        <title>Abaad Maa Arfad S3 - Episode 20</title>
+    </programme>
+    <programme start="20261205230000 +0000" stop="20261205235000 +0000" channel="862837.shahid">
+        <title>Alwan Asharq - Episode 2210</title>
+    </programme>
+    <programme start="20261205235000 +0000" stop="20261206000000 +0000" channel="862837.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261206000000 +0000" stop="20261205235959 +0000" channel="862837.shahid">
+        <title>Akhbar Asharq </title>
     </programme>
     <programme start="20261204000000 +0000" stop="20261205235959 +0000" channel="49923264736646.shahid">
         <title>TV guide is not available</title>
@@ -478,209 +838,116 @@
     <programme start="20261204000000 +0000" stop="20261205235959 +0000" channel="1029746.shahid">
         <title>TV guide is not available</title>
     </programme>
-    <programme start="20261204000000 +0000" stop="20261204001617 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 28</title>
+    <programme start="20261204000000 +0000" stop="20261204002448 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 1 Episode 17</title>
     </programme>
-    <programme start="20261204001617 +0000" stop="20261204004201 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 29</title>
+    <programme start="20261204002448 +0000" stop="20261204015552 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 1 Episode 6</title>
     </programme>
-    <programme start="20261204004201 +0000" stop="20261204011655 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 21</title>
+    <programme start="20261204015552 +0000" stop="20261204030542 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 4 Episode 11</title>
     </programme>
-    <programme start="20261204011655 +0000" stop="20261204015842 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 22</title>
+    <programme start="20261204030542 +0000" stop="20261204042402 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 4 Episode 9</title>
     </programme>
-    <programme start="20261204015842 +0000" stop="20261204023916 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 23</title>
+    <programme start="20261204042402 +0000" stop="20261204051552 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 5 Episode 8</title>
     </programme>
-    <programme start="20261204023916 +0000" stop="20261204031625 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 24</title>
+    <programme start="20261204051552 +0000" stop="20261204065754 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 3 Episode 2</title>
     </programme>
-    <programme start="20261204031625 +0000" stop="20261204035223 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 25</title>
+    <programme start="20261204065754 +0000" stop="20261204074851 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 5 Episode 7</title>
     </programme>
-    <programme start="20261204035223 +0000" stop="20261204043035 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 26</title>
+    <programme start="20261204074851 +0000" stop="20261204090828 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 4 Episode 17</title>
     </programme>
-    <programme start="20261204043035 +0000" stop="20261204051407 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 27</title>
+    <programme start="20261204090828 +0000" stop="20261204102131 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 2 Episode 17</title>
     </programme>
-    <programme start="20261204051407 +0000" stop="20261204060122 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 28</title>
+    <programme start="20261204102131 +0000" stop="20261204115054 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 4 Episode 2</title>
     </programme>
-    <programme start="20261204060122 +0000" stop="20261204063028 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 29</title>
+    <programme start="20261204115054 +0000" stop="20261204131226 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 2 Episode 11</title>
     </programme>
-    <programme start="20261204063028 +0000" stop="20261204071214 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 22</title>
+    <programme start="20261204131226 +0000" stop="20261204143809 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 5 Episode 10</title>
     </programme>
-    <programme start="20261204071214 +0000" stop="20261204075249 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 23</title>
+    <programme start="20261204143809 +0000" stop="20261204153452 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 5 Episode 6</title>
     </programme>
-    <programme start="20261204075249 +0000" stop="20261204082959 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 24</title>
+    <programme start="20261204153452 +0000" stop="20261204164509 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 2 Episode 20</title>
     </programme>
-    <programme start="20261204082959 +0000" stop="20261204090559 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 25</title>
+    <programme start="20261204164509 +0000" stop="20261204181937 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 3 Episode 6</title>
     </programme>
-    <programme start="20261204090559 +0000" stop="20261204094411 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 26</title>
+    <programme start="20261204181937 +0000" stop="20261204193122 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 5 Episode 2</title>
     </programme>
-    <programme start="20261204094411 +0000" stop="20261204102745 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 27</title>
+    <programme start="20261204193122 +0000" stop="20261204205210 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 5 Episode 17</title>
     </programme>
-    <programme start="20261204102745 +0000" stop="20261204111503 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 28</title>
+    <programme start="20261204205210 +0000" stop="20261204222206 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 3 Episode 5</title>
     </programme>
-    <programme start="20261204111503 +0000" stop="20261204114045 +0000" channel="969745.shahid">
-        <title>Tash Ma Tash Season 18 Episode 29</title>
+    <programme start="20261204222206 +0000" stop="20261204234408 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 3 Episode 4</title>
     </programme>
-    <programme start="20261204114045 +0000" stop="20261204122603 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 1</title>
+    <programme start="20261204234408 +0000" stop="20261205010159 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 3 Episode 10</title>
     </programme>
-    <programme start="20261204122603 +0000" stop="20261204131455 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 2</title>
+    <programme start="20261205010159 +0000" stop="20261205021137 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 2 Episode 14</title>
     </programme>
-    <programme start="20261204131455 +0000" stop="20261204140317 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 3</title>
+    <programme start="20261205021137 +0000" stop="20261205031335 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 4 Episode 15</title>
     </programme>
-    <programme start="20261204140317 +0000" stop="20261204144827 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 4</title>
+    <programme start="20261205031335 +0000" stop="20261205043904 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 1 Episode 4</title>
     </programme>
-    <programme start="20261204144827 +0000" stop="20261204153402 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 5</title>
+    <programme start="20261205043904 +0000" stop="20261205055612 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 2 Episode 15</title>
     </programme>
-    <programme start="20261204153402 +0000" stop="20261204161721 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 6</title>
+    <programme start="20261205055612 +0000" stop="20261205072621 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 2 Episode 18</title>
     </programme>
-    <programme start="20261204161721 +0000" stop="20261204170427 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 7</title>
+    <programme start="20261205072621 +0000" stop="20261205083448 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 3 Episode 14</title>
     </programme>
-    <programme start="20261204170427 +0000" stop="20261204175141 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 8</title>
+    <programme start="20261205083448 +0000" stop="20261205100547 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 1 Episode 1</title>
     </programme>
-    <programme start="20261204175141 +0000" stop="20261204183833 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 9</title>
+    <programme start="20261205100547 +0000" stop="20261205112859 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 3 Episode 3</title>
     </programme>
-    <programme start="20261204183833 +0000" stop="20261204192334 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 10</title>
+    <programme start="20261205112859 +0000" stop="20261205124103 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 5 Episode 5</title>
     </programme>
-    <programme start="20261204192334 +0000" stop="20261204200854 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 1</title>
+    <programme start="20261205124103 +0000" stop="20261205135250 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 4 Episode 8</title>
     </programme>
-    <programme start="20261204200854 +0000" stop="20261204205744 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 2</title>
+    <programme start="20261205135250 +0000" stop="20261205153650 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 1 Episode 7</title>
     </programme>
-    <programme start="20261204205744 +0000" stop="20261204214605 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 3</title>
+    <programme start="20261205153650 +0000" stop="20261205171314 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 1 Episode 5</title>
     </programme>
-    <programme start="20261204214605 +0000" stop="20261204223114 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 4</title>
+    <programme start="20261205171314 +0000" stop="20261205183853 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 5 Episode 13</title>
     </programme>
-    <programme start="20261204223114 +0000" stop="20261204231649 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 5</title>
+    <programme start="20261205183853 +0000" stop="20261205202656 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 5 Episode 14</title>
     </programme>
-    <programme start="20261204231649 +0000" stop="20261205000012 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 6</title>
+    <programme start="20261205202656 +0000" stop="20261205215341 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 2 Episode 1</title>
     </programme>
-    <programme start="20261205000012 +0000" stop="20261205004717 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 7</title>
+    <programme start="20261205215341 +0000" stop="20261205225650 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 4 Episode 21</title>
     </programme>
-    <programme start="20261205004717 +0000" stop="20261205013429 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 8</title>
-    </programme>
-    <programme start="20261205013429 +0000" stop="20261205022121 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 9</title>
-    </programme>
-    <programme start="20261205022121 +0000" stop="20261205030622 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 10</title>
-    </programme>
-    <programme start="20261205030622 +0000" stop="20261205035144 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 1</title>
-    </programme>
-    <programme start="20261205035144 +0000" stop="20261205044034 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 2</title>
-    </programme>
-    <programme start="20261205044034 +0000" stop="20261205052856 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 3</title>
-    </programme>
-    <programme start="20261205052856 +0000" stop="20261205061405 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 4</title>
-    </programme>
-    <programme start="20261205061405 +0000" stop="20261205065940 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 5</title>
-    </programme>
-    <programme start="20261205065940 +0000" stop="20261205074301 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 6</title>
-    </programme>
-    <programme start="20261205074301 +0000" stop="20261205083007 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 7</title>
-    </programme>
-    <programme start="20261205083007 +0000" stop="20261205091721 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 8</title>
-    </programme>
-    <programme start="20261205091721 +0000" stop="20261205100414 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 9</title>
-    </programme>
-    <programme start="20261205100414 +0000" stop="20261205104914 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 10</title>
-    </programme>
-    <programme start="20261205104914 +0000" stop="20261205113903 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 11</title>
-    </programme>
-    <programme start="20261205113903 +0000" stop="20261205122318 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 12</title>
-    </programme>
-    <programme start="20261205122318 +0000" stop="20261205130910 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 13</title>
-    </programme>
-    <programme start="20261205130910 +0000" stop="20261205135534 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 14</title>
-    </programme>
-    <programme start="20261205135534 +0000" stop="20261205144219 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 15</title>
-    </programme>
-    <programme start="20261205144219 +0000" stop="20261205152919 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 16</title>
-    </programme>
-    <programme start="20261205152919 +0000" stop="20261205161356 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 17</title>
-    </programme>
-    <programme start="20261205161356 +0000" stop="20261205165953 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 18</title>
-    </programme>
-    <programme start="20261205165953 +0000" stop="20261205174432 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 19</title>
-    </programme>
-    <programme start="20261205174432 +0000" stop="20261205183029 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 20</title>
-    </programme>
-    <programme start="20261205183029 +0000" stop="20261205192020 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 11</title>
-    </programme>
-    <programme start="20261205192020 +0000" stop="20261205200433 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 12</title>
-    </programme>
-    <programme start="20261205200433 +0000" stop="20261205205025 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 13</title>
-    </programme>
-    <programme start="20261205205025 +0000" stop="20261205213648 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 14</title>
-    </programme>
-    <programme start="20261205213648 +0000" stop="20261205222330 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 15</title>
-    </programme>
-    <programme start="20261205222330 +0000" stop="20261205231031 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 16</title>
-    </programme>
-    <programme start="20261205231031 +0000" stop="20261205235508 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 17</title>
-    </programme>
-    <programme start="20261205235508 +0000" stop="20261205235959 +0000" channel="969745.shahid">
-        <title>Abu Al Malayeen Season 1 Episode 18</title>
-    </programme>
-    <programme start="20261204000000 +0000" stop="20261205235959 +0000" channel="946938.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205225650 +0000" stop="20261205235959 +0000" channel="983124.shahid">
+        <title>Masrah Masr Season 1 Episode 14</title>
     </programme>
     <programme start="20261204000000 +0000" stop="20261204000046 +0000" channel="49923172117967.shahid">
         <title>Yaani Khalas</title>
@@ -2242,116 +2509,209 @@
     <programme start="20261205235721 +0000" stop="20261205235959 +0000" channel="49923172117967.shahid">
         <title>Mjafi</title>
     </programme>
-    <programme start="20261204000000 +0000" stop="20261204002448 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 1 Episode 17</title>
+    <programme start="20261204000000 +0000" stop="20261204001617 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 28</title>
     </programme>
-    <programme start="20261204002448 +0000" stop="20261204015552 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 1 Episode 6</title>
+    <programme start="20261204001617 +0000" stop="20261204004201 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 29</title>
     </programme>
-    <programme start="20261204015552 +0000" stop="20261204030542 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 4 Episode 11</title>
+    <programme start="20261204004201 +0000" stop="20261204011655 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 21</title>
     </programme>
-    <programme start="20261204030542 +0000" stop="20261204042402 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 4 Episode 9</title>
+    <programme start="20261204011655 +0000" stop="20261204015842 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 22</title>
     </programme>
-    <programme start="20261204042402 +0000" stop="20261204051552 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 5 Episode 8</title>
+    <programme start="20261204015842 +0000" stop="20261204023916 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 23</title>
     </programme>
-    <programme start="20261204051552 +0000" stop="20261204065754 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 3 Episode 2</title>
+    <programme start="20261204023916 +0000" stop="20261204031625 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 24</title>
     </programme>
-    <programme start="20261204065754 +0000" stop="20261204074851 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 5 Episode 7</title>
+    <programme start="20261204031625 +0000" stop="20261204035223 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 25</title>
     </programme>
-    <programme start="20261204074851 +0000" stop="20261204090828 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 4 Episode 17</title>
+    <programme start="20261204035223 +0000" stop="20261204043035 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 26</title>
     </programme>
-    <programme start="20261204090828 +0000" stop="20261204102131 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 2 Episode 17</title>
+    <programme start="20261204043035 +0000" stop="20261204051407 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 27</title>
     </programme>
-    <programme start="20261204102131 +0000" stop="20261204115054 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 4 Episode 2</title>
+    <programme start="20261204051407 +0000" stop="20261204060122 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 28</title>
     </programme>
-    <programme start="20261204115054 +0000" stop="20261204131226 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 2 Episode 11</title>
+    <programme start="20261204060122 +0000" stop="20261204063028 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 29</title>
     </programme>
-    <programme start="20261204131226 +0000" stop="20261204143809 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 5 Episode 10</title>
+    <programme start="20261204063028 +0000" stop="20261204071214 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 22</title>
     </programme>
-    <programme start="20261204143809 +0000" stop="20261204153452 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 5 Episode 6</title>
+    <programme start="20261204071214 +0000" stop="20261204075249 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 23</title>
     </programme>
-    <programme start="20261204153452 +0000" stop="20261204164509 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 2 Episode 20</title>
+    <programme start="20261204075249 +0000" stop="20261204082959 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 24</title>
     </programme>
-    <programme start="20261204164509 +0000" stop="20261204181937 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 3 Episode 6</title>
+    <programme start="20261204082959 +0000" stop="20261204090559 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 25</title>
     </programme>
-    <programme start="20261204181937 +0000" stop="20261204193122 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 5 Episode 2</title>
+    <programme start="20261204090559 +0000" stop="20261204094411 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 26</title>
     </programme>
-    <programme start="20261204193122 +0000" stop="20261204205210 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 5 Episode 17</title>
+    <programme start="20261204094411 +0000" stop="20261204102745 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 27</title>
     </programme>
-    <programme start="20261204205210 +0000" stop="20261204222206 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 3 Episode 5</title>
+    <programme start="20261204102745 +0000" stop="20261204111503 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 28</title>
     </programme>
-    <programme start="20261204222206 +0000" stop="20261204234408 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 3 Episode 4</title>
+    <programme start="20261204111503 +0000" stop="20261204114045 +0000" channel="969745.shahid">
+        <title>Tash Ma Tash Season 18 Episode 29</title>
     </programme>
-    <programme start="20261204234408 +0000" stop="20261205010159 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 3 Episode 10</title>
+    <programme start="20261204114045 +0000" stop="20261204122603 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 1</title>
     </programme>
-    <programme start="20261205010159 +0000" stop="20261205021137 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 2 Episode 14</title>
+    <programme start="20261204122603 +0000" stop="20261204131455 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 2</title>
     </programme>
-    <programme start="20261205021137 +0000" stop="20261205031335 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 4 Episode 15</title>
+    <programme start="20261204131455 +0000" stop="20261204140317 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 3</title>
     </programme>
-    <programme start="20261205031335 +0000" stop="20261205043904 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 1 Episode 4</title>
+    <programme start="20261204140317 +0000" stop="20261204144827 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 4</title>
     </programme>
-    <programme start="20261205043904 +0000" stop="20261205055612 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 2 Episode 15</title>
+    <programme start="20261204144827 +0000" stop="20261204153402 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 5</title>
     </programme>
-    <programme start="20261205055612 +0000" stop="20261205072621 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 2 Episode 18</title>
+    <programme start="20261204153402 +0000" stop="20261204161721 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 6</title>
     </programme>
-    <programme start="20261205072621 +0000" stop="20261205083448 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 3 Episode 14</title>
+    <programme start="20261204161721 +0000" stop="20261204170427 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 7</title>
     </programme>
-    <programme start="20261205083448 +0000" stop="20261205100547 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 1 Episode 1</title>
+    <programme start="20261204170427 +0000" stop="20261204175141 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 8</title>
     </programme>
-    <programme start="20261205100547 +0000" stop="20261205112859 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 3 Episode 3</title>
+    <programme start="20261204175141 +0000" stop="20261204183833 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 9</title>
     </programme>
-    <programme start="20261205112859 +0000" stop="20261205124103 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 5 Episode 5</title>
+    <programme start="20261204183833 +0000" stop="20261204192334 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 10</title>
     </programme>
-    <programme start="20261205124103 +0000" stop="20261205135250 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 4 Episode 8</title>
+    <programme start="20261204192334 +0000" stop="20261204200854 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 1</title>
     </programme>
-    <programme start="20261205135250 +0000" stop="20261205153650 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 1 Episode 7</title>
+    <programme start="20261204200854 +0000" stop="20261204205744 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 2</title>
     </programme>
-    <programme start="20261205153650 +0000" stop="20261205171314 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 1 Episode 5</title>
+    <programme start="20261204205744 +0000" stop="20261204214605 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 3</title>
     </programme>
-    <programme start="20261205171314 +0000" stop="20261205183853 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 5 Episode 13</title>
+    <programme start="20261204214605 +0000" stop="20261204223114 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 4</title>
     </programme>
-    <programme start="20261205183853 +0000" stop="20261205202656 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 5 Episode 14</title>
+    <programme start="20261204223114 +0000" stop="20261204231649 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 5</title>
     </programme>
-    <programme start="20261205202656 +0000" stop="20261205215341 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 2 Episode 1</title>
+    <programme start="20261204231649 +0000" stop="20261205000012 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 6</title>
     </programme>
-    <programme start="20261205215341 +0000" stop="20261205225650 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 4 Episode 21</title>
+    <programme start="20261205000012 +0000" stop="20261205004717 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 7</title>
     </programme>
-    <programme start="20261205225650 +0000" stop="20261205235959 +0000" channel="983124.shahid">
-        <title>Masrah Masr Season 1 Episode 14</title>
+    <programme start="20261205004717 +0000" stop="20261205013429 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 8</title>
+    </programme>
+    <programme start="20261205013429 +0000" stop="20261205022121 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 9</title>
+    </programme>
+    <programme start="20261205022121 +0000" stop="20261205030622 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 10</title>
+    </programme>
+    <programme start="20261205030622 +0000" stop="20261205035144 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 1</title>
+    </programme>
+    <programme start="20261205035144 +0000" stop="20261205044034 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 2</title>
+    </programme>
+    <programme start="20261205044034 +0000" stop="20261205052856 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 3</title>
+    </programme>
+    <programme start="20261205052856 +0000" stop="20261205061405 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 4</title>
+    </programme>
+    <programme start="20261205061405 +0000" stop="20261205065940 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 5</title>
+    </programme>
+    <programme start="20261205065940 +0000" stop="20261205074301 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 6</title>
+    </programme>
+    <programme start="20261205074301 +0000" stop="20261205083007 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 7</title>
+    </programme>
+    <programme start="20261205083007 +0000" stop="20261205091721 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 8</title>
+    </programme>
+    <programme start="20261205091721 +0000" stop="20261205100414 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 9</title>
+    </programme>
+    <programme start="20261205100414 +0000" stop="20261205104914 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 10</title>
+    </programme>
+    <programme start="20261205104914 +0000" stop="20261205113903 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 11</title>
+    </programme>
+    <programme start="20261205113903 +0000" stop="20261205122318 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 12</title>
+    </programme>
+    <programme start="20261205122318 +0000" stop="20261205130910 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 13</title>
+    </programme>
+    <programme start="20261205130910 +0000" stop="20261205135534 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 14</title>
+    </programme>
+    <programme start="20261205135534 +0000" stop="20261205144219 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 15</title>
+    </programme>
+    <programme start="20261205144219 +0000" stop="20261205152919 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 16</title>
+    </programme>
+    <programme start="20261205152919 +0000" stop="20261205161356 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 17</title>
+    </programme>
+    <programme start="20261205161356 +0000" stop="20261205165953 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 18</title>
+    </programme>
+    <programme start="20261205165953 +0000" stop="20261205174432 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 19</title>
+    </programme>
+    <programme start="20261205174432 +0000" stop="20261205183029 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 20</title>
+    </programme>
+    <programme start="20261205183029 +0000" stop="20261205192020 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 11</title>
+    </programme>
+    <programme start="20261205192020 +0000" stop="20261205200433 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 12</title>
+    </programme>
+    <programme start="20261205200433 +0000" stop="20261205205025 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 13</title>
+    </programme>
+    <programme start="20261205205025 +0000" stop="20261205213648 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 14</title>
+    </programme>
+    <programme start="20261205213648 +0000" stop="20261205222330 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 15</title>
+    </programme>
+    <programme start="20261205222330 +0000" stop="20261205231031 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 16</title>
+    </programme>
+    <programme start="20261205231031 +0000" stop="20261205235508 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 17</title>
+    </programme>
+    <programme start="20261205235508 +0000" stop="20261205235959 +0000" channel="969745.shahid">
+        <title>Abu Al Malayeen Season 1 Episode 18</title>
+    </programme>
+    <programme start="20261204000000 +0000" stop="20261205235959 +0000" channel="946938.shahid">
+        <title>TV guide is not available</title>
     </programme>
     <programme start="20261204000000 +0000" stop="20261204000054 +0000" channel="49923172215352.shahid">
         <title>Layali El Shamaly</title>
@@ -5392,6 +5752,9 @@
     <programme start="20261204000000 +0000" stop="20261205235959 +0000" channel="946946.shahid">
         <title>TV guide is not available</title>
     </programme>
+    <programme start="20261204000000 +0000" stop="20261205235959 +0000" channel="995495.shahid">
+        <title>TV guide is not available</title>
+    </programme>
     <programme start="20261204000000 +0000" stop="20261204003201 +0000" channel="992538.shahid">
         <title>El Le&#039;ba: El Le’b Ma&#039; El Kobar Season 3 Episode 9</title>
     </programme>
@@ -5616,9 +5979,6 @@
     </programme>
     <programme start="20261205234102 +0000" stop="20261205235959 +0000" channel="992538.shahid">
         <title>El Le&#039;ba: El Le’b Ma&#039; El Kobar Season 3 Episode 30</title>
-    </programme>
-    <programme start="20261204000000 +0000" stop="20261205235959 +0000" channel="995495.shahid">
-        <title>TV guide is not available</title>
     </programme>
     <programme start="20261204000000 +0000" stop="20261205235959 +0000" channel="1005232.shahid">
         <title>TV guide is not available</title>
@@ -5934,366 +6294,6 @@
     </programme>
     <programme start="20261204000000 +0000" stop="20261205235959 +0000" channel="49923086914927.shahid">
         <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204000000 +0000" stop="20261204005000 +0000" channel="862837.shahid">
-        <title>Al Irtidad Sharqan - Episode 2109</title>
-    </programme>
-    <programme start="20261204005000 +0000" stop="20261204010000 +0000" channel="862837.shahid">
-        <title>Abaad Maa Arfad S3 - Episode 20</title>
-    </programme>
-    <programme start="20261204010000 +0000" stop="20261204015000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261204015000 +0000" stop="20261204020000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204020000 +0000" stop="20261204020500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq</title>
-    </programme>
-    <programme start="20261204020500 +0000" stop="20261204025500 +0000" channel="862837.shahid">
-        <title>Jalsat Al Masaa&#039; - Episode 1575</title>
-    </programme>
-    <programme start="20261204025500 +0000" stop="20261204030000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204030000 +0000" stop="20261204030500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq</title>
-    </programme>
-    <programme start="20261204030500 +0000" stop="20261204035500 +0000" channel="862837.shahid">
-        <title>Da&#039;erat Asharq - Episode 1569</title>
-    </programme>
-    <programme start="20261204035500 +0000" stop="20261204040000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204040000 +0000" stop="20261204040500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq</title>
-    </programme>
-    <programme start="20261204040500 +0000" stop="20261204045500 +0000" channel="862837.shahid">
-        <title>Sharq Gharb - Episode 11569</title>
-    </programme>
-    <programme start="20261204045500 +0000" stop="20261204050000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204050000 +0000" stop="20261204050500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq</title>
-    </programme>
-    <programme start="20261204050500 +0000" stop="20261204053000 +0000" channel="862837.shahid">
-        <title>Taqreer Asia - Episode 140</title>
-    </programme>
-    <programme start="20261204053000 +0000" stop="20261204055500 +0000" channel="862837.shahid">
-        <title>Tech Plus S4 - Episode 4</title>
-    </programme>
-    <programme start="20261204055500 +0000" stop="20261204060000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204060000 +0000" stop="20261204075000 +0000" channel="862837.shahid">
-        <title>The Asia Trade - Episode 639</title>
-    </programme>
-    <programme start="20261204075000 +0000" stop="20261204080000 +0000" channel="862837.shahid">
-        <title>Abaad Maa Arfad S3 - Episode 20</title>
-    </programme>
-    <programme start="20261204080000 +0000" stop="20261204080500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261204080500 +0000" stop="20261204085500 +0000" channel="862837.shahid">
-        <title>Al Gharb Al Amrici, Al Tarikh Al Mansi</title>
-    </programme>
-    <programme start="20261204085500 +0000" stop="20261204090000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204090000 +0000" stop="20261204095000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261204095000 +0000" stop="20261204100000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204100000 +0000" stop="20261204105000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261204105000 +0000" stop="20261204110000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204110000 +0000" stop="20261204115000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261204115000 +0000" stop="20261204120000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204120000 +0000" stop="20261204125000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261204125000 +0000" stop="20261204130000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204130000 +0000" stop="20261204133000 +0000" channel="862837.shahid">
-        <title>Tahdethat Al Souq</title>
-    </programme>
-    <programme start="20261204133000 +0000" stop="20261204140000 +0000" channel="862837.shahid">
-        <title>Taqa Plus - Episode 266</title>
-    </programme>
-    <programme start="20261204140000 +0000" stop="20261204154000 +0000" channel="862837.shahid">
-        <title>Weekend Al Qahira S3 - Episode 53</title>
-    </programme>
-    <programme start="20261204154000 +0000" stop="20261204154500 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204154500 +0000" stop="20261204155000 +0000" channel="862837.shahid">
-        <title>Hakaya wa nas - Episode 299</title>
-    </programme>
-    <programme start="20261204155000 +0000" stop="20261204160000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204160000 +0000" stop="20261204165000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261204165000 +0000" stop="20261204170000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204170000 +0000" stop="20261204173000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261204173000 +0000" stop="20261204175500 +0000" channel="862837.shahid">
-        <title>Al Aswaq Al Americia - Episode 269</title>
-    </programme>
-    <programme start="20261204175500 +0000" stop="20261204180000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204180000 +0000" stop="20261204185000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261204185000 +0000" stop="20261204190000 +0000" channel="862837.shahid">
-        <title>Asharq Cinema - Episode 201</title>
-    </programme>
-    <programme start="20261204190000 +0000" stop="20261204195000 +0000" channel="862837.shahid">
-        <title>Jalsat Al Masaa&#039; - Episode 1576</title>
-    </programme>
-    <programme start="20261204195000 +0000" stop="20261204195500 +0000" channel="862837.shahid">
-        <title>Lelnajah Qessa S2 - Episode 15</title>
-    </programme>
-    <programme start="20261204195500 +0000" stop="20261204200000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204200000 +0000" stop="20261204200500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261204200500 +0000" stop="20261204205500 +0000" channel="862837.shahid">
-        <title>Daifey Ma&#039;a Moataz El Demerdash - Episode 142</title>
-    </programme>
-    <programme start="20261204205500 +0000" stop="20261204210000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204210000 +0000" stop="20261204214500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261204214500 +0000" stop="20261204215000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261204215000 +0000" stop="20261204220000 +0000" channel="862837.shahid">
-        <title>Asharq Cinema - Episode 201</title>
-    </programme>
-    <programme start="20261204220000 +0000" stop="20261204220500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261204220500 +0000" stop="20261204225000 +0000" channel="862837.shahid">
-        <title>Ala Al Houdod - Episode 303</title>
-    </programme>
-    <programme start="20261204225000 +0000" stop="20261204230000 +0000" channel="862837.shahid">
-        <title>Asharq Cinema - Episode 201</title>
-    </programme>
-    <programme start="20261204230000 +0000" stop="20261204235000 +0000" channel="862837.shahid">
-        <title>Alwan Asharq - Episode 2209</title>
-    </programme>
-    <programme start="20261204235000 +0000" stop="20261205000000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205000000 +0000" stop="20261205005000 +0000" channel="862837.shahid">
-        <title>Al Irtidad Sharqan - Episode 2110</title>
-    </programme>
-    <programme start="20261205005000 +0000" stop="20261205005500 +0000" channel="862837.shahid">
-        <title>Hakaya wa nas - Episode 298</title>
-    </programme>
-    <programme start="20261205005500 +0000" stop="20261205010000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205010000 +0000" stop="20261205015000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205015000 +0000" stop="20261205015500 +0000" channel="862837.shahid">
-        <title>Lelnajah Qessa S2 - Episode 15</title>
-    </programme>
-    <programme start="20261205015500 +0000" stop="20261205020000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205020000 +0000" stop="20261205022500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq</title>
-    </programme>
-    <programme start="20261205022500 +0000" stop="20261205025500 +0000" channel="862837.shahid">
-        <title>Taqa Plus - Episode 266</title>
-    </programme>
-    <programme start="20261205025500 +0000" stop="20261205030000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205030000 +0000" stop="20261205030500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq</title>
-    </programme>
-    <programme start="20261205030500 +0000" stop="20261205035500 +0000" channel="862837.shahid">
-        <title>Daifey Ma&#039;a Moataz El Demerdash - Episode 142</title>
-    </programme>
-    <programme start="20261205035500 +0000" stop="20261205040000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205040000 +0000" stop="20261205040500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq</title>
-    </programme>
-    <programme start="20261205040500 +0000" stop="20261205045000 +0000" channel="862837.shahid">
-        <title>Ala Al Houdod - Episode 303</title>
-    </programme>
-    <programme start="20261205045000 +0000" stop="20261205050000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205050000 +0000" stop="20261205050500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq</title>
-    </programme>
-    <programme start="20261205050500 +0000" stop="20261205055500 +0000" channel="862837.shahid">
-        <title>Henry Kissinger - Episode 2</title>
-    </programme>
-    <programme start="20261205055500 +0000" stop="20261205060000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205060000 +0000" stop="20261205060500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq</title>
-    </programme>
-    <programme start="20261205060500 +0000" stop="20261205065000 +0000" channel="862837.shahid">
-        <title>Taqreer Washington - Episode 197</title>
-    </programme>
-    <programme start="20261205065000 +0000" stop="20261205070000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205070000 +0000" stop="20261205073000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205073000 +0000" stop="20261205080000 +0000" channel="862837.shahid">
-        <title>Tech Plus S4 - Episode 4</title>
-    </programme>
-    <programme start="20261205080000 +0000" stop="20261205085000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205085000 +0000" stop="20261205090000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205090000 +0000" stop="20261205090500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205090500 +0000" stop="20261205095500 +0000" channel="862837.shahid">
-        <title>Asharq Business Week - Episode 87</title>
-    </programme>
-    <programme start="20261205095500 +0000" stop="20261205100000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205100000 +0000" stop="20261205105000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205105000 +0000" stop="20261205110000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205110000 +0000" stop="20261205115000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205115000 +0000" stop="20261205120000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205120000 +0000" stop="20261205125000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205125000 +0000" stop="20261205130000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205130000 +0000" stop="20261205130500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205130500 +0000" stop="20261205135500 +0000" channel="862837.shahid">
-        <title>Daifey Ma&#039;a Moataz El Demerdash - Episode 142</title>
-    </programme>
-    <programme start="20261205135500 +0000" stop="20261205140000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205140000 +0000" stop="20261205140500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205140500 +0000" stop="20261205145500 +0000" channel="862837.shahid">
-        <title>Asharq Business Week - Episode 88</title>
-    </programme>
-    <programme start="20261205145500 +0000" stop="20261205150000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205150000 +0000" stop="20261205153000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205153000 +0000" stop="20261205160000 +0000" channel="862837.shahid">
-        <title>Tech Plus S4 - Episode 4</title>
-    </programme>
-    <programme start="20261205160000 +0000" stop="20261205165000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205165000 +0000" stop="20261205170000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205170000 +0000" stop="20261205170500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205170500 +0000" stop="20261205175500 +0000" channel="862837.shahid">
-        <title>Ketab Asrar America - Episode 5</title>
-    </programme>
-    <programme start="20261205175500 +0000" stop="20261205180000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205180000 +0000" stop="20261205185000 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205185000 +0000" stop="20261205190000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205190000 +0000" stop="20261205192500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205192500 +0000" stop="20261205193000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205193000 +0000" stop="20261205200000 +0000" channel="862837.shahid">
-        <title>Tech Plus S4 - Episode 5</title>
-    </programme>
-    <programme start="20261205200000 +0000" stop="20261205200500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205200500 +0000" stop="20261205205000 +0000" channel="862837.shahid">
-        <title>Taqreer Washington - Episode 197</title>
-    </programme>
-    <programme start="20261205205000 +0000" stop="20261205210000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205210000 +0000" stop="20261205214500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205214500 +0000" stop="20261205220000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205220000 +0000" stop="20261205220500 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
-    </programme>
-    <programme start="20261205220500 +0000" stop="20261205225000 +0000" channel="862837.shahid">
-        <title>Ma&#039;a Wa Ded - Episode 300</title>
-    </programme>
-    <programme start="20261205225000 +0000" stop="20261205230000 +0000" channel="862837.shahid">
-        <title>Abaad Maa Arfad S3 - Episode 20</title>
-    </programme>
-    <programme start="20261205230000 +0000" stop="20261205235000 +0000" channel="862837.shahid">
-        <title>Alwan Asharq - Episode 2210</title>
-    </programme>
-    <programme start="20261205235000 +0000" stop="20261206000000 +0000" channel="862837.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206000000 +0000" stop="20261205235959 +0000" channel="862837.shahid">
-        <title>Akhbar Asharq </title>
     </programme>
     <programme start="20261204000000 +0000" stop="20261204004533 +0000" channel="975435.shahid">
         <title>Bab Al Hara Season 8 Episode 11</title>

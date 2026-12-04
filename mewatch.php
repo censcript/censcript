@@ -782,10 +782,10 @@
         <title>Singlife Nations Cup 2026: Singapore vs Malaysia</title>
     </programme>
     <programme start="20261204130000 +0000" stop="20261204160000 +0000" channel="Live 2.mewatch">
-        <title>No Programme available now. Next Broadcast on 5th December, Saturday 12pm. Singlife Nations Cup 2026: 3rd vs 4th</title>
+        <title>No Programme available now. Next Broadcast on 5th December, Saturday 12pm. Singlife Nations Cup 2026: 3rd-4th Placing Game - Malaysia vs United Arab Emirates</title>
     </programme>
     <programme start="20261204160000 +0000" stop="20261205040000 +0000" channel="Live 2.mewatch">
-        <title>No Programme available now. Next Broadcast on 5th December, Saturday 12pm. Singlife Nations Cup 2026: 3rd vs 4th</title>
+        <title>No Programme available now. Next Broadcast on 5th December, Saturday 12pm. Singlife Nations Cup 2026: 3rd-4th Placing Game - Malaysia vs United Arab Emirates</title>
     </programme>
     <programme start="20261203160000 +0000" stop="20261204160000 +0000" channel="Live 5.mewatch">
         <title>No Programme available now. Next Broadcast on 7th December, Monday 08.30pm. FIFA U-17 World Cup Qatar 2026™ Quarter-final: Team vs Team</title>

@@ -401,7 +401,7 @@
     <title>Homes Under the Hammer - Episode 73</title>
 </programme>
 <programme start="20261204121500 +0000" stop="20261204130000 +0000" channel="BBC1_HD.virginmediatv">
-    <title>Bargain Hunt - Wetherby 32</title>
+    <title>Bargain Hunt - Series 75: Wetherby 32</title>
 </programme>
 <programme start="20261204130000 +0000" stop="20261204133500 +0000" channel="BBC1_HD.virginmediatv">
     <title>BBC News at One</title>
@@ -2707,8 +2707,11 @@
 <programme start="20261204150000 +0000" stop="20261204160000 +0000" channel="CNN_HD.virginmediatv">
     <title>Connect the World</title>
 </programme>
-<programme start="20261204160000 +0000" stop="20261204170000 +0000" channel="CNN_HD.virginmediatv">
+<programme start="20261204160000 +0000" stop="20261204163000 +0000" channel="CNN_HD.virginmediatv">
     <title>One World With Zain Asher</title>
+</programme>
+<programme start="20261204163000 +0000" stop="20261204170000 +0000" channel="CNN_HD.virginmediatv">
+    <title>CNN Creators</title>
 </programme>
 <programme start="20261204170000 +0000" stop="20261204174500 +0000" channel="CNN_HD.virginmediatv">
     <title>One World With Zain Asher</title>
@@ -2812,20 +2815,20 @@
 <programme start="20261204030000 +0000" stop="20261204063000 +0000" channel="Oireachtas_TV.virginmediatv">
     <title>Committees Replay</title>
 </programme>
-<programme start="20261204100000 +0000" stop="20261204121000 +0000" channel="Oireachtas_TV.virginmediatv">
-    <title>Committees Replay</title>
+<programme start="20261204114000 +0000" stop="20261204145000 +0000" channel="Oireachtas_TV.virginmediatv">
+    <title>Joint Committee on Defence and National Security</title>
 </programme>
-<programme start="20261204121000 +0000" stop="20261204142000 +0000" channel="Oireachtas_TV.virginmediatv">
-    <title>Committees Replay</title>
+<programme start="20261204145000 +0000" stop="20261204155000 +0000" channel="Oireachtas_TV.virginmediatv">
+    <title>Comhchoiste na Gaeilge, na Gaeltachta agus Phobal Labhartha</title>
 </programme>
-<programme start="20261204142000 +0000" stop="20261204160000 +0000" channel="Oireachtas_TV.virginmediatv">
-    <title>Committees Replay</title>
+<programme start="20261204155000 +0000" stop="20261204163000 +0000" channel="Oireachtas_TV.virginmediatv">
+    <title>Report Launch</title>
 </programme>
-<programme start="20261204160000 +0000" stop="20261204170000 +0000" channel="Oireachtas_TV.virginmediatv">
-    <title>Committees Replay</title>
+<programme start="20261204163000 +0000" stop="20261204170000 +0000" channel="Oireachtas_TV.virginmediatv">
+    <title>In Focus</title>
 </programme>
 <programme start="20261204170000 +0000" stop="20261204180000 +0000" channel="Oireachtas_TV.virginmediatv">
-    <title>In Focus</title>
+    <title>National Bravery Awards 2026</title>
 </programme>
 <programme start="20261204000000 +0000" stop="20261204010000 +0000" channel="Discovery_HD.virginmediatv">
     <title>Deadliest Catch - Cold War Heating Up</title>
@@ -3775,7 +3778,7 @@
 <programme start="20261204000000 +0000" stop="20261204051500 +0000" channel="Sky_Sports_Main_Event_HD.virginmediatv">
     <title>Live: NFL Football - Kansas City Chiefs at Los Angeles Rams</title>
 </programme>
-<programme start="20261204051500 +0000" stop="20261204070000 +0000" channel="Sky_Sports_Main_Event_HD.virginmediatv">
+<programme start="20261204051500 +0000" stop="20261204060000 +0000" channel="Sky_Sports_Main_Event_HD.virginmediatv">
     <title>Sky Sports News</title>
 </programme>
 <programme start="20261204120000 +0000" stop="20261204124500 +0000" channel="Sky_Sports_Main_Event_HD.virginmediatv">
@@ -3956,7 +3959,7 @@
     <title>ICC Women&#039;s World Cup Cricket - Semi-Final: England v South Africa</title>
 </programme>
 <programme start="20261204053000 +0000" stop="20261204054500 +0000" channel="Sky_Sports_Cricket_HD.virginmediatv">
-    <title>ICC Women&#039;s World Cup Cricket - 2017: England v India</title>
+    <title>Women&#039;s ICC World T20 - Final 2017: England v India</title>
 </programme>
 <programme start="20261204054500 +0000" stop="20261204060000 +0000" channel="Sky_Sports_Cricket_HD.virginmediatv">
     <title>ICC Women&#039;s World Cup Cricket - 2009: New Zealand v England</title>
@@ -4259,19 +4262,25 @@
     <title>FA Youth Cup - Highlights: Burnley v Manchester United</title>
 </programme>
 <programme start="20261204123000 +0000" stop="20261204130000 +0000" channel="MUTV.virginmediatv">
-    <title>Premier League Highlights - Newcastle United v Manchester United</title>
+    <title>The United Archives - 2000/01 Season: Coventry City v Manchester United</title>
 </programme>
 <programme start="20261204130000 +0000" stop="20261204131500 +0000" channel="MUTV.virginmediatv">
     <title>Player Spotlight - Nani: Building Dreams</title>
 </programme>
-<programme start="20261204131500 +0000" stop="20261204140000 +0000" channel="MUTV.virginmediatv">
-    <title>Live: Manager&#039;s Press Conference - Live: Press Conference: Coventry (H)</title>
+<programme start="20261204131500 +0000" stop="20261204133000 +0000" channel="MUTV.virginmediatv">
+    <title>Player Spotlight - Loan Report: Finley McAllister</title>
 </programme>
-<programme start="20261204140000 +0000" stop="20261204143000 +0000" channel="MUTV.virginmediatv">
+<programme start="20261204133000 +0000" stop="20261204140000 +0000" channel="MUTV.virginmediatv">
     <title>FA Youth Cup - Highlights: Burnley v Manchester United</title>
 </programme>
-<programme start="20261204143000 +0000" stop="20261204150000 +0000" channel="MUTV.virginmediatv">
-    <title>Manager&#039;s Press Conference - Press Conference: Coventry (H)</title>
+<programme start="20261204140000 +0000" stop="20261204143000 +0000" channel="MUTV.virginmediatv">
+    <title>Manager&#039;s Press Conference</title>
+</programme>
+<programme start="20261204143000 +0000" stop="20261204144500 +0000" channel="MUTV.virginmediatv">
+    <title>Player Spotlight - Nani: Building Dreams</title>
+</programme>
+<programme start="20261204144500 +0000" stop="20261204150000 +0000" channel="MUTV.virginmediatv">
+    <title>Player Spotlight - Loan Report: Finley McAllister</title>
 </programme>
 <programme start="20261204150000 +0000" stop="20261204153000 +0000" channel="MUTV.virginmediatv">
     <title>The United Archives - 1999/00 Premier League: Manchester United v Coventry City</title>
@@ -4280,16 +4289,13 @@
     <title>The United Archives - 1998/99 Premier League: Coventry City v Manchester United</title>
 </programme>
 <programme start="20261204160000 +0000" stop="20261204163000 +0000" channel="MUTV.virginmediatv">
-    <title>The United Archives - 2000/01 Season: Coventry City v Manchester United</title>
-</programme>
-<programme start="20261204163000 +0000" stop="20261204170000 +0000" channel="MUTV.virginmediatv">
-    <title>The United Archives - 2000/01: Manchester United v Coventry City</title>
-</programme>
-<programme start="20261204170000 +0000" stop="20261204173000 +0000" channel="MUTV.virginmediatv">
     <title>Manager&#039;s Press Conference - Press Conference: Coventry (H)</title>
 </programme>
-<programme start="20261204173000 +0000" stop="20261204180000 +0000" channel="MUTV.virginmediatv">
-    <title>UEFA Champions League Football - Highlights: League Phase - Sporting CP v Manchester United</title>
+<programme start="20261204163000 +0000" stop="20261204165500 +0000" channel="MUTV.virginmediatv">
+    <title>The United Archives - 2000/01: Manchester United v Coventry City</title>
+</programme>
+<programme start="20261204165500 +0000" stop="20261204190000 +0000" channel="MUTV.virginmediatv">
+    <title>FA Youth Cup - Burnley vs Manchester United</title>
 </programme>
 <programme start="20261203235500 +0000" stop="20261204005500 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>Formula 1 - Abu Dhabi Grand Prix: Highlights</title>
@@ -4445,7 +4451,7 @@
     <title>Groundbreaking - Goodison Park</title>
 </programme>
 <programme start="20261204130000 +0000" stop="20261204163000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
-    <title>Live: UK Championship Snooker - Quarter-Final</title>
+    <title>Live: UK Championship Snooker - Quarter-Final: Judd Trump v Ronnie O&#039;Sullivan</title>
 </programme>
 <programme start="20261204163000 +0000" stop="20261204183000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
     <title>Test Cricket - New Zealand v India: 2nd Test Review</title>
@@ -4558,7 +4564,7 @@
 <programme start="20261204000000 +0000" stop="20261204051500 +0000" channel="Sky_Sports_Main_Event.virginmediatv">
     <title>Live: NFL Football - Kansas City Chiefs at Los Angeles Rams</title>
 </programme>
-<programme start="20261204051500 +0000" stop="20261204070000 +0000" channel="Sky_Sports_Main_Event.virginmediatv">
+<programme start="20261204051500 +0000" stop="20261204060000 +0000" channel="Sky_Sports_Main_Event.virginmediatv">
     <title>Sky Sports News</title>
 </programme>
 <programme start="20261204120000 +0000" stop="20261204124500 +0000" channel="Sky_Sports_Main_Event.virginmediatv">
@@ -4739,7 +4745,7 @@
     <title>ICC Women&#039;s World Cup Cricket - Semi-Final: England v South Africa</title>
 </programme>
 <programme start="20261204053000 +0000" stop="20261204054500 +0000" channel="Sky_Sports_Cricket.virginmediatv">
-    <title>ICC Women&#039;s World Cup Cricket - 2017: England v India</title>
+    <title>Women&#039;s ICC World T20 - Final 2017: England v India</title>
 </programme>
 <programme start="20261204054500 +0000" stop="20261204060000 +0000" channel="Sky_Sports_Cricket.virginmediatv">
     <title>ICC Women&#039;s World Cup Cricket - 2009: New Zealand v England</title>
@@ -5903,7 +5909,7 @@
     <title>A PAW Patrol Christmas</title>
 </programme>
 <programme start="20261204130000 +0000" stop="20261204133000 +0000" channel="Nick_Junior.virginmediatv">
-    <title>Rubble &amp; Crew - The Crew Demolishes A Rock Mountain</title>
+    <title>Rubble &amp; Crew - The Crew Demolishes a Super Maze; The Crew Demolishes Through a Secret Cavern</title>
 </programme>
 <programme start="20261204133000 +0000" stop="20261204134500 +0000" channel="Nick_Junior.virginmediatv">
     <title>Ben &amp; Holly&#039;s Little Kingdom - The Elf Games</title>
