@@ -386,7 +386,7 @@
     <title>Final Score</title>
 </programme>
 <programme start="20261205163000 +0000" stop="20261205170000 +0000" channel="BBC_TWO_HD.virginmediatv">
-    <title>Flog It! - Stockport</title>
+    <title>Live: UK Championship Snooker - Day 8</title>
 </programme>
 <programme start="20261205170000 +0000" stop="20261205193000 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Live: Match of the Day - FA Cup, Second Round: Dover Athletic v Leicester City</title>
@@ -2257,11 +2257,8 @@
 <programme start="20261205150000 +0000" stop="20261205153000 +0000" channel="BBC_News_24.virginmediatv">
     <title>BBC News</title>
 </programme>
-<programme start="20261205153000 +0000" stop="20261205154500 +0000" channel="BBC_News_24.virginmediatv">
+<programme start="20261205153000 +0000" stop="20261205160000 +0000" channel="BBC_News_24.virginmediatv">
     <title>BBC News</title>
-</programme>
-<programme start="20261205154500 +0000" stop="20261205160000 +0000" channel="BBC_News_24.virginmediatv">
-    <title>Newswatch</title>
 </programme>
 <programme start="20261205160000 +0000" stop="20261205163000 +0000" channel="BBC_News_24.virginmediatv">
     <title>BBC News</title>
@@ -4192,7 +4189,7 @@
 <programme start="20261205163000 +0000" stop="20261205163500 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>Flying Lap: Abu Dhabi</title>
 </programme>
-<programme start="20261205163500 +0000" stop="20261205183500 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
+<programme start="20261205163500 +0000" stop="20261205185500 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>Formula 1 - Abu Dhabi Grand Prix: Qualifying</title>
 </programme>
 <programme start="20261204231500 +0000" stop="20261205001500 +0000" channel="TNT_Sports_1_HD.virginmediatv">
@@ -4336,16 +4333,10 @@
 <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
     <title>PREM Rugby - Bath v Bristol Bears</title>
 </programme>
-<programme start="20261205130000 +0000" stop="20261205163000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
+<programme start="20261205130000 +0000" stop="20261205173000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
     <title>Live: UK Championship Snooker - Semi-Final</title>
 </programme>
-<programme start="20261205163000 +0000" stop="20261205164500 +0000" channel="TNT_Sports_4_HD.virginmediatv">
-    <title>TNT Sports Reload - Episode 48</title>
-</programme>
-<programme start="20261205164500 +0000" stop="20261205171500 +0000" channel="TNT_Sports_4_HD.virginmediatv">
-    <title>FIS World Cup Alpine Skiing - Beaver Creek: Men&#039;s Downhill</title>
-</programme>
-<programme start="20261205171500 +0000" stop="20261205190000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
+<programme start="20261205173000 +0000" stop="20261205190000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
     <title>Live: FIS World Cup Alpine Skiing - Beaver Creek: Men&#039;s Super G</title>
 </programme>
 <programme start="20261204230000 +0000" stop="20261205010000 +0000" channel="Premier_Sports_1_HD.virginmediatv">
@@ -4831,7 +4822,7 @@
 <programme start="20261205163000 +0000" stop="20261205163500 +0000" channel="Sky_Sports_F1.virginmediatv">
     <title>Flying Lap: Abu Dhabi</title>
 </programme>
-<programme start="20261205163500 +0000" stop="20261205183500 +0000" channel="Sky_Sports_F1.virginmediatv">
+<programme start="20261205163500 +0000" stop="20261205185500 +0000" channel="Sky_Sports_F1.virginmediatv">
     <title>Formula 1 - Abu Dhabi Grand Prix: Qualifying</title>
 </programme>
 <programme start="20261205000000 +0000" stop="20261205020000 +0000" channel="TG4+1_HD.virginmediatv">
