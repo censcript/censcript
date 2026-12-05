@@ -110,17 +110,10 @@
     <episode-num system="xmltv_ns">2025.48.</episode-num>
     <episode-num system="onscreen">S2026E49</episode-num>
   </programme>
-  <programme start="20261205002500 +0000" stop="20261205040000 +0000" channel="inspirasi.unifitv">
+  <programme start="20261205002500 +0000" stop="20261205043000 +0000" channel="inspirasi.unifitv">
     <title lang="en">MMU Convocation 2026</title>
     <desc lang="en">Majlis Konvokesyen MMU 2026 merupakan acara tahunan yang meraikan pencapaian akademik para graduan Universiti Multimedia (MMU). Majlis ini menghimpunkan graduan, ahli keluarga, pihak pengurusan universiti, tetamu kehormat serta komuniti akademik bagi memperingati detik penting dalam perjalanan pendidikan mereka. Program ini menampilkan perarakan akademik, ucapan rasmi, penganugerahan anugerah akademik dan ijazah, serta persembahan khas oleh bakat dalaman MMU iaitu Dean's List Band dan EBeeVocals. Disiarkan secara langsung dari Dewan Tun Canselor, MMU Cyberjaya, acara ini mencerminkan komitmen MMU terhadap kecemerlangan akademik, kreativiti, inovasi serta penghargaan terhadap kejayaan para graduannya.</desc>
     <category lang="en">News</category>
-  </programme>
-  <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="inspirasi.unifitv">
-    <title lang="en">ROJAK</title>
-    <desc lang="en">Episod kali ini menyaksikan Hana Tiha berkunjung ke Taman Ekuestrian, Putrajaya. Seterusnya, segmen Review mengulas Martabat, manakala segmen Cabaran menguji geng cabaran untuk meneka penyamar (*imposter*) dalam senarai pelakon.</desc>
-    <category lang="en">News</category>
-    <episode-num system="xmltv_ns">11.9.</episode-num>
-    <episode-num system="onscreen">S12E10</episode-num>
   </programme>
   <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="inspirasi.unifitv">
     <title lang="en">AROMA MASAK</title>
@@ -3666,17 +3659,17 @@
     <episode-num system="xmltv_ns">0.134.</episode-num>
     <episode-num system="onscreen">S1E135</episode-num>
   </programme>
-  <programme start="20261205080500 +0000" stop="20261205100500 +0000" channel="tvbjade.unifitv">
+  <programme start="20261205080500 +0000" stop="20261205102000 +0000" channel="tvbjade.unifitv">
     <title lang="en">Lion Roars, The</title>
     <desc lang="en">During the Song Dynasty, there was a beautiful woman named Liu Yue'e with a fiery temper. Despite years of arranged marriages, she remained unmarried. One day, she met the dashing poet Chen Jichang and was deeply impressed by his talent. At a poetry recital held by Su Dongpo, Jichang was invited to perform. His heartfelt rendition was met with boos, but only Yue'e cheered him on, deeply moving him. The Emperor, seeing their mutual attraction, decided to bestow a marriage upon them, and they became husband and wife. After their marriage, Yue'e revealed her true nature, restricting Jichang's social interactions, leading to frequent quarrels between the young couple. A princess fell in love with Jichang, and the Emperor intended to arrange for her to marry into Jichang's family as a concubine. Yue'e refused, preferring to drink a royally bestowed potion of forgetfulness to erase her feelings…</desc>
     <category lang="en">Movies</category>
   </programme>
-  <programme start="20261205100500 +0000" stop="20261205103500 +0000" channel="tvbjade.unifitv">
-    <title lang="en">Dolce Vita 2022</title>
-    <desc lang="en">Hong Kong life is vibrant and diverse, and "Hong Kong Life, Hong Kong Enjoyment" presents both sophisticated and elegant lifestyles and down-to-earth, high-quality experiences. The program combines diverse themes, exploring different areas in each episode and inviting elites from various industries to share their secrets to success.</desc>
+  <programme start="20261205102000 +0000" stop="20261205103500 +0000" channel="tvbjade.unifitv">
+    <title lang="en">EXTRA</title>
+    <desc lang="en">Report important news about Hong Kong, cross-strait, and international affairs. Stay updated every night with the latest news from Hong Kong's entertainment industry, as well as film and entertainment news from around the world. We report on the newest developments of artists, promotions for TV series and movies, highlights from concerts, and coverage of grand award ceremonies. We even travel abroad to cover major entertainment events, track international movie stars, and conduct exclusive interviews with well-known singers, actors, and television personalities familiar to our audience—ensuring you can instantly grasp the latest happenings and news in the world of film and entertainment.</desc>
     <category lang="en">Entertainment</category>
-    <episode-num system="xmltv_ns">0.38.</episode-num>
-    <episode-num system="onscreen">S1E39</episode-num>
+    <episode-num system="xmltv_ns">0.4161.</episode-num>
+    <episode-num system="onscreen">S1E4162</episode-num>
   </programme>
   <programme start="20261205103500 +0000" stop="20261205110500 +0000" channel="tvbjade.unifitv">
     <title lang="en">News At 18:30</title>
@@ -3697,12 +3690,12 @@
     <episode-num system="xmltv_ns">0.337.</episode-num>
     <episode-num system="onscreen">S1E338</episode-num>
   </programme>
-  <programme start="20261205120500 +0000" stop="20261205153500 +0000" channel="tvbjade.unifitv">
+  <programme start="20261205120500 +0000" stop="20261205154000 +0000" channel="tvbjade.unifitv">
     <title lang="en">Tung Wah Charity Show 2026 (Live)</title>
-    <desc lang="en">This live star-studded gala brings together top singers, TV artistes, and Cantonese opera masters to raise funds for TWGHs' medical, education, and community services. Performers take on exciting variety acts and daring stunts—including high-altitude abseiling and motorcycle fire-ring jumps—while viewers in Hong Kong and overseas can donate live via phone hotlines and digital platforms.</desc>
+    <desc lang="en">The annual charity gala, "Tung Wah Charity Show 2026", unites kind hearts from all walks of life to embody the spirit of the Tung Wah Group of Hospitals: "Benevolence, Harmony, and Walking Together in Goodness." A star-studded lineup—including Hins Cheung, Alfred Hui, Mag Lam, Wong Cho-lam, Nancy Wu, Carlos Chan, Feanna Wong, Rainbow Hui, Jimmy Wong, Angela Pang, Amanda Lee, Honey Punch, MYNT, and the "Midlife Sing &amp; Shine" family—will take the stage to share their talents and spread warmth. The event will feature Cantonese opera performances by Liza Wang alongside Law Kar-ying, and Joyce Koi paired with Leung Sum-yi. Additionally, Louis Yan, Sharon Yeung, Hera Chan, Nicholas Yuen, Tiffany Lau, Aska Cheung, and Carmen Kwan will showcase a variety of spectacular acts—ranging from magic and culinary demonstrations to stunts and basketball skills—all in support of this noble cause.</desc>
     <category lang="en">Entertainment</category>
   </programme>
-  <programme start="20261205153500 +0000" stop="20261205160500 +0000" channel="tvbjade.unifitv">
+  <programme start="20261205154000 +0000" stop="20261205160500 +0000" channel="tvbjade.unifitv">
     <title lang="en">News Roundup</title>
     <desc lang="en">Reporting major news from Hong Kong, across the Taiwan Strait, and around the world, as well as sports updates, keeping you informed about important events and trends in the world of sports.</desc>
     <category lang="en">News</category>
@@ -14778,8 +14771,10 @@
   </channel>
   <programme start="20261204153500 +0000" stop="20261204160500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Today's Close-Up</title>
-    <desc lang="en">Dig deeper into current affairs with cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <desc lang="en">Vlogs by people with cancer are resonating with many fellow patients. While firsthand experiences can help navigate treatment and daily life, some can also spread information not backed by science.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5135.</episode-num>
+    <episode-num system="onscreen">S1E5136</episode-num>
   </programme>
   <programme start="20261204160500 +0000" stop="20261204163500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -14790,8 +14785,10 @@
   </programme>
   <programme start="20261204163500 +0000" stop="20261204170500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Frontrunners</title>
-    <desc lang="en">This show highlights professionals at the very forefront of their fields - we showcase their amazing work, discover their motivations, and learn about the challenges they face in the future.</desc>
+    <desc lang="en">Nakamura Takatoshi runs a recycling company in Vietnam. He works with junk buyers, who collect recyclables from shops and homes, to improve the country's recycling rate and build a sustainable future.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5132.</episode-num>
+    <episode-num system="onscreen">S1E5133</episode-num>
   </programme>
   <programme start="20261204170500 +0000" stop="20261204173500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -14802,8 +14799,10 @@
   </programme>
   <programme start="20261204173500 +0000" stop="20261204180500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Asia Insight</title>
-    <desc lang="en">An in-depth look at the realities of Asia today, a dynamic region which faces political, economic, cultural and technological change.</desc>
+    <desc lang="en">An in-depth look at the realities of Asia today, a dynamic region which faces political, economic, cultural, and technological change.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5103.</episode-num>
+    <episode-num system="onscreen">S1E5104</episode-num>
   </programme>
   <programme start="20261204180500 +0000" stop="20261204183300 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Newsroom Tokyo</title>
@@ -14814,27 +14813,35 @@
   </programme>
   <programme start="20261204183300 +0000" stop="20261204184800 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Direct Talk</title>
-    <desc lang="en">An in-depth interview programme featuring professionals or experts in the world who share their unique insights, information and analysis.</desc>
+    <desc lang="en">Leading Japanese dancer and choreographer Kondo Ryohei served as director of the opening ceremony for the Tokyo Deaflympics in November 2025. He talks about the potential of physical expression.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5111.</episode-num>
+    <episode-num system="onscreen">S1E5112</episode-num>
   </programme>
   <programme start="20261204184800 +0000" stop="20261204190000 +0000" channel="nhkworldjapan.unifitv">
-    <title lang="en">Impacts</title>
-    <desc lang="en">The entire Earth is affected by climate change occurring with a greater speed and scale than ever before - this programme uses scientific data and the latest findings to raise awareness on its impact.</desc>
+    <title lang="en">Impacts: Climates Change the World</title>
+    <desc lang="en">The entire Earth is affected by climate change, occurring with a greater speed and scale than ever before. This programme uses scientific data and the latest findings to raise awareness on its impact.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5182.</episode-num>
+    <episode-num system="onscreen">S1E5183</episode-num>
   </programme>
   <programme start="20261204190000 +0000" stop="20261204190500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Ukiyo-e Edo-Life</title>
-    <desc lang="en">Centuries ago, Tokyo was known as Edo - more than a million people enjoyed life in this city, and they live on in ukiyo-e woodblock prints. Take a deep dive into ukiyo-e and explore old Tokyo's soul.</desc>
+    <desc lang="en">A mother and daughter brave the rain to visit their local bathhouse, exchanging words with a young girl along the way. We learn that regular bathing was an essential part of life for the townspeople.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5148.</episode-num>
+    <episode-num system="onscreen">S1E5149</episode-num>
   </programme>
   <programme start="20261204190500 +0000" stop="20261204193500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Medical Frontiers</title>
-    <desc lang="en">From prevention to cure, the groundbreaking world of Japanese medical technology and healthcare! This programme offers tips for superfoods and easy exercises for a healthy lifestyle.</desc>
+    <desc lang="en">Hip osteoarthritis causes severe pain and may require artificial hip joint surgery. A Japanese university and a company have developed a long-lasting artificial joint, offering hope to many patients.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5109.</episode-num>
+    <episode-num system="onscreen">S1E5110</episode-num>
   </programme>
   <programme start="20261204193500 +0000" stop="20261204200500 +0000" channel="nhkworldjapan.unifitv">
-    <title lang="en">Special Programme</title>
-    <desc lang="en">A wide range of topics featuring Japanese culture and society are introduced.</desc>
+    <title lang="en">Trailblazers</title>
+    <desc lang="en">Fukui Prefecture is Japan's dinosaur capital. An excavation project is ongoing, with over 4000 fossils being discovered each year. We follow the team as it breaks new ground in dinosaur research.</desc>
     <category lang="en">Infotainment</category>
     <episode-num system="xmltv_ns">0.5989.</episode-num>
     <episode-num system="onscreen">S1E5990</episode-num>
@@ -14848,8 +14855,10 @@
   </programme>
   <programme start="20261204203500 +0000" stop="20261204210500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Design X Stories</title>
-    <desc lang="en">Crafts, fashion, products, buildings and food: explore a diverse range of Japanese designs and the ideas and values of their creators as our presenters visit designers at work to reveal new stories.</desc>
+    <desc lang="en">Crafts, fashion, products, buildings, and food: explore a diverse range of Japanese designs and the ideas and values of their creators. Our presenters visit designers at work to reveal new stories.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5130.</episode-num>
+    <episode-num system="onscreen">S1E5131</episode-num>
   </programme>
   <programme start="20261204210500 +0000" stop="20261204213500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -14860,8 +14869,10 @@
   </programme>
   <programme start="20261204213500 +0000" stop="20261204220500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Today's Close-Up</title>
-    <desc lang="en">Dig deeper into current affairs with cutting-edge information and critical analysis on important issues confronting Japanese lives.</desc>
+    <desc lang="en">Vlogs by people with cancer are resonating with many fellow patients. While firsthand experiences can help navigate treatment and daily life, some can also spread information not backed by science.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5135.</episode-num>
+    <episode-num system="onscreen">S1E5136</episode-num>
   </programme>
   <programme start="20261204220500 +0000" stop="20261204223500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -14872,8 +14883,10 @@
   </programme>
   <programme start="20261204223500 +0000" stop="20261204230500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Asia Insight</title>
-    <desc lang="en">An in-depth look at the realities of Asia today, a dynamic region which faces political, economic, cultural and technological change.</desc>
+    <desc lang="en">An in-depth look at the realities of Asia today, a dynamic region which faces political, economic, cultural, and technological change.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5103.</episode-num>
+    <episode-num system="onscreen">S1E5104</episode-num>
   </programme>
   <programme start="20261204230500 +0000" stop="20261204231500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -14884,18 +14897,24 @@
   </programme>
   <programme start="20261204231500 +0000" stop="20261204232000 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Chatroom Japan</title>
-    <desc lang="en">A spotlight on our diverse international community as we report on issues, speak to those involved, and get a fresh look at what it's like to live in Japan.</desc>
+    <desc lang="en">A Chinese woman living in Japan holds gatherings for Chinese children with the goal of boosting their confidence in their international background.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5158.</episode-num>
+    <episode-num system="onscreen">S1E5159</episode-num>
   </programme>
   <programme start="20261204232000 +0000" stop="20261204233500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Japan's Top Inventions</title>
-    <desc lang="en">The stories and secrets behind world-renowned Japanese products revealed through interviews and reenactments - join our reporter for an exciting behind-the-scenes look at Japanese craftsmanship.</desc>
+    <desc lang="en">Discover the stories behind renowned Japanese products alongside our reporter. This time: ceramic masterpiece panels.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5124.</episode-num>
+    <episode-num system="onscreen">S1E5125</episode-num>
   </programme>
   <programme start="20261204233500 +0000" stop="20261205000500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Japanology Plus</title>
-    <desc lang="en">Deep dives into cultural phenomena with Peter Barakan, a bilingual British broadcaster based in Japan since 1974 - Peter discovers something new about Japan in every episode.</desc>
+    <desc lang="en">Once a poor fisher boy, John Manjiro became the first Japanese person to receive a formal education in the US and played a key role in Japan's modernisation. Peter Barakan visits his hometown in Tosa.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5106.</episode-num>
+    <episode-num system="onscreen">S1E5107</episode-num>
   </programme>
   <programme start="20261205000500 +0000" stop="20261205001500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -14906,8 +14925,10 @@
   </programme>
   <programme start="20261205001500 +0000" stop="20261205010500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Documentary 360</title>
-    <desc lang="en">This flagship documentary series offers must-see episodes on politics, the economy, social trends, science and the environment in Japan and beyond.</desc>
+    <desc lang="en">Once extinct in Japan, the toki has been reintroduced. Today, nearly 500 of these magnificent birds live in the wild. Cameras follow them throughout the four seasons, along with their human helpers.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5134.</episode-num>
+    <episode-num system="onscreen">S1E5135</episode-num>
   </programme>
   <programme start="20261205010500 +0000" stop="20261205011500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -14917,9 +14938,11 @@
     <episode-num system="onscreen">S1E5044</episode-num>
   </programme>
   <programme start="20261205011500 +0000" stop="20261205020500 +0000" channel="nhkworldjapan.unifitv">
-    <title lang="en">NHK World TV Special Programme</title>
-    <desc lang="en">NHK World-Japan presents news, current affairs, and documentaries focusing on Japan and Asia.</desc>
+    <title lang="en">The Perfect 2-Hour Guide</title>
+    <desc lang="en">Himeji Castle, the so-called "white heron castle," is a marvel of beauty and defensive ingenuity. Explore its towering keep, hidden defences, and rich history on the ultimate two-hour tour.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5210.</episode-num>
+    <episode-num system="onscreen">S1E5211</episode-num>
   </programme>
   <programme start="20261205020500 +0000" stop="20261205021500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -14951,13 +14974,24 @@
   </programme>
   <programme start="20261205031500 +0000" stop="20261205034500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Design X Stories</title>
-    <desc lang="en">Crafts, fashion, products, buildings and food: explore a diverse range of Japanese designs and the ideas and values of their creators as our presenters visit designers at work to reveal new stories.</desc>
+    <desc lang="en">Crafts, fashion, products, buildings, and food: explore a diverse range of Japanese designs and the ideas and values of their creators. Our presenters visit designers at work to reveal new stories.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5130.</episode-num>
+    <episode-num system="onscreen">S1E5131</episode-num>
   </programme>
-  <programme start="20261205034500 +0000" stop="20261205040500 +0000" channel="nhkworldjapan.unifitv">
-    <title lang="en">Kids Edutainment</title>
-    <desc lang="en">NHK World-Japan presents a variety of programmes focusing on Japan.</desc>
+  <programme start="20261205034500 +0000" stop="20261205035500 +0000" channel="nhkworldjapan.unifitv">
+    <title lang="en">Story Land</title>
+    <desc lang="en">Leading actors take turns as solo storytellers to act and recite traditional folk tales loved in Japan for centuries. Watch out, too, for the delightful illustrations!</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5195.</episode-num>
+    <episode-num system="onscreen">S1E5196</episode-num>
+  </programme>
+  <programme start="20261205035500 +0000" stop="20261205040500 +0000" channel="nhkworldjapan.unifitv">
+    <title lang="en">Texico</title>
+    <desc lang="en">Learn the principles of programming without a computer. Animated characters provide fun and lucid explanations of 5 core processes: analysis, combination, generalisation, abstraction, and simulation.</desc>
+    <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5193.</episode-num>
+    <episode-num system="onscreen">S1E5194</episode-num>
   </programme>
   <programme start="20261205040500 +0000" stop="20261205041500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -14966,10 +15000,19 @@
     <episode-num system="xmltv_ns">0.5026.</episode-num>
     <episode-num system="onscreen">S1E5027</episode-num>
   </programme>
-  <programme start="20261205041500 +0000" stop="20261205050500 +0000" channel="nhkworldjapan.unifitv">
-    <title lang="en">Time and Tide</title>
-    <desc lang="en">This programme transcends time to detail extraordinary historical events in Japan and the world - join NHK World-Japan on a journey that reveals the truth behind some of the turning points of history.</desc>
+  <programme start="20261205041500 +0000" stop="20261205044500 +0000" channel="nhkworldjapan.unifitv">
+    <title lang="en">Samurai Wisdom</title>
+    <desc lang="en">Most samurai won power in battle; Furuta Oribe did so in the tearoom. But why did he obey Tokugawa Ieyasu's order to die without protest? Explore the enigmatic life of this unconventional samurai.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5207.</episode-num>
+    <episode-num system="onscreen">S1E5208</episode-num>
+  </programme>
+  <programme start="20261205044500 +0000" stop="20261205050500 +0000" channel="nhkworldjapan.unifitv">
+    <title lang="en">My Street Piano</title>
+    <desc lang="en">During Shizuoka's annual Daidogei World Cup, a piano is set up on a shopping street where passersby stop to play from the heart.</desc>
+    <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5188.</episode-num>
+    <episode-num system="onscreen">S1E5189</episode-num>
   </programme>
   <programme start="20261205050500 +0000" stop="20261205051500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -14980,18 +15023,24 @@
   </programme>
   <programme start="20261205051500 +0000" stop="20261205053000 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Bosai: Science That Can Save Your Life</title>
-    <desc lang="en">Japan has a long history of natural disasters - 'Bosai' explores how to overcome them and save lives with the power of science.</desc>
+    <desc lang="en">Phase Free is a disaster preparedness concept that does not distinguish between everyday life and emergency situations. We'll see how everyday items can be used in times of disaster as well.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5123.</episode-num>
+    <episode-num system="onscreen">S1E5124</episode-num>
   </programme>
   <programme start="20261205053000 +0000" stop="20261205053500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Design Museum Japan</title>
-    <desc lang="en">NHK World-Japan presents a variety of short programmes focusing on Japan and Asia.</desc>
+    <desc lang="en">Sato Taku (Graphic designer) visits Miyazaki. The crowded signs of local bars inspire Sato to reconsider the conventions of modern design, and embrace the appeal of the unknown.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5166.</episode-num>
+    <episode-num system="onscreen">S1E5167</episode-num>
   </programme>
   <programme start="20261205053500 +0000" stop="20261205060500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Kabuki Kool</title>
-    <desc lang="en">Dive into the world of kabuki with fascinating insights into this traditional Japanese theatre, famous plays, ornate costumes, make-up, scenery and more!</desc>
+    <desc lang="en">Explore the fascinating conventions and traditions of kabuki. Actor Kataoka Ainosuke explains the origins and meanings of kabuki's unique make-up, its onnagata techniques, and stage machinery.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5107.</episode-num>
+    <episode-num system="onscreen">S1E5108</episode-num>
   </programme>
   <programme start="20261205060500 +0000" stop="20261205061500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -15002,8 +15051,10 @@
   </programme>
   <programme start="20261205061500 +0000" stop="20261205070500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Documentary 360</title>
-    <desc lang="en">This flagship documentary series offers must-see episodes on politics, the economy, social trends, science and the environment in Japan and beyond.</desc>
+    <desc lang="en">Once extinct in Japan, the toki has been reintroduced. Today, nearly 500 of these magnificent birds live in the wild. Cameras follow them throughout the four seasons, along with their human helpers.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5134.</episode-num>
+    <episode-num system="onscreen">S1E5135</episode-num>
   </programme>
   <programme start="20261205070500 +0000" stop="20261205071500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -15013,9 +15064,11 @@
     <episode-num system="onscreen">S1E5030</episode-num>
   </programme>
   <programme start="20261205071500 +0000" stop="20261205080500 +0000" channel="nhkworldjapan.unifitv">
-    <title lang="en">NHK World TV Special Programme</title>
-    <desc lang="en">NHK World-Japan presents news, current affairs, and documentaries focusing on Japan and Asia.</desc>
+    <title lang="en">The Perfect 2-Hour Guide</title>
+    <desc lang="en">Himeji Castle, the so-called "white heron castle," is a marvel of beauty and defensive ingenuity. Explore its towering keep, hidden defences, and rich history on the ultimate two-hour tour.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5210.</episode-num>
+    <episode-num system="onscreen">S1E5211</episode-num>
   </programme>
   <programme start="20261205080500 +0000" stop="20261205081500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -15024,10 +15077,19 @@
     <episode-num system="xmltv_ns">0.5030.</episode-num>
     <episode-num system="onscreen">S1E5031</episode-num>
   </programme>
-  <programme start="20261205081500 +0000" stop="20261205090500 +0000" channel="nhkworldjapan.unifitv">
-    <title lang="en">Time and Tide</title>
-    <desc lang="en">This programme transcends time to detail extraordinary historical events in Japan and the world - join NHK World-Japan on a journey that reveals the truth behind some of the turning points of history.</desc>
+  <programme start="20261205081500 +0000" stop="20261205084500 +0000" channel="nhkworldjapan.unifitv">
+    <title lang="en">Samurai Wisdom</title>
+    <desc lang="en">Most samurai won power in battle; Furuta Oribe did so in the tearoom. But why did he obey Tokugawa Ieyasu's order to die without protest? Explore the enigmatic life of this unconventional samurai.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5207.</episode-num>
+    <episode-num system="onscreen">S1E5208</episode-num>
+  </programme>
+  <programme start="20261205084500 +0000" stop="20261205090500 +0000" channel="nhkworldjapan.unifitv">
+    <title lang="en">My Street Piano</title>
+    <desc lang="en">During Shizuoka's annual Daidogei World Cup, a piano is set up on a shopping street where passersby stop to play from the heart.</desc>
+    <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5188.</episode-num>
+    <episode-num system="onscreen">S1E5189</episode-num>
   </programme>
   <programme start="20261205090500 +0000" stop="20261205091500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -15038,13 +15100,24 @@
   </programme>
   <programme start="20261205091500 +0000" stop="20261205094500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Design X Stories</title>
-    <desc lang="en">Crafts, fashion, products, buildings and food: explore a diverse range of Japanese designs and the ideas and values of their creators as our presenters visit designers at work to reveal new stories.</desc>
+    <desc lang="en">Crafts, fashion, products, buildings, and food: explore a diverse range of Japanese designs and the ideas and values of their creators. Our presenters visit designers at work to reveal new stories.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5130.</episode-num>
+    <episode-num system="onscreen">S1E5131</episode-num>
   </programme>
-  <programme start="20261205094500 +0000" stop="20261205100500 +0000" channel="nhkworldjapan.unifitv">
-    <title lang="en">Kids Edutainment</title>
-    <desc lang="en">NHK World-Japan presents a variety of programmes focusing on Japan.</desc>
+  <programme start="20261205094500 +0000" stop="20261205095500 +0000" channel="nhkworldjapan.unifitv">
+    <title lang="en">Story Land</title>
+    <desc lang="en">Leading actors take turns as solo storytellers to act and recite traditional folk tales loved in Japan for centuries. Watch out, too, for the delightful illustrations!</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5195.</episode-num>
+    <episode-num system="onscreen">S1E5196</episode-num>
+  </programme>
+  <programme start="20261205095500 +0000" stop="20261205100500 +0000" channel="nhkworldjapan.unifitv">
+    <title lang="en">Texico</title>
+    <desc lang="en">Learn the principles of programming without a computer. Animated characters provide fun and lucid explanations of 5 core processes: analysis, combination, generalisation, abstraction, and simulation.</desc>
+    <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5193.</episode-num>
+    <episode-num system="onscreen">S1E5194</episode-num>
   </programme>
   <programme start="20261205100500 +0000" stop="20261205101500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -15076,18 +15149,24 @@
   </programme>
   <programme start="20261205111500 +0000" stop="20261205113000 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Bosai: Science That Can Save Your Life</title>
-    <desc lang="en">Japan has a long history of natural disasters - 'Bosai' explores how to overcome them and save lives with the power of science.</desc>
+    <desc lang="en">Phase Free is a disaster preparedness concept that does not distinguish between everyday life and emergency situations. We'll see how everyday items can be used in times of disaster as well.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5123.</episode-num>
+    <episode-num system="onscreen">S1E5124</episode-num>
   </programme>
   <programme start="20261205113000 +0000" stop="20261205113500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Design Museum Japan</title>
-    <desc lang="en">NHK World-Japan presents a variety of short programmes focusing on Japan and Asia.</desc>
+    <desc lang="en">Sato Taku (Graphic designer) visits Miyazaki. The crowded signs of local bars inspire Sato to reconsider the conventions of modern design, and embrace the appeal of the unknown.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5166.</episode-num>
+    <episode-num system="onscreen">S1E5167</episode-num>
   </programme>
   <programme start="20261205113500 +0000" stop="20261205120500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Kabuki Kool</title>
-    <desc lang="en">Dive into the world of kabuki with fascinating insights into this traditional Japanese theatre, famous plays, ornate costumes, make-up, scenery and more!</desc>
+    <desc lang="en">Explore the fascinating conventions and traditions of kabuki. Actor Kataoka Ainosuke explains the origins and meanings of kabuki's unique make-up, its onnagata techniques, and stage machinery.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5107.</episode-num>
+    <episode-num system="onscreen">S1E5108</episode-num>
   </programme>
   <programme start="20261205120500 +0000" stop="20261205121500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -15098,8 +15177,10 @@
   </programme>
   <programme start="20261205121500 +0000" stop="20261205130500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Documentary 360</title>
-    <desc lang="en">This flagship documentary series offers must-see episodes on politics, the economy, social trends, science and the environment in Japan and beyond.</desc>
+    <desc lang="en">Once extinct in Japan, the toki has been reintroduced. Today, nearly 500 of these magnificent birds live in the wild. Cameras follow them throughout the four seasons, along with their human helpers.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5134.</episode-num>
+    <episode-num system="onscreen">S1E5135</episode-num>
   </programme>
   <programme start="20261205130500 +0000" stop="20261205131500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -15109,9 +15190,11 @@
     <episode-num system="onscreen">S1E5035</episode-num>
   </programme>
   <programme start="20261205131500 +0000" stop="20261205140500 +0000" channel="nhkworldjapan.unifitv">
-    <title lang="en">NHK World TV Special Programme</title>
-    <desc lang="en">NHK World-Japan presents news, current affairs, and documentaries focusing on Japan and Asia.</desc>
+    <title lang="en">The Perfect 2-Hour Guide</title>
+    <desc lang="en">Himeji Castle, the so-called "white heron castle," is a marvel of beauty and defensive ingenuity. Explore its towering keep, hidden defences, and rich history on the ultimate two-hour tour.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5210.</episode-num>
+    <episode-num system="onscreen">S1E5211</episode-num>
   </programme>
   <programme start="20261205140500 +0000" stop="20261205141500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>
@@ -15122,8 +15205,10 @@
   </programme>
   <programme start="20261205141500 +0000" stop="20261205144000 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Darwin's Amazing Animals</title>
-    <desc lang="en">A natural history show that's a huge hit with families in Japan has gone global! This series explores the amazing and delightful stories of animals from all around the world, including Japan.</desc>
+    <desc lang="en">The team is in Peru hoping to catch a glimpse of the elusive Amazon river dolphin. Imagine their surprise when they encounter a hunt, a group date and some romantic behaviour, and get it all on film.</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5139.</episode-num>
+    <episode-num system="onscreen">S1E5140</episode-num>
   </programme>
   <programme start="20261205144000 +0000" stop="20261205144500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">Time-Lapse Journey</title>
@@ -15132,10 +15217,19 @@
     <episode-num system="xmltv_ns">0.5157.</episode-num>
     <episode-num system="onscreen">S1E5158</episode-num>
   </programme>
-  <programme start="20261205144500 +0000" stop="20261205150500 +0000" channel="nhkworldjapan.unifitv">
-    <title lang="en">Kids Edutainment</title>
-    <desc lang="en">NHK World-Japan presents a variety of programmes focusing on Japan.</desc>
+  <programme start="20261205144500 +0000" stop="20261205145500 +0000" channel="nhkworldjapan.unifitv">
+    <title lang="en">Story Land</title>
+    <desc lang="en">Leading actors take turns as solo storytellers to act and recite traditional folk tales loved in Japan for centuries. Watch out, too, for the delightful illustrations!</desc>
     <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5195.</episode-num>
+    <episode-num system="onscreen">S1E5196</episode-num>
+  </programme>
+  <programme start="20261205145500 +0000" stop="20261205150500 +0000" channel="nhkworldjapan.unifitv">
+    <title lang="en">Texico</title>
+    <desc lang="en">Learn the principles of programming without a computer. Animated characters provide fun and lucid explanations of 5 core processes: analysis, combination, generalisation, abstraction, and simulation.</desc>
+    <category lang="en">Infotainment</category>
+    <episode-num system="xmltv_ns">0.5193.</episode-num>
+    <episode-num system="onscreen">S1E5194</episode-num>
   </programme>
   <programme start="20261205150500 +0000" stop="20261205151500 +0000" channel="nhkworldjapan.unifitv">
     <title lang="en">NHK Newsline</title>

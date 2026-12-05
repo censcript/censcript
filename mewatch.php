@@ -748,14 +748,14 @@
     <programme start="20261204160000 +0000" stop="20261205040000 +0000" channel="Live 2.mewatch">
         <title>No Programme available now. Next Broadcast on 5th December, Saturday 12pm. Singlife Nations Cup 2026: 3rd-4th Placing Game - Malaysia vs United Arab Emirates</title>
     </programme>
-    <programme start="20261205040000 +0000" stop="20261205073000 +0000" channel="Live 2.mewatch">
+    <programme start="20261205040000 +0000" stop="20261205060000 +0000" channel="Live 2.mewatch">
         <title>Singlife Nations Cup 2026: 3rd-4th Placing Game - Malaysia vs United Arab Emirates</title>
     </programme>
-    <programme start="20261205073000 +0000" stop="20261205090000 +0000" channel="Live 2.mewatch">
-        <title>Singlife Nations Cup 2026: Closing Ceremony</title>
-    </programme>
-    <programme start="20261205090000 +0000" stop="20261205110000 +0000" channel="Live 2.mewatch">
+    <programme start="20261205060000 +0000" stop="20261205073000 +0000" channel="Live 2.mewatch">
         <title>Singlife Nations Cup 2026: Final - Samoa vs Singapore</title>
+    </programme>
+    <programme start="20261205073000 +0000" stop="20261205110000 +0000" channel="Live 2.mewatch">
+        <title>Singlife Nations Cup 2026: Closing Ceremony</title>
     </programme>
     <programme start="20261205110000 +0000" stop="20261205160000 +0000" channel="Live 2.mewatch">
         <title>No Programme available now. Next Broadcast on 9th December, Wednesday 7.30pm. ASEAN Shopee Cup™ 2026/2027: Tampines Rovers vs Ho Chi Minh City Police</title>

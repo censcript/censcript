@@ -346,9 +346,6 @@
     <programme start="20261207000000 +0000" stop="20261206235959 +0000" channel="862837.shahid">
         <title>Al Irtidad Sharqan - Episode 2111</title>
     </programme>
-    <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="49923088717401.shahid">
-        <title>TV guide is not available</title>
-    </programme>
     <programme start="20261205000000 +0000" stop="20261205001238 +0000" channel="992538.shahid">
         <title>El Le&#039;ba: El Le’b Ma&#039; El Kobar Season 3 Episode 18</title>
     </programme>
@@ -577,6 +574,9 @@
     <programme start="20261206233605 +0000" stop="20261206235959 +0000" channel="992538.shahid">
         <title>El Le&#039;ba: Dawri El Abtal Season 4 Episode 8</title>
     </programme>
+    <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="49923088717401.shahid">
+        <title>TV guide is not available</title>
+    </programme>
     <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="49923086870104.shahid">
         <title>TV guide is not available</title>
     </programme>
@@ -585,6 +585,195 @@
     </programme>
     <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="946948.shahid">
         <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205000000 +0000" stop="20261205003000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205003000 +0000" stop="20261205010000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205010000 +0000" stop="20261205013000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205013000 +0000" stop="20261205020000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205020000 +0000" stop="20261205023000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205023000 +0000" stop="20261205030000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205030000 +0000" stop="20261205033000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205033000 +0000" stop="20261205040000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205040000 +0000" stop="20261205043000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205043000 +0000" stop="20261205050000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205050000 +0000" stop="20261205053000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205060000 +0000" stop="20261205070000 +0000" channel="387288.shahid">
+        <title>03-10-2022</title>
+    </programme>
+    <programme start="20261205070000 +0000" stop="20261205073000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205073000 +0000" stop="20261205080000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205080000 +0000" stop="20261205083000 +0000" channel="387288.shahid">
+        <title>03-10-2022</title>
+    </programme>
+    <programme start="20261205083000 +0000" stop="20261205090000 +0000" channel="387288.shahid">
+        <title>03-10-2022</title>
+    </programme>
+    <programme start="20261205090000 +0000" stop="20261205110000 +0000" channel="387288.shahid">
+        <title>Studio Al Hadath</title>
+    </programme>
+    <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205120000 +0000" stop="20261205130000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205130000 +0000" stop="20261205140000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205140000 +0000" stop="20261205143000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205143000 +0000" stop="20261205150000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205150000 +0000" stop="20261205160000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205160000 +0000" stop="20261205170000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205170000 +0000" stop="20261205190000 +0000" channel="387288.shahid">
+        <title>Al Akhbar Al Layla</title>
+    </programme>
+    <programme start="20261205190000 +0000" stop="20261205210000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205210000 +0000" stop="20261205220000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205220000 +0000" stop="20261205230000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205230000 +0000" stop="20261205233000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261205233000 +0000" stop="20261206000000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206000000 +0000" stop="20261206003000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206003000 +0000" stop="20261206010000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206013000 +0000" stop="20261206020000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206020000 +0000" stop="20261206023000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206023000 +0000" stop="20261206030000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206030000 +0000" stop="20261206033000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206033000 +0000" stop="20261206040000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206040000 +0000" stop="20261206043000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206043000 +0000" stop="20261206050000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206050000 +0000" stop="20261206053000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206053000 +0000" stop="20261206060000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206060000 +0000" stop="20261206070000 +0000" channel="387288.shahid">
+        <title>03-10-2022</title>
+    </programme>
+    <programme start="20261206070000 +0000" stop="20261206073000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206073000 +0000" stop="20261206080000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206080000 +0000" stop="20261206083000 +0000" channel="387288.shahid">
+        <title>03-10-2022</title>
+    </programme>
+    <programme start="20261206083000 +0000" stop="20261206090000 +0000" channel="387288.shahid">
+        <title>03-10-2022</title>
+    </programme>
+    <programme start="20261206090000 +0000" stop="20261206110000 +0000" channel="387288.shahid">
+        <title>Studio Al Hadath</title>
+    </programme>
+    <programme start="20261206110000 +0000" stop="20261206120000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206120000 +0000" stop="20261206130000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206140000 +0000" stop="20261206143000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206143000 +0000" stop="20261206150000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206150000 +0000" stop="20261206160000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="387288.shahid">
+        <title>Al Akhbar Al Layla</title>
+    </programme>
+    <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261206233000 +0000" stop="20261207000000 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
+    </programme>
+    <programme start="20261207000000 +0000" stop="20261206235959 +0000" channel="387288.shahid">
+        <title>Al Hadath News</title>
     </programme>
     <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="995495.shahid">
         <title>TV guide is not available</title>
@@ -1225,6 +1414,12 @@
     <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="946945.shahid">
         <title>TV guide is not available</title>
     </programme>
+    <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="1005232.shahid">
+        <title>TV guide is not available</title>
+    </programme>
+    <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="49923088781412.shahid">
+        <title>TV guide is not available</title>
+    </programme>
     <programme start="20261205000000 +0000" stop="20261205000500 +0000" channel="387238.shahid">
         <title>Musabaqat Al Comedia Season 2 Episode 2</title>
     </programme>
@@ -1246,116 +1441,65 @@
     <programme start="20261205051600 +0000" stop="20261205053500 +0000" channel="387238.shahid">
         <title>Rehla Fi Seerat Al Nabi Season 1 Episode 11</title>
     </programme>
-    <programme start="20261205053500 +0000" stop="20261205055400 +0000" channel="387238.shahid">
+    <programme start="20261205053500 +0000" stop="20261205055500 +0000" channel="387238.shahid">
         <title>Malek Bel Taweela Season 8 Episode 11</title>
     </programme>
-    <programme start="20261205055400 +0000" stop="20261205060000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205060000 +0000" stop="20261205065400 +0000" channel="387238.shahid">
+    <programme start="20261205055500 +0000" stop="20261205070000 +0000" channel="387238.shahid">
         <title>Musabaqat Al Comedia Season 2 Episode 2</title>
     </programme>
-    <programme start="20261205065400 +0000" stop="20261205070000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205070000 +0000" stop="20261205080000 +0000" channel="387238.shahid">
+        <title>The Floor: Al Ard Lak Eksabha Season 1 Episode 4</title>
     </programme>
-    <programme start="20261205070000 +0000" stop="20261205075500 +0000" channel="387238.shahid">
-        <title>The Floor: Al Ard Lak Eksabha</title>
+    <programme start="20261205080000 +0000" stop="20261205090500 +0000" channel="387238.shahid">
+        <title>Min Ela Season 4 Episode 12</title>
     </programme>
-    <programme start="20261205075500 +0000" stop="20261205080000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205080000 +0000" stop="20261205085100 +0000" channel="387238.shahid">
-        <title>Min Ela</title>
-    </programme>
-    <programme start="20261205085100 +0000" stop="20261205090000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205090000 +0000" stop="20261205094600 +0000" channel="387238.shahid">
+    <programme start="20261205090500 +0000" stop="20261205100000 +0000" channel="387238.shahid">
         <title>Al Liqaa Min Al Sifr Season 8 Episode 20</title>
     </programme>
-    <programme start="20261205094600 +0000" stop="20261205100000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205100000 +0000" stop="20261205105300 +0000" channel="387238.shahid">
+    <programme start="20261205100000 +0000" stop="20261205110000 +0000" channel="387238.shahid">
         <title>Ard Al Million Season 2 Episode 12</title>
     </programme>
-    <programme start="20261205105300 +0000" stop="20261205110000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205110000 +0000" stop="20261205124900 +0000" channel="387238.shahid">
+    <programme start="20261205110000 +0000" stop="20261205130000 +0000" channel="387238.shahid">
         <title>MBC Fi Osbou&#039;</title>
     </programme>
-    <programme start="20261205124900 +0000" stop="20261205130000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205130000 +0000" stop="20261205145000 +0000" channel="387238.shahid">
+    <programme start="20261205130000 +0000" stop="20261205150500 +0000" channel="387238.shahid">
         <title>In Adat Fahiya Lak</title>
     </programme>
-    <programme start="20261205145000 +0000" stop="20261205153000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205150500 +0000" stop="20261205155500 +0000" channel="387238.shahid">
+        <title>Musabaqat Al Comedia Season 2 Episode 2</title>
     </programme>
-    <programme start="20261205153000 +0000" stop="20261205164100 +0000" channel="387238.shahid">
+    <programme start="20261205155500 +0000" stop="20261205171500 +0000" channel="387238.shahid">
         <title>Big Time Podcast Season 1 Episode 26</title>
     </programme>
-    <programme start="20261205164100 +0000" stop="20261205170000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205170000 +0000" stop="20261205174600 +0000" channel="387238.shahid">
+    <programme start="20261205171500 +0000" stop="20261205180000 +0000" channel="387238.shahid">
         <title>Al Liqaa Min Al Sifr Season 8 Episode 20</title>
-    </programme>
-    <programme start="20261205174600 +0000" stop="20261205180000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
     </programme>
     <programme start="20261205180000 +0000" stop="20261205183000 +0000" channel="387238.shahid">
         <title>Al Akhbar MBC</title>
     </programme>
-    <programme start="20261205183000 +0000" stop="20261205194900 +0000" channel="387238.shahid">
-        <title>Top Chef VIP</title>
+    <programme start="20261205183000 +0000" stop="20261205200000 +0000" channel="387238.shahid">
+        <title>Top Chef VIP Season 1 Episode 1</title>
     </programme>
-    <programme start="20261205194900 +0000" stop="20261205200000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205200000 +0000" stop="20261205212200 +0000" channel="387238.shahid">
+    <programme start="20261205200000 +0000" stop="20261205213100 +0000" channel="387238.shahid">
         <title>Nadeena</title>
     </programme>
-    <programme start="20261205212200 +0000" stop="20261205213000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205213100 +0000" stop="20261205224000 +0000" channel="387238.shahid">
+        <title>The Floor: Al Ard Lak Eksabha Season 1 Episode 4</title>
     </programme>
-    <programme start="20261205213000 +0000" stop="20261205222200 +0000" channel="387238.shahid">
-        <title>The Floor: Al Ard Lak Eksabha</title>
-    </programme>
-    <programme start="20261205222200 +0000" stop="20261205223000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205223000 +0000" stop="20261206002100 +0000" channel="387238.shahid">
+    <programme start="20261205224000 +0000" stop="20261206004500 +0000" channel="387238.shahid">
         <title>In Adat Fahiya Lak</title>
     </programme>
-    <programme start="20261206002100 +0000" stop="20261206010000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261206004500 +0000" stop="20261206015500 +0000" channel="387238.shahid">
+        <title>Min Ela Season 4 Episode 12</title>
     </programme>
-    <programme start="20261206010000 +0000" stop="20261206015100 +0000" channel="387238.shahid">
-        <title>Min Ela</title>
+    <programme start="20261206015500 +0000" stop="20261206033000 +0000" channel="387238.shahid">
+        <title>Top Chef VIP Season 1 Episode 1</title>
     </programme>
-    <programme start="20261206015100 +0000" stop="20261206020000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206020000 +0000" stop="20261206032000 +0000" channel="387238.shahid">
-        <title>Top Chef VIP</title>
-    </programme>
-    <programme start="20261206032000 +0000" stop="20261206033000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206033000 +0000" stop="20261206044900 +0000" channel="387238.shahid">
+    <programme start="20261206033000 +0000" stop="20261206050000 +0000" channel="387238.shahid">
         <title>Nadeena</title>
     </programme>
-    <programme start="20261206044900 +0000" stop="20261206050000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206050000 +0000" stop="20261206055100 +0000" channel="387238.shahid">
-        <title>The Floor: Al Ard Lak Eksabha</title>
-    </programme>
-    <programme start="20261206055100 +0000" stop="20261206060000 +0000" channel="387238.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261206050000 +0000" stop="20261206060000 +0000" channel="387238.shahid">
+        <title>The Floor: Al Ard Lak Eksabha Season 1 Episode 4</title>
     </programme>
     <programme start="20261206060000 +0000" stop="20261206063000 +0000" channel="387238.shahid">
         <title>Al Madeena Al Ba&#039;eeda Season 3 Episode 361</title>
@@ -1425,219 +1569,6 @@
     </programme>
     <programme start="20261206233000 +0000" stop="20261206235959 +0000" channel="387238.shahid">
         <title>Ahla Naseeb Season 1 Episode 44</title>
-    </programme>
-    <programme start="20261205000000 +0000" stop="20261205001500 +0000" channel="387294.shahid">
-        <title>H Daboor</title>
-    </programme>
-    <programme start="20261205001500 +0000" stop="20261205014500 +0000" channel="387294.shahid">
-        <title>Top Chef VIP Season 1 Episode 1</title>
-    </programme>
-    <programme start="20261205014500 +0000" stop="20261205031000 +0000" channel="387294.shahid">
-        <title>Kalam Nawa&#039;em Season 23 Episode 2</title>
-    </programme>
-    <programme start="20261205031000 +0000" stop="20261205041000 +0000" channel="387294.shahid">
-        <title> Season 2025 Episode 1</title>
-    </programme>
-    <programme start="20261205041000 +0000" stop="20261205051000 +0000" channel="387294.shahid">
-        <title>The Floor: Al Ard Lak Eksabha Season 1 Episode 4</title>
-    </programme>
-    <programme start="20261205051000 +0000" stop="20261205061000 +0000" channel="387294.shahid">
-        <title>Musabaqat Al Comedia Season 2 Episode 2</title>
-    </programme>
-    <programme start="20261205061000 +0000" stop="20261205072400 +0000" channel="387294.shahid">
-        <title>Kalam Nawa&#039;em Season 23 Episode 2</title>
-    </programme>
-    <programme start="20261205072400 +0000" stop="20261205073500 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205073500 +0000" stop="20261205075400 +0000" channel="387294.shahid">
-        <title>Studio 23 Season 3 Episode 9</title>
-    </programme>
-    <programme start="20261205075400 +0000" stop="20261205080000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205080000 +0000" stop="20261205090400 +0000" channel="387294.shahid">
-        <title>Big Time Podcast Season 1 Episode 26</title>
-    </programme>
-    <programme start="20261205090400 +0000" stop="20261205092000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205092000 +0000" stop="20261205101200 +0000" channel="387294.shahid">
-        <title>The Floor: Al Ard Lak Eksabha</title>
-    </programme>
-    <programme start="20261205101200 +0000" stop="20261205103000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205103000 +0000" stop="20261205114700 +0000" channel="387294.shahid">
-        <title>Top Chef VIP</title>
-    </programme>
-    <programme start="20261205114700 +0000" stop="20261205120000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205120000 +0000" stop="20261205122400 +0000" channel="387294.shahid">
-        <title>Hamed Hilou Season 7 Episode 10</title>
-    </programme>
-    <programme start="20261205122400 +0000" stop="20261205123000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205123000 +0000" stop="20261205124800 +0000" channel="387294.shahid">
-        <title>Studio 23 Season 3 Episode 10</title>
-    </programme>
-    <programme start="20261205124800 +0000" stop="20261205130000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205130000 +0000" stop="20261205144200 +0000" channel="387294.shahid">
-        <title>In Adat Fahiya Lak</title>
-    </programme>
-    <programme start="20261205144200 +0000" stop="20261205145000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205145000 +0000" stop="20261205153300 +0000" channel="387294.shahid">
-        <title>Ghannili Bil Jaw Season 1 Episode 5</title>
-    </programme>
-    <programme start="20261205153300 +0000" stop="20261205154000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205154000 +0000" stop="20261205164400 +0000" channel="387294.shahid">
-        <title>Big Time Podcast Season 1 Episode 26</title>
-    </programme>
-    <programme start="20261205164400 +0000" stop="20261205170000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205170000 +0000" stop="20261205175100 +0000" channel="387294.shahid">
-        <title>The Floor: Al Ard Lak Eksabha</title>
-    </programme>
-    <programme start="20261205175100 +0000" stop="20261205180000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205180000 +0000" stop="20261205185700 +0000" channel="387294.shahid">
-        <title>Shat Bahr Al Hawa: Stars On Board Season 9 Episode 9</title>
-    </programme>
-    <programme start="20261205185700 +0000" stop="20261205190500 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205190500 +0000" stop="20261205193800 +0000" channel="387294.shahid">
-        <title>Secret Dinner Club Season 1 Episode 6</title>
-    </programme>
-    <programme start="20261205193800 +0000" stop="20261205200000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205200000 +0000" stop="20261205214400 +0000" channel="387294.shahid">
-        <title>The Water Diviner</title>
-    </programme>
-    <programme start="20261205214400 +0000" stop="20261205220000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205220000 +0000" stop="20261205225000 +0000" channel="387294.shahid">
-        <title> Season 2025 Episode 1</title>
-    </programme>
-    <programme start="20261205225000 +0000" stop="20261205230000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205230000 +0000" stop="20261206004200 +0000" channel="387294.shahid">
-        <title>In Adat Fahiya Lak</title>
-    </programme>
-    <programme start="20261206004200 +0000" stop="20261206010000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206010000 +0000" stop="20261206015200 +0000" channel="387294.shahid">
-        <title>Musabaqat Al Comedia Season 2 Episode 2</title>
-    </programme>
-    <programme start="20261206015200 +0000" stop="20261206020000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206020000 +0000" stop="20261206031700 +0000" channel="387294.shahid">
-        <title>Top Chef VIP</title>
-    </programme>
-    <programme start="20261206031700 +0000" stop="20261206033000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206033000 +0000" stop="20261206044400 +0000" channel="387294.shahid">
-        <title>Kalam Nawa&#039;em Season 23 Episode 2</title>
-    </programme>
-    <programme start="20261206044400 +0000" stop="20261206050000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206050000 +0000" stop="20261206055600 +0000" channel="387294.shahid">
-        <title>Shat Bahr Al Hawa: Stars On Board Season 9 Episode 9</title>
-    </programme>
-    <programme start="20261206055600 +0000" stop="20261206060500 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206060500 +0000" stop="20261206070000 +0000" channel="387294.shahid">
-        <title>A&#039;elati Tarbah</title>
-    </programme>
-    <programme start="20261206070000 +0000" stop="20261206075500 +0000" channel="387294.shahid">
-        <title>Dahab Ghali Season 1 Episode 8</title>
-    </programme>
-    <programme start="20261206075500 +0000" stop="20261206085000 +0000" channel="387294.shahid">
-        <title>El Sitt Monalisa Season 1 Episode 14</title>
-    </programme>
-    <programme start="20261206085000 +0000" stop="20261206092300 +0000" channel="387294.shahid">
-        <title>Al Abqari Season 1 Episode 45</title>
-    </programme>
-    <programme start="20261206092300 +0000" stop="20261206100000 +0000" channel="387294.shahid">
-        <title>Al Abqari Season 1 Episode 46</title>
-    </programme>
-    <programme start="20261206100000 +0000" stop="20261206110000 +0000" channel="387294.shahid">
-        <title>Akher Riyal Season 1 Episode 1</title>
-    </programme>
-    <programme start="20261206110000 +0000" stop="20261206120300 +0000" channel="387294.shahid">
-        <title>Khareef Al Qalb Season 1 Episode 56</title>
-    </programme>
-    <programme start="20261206120300 +0000" stop="20261206130000 +0000" channel="387294.shahid">
-        <title>Khareef Al Qalb Season 1 Episode 57</title>
-    </programme>
-    <programme start="20261206130000 +0000" stop="20261206135300 +0000" channel="387294.shahid">
-        <title>Dahab Ghali Season 1 Episode 9</title>
-    </programme>
-    <programme start="20261206135300 +0000" stop="20261206140000 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206140000 +0000" stop="20261206150000 +0000" channel="387294.shahid">
-        <title>El Sitt Monalisa Season 1 Episode 15</title>
-    </programme>
-    <programme start="20261206150000 +0000" stop="20261206154500 +0000" channel="387294.shahid">
-        <title>Confession Season 1 Episode 1</title>
-    </programme>
-    <programme start="20261206154500 +0000" stop="20261206155500 +0000" channel="387294.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206155500 +0000" stop="20261206163000 +0000" channel="387294.shahid">
-        <title>Al Abqari Season 1 Episode 47</title>
-    </programme>
-    <programme start="20261206163000 +0000" stop="20261206170500 +0000" channel="387294.shahid">
-        <title>Al Abqari Season 1 Episode 48</title>
-    </programme>
-    <programme start="20261206170500 +0000" stop="20261206180000 +0000" channel="387294.shahid">
-        <title>A&#039;elati Tarbah</title>
-    </programme>
-    <programme start="20261206180000 +0000" stop="20261206190500 +0000" channel="387294.shahid">
-        <title>Sharara  </title>
-    </programme>
-    <programme start="20261206190500 +0000" stop="20261206203000 +0000" channel="387294.shahid">
-        <title>Kalam Nawa&#039;em Season 23 Episode 3</title>
-    </programme>
-    <programme start="20261206203000 +0000" stop="20261206212500 +0000" channel="387294.shahid">
-        <title>Moftaraq Toroq Season 1 Episode 43</title>
-    </programme>
-    <programme start="20261206212500 +0000" stop="20261206221500 +0000" channel="387294.shahid">
-        <title>A&#039;elati Tarbah</title>
-    </programme>
-    <programme start="20261206221500 +0000" stop="20261206225500 +0000" channel="387294.shahid">
-        <title>Dahab Ghali Season 1 Episode 9</title>
-    </programme>
-    <programme start="20261206225500 +0000" stop="20261206234500 +0000" channel="387294.shahid">
-        <title>El Sitt Monalisa Season 1 Episode 15</title>
-    </programme>
-    <programme start="20261206234500 +0000" stop="20261206235959 +0000" channel="387294.shahid">
-        <title>Confession Season 1 Episode 1</title>
-    </programme>
-    <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="1005232.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="49923088781412.shahid">
-        <title>TV guide is not available</title>
     </programme>
     <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="946946.shahid">
         <title>TV guide is not available</title>
@@ -3925,451 +3856,370 @@
     <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="986346.shahid">
         <title>TV guide is not available</title>
     </programme>
-    <programme start="20261205000000 +0000" stop="20261205003000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261205000000 +0000" stop="20261205001500 +0000" channel="387294.shahid">
+        <title>H Daboor</title>
     </programme>
-    <programme start="20261205003000 +0000" stop="20261205010000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261205001500 +0000" stop="20261205014500 +0000" channel="387294.shahid">
+        <title>Top Chef VIP Season 1 Episode 1</title>
     </programme>
-    <programme start="20261205010000 +0000" stop="20261205012500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261205014500 +0000" stop="20261205031000 +0000" channel="387294.shahid">
+        <title>Kalam Nawa&#039;em Season 23 Episode 2</title>
     </programme>
-    <programme start="20261205012500 +0000" stop="20261205013000 +0000" channel="387288.shahid">
+    <programme start="20261205031000 +0000" stop="20261205041000 +0000" channel="387294.shahid">
+        <title> Season 2025 Episode 1</title>
+    </programme>
+    <programme start="20261205041000 +0000" stop="20261205051000 +0000" channel="387294.shahid">
+        <title>The Floor: Al Ard Lak Eksabha Season 1 Episode 4</title>
+    </programme>
+    <programme start="20261205051000 +0000" stop="20261205061000 +0000" channel="387294.shahid">
+        <title>Musabaqat Al Comedia Season 2 Episode 2</title>
+    </programme>
+    <programme start="20261205061000 +0000" stop="20261205073500 +0000" channel="387294.shahid">
+        <title>Kalam Nawa&#039;em Season 23 Episode 2</title>
+    </programme>
+    <programme start="20261205073500 +0000" stop="20261205080000 +0000" channel="387294.shahid">
+        <title>Studio 23 Season 3 Episode 9</title>
+    </programme>
+    <programme start="20261205080000 +0000" stop="20261205092000 +0000" channel="387294.shahid">
+        <title>Big Time Podcast Season 1 Episode 26</title>
+    </programme>
+    <programme start="20261205092000 +0000" stop="20261205102500 +0000" channel="387294.shahid">
+        <title>The Floor: Al Ard Lak Eksabha Season 1 Episode 4</title>
+    </programme>
+    <programme start="20261205102500 +0000" stop="20261205120000 +0000" channel="387294.shahid">
+        <title>Top Chef VIP Season 1 Episode 1</title>
+    </programme>
+    <programme start="20261205120000 +0000" stop="20261205123000 +0000" channel="387294.shahid">
+        <title>Hamed Hilou Season 7 Episode 10</title>
+    </programme>
+    <programme start="20261205123000 +0000" stop="20261205130000 +0000" channel="387294.shahid">
+        <title>Studio 23 Season 3 Episode 10</title>
+    </programme>
+    <programme start="20261205130000 +0000" stop="20261205145000 +0000" channel="387294.shahid">
+        <title>In Adat Fahiya Lak</title>
+    </programme>
+    <programme start="20261205145000 +0000" stop="20261205154000 +0000" channel="387294.shahid">
+        <title>Ghannili Bil Jaw Season 1 Episode 5</title>
+    </programme>
+    <programme start="20261205154000 +0000" stop="20261205170000 +0000" channel="387294.shahid">
+        <title>Big Time Podcast Season 1 Episode 26</title>
+    </programme>
+    <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="387294.shahid">
+        <title>The Floor: Al Ard Lak Eksabha Season 1 Episode 4</title>
+    </programme>
+    <programme start="20261205180000 +0000" stop="20261205190500 +0000" channel="387294.shahid">
+        <title>Shat Bahr Al Hawa: Stars On Board Season 9 Episode 9</title>
+    </programme>
+    <programme start="20261205190500 +0000" stop="20261205195500 +0000" channel="387294.shahid">
+        <title>Secret Dinner Club Season 1 Episode 6</title>
+    </programme>
+    <programme start="20261205195500 +0000" stop="20261205220000 +0000" channel="387294.shahid">
+        <title>The Water Diviner</title>
+    </programme>
+    <programme start="20261205220000 +0000" stop="20261205230000 +0000" channel="387294.shahid">
+        <title> Season 2025 Episode 1</title>
+    </programme>
+    <programme start="20261205230000 +0000" stop="20261206010000 +0000" channel="387294.shahid">
+        <title>In Adat Fahiya Lak</title>
+    </programme>
+    <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="387294.shahid">
+        <title>Musabaqat Al Comedia Season 2 Episode 2</title>
+    </programme>
+    <programme start="20261206020000 +0000" stop="20261206033000 +0000" channel="387294.shahid">
+        <title>Top Chef VIP Season 1 Episode 1</title>
+    </programme>
+    <programme start="20261206033000 +0000" stop="20261206050000 +0000" channel="387294.shahid">
+        <title>Kalam Nawa&#039;em Season 23 Episode 2</title>
+    </programme>
+    <programme start="20261206050000 +0000" stop="20261206060500 +0000" channel="387294.shahid">
+        <title>Shat Bahr Al Hawa: Stars On Board Season 9 Episode 9</title>
+    </programme>
+    <programme start="20261206060500 +0000" stop="20261206070000 +0000" channel="387294.shahid">
+        <title>A&#039;elati Tarbah</title>
+    </programme>
+    <programme start="20261206070000 +0000" stop="20261206075500 +0000" channel="387294.shahid">
+        <title>Dahab Ghali Season 1 Episode 8</title>
+    </programme>
+    <programme start="20261206075500 +0000" stop="20261206085000 +0000" channel="387294.shahid">
+        <title>El Sitt Monalisa Season 1 Episode 14</title>
+    </programme>
+    <programme start="20261206085000 +0000" stop="20261206092300 +0000" channel="387294.shahid">
+        <title>Al Abqari Season 1 Episode 45</title>
+    </programme>
+    <programme start="20261206092300 +0000" stop="20261206100000 +0000" channel="387294.shahid">
+        <title>Al Abqari Season 1 Episode 46</title>
+    </programme>
+    <programme start="20261206100000 +0000" stop="20261206110000 +0000" channel="387294.shahid">
+        <title>Akher Riyal Season 1 Episode 1</title>
+    </programme>
+    <programme start="20261206110000 +0000" stop="20261206120300 +0000" channel="387294.shahid">
+        <title>Khareef Al Qalb Season 1 Episode 56</title>
+    </programme>
+    <programme start="20261206120300 +0000" stop="20261206130000 +0000" channel="387294.shahid">
+        <title>Khareef Al Qalb Season 1 Episode 57</title>
+    </programme>
+    <programme start="20261206130000 +0000" stop="20261206135300 +0000" channel="387294.shahid">
+        <title>Dahab Ghali Season 1 Episode 9</title>
+    </programme>
+    <programme start="20261206135300 +0000" stop="20261206140000 +0000" channel="387294.shahid">
         <title>TV guide is not available</title>
     </programme>
-    <programme start="20261205013000 +0000" stop="20261205015500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261206140000 +0000" stop="20261206150000 +0000" channel="387294.shahid">
+        <title>El Sitt Monalisa Season 1 Episode 15</title>
     </programme>
-    <programme start="20261205015500 +0000" stop="20261205020000 +0000" channel="387288.shahid">
+    <programme start="20261206150000 +0000" stop="20261206154500 +0000" channel="387294.shahid">
+        <title>Confession Season 1 Episode 1</title>
+    </programme>
+    <programme start="20261206154500 +0000" stop="20261206155500 +0000" channel="387294.shahid">
         <title>TV guide is not available</title>
     </programme>
-    <programme start="20261205020000 +0000" stop="20261205022500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261206155500 +0000" stop="20261206163000 +0000" channel="387294.shahid">
+        <title>Al Abqari Season 1 Episode 47</title>
     </programme>
-    <programme start="20261205022500 +0000" stop="20261205023000 +0000" channel="387288.shahid">
+    <programme start="20261206163000 +0000" stop="20261206170500 +0000" channel="387294.shahid">
+        <title>Al Abqari Season 1 Episode 48</title>
+    </programme>
+    <programme start="20261206170500 +0000" stop="20261206180000 +0000" channel="387294.shahid">
+        <title>A&#039;elati Tarbah</title>
+    </programme>
+    <programme start="20261206180000 +0000" stop="20261206190500 +0000" channel="387294.shahid">
+        <title>Sharara  </title>
+    </programme>
+    <programme start="20261206190500 +0000" stop="20261206203000 +0000" channel="387294.shahid">
+        <title>Kalam Nawa&#039;em Season 23 Episode 3</title>
+    </programme>
+    <programme start="20261206203000 +0000" stop="20261206212500 +0000" channel="387294.shahid">
+        <title>Moftaraq Toroq Season 1 Episode 43</title>
+    </programme>
+    <programme start="20261206212500 +0000" stop="20261206221500 +0000" channel="387294.shahid">
+        <title>A&#039;elati Tarbah</title>
+    </programme>
+    <programme start="20261206221500 +0000" stop="20261206225500 +0000" channel="387294.shahid">
+        <title>Dahab Ghali Season 1 Episode 9</title>
+    </programme>
+    <programme start="20261206225500 +0000" stop="20261206234500 +0000" channel="387294.shahid">
+        <title>El Sitt Monalisa Season 1 Episode 15</title>
+    </programme>
+    <programme start="20261206234500 +0000" stop="20261206235959 +0000" channel="387294.shahid">
+        <title>Confession Season 1 Episode 1</title>
+    </programme>
+    <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="388566.shahid">
         <title>TV guide is not available</title>
     </programme>
-    <programme start="20261205023000 +0000" stop="20261205025500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261205025500 +0000" stop="20261205030000 +0000" channel="387288.shahid">
+    <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="1029746.shahid">
         <title>TV guide is not available</title>
     </programme>
-    <programme start="20261205030000 +0000" stop="20261205032500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261205032500 +0000" stop="20261205033000 +0000" channel="387288.shahid">
+    <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="946938.shahid">
         <title>TV guide is not available</title>
     </programme>
-    <programme start="20261205033000 +0000" stop="20261205035500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261205000000 +0000" stop="20261205021344 +0000" channel="989622.shahid">
+        <title>Wahed Min El Nas</title>
     </programme>
-    <programme start="20261205035500 +0000" stop="20261205040000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205021344 +0000" stop="20261205042408 +0000" channel="989622.shahid">
+        <title>La Tarago&#039; Wa La Esteslam: El Qabda El Damiya</title>
     </programme>
-    <programme start="20261205040000 +0000" stop="20261205042500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261205042408 +0000" stop="20261205062209 +0000" channel="989622.shahid">
+        <title>Amir El Behar</title>
     </programme>
-    <programme start="20261205042500 +0000" stop="20261205043000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205062209 +0000" stop="20261205072739 +0000" channel="989622.shahid">
+        <title>Anakeed Season 1 Episode 24</title>
     </programme>
-    <programme start="20261205043000 +0000" stop="20261205045500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261205072739 +0000" stop="20261205095604 +0000" channel="989622.shahid">
+        <title>Wahed Min El Nas</title>
     </programme>
-    <programme start="20261205045500 +0000" stop="20261205050000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205095604 +0000" stop="20261205120628 +0000" channel="989622.shahid">
+        <title>La Tarago&#039; Wa La Esteslam: El Qabda El Damiya</title>
     </programme>
-    <programme start="20261205050000 +0000" stop="20261205052500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261205120628 +0000" stop="20261205140430 +0000" channel="989622.shahid">
+        <title>Amir El Behar</title>
     </programme>
-    <programme start="20261205052500 +0000" stop="20261205053000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205140430 +0000" stop="20261205150621 +0000" channel="989622.shahid">
+        <title>Anakeed Season 1 Episode 25</title>
     </programme>
-    <programme start="20261205053000 +0000" stop="20261205055500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261205150621 +0000" stop="20261205165345 +0000" channel="989622.shahid">
+        <title>Shagee&#039; El Cima</title>
     </programme>
-    <programme start="20261205055500 +0000" stop="20261205060000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205165345 +0000" stop="20261205183550 +0000" channel="989622.shahid">
+        <title>Adrenalin</title>
     </programme>
-    <programme start="20261205060000 +0000" stop="20261205064900 +0000" channel="387288.shahid">
-        <title>03-10-2022</title>
+    <programme start="20261205183550 +0000" stop="20261205203254 +0000" channel="989622.shahid">
+        <title>Wesh Egram</title>
     </programme>
-    <programme start="20261205064900 +0000" stop="20261205070000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205203254 +0000" stop="20261205213445 +0000" channel="989622.shahid">
+        <title>Anakeed Season 1 Episode 25</title>
     </programme>
-    <programme start="20261205070000 +0000" stop="20261205072500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261205213445 +0000" stop="20261205232209 +0000" channel="989622.shahid">
+        <title>Shagee&#039; El Cima</title>
     </programme>
-    <programme start="20261205072500 +0000" stop="20261205073000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205232209 +0000" stop="20261206010415 +0000" channel="989622.shahid">
+        <title>Adrenalin</title>
     </programme>
-    <programme start="20261205073000 +0000" stop="20261205075500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261206010415 +0000" stop="20261206030116 +0000" channel="989622.shahid">
+        <title>Wesh Egram</title>
     </programme>
-    <programme start="20261205075500 +0000" stop="20261205080000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261206030116 +0000" stop="20261206040308 +0000" channel="989622.shahid">
+        <title>Anakeed Season 1 Episode 25</title>
     </programme>
-    <programme start="20261205080000 +0000" stop="20261205082500 +0000" channel="387288.shahid">
-        <title>03-10-2022</title>
+    <programme start="20261206040308 +0000" stop="20261206055032 +0000" channel="989622.shahid">
+        <title>Shagee&#039; El Cima</title>
     </programme>
-    <programme start="20261205082500 +0000" stop="20261205083000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261206055032 +0000" stop="20261206073238 +0000" channel="989622.shahid">
+        <title>Adrenalin</title>
     </programme>
-    <programme start="20261205083000 +0000" stop="20261205085200 +0000" channel="387288.shahid">
-        <title>03-10-2022</title>
+    <programme start="20261206073238 +0000" stop="20261206092940 +0000" channel="989622.shahid">
+        <title>Wesh Egram</title>
     </programme>
-    <programme start="20261205085200 +0000" stop="20261205090000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261206092940 +0000" stop="20261206103131 +0000" channel="989622.shahid">
+        <title>Anakeed Season 1 Episode 25</title>
     </programme>
-    <programme start="20261205090000 +0000" stop="20261205103900 +0000" channel="387288.shahid">
-        <title>Studio Al Hadath</title>
+    <programme start="20261206103131 +0000" stop="20261206121855 +0000" channel="989622.shahid">
+        <title>Shagee&#039; El Cima</title>
     </programme>
-    <programme start="20261205103900 +0000" stop="20261205110000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261206121855 +0000" stop="20261206140101 +0000" channel="989622.shahid">
+        <title>Adrenalin</title>
     </programme>
-    <programme start="20261205110000 +0000" stop="20261205115100 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261206140101 +0000" stop="20261206162926 +0000" channel="989622.shahid">
+        <title>Wahed Min El Nas</title>
     </programme>
-    <programme start="20261205115100 +0000" stop="20261205120000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261206162926 +0000" stop="20261206173150 +0000" channel="989622.shahid">
+        <title>Anakeed Season 1 Episode 16</title>
     </programme>
-    <programme start="20261205120000 +0000" stop="20261205125200 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261206173150 +0000" stop="20261206190708 +0000" channel="989622.shahid">
+        <title>Asrar El Banat</title>
     </programme>
-    <programme start="20261205125200 +0000" stop="20261205130000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261206190708 +0000" stop="20261206212106 +0000" channel="989622.shahid">
+        <title>Film Thaqafi</title>
     </programme>
-    <programme start="20261205130000 +0000" stop="20261205135000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
+    <programme start="20261206212106 +0000" stop="20261206234930 +0000" channel="989622.shahid">
+        <title>Wahed Min El Nas</title>
     </programme>
-    <programme start="20261205135000 +0000" stop="20261205140000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261206234930 +0000" stop="20261206235959 +0000" channel="989622.shahid">
+        <title>Anakeed Season 1 Episode 16</title>
     </programme>
-    <programme start="20261205140000 +0000" stop="20261205142500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261205142500 +0000" stop="20261205143000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205143000 +0000" stop="20261205145500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261205145500 +0000" stop="20261205150000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205150000 +0000" stop="20261205155100 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261205155100 +0000" stop="20261205160000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205160000 +0000" stop="20261205164700 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261205164700 +0000" stop="20261205170000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205170000 +0000" stop="20261205184000 +0000" channel="387288.shahid">
-        <title>Al Akhbar Al Layla</title>
-    </programme>
-    <programme start="20261205184000 +0000" stop="20261205190000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205190000 +0000" stop="20261205204100 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261205204100 +0000" stop="20261205210000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205210000 +0000" stop="20261205215100 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261205215100 +0000" stop="20261205220000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205220000 +0000" stop="20261205225100 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261205225100 +0000" stop="20261205230000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205230000 +0000" stop="20261205232500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261205232500 +0000" stop="20261205233000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205233000 +0000" stop="20261205235500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261205235500 +0000" stop="20261206000000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206000000 +0000" stop="20261206002500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206002500 +0000" stop="20261206003000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206003000 +0000" stop="20261206005500 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206005500 +0000" stop="20261206010000 +0000" channel="387288.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206013000 +0000" stop="20261206020000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206020000 +0000" stop="20261206023000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206023000 +0000" stop="20261206030000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206030000 +0000" stop="20261206033000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206033000 +0000" stop="20261206040000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206040000 +0000" stop="20261206043000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206043000 +0000" stop="20261206050000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206050000 +0000" stop="20261206053000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206053000 +0000" stop="20261206060000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206060000 +0000" stop="20261206070000 +0000" channel="387288.shahid">
-        <title>03-10-2022</title>
-    </programme>
-    <programme start="20261206070000 +0000" stop="20261206073000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206073000 +0000" stop="20261206080000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206080000 +0000" stop="20261206083000 +0000" channel="387288.shahid">
-        <title>03-10-2022</title>
-    </programme>
-    <programme start="20261206083000 +0000" stop="20261206090000 +0000" channel="387288.shahid">
-        <title>03-10-2022</title>
-    </programme>
-    <programme start="20261206090000 +0000" stop="20261206110000 +0000" channel="387288.shahid">
-        <title>Studio Al Hadath</title>
-    </programme>
-    <programme start="20261206110000 +0000" stop="20261206120000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206120000 +0000" stop="20261206130000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206140000 +0000" stop="20261206143000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206143000 +0000" stop="20261206150000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206150000 +0000" stop="20261206160000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206170000 +0000" stop="20261206190000 +0000" channel="387288.shahid">
-        <title>Al Akhbar Al Layla</title>
-    </programme>
-    <programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261206233000 +0000" stop="20261207000000 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261207000000 +0000" stop="20261206235959 +0000" channel="387288.shahid">
-        <title>Al Hadath News</title>
-    </programme>
-    <programme start="20261205000000 +0000" stop="20261205005000 +0000" channel="387286.shahid">
+    <programme start="20261205000000 +0000" stop="20261205010000 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205005000 +0000" stop="20261205010000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205010000 +0000" stop="20261205012500 +0000" channel="387286.shahid">
+    <programme start="20261205010000 +0000" stop="20261205012200 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205012500 +0000" stop="20261205020000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205012200 +0000" stop="20261205020000 +0000" channel="387286.shahid">
+        <title>Political Memory Season 2026 Episode 32</title>
     </programme>
-    <programme start="20261205020000 +0000" stop="20261205020500 +0000" channel="387286.shahid">
+    <programme start="20261205020000 +0000" stop="20261205020400 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205020500 +0000" stop="20261205025500 +0000" channel="387286.shahid">
+    <programme start="20261205020400 +0000" stop="20261205030000 +0000" channel="387286.shahid">
         <title>Mahal Niqash</title>
     </programme>
-    <programme start="20261205025500 +0000" stop="20261205030000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205030000 +0000" stop="20261205030500 +0000" channel="387286.shahid">
+    <programme start="20261205030000 +0000" stop="20261205030400 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205030500 +0000" stop="20261205035500 +0000" channel="387286.shahid">
+    <programme start="20261205030400 +0000" stop="20261205040000 +0000" channel="387286.shahid">
         <title>Fil Marma</title>
     </programme>
-    <programme start="20261205035500 +0000" stop="20261205040000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205040000 +0000" stop="20261205045000 +0000" channel="387286.shahid">
+    <programme start="20261205040000 +0000" stop="20261205050000 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
-    </programme>
-    <programme start="20261205045000 +0000" stop="20261205050000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
     </programme>
     <programme start="20261205050000 +0000" stop="20261205052500 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205052500 +0000" stop="20261205053000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205053000 +0000" stop="20261205060000 +0000" channel="387286.shahid">
+    <programme start="20261205052500 +0000" stop="20261205060000 +0000" channel="387286.shahid">
         <title>Sijal Season 2026 Episode 27</title>
     </programme>
     <programme start="20261205060000 +0000" stop="20261205062500 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
     <programme start="20261205062500 +0000" stop="20261205070000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
+        <title>Fasl Al Maqal Season 2026 Episode 23</title>
     </programme>
-    <programme start="20261205070000 +0000" stop="20261205075000 +0000" channel="387286.shahid">
+    <programme start="20261205070000 +0000" stop="20261205075500 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205075000 +0000" stop="20261205080000 +0000" channel="387286.shahid">
+    <programme start="20261205075500 +0000" stop="20261205080000 +0000" channel="387286.shahid">
         <title>TV guide is not available</title>
     </programme>
-    <programme start="20261205080000 +0000" stop="20261205082500 +0000" channel="387286.shahid">
+    <programme start="20261205080000 +0000" stop="20261205082800 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205082500 +0000" stop="20261205090000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205082800 +0000" stop="20261205090000 +0000" channel="387286.shahid">
+        <title>Afala Ya&#039;qiloun Season 2026 Episode 22</title>
     </programme>
-    <programme start="20261205090000 +0000" stop="20261205092500 +0000" channel="387286.shahid">
+    <programme start="20261205090000 +0000" stop="20261205092100 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205092500 +0000" stop="20261205100000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205092100 +0000" stop="20261205100000 +0000" channel="387286.shahid">
+        <title>Political Memory Season 2026 Episode 32</title>
     </programme>
-    <programme start="20261205100000 +0000" stop="20261205101000 +0000" channel="387286.shahid">
+    <programme start="20261205100000 +0000" stop="20261205101500 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
-    </programme>
-    <programme start="20261205101000 +0000" stop="20261205101500 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
     </programme>
     <programme start="20261205101500 +0000" stop="20261205110000 +0000" channel="387286.shahid">
         <title>The Weekend Show</title>
     </programme>
-    <programme start="20261205110000 +0000" stop="20261205115000 +0000" channel="387286.shahid">
+    <programme start="20261205110000 +0000" stop="20261205120000 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205115000 +0000" stop="20261205120000 +0000" channel="387286.shahid">
+    <programme start="20261205120000 +0000" stop="20261205122300 +0000" channel="387286.shahid">
+        <title>Al Arabiya News</title>
+    </programme>
+    <programme start="20261205122300 +0000" stop="20261205130000 +0000" channel="387286.shahid">
+        <title>Sijal</title>
+    </programme>
+    <programme start="20261205130000 +0000" stop="20261205135500 +0000" channel="387286.shahid">
+        <title>Al Arabiya News</title>
+    </programme>
+    <programme start="20261205135500 +0000" stop="20261205140000 +0000" channel="387286.shahid">
         <title>TV guide is not available</title>
     </programme>
-    <programme start="20261205120000 +0000" stop="20261205122500 +0000" channel="387286.shahid">
+    <programme start="20261205140000 +0000" stop="20261205150000 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205122500 +0000" stop="20261205130000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205130000 +0000" stop="20261205135000 +0000" channel="387286.shahid">
+    <programme start="20261205150000 +0000" stop="20261205150300 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205135000 +0000" stop="20261205140000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205140000 +0000" stop="20261205145000 +0000" channel="387286.shahid">
-        <title>Al Arabiya News</title>
-    </programme>
-    <programme start="20261205145000 +0000" stop="20261205150000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205150000 +0000" stop="20261205150500 +0000" channel="387286.shahid">
-        <title>Al Arabiya News</title>
-    </programme>
-    <programme start="20261205150500 +0000" stop="20261205155500 +0000" channel="387286.shahid">
+    <programme start="20261205150300 +0000" stop="20261205160000 +0000" channel="387286.shahid">
         <title>Mahal Niqash</title>
     </programme>
-    <programme start="20261205155500 +0000" stop="20261205160000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205160000 +0000" stop="20261205162500 +0000" channel="387286.shahid">
+    <programme start="20261205160000 +0000" stop="20261205163000 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205162500 +0000" stop="20261205163000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205163000 +0000" stop="20261205165500 +0000" channel="387286.shahid">
+    <programme start="20261205163000 +0000" stop="20261205165300 +0000" channel="387286.shahid">
         <title>Sports News</title>
     </programme>
-    <programme start="20261205165500 +0000" stop="20261205170000 +0000" channel="387286.shahid">
+    <programme start="20261205165300 +0000" stop="20261205170000 +0000" channel="387286.shahid">
         <title>TV guide is not available</title>
     </programme>
-    <programme start="20261205170000 +0000" stop="20261205175000 +0000" channel="387286.shahid">
+    <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="387286.shahid">
         <title>The Week &amp; Beyond</title>
     </programme>
-    <programme start="20261205175000 +0000" stop="20261205180000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205180000 +0000" stop="20261205185000 +0000" channel="387286.shahid">
+    <programme start="20261205180000 +0000" stop="20261205190000 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205185000 +0000" stop="20261205190000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205190000 +0000" stop="20261205192500 +0000" channel="387286.shahid">
+    <programme start="20261205190000 +0000" stop="20261205192800 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205192500 +0000" stop="20261205200000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205192800 +0000" stop="20261205200000 +0000" channel="387286.shahid">
+        <title>Qabil Lil Jadal</title>
     </programme>
-    <programme start="20261205200000 +0000" stop="20261205202500 +0000" channel="387286.shahid">
+    <programme start="20261205200000 +0000" stop="20261205202300 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205202500 +0000" stop="20261205210000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205202300 +0000" stop="20261205210000 +0000" channel="387286.shahid">
+        <title>Bila Tahaffoth</title>
     </programme>
-    <programme start="20261205210000 +0000" stop="20261205215000 +0000" channel="387286.shahid">
+    <programme start="20261205210000 +0000" stop="20261205220000 +0000" channel="387286.shahid">
         <title>Fil Marma</title>
     </programme>
-    <programme start="20261205215000 +0000" stop="20261205220000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205220000 +0000" stop="20261205225000 +0000" channel="387286.shahid">
+    <programme start="20261205220000 +0000" stop="20261205230000 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205225000 +0000" stop="20261205230000 +0000" channel="387286.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205230000 +0000" stop="20261205232500 +0000" channel="387286.shahid">
+    <programme start="20261205230000 +0000" stop="20261205232200 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205232500 +0000" stop="20261206000000 +0000" channel="387286.shahid">
+    <programme start="20261205232200 +0000" stop="20261205235400 +0000" channel="387286.shahid">
+        <title>Sijal</title>
+    </programme>
+    <programme start="20261205235400 +0000" stop="20261206000000 +0000" channel="387286.shahid">
         <title>TV guide is not available</title>
     </programme>
     <programme start="20261206000000 +0000" stop="20261206000500 +0000" channel="387286.shahid">
@@ -4510,99 +4360,6 @@
     <programme start="20261207000000 +0000" stop="20261206235959 +0000" channel="387286.shahid">
         <title>Al Arabiya News</title>
     </programme>
-    <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="388566.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="1029746.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="946938.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205000000 +0000" stop="20261205021344 +0000" channel="989622.shahid">
-        <title>Wahed Min El Nas</title>
-    </programme>
-    <programme start="20261205021344 +0000" stop="20261205042408 +0000" channel="989622.shahid">
-        <title>La Tarago&#039; Wa La Esteslam: El Qabda El Damiya</title>
-    </programme>
-    <programme start="20261205042408 +0000" stop="20261205062209 +0000" channel="989622.shahid">
-        <title>Amir El Behar</title>
-    </programme>
-    <programme start="20261205062209 +0000" stop="20261205072739 +0000" channel="989622.shahid">
-        <title>Anakeed Season 1 Episode 24</title>
-    </programme>
-    <programme start="20261205072739 +0000" stop="20261205095604 +0000" channel="989622.shahid">
-        <title>Wahed Min El Nas</title>
-    </programme>
-    <programme start="20261205095604 +0000" stop="20261205120628 +0000" channel="989622.shahid">
-        <title>La Tarago&#039; Wa La Esteslam: El Qabda El Damiya</title>
-    </programme>
-    <programme start="20261205120628 +0000" stop="20261205140430 +0000" channel="989622.shahid">
-        <title>Amir El Behar</title>
-    </programme>
-    <programme start="20261205140430 +0000" stop="20261205150621 +0000" channel="989622.shahid">
-        <title>Anakeed Season 1 Episode 25</title>
-    </programme>
-    <programme start="20261205150621 +0000" stop="20261205165345 +0000" channel="989622.shahid">
-        <title>Shagee&#039; El Cima</title>
-    </programme>
-    <programme start="20261205165345 +0000" stop="20261205183550 +0000" channel="989622.shahid">
-        <title>Adrenalin</title>
-    </programme>
-    <programme start="20261205183550 +0000" stop="20261205203254 +0000" channel="989622.shahid">
-        <title>Wesh Egram</title>
-    </programme>
-    <programme start="20261205203254 +0000" stop="20261205213445 +0000" channel="989622.shahid">
-        <title>Anakeed Season 1 Episode 25</title>
-    </programme>
-    <programme start="20261205213445 +0000" stop="20261205232209 +0000" channel="989622.shahid">
-        <title>Shagee&#039; El Cima</title>
-    </programme>
-    <programme start="20261205232209 +0000" stop="20261206010415 +0000" channel="989622.shahid">
-        <title>Adrenalin</title>
-    </programme>
-    <programme start="20261206010415 +0000" stop="20261206030116 +0000" channel="989622.shahid">
-        <title>Wesh Egram</title>
-    </programme>
-    <programme start="20261206030116 +0000" stop="20261206040308 +0000" channel="989622.shahid">
-        <title>Anakeed Season 1 Episode 25</title>
-    </programme>
-    <programme start="20261206040308 +0000" stop="20261206055032 +0000" channel="989622.shahid">
-        <title>Shagee&#039; El Cima</title>
-    </programme>
-    <programme start="20261206055032 +0000" stop="20261206073238 +0000" channel="989622.shahid">
-        <title>Adrenalin</title>
-    </programme>
-    <programme start="20261206073238 +0000" stop="20261206092940 +0000" channel="989622.shahid">
-        <title>Wesh Egram</title>
-    </programme>
-    <programme start="20261206092940 +0000" stop="20261206103131 +0000" channel="989622.shahid">
-        <title>Anakeed Season 1 Episode 25</title>
-    </programme>
-    <programme start="20261206103131 +0000" stop="20261206121855 +0000" channel="989622.shahid">
-        <title>Shagee&#039; El Cima</title>
-    </programme>
-    <programme start="20261206121855 +0000" stop="20261206140101 +0000" channel="989622.shahid">
-        <title>Adrenalin</title>
-    </programme>
-    <programme start="20261206140101 +0000" stop="20261206162926 +0000" channel="989622.shahid">
-        <title>Wahed Min El Nas</title>
-    </programme>
-    <programme start="20261206162926 +0000" stop="20261206173150 +0000" channel="989622.shahid">
-        <title>Anakeed Season 1 Episode 16</title>
-    </programme>
-    <programme start="20261206173150 +0000" stop="20261206190708 +0000" channel="989622.shahid">
-        <title>Asrar El Banat</title>
-    </programme>
-    <programme start="20261206190708 +0000" stop="20261206212106 +0000" channel="989622.shahid">
-        <title>Film Thaqafi</title>
-    </programme>
-    <programme start="20261206212106 +0000" stop="20261206234930 +0000" channel="989622.shahid">
-        <title>Wahed Min El Nas</title>
-    </programme>
-    <programme start="20261206234930 +0000" stop="20261206235959 +0000" channel="989622.shahid">
-        <title>Anakeed Season 1 Episode 16</title>
-    </programme>
     <programme start="20261205000000 +0000" stop="20261205001500 +0000" channel="49923122575716.shahid">
         <title>Stiletto Season 1 Episode 66</title>
     </programme>
@@ -4642,227 +4399,101 @@
     <programme start="20261205044200 +0000" stop="20261205050000 +0000" channel="49923122575716.shahid">
         <title>TV guide is not available</title>
     </programme>
-    <programme start="20261205050000 +0000" stop="20261205053400 +0000" channel="49923122575716.shahid">
+    <programme start="20261205050000 +0000" stop="20261205052800 +0000" channel="49923122575716.shahid">
         <title>Touba Season 1 Episode 20</title>
     </programme>
-    <programme start="20261205053400 +0000" stop="20261206235959 +0000" channel="49923122575716.shahid">
+    <programme start="20261205052800 +0000" stop="20261205061200 +0000" channel="49923122575716.shahid">
+        <title>Qabeel Season 1 Episode 20</title>
+    </programme>
+    <programme start="20261205061200 +0000" stop="20261205065200 +0000" channel="49923122575716.shahid">
+        <title>Esmi Farah Season 1 Episode 45</title>
+    </programme>
+    <programme start="20261205065200 +0000" stop="20261205074500 +0000" channel="49923122575716.shahid">
+        <title>El Le&#039;ba: El Le’b Ma&#039; El Kobar Season 3 Episode 6</title>
+    </programme>
+    <programme start="20261205074500 +0000" stop="20261205085000 +0000" channel="49923122575716.shahid">
+        <title>Stiletto Season 1 Episode 66</title>
+    </programme>
+    <programme start="20261205085000 +0000" stop="20261205094900 +0000" channel="49923122575716.shahid">
+        <title>Touba Season 1 Episode 20</title>
+    </programme>
+    <programme start="20261205094900 +0000" stop="20261205104500 +0000" channel="49923122575716.shahid">
+        <title>Leh Laa?! Season 2 Episode 12</title>
+    </programme>
+    <programme start="20261205104500 +0000" stop="20261205112500 +0000" channel="49923122575716.shahid">
+        <title>Qabeel Season 1 Episode 20</title>
+    </programme>
+    <programme start="20261205112500 +0000" stop="20261205120100 +0000" channel="49923122575716.shahid">
+        <title>Esmi Farah Season 1 Episode 45</title>
+    </programme>
+    <programme start="20261205120100 +0000" stop="20261205124800 +0000" channel="49923122575716.shahid">
+        <title>El Le&#039;ba: El Le’b Ma&#039; El Kobar Season 3 Episode 6</title>
+    </programme>
+    <programme start="20261205124800 +0000" stop="20261205134000 +0000" channel="49923122575716.shahid">
+        <title>Stiletto Season 1 Episode 66</title>
+    </programme>
+    <programme start="20261205134000 +0000" stop="20261205142500 +0000" channel="49923122575716.shahid">
+        <title>Touba Season 1 Episode 20</title>
+    </programme>
+    <programme start="20261205142500 +0000" stop="20261205152500 +0000" channel="49923122575716.shahid">
+        <title>Leh Laa?! Season 2 Episode 12</title>
+    </programme>
+    <programme start="20261205152500 +0000" stop="20261205162000 +0000" channel="49923122575716.shahid">
+        <title>Qabeel Season 1 Episode 20</title>
+    </programme>
+    <programme start="20261205162000 +0000" stop="20261205170400 +0000" channel="49923122575716.shahid">
+        <title>Esmi Farah Season 1 Episode 46</title>
+    </programme>
+    <programme start="20261205170400 +0000" stop="20261205175500 +0000" channel="49923122575716.shahid">
+        <title>El Le&#039;ba: El Le’b Ma&#039; El Kobar Season 3 Episode 7</title>
+    </programme>
+    <programme start="20261205175500 +0000" stop="20261205190500 +0000" channel="49923122575716.shahid">
+        <title>Stiletto Season 1 Episode 67</title>
+    </programme>
+    <programme start="20261205190500 +0000" stop="20261205195400 +0000" channel="49923122575716.shahid">
+        <title>Touba Season 1 Episode 21</title>
+    </programme>
+    <programme start="20261205195400 +0000" stop="20261205210400 +0000" channel="49923122575716.shahid">
+        <title>Leh Laa?! Season 2 Episode 13</title>
+    </programme>
+    <programme start="20261205210400 +0000" stop="20261205215300 +0000" channel="49923122575716.shahid">
+        <title>Qabeel Season 1 Episode 21</title>
+    </programme>
+    <programme start="20261205215300 +0000" stop="20261205223000 +0000" channel="49923122575716.shahid">
+        <title>Esmi Farah Season 1 Episode 46</title>
+    </programme>
+    <programme start="20261205223000 +0000" stop="20261205231200 +0000" channel="49923122575716.shahid">
+        <title>El Le&#039;ba: El Le’b Ma&#039; El Kobar Season 3 Episode 7</title>
+    </programme>
+    <programme start="20261205231200 +0000" stop="20261206000800 +0000" channel="49923122575716.shahid">
+        <title>Stiletto Season 1 Episode 67</title>
+    </programme>
+    <programme start="20261206000800 +0000" stop="20261206005000 +0000" channel="49923122575716.shahid">
+        <title>Touba Season 1 Episode 21</title>
+    </programme>
+    <programme start="20261206005000 +0000" stop="20261206015000 +0000" channel="49923122575716.shahid">
+        <title>Leh Laa?! Season 2 Episode 13</title>
+    </programme>
+    <programme start="20261206015000 +0000" stop="20261206023500 +0000" channel="49923122575716.shahid">
+        <title>Qabeel Season 1 Episode 21</title>
+    </programme>
+    <programme start="20261206023500 +0000" stop="20261206031700 +0000" channel="49923122575716.shahid">
+        <title>Esmi Farah Season 1 Episode 46</title>
+    </programme>
+    <programme start="20261206031700 +0000" stop="20261206040300 +0000" channel="49923122575716.shahid">
+        <title>El Le&#039;ba: El Le’b Ma&#039; El Kobar Season 3 Episode 7</title>
+    </programme>
+    <programme start="20261206040300 +0000" stop="20261206045800 +0000" channel="49923122575716.shahid">
+        <title>Stiletto Season 1 Episode 67</title>
+    </programme>
+    <programme start="20261206045800 +0000" stop="20261206053900 +0000" channel="49923122575716.shahid">
+        <title>Touba Season 1 Episode 21</title>
+    </programme>
+    <programme start="20261206053900 +0000" stop="20261206235959 +0000" channel="49923122575716.shahid">
         <title>TV guide is not available</title>
     </programme>
     <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="986024.shahid">
         <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205000000 +0000" stop="20261205000000 +0000" channel="387251.shahid">
-        <title>La Mosiqa Fi Al Ahmadi  </title>
-    </programme>
-    <programme start="20261205000000 +0000" stop="20261205010000 +0000" channel="387251.shahid">
-        <title>Al Hofra Season 4 Episode 358</title>
-    </programme>
-    <programme start="20261205010000 +0000" stop="20261205020000 +0000" channel="387251.shahid">
-        <title>Bab Al Hara  </title>
-    </programme>
-    <programme start="20261205020000 +0000" stop="20261205030000 +0000" channel="387251.shahid">
-        <title>El Maddah: Ostouret El Nehaya  </title>
-    </programme>
-    <programme start="20261205030000 +0000" stop="20261205035900 +0000" channel="387251.shahid">
-        <title>Habibati.. Man Takoun? Season 2 Episode 44</title>
-    </programme>
-    <programme start="20261205035900 +0000" stop="20261205045900 +0000" channel="387251.shahid">
-        <title>Hakim Basha  </title>
-    </programme>
-    <programme start="20261205045900 +0000" stop="20261205060000 +0000" channel="387251.shahid">
-        <title>Melh Wa Samra  </title>
-    </programme>
-    <programme start="20261205060000 +0000" stop="20261205065100 +0000" channel="387251.shahid">
-        <title>Bab Al Hara  </title>
-    </programme>
-    <programme start="20261205065100 +0000" stop="20261205070000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205070000 +0000" stop="20261205075100 +0000" channel="387251.shahid">
-        <title>El Maddah: Ostouret El Nehaya  </title>
-    </programme>
-    <programme start="20261205075100 +0000" stop="20261205080000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205080000 +0000" stop="20261205085000 +0000" channel="387251.shahid">
-        <title>Al Hofra Season 4 Episode 358</title>
-    </programme>
-    <programme start="20261205085000 +0000" stop="20261205090000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205090000 +0000" stop="20261205095400 +0000" channel="387251.shahid">
-        <title>Hakim Basha  </title>
-    </programme>
-    <programme start="20261205095400 +0000" stop="20261205100000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205100000 +0000" stop="20261205110000 +0000" channel="387251.shahid">
-        <title>Shajar Al Hoor Season 3 Episode 32</title>
-    </programme>
-    <programme start="20261205110000 +0000" stop="20261205115100 +0000" channel="387251.shahid">
-        <title>Melh Wa Samra  </title>
-    </programme>
-    <programme start="20261205115100 +0000" stop="20261205120000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205120000 +0000" stop="20261205124100 +0000" channel="387251.shahid">
-        <title>Habibati.. Man Takoun? Season 2 Episode 44</title>
-    </programme>
-    <programme start="20261205124100 +0000" stop="20261205130000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205130000 +0000" stop="20261205135500 +0000" channel="387251.shahid">
-        <title>La Mosiqa Fi Al Ahmadi  </title>
-    </programme>
-    <programme start="20261205135500 +0000" stop="20261205140000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205140000 +0000" stop="20261205150000 +0000" channel="387251.shahid">
-        <title>Shajar Al Hoor Season 3 Episode 33</title>
-    </programme>
-    <programme start="20261205150000 +0000" stop="20261205155500 +0000" channel="387251.shahid">
-        <title>Hakim Basha  </title>
-    </programme>
-    <programme start="20261205155500 +0000" stop="20261205160000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205160000 +0000" stop="20261205165100 +0000" channel="387251.shahid">
-        <title>Melh Wa Samra  </title>
-    </programme>
-    <programme start="20261205165100 +0000" stop="20261205170000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205170000 +0000" stop="20261205174900 +0000" channel="387251.shahid">
-        <title>Al Hofra Season 4 Episode 359</title>
-    </programme>
-    <programme start="20261205174900 +0000" stop="20261205180000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205180000 +0000" stop="20261205185200 +0000" channel="387251.shahid">
-        <title>Dar Ghareeb  </title>
-    </programme>
-    <programme start="20261205185200 +0000" stop="20261205190000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205190000 +0000" stop="20261205194000 +0000" channel="387251.shahid">
-        <title>Habibati.. Man Takoun? Season 2 Episode 45</title>
-    </programme>
-    <programme start="20261205194000 +0000" stop="20261205200000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205200000 +0000" stop="20261205205000 +0000" channel="387251.shahid">
-        <title>El Maddah: Ostouret El Nehaya  </title>
-    </programme>
-    <programme start="20261205205000 +0000" stop="20261205210000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205210000 +0000" stop="20261205215000 +0000" channel="387251.shahid">
-        <title>Bab Al Hara  </title>
-    </programme>
-    <programme start="20261205215000 +0000" stop="20261205220000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261205220000 +0000" stop="20261205230000 +0000" channel="387251.shahid">
-        <title>Shajar Al Hoor Season 3 Episode 33</title>
-    </programme>
-    <programme start="20261205230000 +0000" stop="20261205235200 +0000" channel="387251.shahid">
-        <title>Dar Ghareeb  </title>
-    </programme>
-    <programme start="20261205235200 +0000" stop="20261206000000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206000000 +0000" stop="20261206004900 +0000" channel="387251.shahid">
-        <title>Al Hofra Season 4 Episode 359</title>
-    </programme>
-    <programme start="20261206004900 +0000" stop="20261206010000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206010000 +0000" stop="20261206015000 +0000" channel="387251.shahid">
-        <title>Bab Al Hara  </title>
-    </programme>
-    <programme start="20261206015000 +0000" stop="20261206020000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206020000 +0000" stop="20261206025000 +0000" channel="387251.shahid">
-        <title>El Maddah: Ostouret El Nehaya  </title>
-    </programme>
-    <programme start="20261206025000 +0000" stop="20261206030000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206030000 +0000" stop="20261206034000 +0000" channel="387251.shahid">
-        <title>Habibati.. Man Takoun? Season 2 Episode 45</title>
-    </programme>
-    <programme start="20261206034000 +0000" stop="20261206040000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206040000 +0000" stop="20261206045500 +0000" channel="387251.shahid">
-        <title>Hakim Basha  </title>
-    </programme>
-    <programme start="20261206045500 +0000" stop="20261206050000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206050000 +0000" stop="20261206055100 +0000" channel="387251.shahid">
-        <title>Melh Wa Samra  </title>
-    </programme>
-    <programme start="20261206055100 +0000" stop="20261206060000 +0000" channel="387251.shahid">
-        <title>TV guide is not available</title>
-    </programme>
-    <programme start="20261206060000 +0000" stop="20261206070000 +0000" channel="387251.shahid">
-        <title>Bab Al Hara  </title>
-    </programme>
-    <programme start="20261206070000 +0000" stop="20261206080000 +0000" channel="387251.shahid">
-        <title>El Maddah: Ostouret El Nehaya  </title>
-    </programme>
-    <programme start="20261206080000 +0000" stop="20261206090000 +0000" channel="387251.shahid">
-        <title>Al Hofra Season 4 Episode 359</title>
-    </programme>
-    <programme start="20261206090000 +0000" stop="20261206100000 +0000" channel="387251.shahid">
-        <title>Hakim Basha  </title>
-    </programme>
-    <programme start="20261206100000 +0000" stop="20261206110000 +0000" channel="387251.shahid">
-        <title>Shajar Al Hoor Season 3 Episode 33</title>
-    </programme>
-    <programme start="20261206110000 +0000" stop="20261206120000 +0000" channel="387251.shahid">
-        <title>Melh Wa Samra  </title>
-    </programme>
-    <programme start="20261206120000 +0000" stop="20261206130000 +0000" channel="387251.shahid">
-        <title>Habibati.. Man Takoun? Season 2 Episode 45</title>
-    </programme>
-    <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="387251.shahid">
-        <title>Dar Ghareeb  </title>
-    </programme>
-    <programme start="20261206140000 +0000" stop="20261206150000 +0000" channel="387251.shahid">
-        <title>Shajar Al Hoor Season 3 Episode 34</title>
-    </programme>
-    <programme start="20261206150000 +0000" stop="20261206160000 +0000" channel="387251.shahid">
-        <title>Hakim Basha  </title>
-    </programme>
-    <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="387251.shahid">
-        <title>Melh Wa Samra  </title>
-    </programme>
-    <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="387251.shahid">
-        <title>Al Hofra Season 4 Episode 360</title>
-    </programme>
-    <programme start="20261206180000 +0000" stop="20261206190000 +0000" channel="387251.shahid">
-        <title>Dar Ghareeb  </title>
-    </programme>
-    <programme start="20261206190000 +0000" stop="20261206200000 +0000" channel="387251.shahid">
-        <title>Habibati.. Man Takoun? Season 2 Episode 46</title>
-    </programme>
-    <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="387251.shahid">
-        <title>El Maddah: Ostouret El Nehaya  </title>
-    </programme>
-    <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="387251.shahid">
-        <title>Bab Al Hara  </title>
-    </programme>
-    <programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="387251.shahid">
-        <title>Shajar Al Hoor Season 3 Episode 34</title>
-    </programme>
-    <programme start="20261206230000 +0000" stop="20261207000000 +0000" channel="387251.shahid">
-        <title>Dar Ghareeb  </title>
-    </programme>
-    <programme start="20261207000000 +0000" stop="20261206235959 +0000" channel="387251.shahid">
-        <title>Al Hofra Season 4 Episode 360</title>
     </programme>
     <programme start="20261205000000 +0000" stop="20261205002519 +0000" channel="988045.shahid">
         <title>Hakaya Season 3 Episode 18</title>
@@ -5230,8 +4861,155 @@
     <programme start="20261206234811 +0000" stop="20261206235959 +0000" channel="975435.shahid">
         <title>Bab Al Hara Season 4 Episode 9</title>
     </programme>
-    <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="1007223.shahid">
-        <title>TV guide is not available</title>
+    <programme start="20261205000000 +0000" stop="20261205000000 +0000" channel="387251.shahid">
+        <title>La Mosiqa Fi Al Ahmadi  </title>
+    </programme>
+    <programme start="20261205000000 +0000" stop="20261205010000 +0000" channel="387251.shahid">
+        <title>Al Hofra Season 4 Episode 358</title>
+    </programme>
+    <programme start="20261205010000 +0000" stop="20261205020000 +0000" channel="387251.shahid">
+        <title>Bab Al Hara  </title>
+    </programme>
+    <programme start="20261205020000 +0000" stop="20261205030000 +0000" channel="387251.shahid">
+        <title>El Maddah: Ostouret El Nehaya  </title>
+    </programme>
+    <programme start="20261205030000 +0000" stop="20261205035900 +0000" channel="387251.shahid">
+        <title>Habibati.. Man Takoun? Season 2 Episode 44</title>
+    </programme>
+    <programme start="20261205035900 +0000" stop="20261205045900 +0000" channel="387251.shahid">
+        <title>Hakim Basha  </title>
+    </programme>
+    <programme start="20261205045900 +0000" stop="20261205060000 +0000" channel="387251.shahid">
+        <title>Melh Wa Samra  </title>
+    </programme>
+    <programme start="20261205060000 +0000" stop="20261205070000 +0000" channel="387251.shahid">
+        <title>Bab Al Hara  </title>
+    </programme>
+    <programme start="20261205070000 +0000" stop="20261205075900 +0000" channel="387251.shahid">
+        <title>El Maddah: Ostouret El Nehaya  </title>
+    </programme>
+    <programme start="20261205075900 +0000" stop="20261205085900 +0000" channel="387251.shahid">
+        <title>Al Hofra Season 4 Episode 358</title>
+    </programme>
+    <programme start="20261205085900 +0000" stop="20261205095800 +0000" channel="387251.shahid">
+        <title>Hakim Basha  </title>
+    </programme>
+    <programme start="20261205095800 +0000" stop="20261205110300 +0000" channel="387251.shahid">
+        <title>Shajar Al Hoor Season 3 Episode 32</title>
+    </programme>
+    <programme start="20261205110300 +0000" stop="20261205120000 +0000" channel="387251.shahid">
+        <title>Melh Wa Samra  </title>
+    </programme>
+    <programme start="20261205120000 +0000" stop="20261205125900 +0000" channel="387251.shahid">
+        <title>Habibati.. Man Takoun? Season 2 Episode 44</title>
+    </programme>
+    <programme start="20261205125900 +0000" stop="20261205135400 +0000" channel="387251.shahid">
+        <title>La Mosiqa Fi Al Ahmadi  </title>
+    </programme>
+    <programme start="20261205135400 +0000" stop="20261205150200 +0000" channel="387251.shahid">
+        <title>Shajar Al Hoor Season 3 Episode 33</title>
+    </programme>
+    <programme start="20261205150200 +0000" stop="20261205160000 +0000" channel="387251.shahid">
+        <title>Hakim Basha  </title>
+    </programme>
+    <programme start="20261205160000 +0000" stop="20261205170000 +0000" channel="387251.shahid">
+        <title>Melh Wa Samra  </title>
+    </programme>
+    <programme start="20261205170000 +0000" stop="20261205175900 +0000" channel="387251.shahid">
+        <title>Al Hofra Season 4 Episode 359</title>
+    </programme>
+    <programme start="20261205175900 +0000" stop="20261205190000 +0000" channel="387251.shahid">
+        <title>Dar Ghareeb  </title>
+    </programme>
+    <programme start="20261205190000 +0000" stop="20261205195900 +0000" channel="387251.shahid">
+        <title>Habibati.. Man Takoun? Season 2 Episode 45</title>
+    </programme>
+    <programme start="20261205195900 +0000" stop="20261205210000 +0000" channel="387251.shahid">
+        <title>El Maddah: Ostouret El Nehaya  </title>
+    </programme>
+    <programme start="20261205210000 +0000" stop="20261205220000 +0000" channel="387251.shahid">
+        <title>Bab Al Hara  </title>
+    </programme>
+    <programme start="20261205220000 +0000" stop="20261205230800 +0000" channel="387251.shahid">
+        <title>Shajar Al Hoor Season 3 Episode 33</title>
+    </programme>
+    <programme start="20261205230800 +0000" stop="20261206000000 +0000" channel="387251.shahid">
+        <title>Dar Ghareeb  </title>
+    </programme>
+    <programme start="20261206000000 +0000" stop="20261206010000 +0000" channel="387251.shahid">
+        <title>Al Hofra Season 4 Episode 359</title>
+    </programme>
+    <programme start="20261206010000 +0000" stop="20261206020000 +0000" channel="387251.shahid">
+        <title>Bab Al Hara  </title>
+    </programme>
+    <programme start="20261206020000 +0000" stop="20261206025900 +0000" channel="387251.shahid">
+        <title>El Maddah: Ostouret El Nehaya  </title>
+    </programme>
+    <programme start="20261206025900 +0000" stop="20261206035400 +0000" channel="387251.shahid">
+        <title>Habibati.. Man Takoun? Season 2 Episode 45</title>
+    </programme>
+    <programme start="20261206035400 +0000" stop="20261206050000 +0000" channel="387251.shahid">
+        <title>Hakim Basha  </title>
+    </programme>
+    <programme start="20261206050000 +0000" stop="20261206060000 +0000" channel="387251.shahid">
+        <title>Melh Wa Samra  </title>
+    </programme>
+    <programme start="20261206060000 +0000" stop="20261206070000 +0000" channel="387251.shahid">
+        <title>Bab Al Hara  </title>
+    </programme>
+    <programme start="20261206070000 +0000" stop="20261206080000 +0000" channel="387251.shahid">
+        <title>El Maddah: Ostouret El Nehaya  </title>
+    </programme>
+    <programme start="20261206080000 +0000" stop="20261206090000 +0000" channel="387251.shahid">
+        <title>Al Hofra Season 4 Episode 359</title>
+    </programme>
+    <programme start="20261206090000 +0000" stop="20261206100000 +0000" channel="387251.shahid">
+        <title>Hakim Basha  </title>
+    </programme>
+    <programme start="20261206100000 +0000" stop="20261206110000 +0000" channel="387251.shahid">
+        <title>Shajar Al Hoor Season 3 Episode 33</title>
+    </programme>
+    <programme start="20261206110000 +0000" stop="20261206120000 +0000" channel="387251.shahid">
+        <title>Melh Wa Samra  </title>
+    </programme>
+    <programme start="20261206120000 +0000" stop="20261206130000 +0000" channel="387251.shahid">
+        <title>Habibati.. Man Takoun? Season 2 Episode 45</title>
+    </programme>
+    <programme start="20261206130000 +0000" stop="20261206140000 +0000" channel="387251.shahid">
+        <title>Dar Ghareeb  </title>
+    </programme>
+    <programme start="20261206140000 +0000" stop="20261206150000 +0000" channel="387251.shahid">
+        <title>Shajar Al Hoor Season 3 Episode 34</title>
+    </programme>
+    <programme start="20261206150000 +0000" stop="20261206160000 +0000" channel="387251.shahid">
+        <title>Hakim Basha  </title>
+    </programme>
+    <programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="387251.shahid">
+        <title>Melh Wa Samra  </title>
+    </programme>
+    <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="387251.shahid">
+        <title>Al Hofra Season 4 Episode 360</title>
+    </programme>
+    <programme start="20261206180000 +0000" stop="20261206190000 +0000" channel="387251.shahid">
+        <title>Dar Ghareeb  </title>
+    </programme>
+    <programme start="20261206190000 +0000" stop="20261206200000 +0000" channel="387251.shahid">
+        <title>Habibati.. Man Takoun? Season 2 Episode 46</title>
+    </programme>
+    <programme start="20261206200000 +0000" stop="20261206210000 +0000" channel="387251.shahid">
+        <title>El Maddah: Ostouret El Nehaya  </title>
+    </programme>
+    <programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="387251.shahid">
+        <title>Bab Al Hara  </title>
+    </programme>
+    <programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="387251.shahid">
+        <title>Shajar Al Hoor Season 3 Episode 34</title>
+    </programme>
+    <programme start="20261206230000 +0000" stop="20261207000000 +0000" channel="387251.shahid">
+        <title>Dar Ghareeb  </title>
+    </programme>
+    <programme start="20261207000000 +0000" stop="20261206235959 +0000" channel="387251.shahid">
+        <title>Al Hofra Season 4 Episode 360</title>
     </programme>
     <programme start="20261205000000 +0000" stop="20261205000317 +0000" channel="963543.shahid">
         <title>Tash Ma Tash Season 6 Episode 6</title>
@@ -5532,6 +5310,9 @@
     </programme>
     <programme start="20261206233719 +0000" stop="20261206235959 +0000" channel="963543.shahid">
         <title>Tash Ma Tash Season 11 Episode 2</title>
+    </programme>
+    <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="1007223.shahid">
+        <title>TV guide is not available</title>
     </programme>
     <programme start="20261205000000 +0000" stop="20261206235959 +0000" channel="49922904934759.shahid">
         <title>TV guide is not available</title>
