@@ -607,26 +607,14 @@
 <programme start="20261206113000 +0000" stop="20261206121500 +0000" channel="Trans 7.vision">
 <title>Secret Story</title>
 </programme>
-<programme start="20261204230000 +0000" stop="20261205023000 +0000" channel="ANTV.vision">
-<title>One 2 Ka 4</title>
-</programme>
-<programme start="20261205023000 +0000" stop="20261205060000 +0000" channel="ANTV.vision">
-<title>My Name Is Khan</title>
-</programme>
 <programme start="20261205060000 +0000" stop="20261205080000 +0000" channel="ANTV.vision">
 <title>Jhanak</title>
 </programme>
 <programme start="20261205080000 +0000" stop="20261205103000 +0000" channel="ANTV.vision">
 <title>Sayali</title>
 </programme>
-<programme start="20261205103000 +0000" stop="20261205120000 +0000" channel="ANTV.vision">
-<title>Jaka Sembung</title>
-</programme>
 <programme start="20261205120000 +0000" stop="20261205131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
-</programme>
-<programme start="20261205131500 +0000" stop="20261205150000 +0000" channel="ANTV.vision">
-<title>Alas Roban: Yang Hilang Tak...</title>
 </programme>
 <programme start="20261205150000 +0000" stop="20261205170000 +0000" channel="ANTV.vision">
 <title>Journey To The West: Demons...</title>
@@ -678,9 +666,6 @@
 </programme>
 <programme start="20261205033000 +0000" stop="20261205040000 +0000" channel="RTV.vision">
 <title>Abrakadabra</title>
-</programme>
-<programme start="20261205040000 +0000" stop="20261205061500 +0000" channel="RTV.vision">
-<title>Go Go Dino: A Lizzard&#039;s Passage</title>
 </programme>
 <programme start="20261205061500 +0000" stop="20261205081500 +0000" channel="RTV.vision">
 <title>SpongeBob SquarePants</title>
@@ -769,15 +754,6 @@
 <programme start="20261205013000 +0000" stop="20261205023000 +0000" channel="TVOne.vision">
 <title>Antara</title>
 </programme>
-<programme start="20261205023000 +0000" stop="20261205030000 +0000" channel="TVOne.vision">
-<title>Benang Merah 2</title>
-</programme>
-<programme start="20261205030000 +0000" stop="20261205033000 +0000" channel="TVOne.vision">
-<title>Pesona Nusantara</title>
-</programme>
-<programme start="20261205033000 +0000" stop="20261205053000 +0000" channel="TVOne.vision">
-<title>Bukan Jalan-Jalan Biasa</title>
-</programme>
 <programme start="20261205053000 +0000" stop="20261205070000 +0000" channel="TVOne.vision">
 <title>Damai Indonesiaku</title>
 </programme>
@@ -792,9 +768,6 @@
 </programme>
 <programme start="20261205110000 +0000" stop="20261205130000 +0000" channel="TVOne.vision">
 <title>Apa Kabar Indonesia Malam</title>
-</programme>
-<programme start="20261205130000 +0000" stop="20261205143000 +0000" channel="TVOne.vision">
-<title>Anugerah Damai Indonesiaku</title>
 </programme>
 <programme start="20261205143000 +0000" stop="20261205153000 +0000" channel="TVOne.vision">
 <title>Kabar Utama 2</title>
@@ -862,9 +835,6 @@
 <programme start="20261205000000 +0000" stop="20261205020000 +0000" channel="Kompas TV.vision">
 <title>Sapa Indonesia Pagi</title>
 </programme>
-<programme start="20261205020000 +0000" stop="20261205023000 +0000" channel="Kompas TV.vision">
-<title>Sustenesia</title>
-</programme>
 <programme start="20261205023000 +0000" stop="20261205030000 +0000" channel="Kompas TV.vision">
 <title>Kompas Sport</title>
 </programme>
@@ -885,9 +855,6 @@
 </programme>
 <programme start="20261205070000 +0000" stop="20261205080000 +0000" channel="Kompas TV.vision">
 <title>VVIP</title>
-</programme>
-<programme start="20261205080000 +0000" stop="20261205090000 +0000" channel="Kompas TV.vision">
-<title>Cerita Militer</title>
 </programme>
 <programme start="20261205090000 +0000" stop="20261205110000 +0000" channel="Kompas TV.vision">
 <title>Kompas Petang</title>
@@ -1496,5 +1463,38 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261205180000 +0000" stop="20261205190000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261205190000 +0000" stop="20261205194500 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261205194500 +0000" stop="20261205200000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261205200000 +0000" stop="20261205220000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261205220000 +0000" stop="20261205223000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261205223000 +0000" stop="20261205230000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261205230000 +0000" stop="20261206000000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261206000000 +0000" stop="20261206020000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261206020000 +0000" stop="20261206023000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261206023000 +0000" stop="20261206030000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261206030000 +0000" stop="20261206030300 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>

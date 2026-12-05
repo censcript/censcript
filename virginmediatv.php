@@ -31,19 +31,22 @@
 <programme start="20261205173000 +0000" stop="20261205180000 +0000" channel="Virgin_Media_One_HD.virginmediatv">
     <title>News at 5:30</title>
 </programme>
-<programme start="20261204213500 +0000" stop="20261205000500 +0000" channel="RTE_One_HD.virginmediatv">
+<programme start="20261204213500 +0000" stop="20261205001000 +0000" channel="RTE_One_HD.virginmediatv">
     <title>The Late Late Toy Show - 2026</title>
 </programme>
-<programme start="20261205000500 +0000" stop="20261205015000 +0000" channel="RTE_One_HD.virginmediatv">
+<programme start="20261205001000 +0000" stop="20261205001500 +0000" channel="RTE_One_HD.virginmediatv">
+    <title>Weather</title>
+</programme>
+<programme start="20261205001500 +0000" stop="20261205020000 +0000" channel="RTE_One_HD.virginmediatv">
     <title>Michael Inside</title>
 </programme>
-<programme start="20261205015000 +0000" stop="20261205022000 +0000" channel="RTE_One_HD.virginmediatv">
+<programme start="20261205020000 +0000" stop="20261205023000 +0000" channel="RTE_One_HD.virginmediatv">
     <title>Nationwide - Episode 136</title>
 </programme>
-<programme start="20261205022000 +0000" stop="20261205030500 +0000" channel="RTE_One_HD.virginmediatv">
+<programme start="20261205023000 +0000" stop="20261205031500 +0000" channel="RTE_One_HD.virginmediatv">
     <title>The Kelly Clarkson Show - Episode 64</title>
 </programme>
-<programme start="20261205030500 +0000" stop="20261205060000 +0000" channel="RTE_One_HD.virginmediatv">
+<programme start="20261205031500 +0000" stop="20261205060000 +0000" channel="RTE_One_HD.virginmediatv">
     <title>Euronews</title>
 </programme>
 <programme start="20261205113500 +0000" stop="20261205124500 +0000" channel="RTE_One_HD.virginmediatv">
@@ -256,19 +259,22 @@
 <programme start="20261205170000 +0000" stop="20261205180000 +0000" channel="Virgin_Media_Four_HD.virginmediatv">
     <title>John and Lisa&#039;s Weekend Kitchen - Episode 13</title>
 </programme>
-<programme start="20261204223500 +0000" stop="20261205010500 +0000" channel="RTE_One_+1.virginmediatv">
+<programme start="20261204223500 +0000" stop="20261205011000 +0000" channel="RTE_One_+1.virginmediatv">
     <title>The Late Late Toy Show - 2026</title>
 </programme>
-<programme start="20261205010500 +0000" stop="20261205025000 +0000" channel="RTE_One_+1.virginmediatv">
+<programme start="20261205011000 +0000" stop="20261205011500 +0000" channel="RTE_One_+1.virginmediatv">
+    <title>Weather</title>
+</programme>
+<programme start="20261205011500 +0000" stop="20261205030000 +0000" channel="RTE_One_+1.virginmediatv">
     <title>Michael Inside</title>
 </programme>
-<programme start="20261205025000 +0000" stop="20261205032000 +0000" channel="RTE_One_+1.virginmediatv">
+<programme start="20261205030000 +0000" stop="20261205033000 +0000" channel="RTE_One_+1.virginmediatv">
     <title>Nationwide - Episode 136</title>
 </programme>
-<programme start="20261205032000 +0000" stop="20261205040500 +0000" channel="RTE_One_+1.virginmediatv">
+<programme start="20261205033000 +0000" stop="20261205041500 +0000" channel="RTE_One_+1.virginmediatv">
     <title>The Kelly Clarkson Show - Episode 64</title>
 </programme>
-<programme start="20261205040500 +0000" stop="20261205070000 +0000" channel="RTE_One_+1.virginmediatv">
+<programme start="20261205041500 +0000" stop="20261205070000 +0000" channel="RTE_One_+1.virginmediatv">
     <title>Euronews</title>
 </programme>
 <programme start="20261205113000 +0000" stop="20261205123500 +0000" channel="RTE_One_+1.virginmediatv">
@@ -346,19 +352,19 @@
 <programme start="20261205173500 +0000" stop="20261205182000 +0000" channel="BBC1_HD.virginmediatv">
     <title>The Hit List - Episode 9</title>
 </programme>
-<programme start="20261204235500 +0000" stop="20261205014500 +0000" channel="BBC_TWO_HD.virginmediatv">
-    <title>The History Boys</title>
+<programme start="20261204235500 +0000" stop="20261205015000 +0000" channel="BBC_TWO_HD.virginmediatv">
+    <title>The Krays</title>
 </programme>
-<programme start="20261205014500 +0000" stop="20261205021500 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261205015000 +0000" stop="20261205022000 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>A Course Called Ireland - Into the Fourth Quarter</title>
 </programme>
-<programme start="20261205021500 +0000" stop="20261205030500 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261205022000 +0000" stop="20261205031000 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>The Great House Revival - Lough Key</title>
 </programme>
-<programme start="20261205030500 +0000" stop="20261205034500 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261205031000 +0000" stop="20261205035000 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Eva Longoria: Searching for France - Brittany</title>
 </programme>
-<programme start="20261205034500 +0000" stop="20261205063500 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261205035000 +0000" stop="20261205063500 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>This Is BBC TWO</title>
 </programme>
 <programme start="20261205113500 +0000" stop="20261205120500 +0000" channel="BBC_TWO_HD.virginmediatv">
@@ -2659,8 +2665,11 @@
 <programme start="20261205135000 +0000" stop="20261205150000 +0000" channel="Oireachtas_TV.virginmediatv">
     <title>Seanad Private Members&#039; Business</title>
 </programme>
-<programme start="20261205150000 +0000" stop="20261205184000 +0000" channel="Oireachtas_TV.virginmediatv">
-    <title>Committee of Public Accounts</title>
+<programme start="20261205150000 +0000" stop="20261205165000 +0000" channel="Oireachtas_TV.virginmediatv">
+    <title>Committees Replay</title>
+</programme>
+<programme start="20261205165000 +0000" stop="20261205185000 +0000" channel="Oireachtas_TV.virginmediatv">
+    <title>Committees Replay</title>
 </programme>
 <programme start="20261205000000 +0000" stop="20261205010000 +0000" channel="Discovery_HD.virginmediatv">
     <title>Deadliest Catch - Harm&#039;s Way</title>
