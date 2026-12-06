@@ -58,16 +58,16 @@
 <programme start="20261206175000 +0000" stop="20261206180000 +0000" channel="RTE_One_HD.virginmediatv">
     <title>RTÉ News with ISL</title>
 </programme>
-<programme start="20261205231500 +0000" stop="20261206001000 +0000" channel="RTE_Two_HD.virginmediatv">
+<programme start="20261205233000 +0000" stop="20261206002500 +0000" channel="RTE_Two_HD.virginmediatv">
     <title>Under the Bridge - Three and Seven</title>
 </programme>
-<programme start="20261206001000 +0000" stop="20261206012000 +0000" channel="RTE_Two_HD.virginmediatv">
+<programme start="20261206002500 +0000" stop="20261206013500 +0000" channel="RTE_Two_HD.virginmediatv">
     <title>Wild Cherry - Call It Mother&#039;s Intuition or Whatever</title>
 </programme>
-<programme start="20261206012000 +0000" stop="20261206021500 +0000" channel="RTE_Two_HD.virginmediatv">
+<programme start="20261206013500 +0000" stop="20261206023000 +0000" channel="RTE_Two_HD.virginmediatv">
     <title>Traces - Traces</title>
 </programme>
-<programme start="20261206021500 +0000" stop="20261206060000 +0000" channel="RTE_Two_HD.virginmediatv">
+<programme start="20261206023000 +0000" stop="20261206060000 +0000" channel="RTE_Two_HD.virginmediatv">
     <title>Euronews</title>
 </programme>
 <programme start="20261206111000 +0000" stop="20261206125000 +0000" channel="RTE_Two_HD.virginmediatv">
@@ -331,22 +331,28 @@
 <programme start="20261206171500 +0000" stop="20261206181500 +0000" channel="BBC1_HD.virginmediatv">
     <title>Countryfile - Isle of Bute&#039;s Community Spirit</title>
 </programme>
-<programme start="20261205234000 +0000" stop="20261206011000 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261205232000 +0000" stop="20261206002000 +0000" channel="BBC_TWO_HD.virginmediatv">
+    <title>Christmas Hits: The Videos that Sleighed</title>
+</programme>
+<programme start="20261206002000 +0000" stop="20261206010000 +0000" channel="BBC_TWO_HD.virginmediatv">
+    <title>TOTP 2 - Christmas Special</title>
+</programme>
+<programme start="20261206010000 +0000" stop="20261206011000 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Top of the Pops - Christmas Hits</title>
 </programme>
-<programme start="20261206011000 +0000" stop="20261206030500 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261206011000 +0000" stop="20261206023000 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Cairo Conspiracy</title>
 </programme>
-<programme start="20261206030500 +0000" stop="20261206033000 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261206023000 +0000" stop="20261206025500 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Bill&#039;s Included - The Rival</title>
 </programme>
-<programme start="20261206033000 +0000" stop="20261206043000 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261206025500 +0000" stop="20261206035500 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Saving Lives at Sea - Young Surf Hero</title>
 </programme>
-<programme start="20261206043000 +0000" stop="20261206050500 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261206035500 +0000" stop="20261206043000 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Heal with the Princess of Wales</title>
 </programme>
-<programme start="20261206050500 +0000" stop="20261206063500 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261206043000 +0000" stop="20261206063500 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>This Is BBC TWO</title>
 </programme>
 <programme start="20261206120000 +0000" stop="20261206143000 +0000" channel="BBC_TWO_HD.virginmediatv">

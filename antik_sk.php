@@ -1135,14 +1135,14 @@
   <programme start="20261208080500 +0000" stop="20261208100500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">FIS Svetový pohár zjazd muži</title>
   </programme>
-  <programme start="20261208100500 +0000" stop="20261208120500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261208100500 +0000" stop="20261208115500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">FIS Svetový pohár zjazd muži</title>
   </programme>
-  <programme start="20261208120500 +0000" stop="20261208150500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261208115500 +0000" stop="20261208145500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Hokej - Tipsport liga</title>
   </programme>
-  <programme start="20261208150500 +0000" stop="20261208173000 +0000" channel="JOJ Šport 2.webtv.sk">
-    <title lang="id">Basketbal Euro Cup</title>
+  <programme start="20261208145500 +0000" stop="20261208173000 +0000" channel="JOJ Šport 2.webtv.sk">
+    <title lang="id">FIS Skoky na lyžiach</title>
   </programme>
   <programme start="20261208173000 +0000" stop="20261208175000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">JOJŠPORT štúdio</title>
@@ -1153,7 +1153,7 @@
   <programme start="20261208202000 +0000" stop="20261208222500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">FIS Skoky na lyžiach</title>
   </programme>
-  <programme start="20261208222500 +0000" stop="20261209003500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261208222500 +0000" stop="20261209003000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Basketbal - Tipos SBL</title>
   </programme>
   <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="WAU.webtv.sk">
@@ -3409,172 +3409,172 @@
   <programme start="20261207234600 +0000" stop="20261208004500 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Lino Ventura, muž, který byl sám sebou</title>
   </programme>
-  <programme start="20261208004500 +0000" stop="20261208010500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208004500 +0000" stop="20261208010700 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Kanadská soda XII (2/14)</title>
   </programme>
-  <programme start="20261208010500 +0000" stop="20261208020500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208010700 +0000" stop="20261208020500 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Ladí neladí</title>
   </programme>
   <programme start="20261208020500 +0000" stop="20261208030500 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">PSH na Nákladovém nádraží Žižkov</title>
   </programme>
-  <programme start="20261208030500 +0000" stop="20261208040000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208030500 +0000" stop="20261208040200 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Cirkus Havel</title>
   </programme>
-  <programme start="20261208040000 +0000" stop="20261208041000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208040200 +0000" stop="20261208041000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Ukrajinská čítanka</title>
   </programme>
   <programme start="20261208041000 +0000" stop="20261208050000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Události v kultuře</title>
   </programme>
-  <programme start="20261208050000 +0000" stop="20261208050500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208050000 +0000" stop="20261208050700 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Raníček</title>
   </programme>
-  <programme start="20261208050500 +0000" stop="20261208052000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208050700 +0000" stop="20261208052000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Maličké království Bena a Holly II</title>
   </programme>
-  <programme start="20261208052000 +0000" stop="20261208052500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208052000 +0000" stop="20261208052800 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Kamarád na každý pád</title>
   </programme>
-  <programme start="20261208052500 +0000" stop="20261208053500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208052800 +0000" stop="20261208053500 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Myška Tilda</title>
   </programme>
-  <programme start="20261208053500 +0000" stop="20261208055500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208053500 +0000" stop="20261208055800 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Tlapková patrola XI</title>
   </programme>
-  <programme start="20261208055500 +0000" stop="20261208060500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208055800 +0000" stop="20261208060600 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Blue I</title>
   </programme>
-  <programme start="20261208060500 +0000" stop="20261208061500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208060600 +0000" stop="20261208061700 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Šmoulové 3D II</title>
   </programme>
-  <programme start="20261208061500 +0000" stop="20261208062000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208061700 +0000" stop="20261208062400 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Skála papuchalků</title>
   </programme>
-  <programme start="20261208062000 +0000" stop="20261208063000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208062400 +0000" stop="20261208063000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Prasátko Peppa VI</title>
   </programme>
-  <programme start="20261208063000 +0000" stop="20261208063500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208063000 +0000" stop="20261208063700 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Maxipes Fík I (13)</title>
   </programme>
-  <programme start="20261208063500 +0000" stop="20261208064500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208063700 +0000" stop="20261208064900 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Edmond a Lucy</title>
   </programme>
-  <programme start="20261208064500 +0000" stop="20261208070000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208064900 +0000" stop="20261208070000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Dobrodružství medvídka Paddingtona II</title>
   </programme>
-  <programme start="20261208070000 +0000" stop="20261208071000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208070000 +0000" stop="20261208071200 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Becca a její banda</title>
   </programme>
-  <programme start="20261208071000 +0000" stop="20261208072000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208071200 +0000" stop="20261208072000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Matýsek staví</title>
   </programme>
   <programme start="20261208072000 +0000" stop="20261208072500 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Molang IV</title>
   </programme>
-  <programme start="20261208072500 +0000" stop="20261208073000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208072500 +0000" stop="20261208073200 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Lu a Parta uličníků</title>
   </programme>
-  <programme start="20261208073000 +0000" stop="20261208080000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208073200 +0000" stop="20261208080100 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Kouzelná školka</title>
   </programme>
-  <programme start="20261208080000 +0000" stop="20261208082500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208080100 +0000" stop="20261208082600 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Ty Brďo!</title>
   </programme>
-  <programme start="20261208082500 +0000" stop="20261208083000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208082600 +0000" stop="20261208083200 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Co to bude, až to bude?</title>
   </programme>
-  <programme start="20261208083000 +0000" stop="20261208084000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208083200 +0000" stop="20261208084400 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Maličké království Bena a Holly II</title>
   </programme>
-  <programme start="20261208084000 +0000" stop="20261208085000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208084400 +0000" stop="20261208085100 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Kamarád na každý pád</title>
   </programme>
-  <programme start="20261208085000 +0000" stop="20261208085500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208085100 +0000" stop="20261208085800 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Myška Tilda II</title>
   </programme>
-  <programme start="20261208085500 +0000" stop="20261208090000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208085800 +0000" stop="20261208090400 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Dobrodružství malého tučňáka</title>
   </programme>
-  <programme start="20261208090000 +0000" stop="20261208091500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208090400 +0000" stop="20261208091900 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Andy a cesta kolem světa</title>
   </programme>
-  <programme start="20261208091500 +0000" stop="20261208092000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208091900 +0000" stop="20261208092400 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Velká kniha o zvířátkách II</title>
   </programme>
-  <programme start="20261208092000 +0000" stop="20261208093000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208092400 +0000" stop="20261208093000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Velká kniha o zvířátkách II</title>
   </programme>
-  <programme start="20261208093000 +0000" stop="20261208095000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208093000 +0000" stop="20261208095200 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Tlapková patrola XI</title>
   </programme>
-  <programme start="20261208095000 +0000" stop="20261208100000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208095200 +0000" stop="20261208100300 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Cvičky pana Hudbičky</title>
   </programme>
-  <programme start="20261208100000 +0000" stop="20261208102500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208100300 +0000" stop="20261208102800 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Výtvarka!</title>
   </programme>
-  <programme start="20261208102500 +0000" stop="20261208104000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208102800 +0000" stop="20261208104000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Papírové město</title>
   </programme>
-  <programme start="20261208104000 +0000" stop="20261208105000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208104000 +0000" stop="20261208105200 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Edmond a Lucy</title>
   </programme>
-  <programme start="20261208105000 +0000" stop="20261208110000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208105200 +0000" stop="20261208110300 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Dobrodružství medvídka Paddingtona II</title>
   </programme>
-  <programme start="20261208110000 +0000" stop="20261208111000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208110300 +0000" stop="20261208111400 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Becca a její banda</title>
   </programme>
-  <programme start="20261208111000 +0000" stop="20261208112000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208111400 +0000" stop="20261208112100 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Matýsek staví</title>
   </programme>
-  <programme start="20261208112000 +0000" stop="20261208112500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208112100 +0000" stop="20261208112700 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Dobrodružství malého tučňáka</title>
   </programme>
-  <programme start="20261208112500 +0000" stop="20261208113000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208112700 +0000" stop="20261208113300 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Molang IV</title>
   </programme>
-  <programme start="20261208113000 +0000" stop="20261208114000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208113300 +0000" stop="20261208114100 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Lu a Parta uličníků</title>
   </programme>
-  <programme start="20261208114000 +0000" stop="20261208114500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208114100 +0000" stop="20261208114700 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Hudební perličky Pavla Šporcla</title>
   </programme>
-  <programme start="20261208114500 +0000" stop="20261208115500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208114700 +0000" stop="20261208115900 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Čtení do ouška: Dr. Žako</title>
   </programme>
-  <programme start="20261208115500 +0000" stop="20261208120500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208115900 +0000" stop="20261208120600 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Z deníku žáka III.B aneb Edudant a Francimor I (25)</title>
   </programme>
-  <programme start="20261208120500 +0000" stop="20261208121500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208120600 +0000" stop="20261208121700 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Cvičky pana Hudbičky</title>
   </programme>
-  <programme start="20261208121500 +0000" stop="20261208122500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208121700 +0000" stop="20261208122900 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Ach, ten pokrok!</title>
   </programme>
-  <programme start="20261208122500 +0000" stop="20261208124000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208122900 +0000" stop="20261208124100 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Ach, ten pokrok!</title>
   </programme>
-  <programme start="20261208124000 +0000" stop="20261208130500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208124100 +0000" stop="20261208130500 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Archibaldovy velké plány</title>
   </programme>
   <programme start="20261208130500 +0000" stop="20261208132000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Zachraň se, kdo můžeš!</title>
   </programme>
-  <programme start="20261208132000 +0000" stop="20261208133000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208132000 +0000" stop="20261208133300 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Řemesla na zkoušku</title>
   </programme>
-  <programme start="20261208133000 +0000" stop="20261208134000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208133300 +0000" stop="20261208134100 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Rico a Oskar</title>
   </programme>
-  <programme start="20261208134000 +0000" stop="20261208140500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208134100 +0000" stop="20261208140600 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Výtvarka!</title>
   </programme>
-  <programme start="20261208140500 +0000" stop="20261208141500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208140600 +0000" stop="20261208141700 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Papírové město</title>
   </programme>
-  <programme start="20261208141500 +0000" stop="20261208144000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208141700 +0000" stop="20261208144000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Změna hry II (15/20)</title>
   </programme>
   <programme start="20261208144000 +0000" stop="20261208144800 +0000" channel="ČT :D - ČT art.webtv.sk">
@@ -3595,22 +3595,22 @@
   <programme start="20261208151500 +0000" stop="20261208154500 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Lvíčata</title>
   </programme>
-  <programme start="20261208154500 +0000" stop="20261208155000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208154500 +0000" stop="20261208155300 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Zvědavci</title>
   </programme>
-  <programme start="20261208155000 +0000" stop="20261208161500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208155300 +0000" stop="20261208161700 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Ty Brďo!</title>
   </programme>
-  <programme start="20261208161500 +0000" stop="20261208162000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208161700 +0000" stop="20261208162300 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Co to bude, až to bude?</title>
   </programme>
-  <programme start="20261208162000 +0000" stop="20261208165000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208162300 +0000" stop="20261208165200 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Kouzelná školka</title>
   </programme>
-  <programme start="20261208165000 +0000" stop="20261208171500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208165200 +0000" stop="20261208171600 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Archibaldovy velké plány</title>
   </programme>
-  <programme start="20261208171500 +0000" stop="20261208174000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208171600 +0000" stop="20261208174000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Plamínek a čtyřkoláci V</title>
   </programme>
   <programme start="20261208174000 +0000" stop="20261208174500 +0000" channel="ČT :D - ČT art.webtv.sk">
@@ -3619,19 +3619,19 @@
   <programme start="20261208174500 +0000" stop="20261208175500 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Večerníček</title>
   </programme>
-  <programme start="20261208175500 +0000" stop="20261208181500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208175500 +0000" stop="20261208181800 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Gábinin kouzelný domek III (4/7)</title>
   </programme>
-  <programme start="20261208181500 +0000" stop="20261208183000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208181800 +0000" stop="20261208183000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Šéfkuchař Shane (15/52)</title>
   </programme>
-  <programme start="20261208183000 +0000" stop="20261208184000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208183000 +0000" stop="20261208184100 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Šéfkuchař Shane (16/52)</title>
   </programme>
-  <programme start="20261208184000 +0000" stop="20261208184500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208184100 +0000" stop="20261208184700 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Prasátko Peppa III</title>
   </programme>
-  <programme start="20261208184500 +0000" stop="20261208190000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208184700 +0000" stop="20261208190000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Čtení do ouška: Dr. Žako</title>
   </programme>
   <programme start="20261208190000 +0000" stop="20261208191500 +0000" channel="ČT :D - ČT art.webtv.sk">
@@ -3643,10 +3643,10 @@
   <programme start="20261208201000 +0000" stop="20261208210500 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">ArtZóna</title>
   </programme>
-  <programme start="20261208210500 +0000" stop="20261208215500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208210500 +0000" stop="20261208215700 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Toto není detektivka (6/6)</title>
   </programme>
-  <programme start="20261208215500 +0000" stop="20261208224500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261208215700 +0000" stop="20261208224500 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Hvězdy stříbrného plátna I</title>
   </programme>
   <programme start="20261208224500 +0000" stop="20261208233000 +0000" channel="ČT :D - ČT art.webtv.sk">

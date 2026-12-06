@@ -752,20 +752,20 @@
         <title>No Programme available now. Next Broadcast on 9th December, Wednesday 7.30pm. ASEAN Shopee Cup™ 2026/2027: Tampines Rovers vs Ho Chi Minh City Police</title>
     </programme>
     <programme start="20261205160000 +0000" stop="20261206160000 +0000" channel="Live 5.mewatch">
-        <title>No Programme available now. Next Broadcast on 7th December, Monday 08.30pm. FIFA U-17 World Cup Qatar 2026™ Quarter-final: Team vs Team</title>
+        <title>No Programme available now. Next Broadcast on 7th December, Monday 9pm. FIFA U-17 World Cup Qatar 2026™ Quarter-final: Japan vs France</title>
     </programme>
-    <programme start="20261206160000 +0000" stop="20261207123000 +0000" channel="Live 5.mewatch">
-        <title>No Programme available now. Next Broadcast on 7th December, Monday 08.30pm. FIFA U-17 World Cup Qatar 2026™ Quarter-final: Team vs Team</title>
+    <programme start="20261206160000 +0000" stop="20261207130000 +0000" channel="Live 5.mewatch">
+        <title>No Programme available now. Next Broadcast on 7th December, Monday 9pm. FIFA U-17 World Cup Qatar 2026™ Quarter-final: Japan vs France</title>
     </programme>
     <programme start="20261205160000 +0000" stop="20261206160000 +0000" channel="Live 6.mewatch">
-        <title>No Programme available now. Next Broadcast on 7th December, Monday 09.30pm. FIFA U-17 World Cup Qatar 2026™ Quarter-final: Team vs Team</title>
+        <title>No Programme available now. Next Broadcast on 7th December, Monday 10pm. FIFA U-17 World Cup Qatar 2026™ Quarter-final: Italy vs Brazil</title>
     </programme>
-    <programme start="20261206160000 +0000" stop="20261207133000 +0000" channel="Live 6.mewatch">
-        <title>No Programme available now. Next Broadcast on 7th December, Monday 09.30pm. FIFA U-17 World Cup Qatar 2026™ Quarter-final: Team vs Team</title>
+    <programme start="20261206160000 +0000" stop="20261207140000 +0000" channel="Live 6.mewatch">
+        <title>No Programme available now. Next Broadcast on 7th December, Monday 10pm. FIFA U-17 World Cup Qatar 2026™ Quarter-final: Italy vs Brazil</title>
     </programme>
     <programme start="20261205160000 +0000" stop="20261206160000 +0000" channel="Live 7.mewatch">
-        <title>No Programme available now. Next Broadcast on 7th December, Monday 10.30pm. FIFA U-17 World Cup Qatar 2026™ Quarter-final: Team vs Team</title>
+        <title>No Programme available now. Next Broadcast on 7th December, Monday 11pm. FIFA U-17 World Cup Qatar 2026™ Quarter-final: Mali vs Senegal</title>
     </programme>
-    <programme start="20261206160000 +0000" stop="20261207143000 +0000" channel="Live 7.mewatch">
-        <title>No Programme available now. Next Broadcast on 7th December, Monday 10.30pm. FIFA U-17 World Cup Qatar 2026™ Quarter-final: Team vs Team</title>
+    <programme start="20261206160000 +0000" stop="20261207150000 +0000" channel="Live 7.mewatch">
+        <title>No Programme available now. Next Broadcast on 7th December, Monday 11pm. FIFA U-17 World Cup Qatar 2026™ Quarter-final: Mali vs Senegal</title>
     </programme>
