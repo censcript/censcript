@@ -2660,7 +2660,7 @@
     <title lang="id">Písničky na přání</title>
   </programme>
   <programme start="20261208130000 +0000" stop="20261208140000 +0000" channel="Šláger Originál.webtv.sk">
-    <title lang="id">Čas na pěknou písničku</title>
+    <title lang="id">Sázka na hit iii</title>
   </programme>
   <programme start="20261208140000 +0000" stop="20261208160000 +0000" channel="Šláger Originál.webtv.sk">
     <title lang="id">Vždy je něco nového!</title>
@@ -2668,8 +2668,11 @@
   <programme start="20261208160000 +0000" stop="20261208170000 +0000" channel="Šláger Originál.webtv.sk">
     <title lang="id">Zábava na Šlágru</title>
   </programme>
-  <programme start="20261208170000 +0000" stop="20261208192000 +0000" channel="Šláger Originál.webtv.sk">
+  <programme start="20261208170000 +0000" stop="20261208185000 +0000" channel="Šláger Originál.webtv.sk">
     <title lang="id">Poklady našeho archivu</title>
+  </programme>
+  <programme start="20261208185000 +0000" stop="20261208192000 +0000" channel="Šláger Originál.webtv.sk">
+    <title lang="id">Sázka na hit iii</title>
   </programme>
   <programme start="20261208192000 +0000" stop="20261208230000 +0000" channel="Šláger Originál.webtv.sk">
     <title lang="id">Večerní pořad</title>
@@ -2677,8 +2680,14 @@
   <programme start="20261207230000 +0000" stop="20261208070000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Lidový Šlágr mišmaš</title>
   </programme>
-  <programme start="20261208070000 +0000" stop="20261208113000 +0000" channel="Šláger Muzika.webtv.sk">
-    <title lang="id">Zábava na dvojce</title>
+  <programme start="20261208070000 +0000" stop="20261208090000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Hitparáda mojí desky</title>
+  </programme>
+  <programme start="20261208110000 +0000" stop="20261208111500 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Poledne</title>
+  </programme>
+  <programme start="20261208111500 +0000" stop="20261208113000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Chvilka s...</title>
   </programme>
   <programme start="20261208113000 +0000" stop="20261208133000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Písničky na přání</title>
@@ -2687,7 +2696,7 @@
     <title lang="id">Zábava na dvojce</title>
   </programme>
   <programme start="20261208183000 +0000" stop="20261208210000 +0000" channel="Šláger Muzika.webtv.sk">
-    <title lang="id">Zábava na dvojce</title>
+    <title lang="id">Humor je, když...</title>
   </programme>
   <programme start="20261208210000 +0000" stop="20261208230000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Z dechovky do dechovky</title>
@@ -3013,16 +3022,16 @@
   <programme start="20261208220000 +0000" stop="20261208232500 +0000" channel="NOE.webtv.sk">
     <title lang="id">Má vlast</title>
   </programme>
-  <programme start="20261207224500 +0000" stop="20261207233700 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261207224800 +0000" stop="20261207234100 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Hercule Poirot II (2)</title>
   </programme>
-  <programme start="20261207233700 +0000" stop="20261208001000 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261207234100 +0000" stop="20261208001000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">AZ-kvíz</title>
   </programme>
-  <programme start="20261208001000 +0000" stop="20261208002500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261208001000 +0000" stop="20261208002900 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Vinařský Babylon</title>
   </programme>
-  <programme start="20261208002500 +0000" stop="20261208005500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261208002900 +0000" stop="20261208005500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Z metropole</title>
   </programme>
   <programme start="20261208005500 +0000" stop="20261208011000 +0000" channel="ČT1.webtv.sk">
@@ -3052,10 +3061,10 @@
   <programme start="20261208093000 +0000" stop="20261208102500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Hercule Poirot II (3)</title>
   </programme>
-  <programme start="20261208102500 +0000" stop="20261208105000 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261208102500 +0000" stop="20261208105200 +0000" channel="ČT1.webtv.sk">
     <title lang="id">AZ-kvíz</title>
   </programme>
-  <programme start="20261208105000 +0000" stop="20261208110000 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261208105200 +0000" stop="20261208110000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">StarDance XIV... kolem dokola</title>
   </programme>
   <programme start="20261208110000 +0000" stop="20261208112000 +0000" channel="ČT1.webtv.sk">
@@ -3067,10 +3076,10 @@
   <programme start="20261208113000 +0000" stop="20261208130000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Sama doma</title>
   </programme>
-  <programme start="20261208130000 +0000" stop="20261208133500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261208130000 +0000" stop="20261208133800 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Pečení na neděli</title>
   </programme>
-  <programme start="20261208133500 +0000" stop="20261208145000 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261208133800 +0000" stop="20261208145000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Už od ráje</title>
   </programme>
   <programme start="20261208145000 +0000" stop="20261208154500 +0000" channel="ČT1.webtv.sk">
@@ -3079,10 +3088,10 @@
   <programme start="20261208154500 +0000" stop="20261208161500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Bilance: Jak se bude Česká republika bránit?</title>
   </programme>
-  <programme start="20261208161500 +0000" stop="20261208164000 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261208161500 +0000" stop="20261208164300 +0000" channel="ČT1.webtv.sk">
     <title lang="id">AZ-kvíz</title>
   </programme>
-  <programme start="20261208164000 +0000" stop="20261208170000 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261208164300 +0000" stop="20261208170000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Černé ovce</title>
   </programme>
   <programme start="20261208170000 +0000" stop="20261208172500 +0000" channel="ČT1.webtv.sk">
@@ -3097,10 +3106,10 @@
   <programme start="20261208180000 +0000" stop="20261208185600 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Události</title>
   </programme>
-  <programme start="20261208185600 +0000" stop="20261208190500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261208185600 +0000" stop="20261208190600 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Branky, body, vteřiny</title>
   </programme>
-  <programme start="20261208190500 +0000" stop="20261208191500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261208190600 +0000" stop="20261208191500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">StarDance XIV... kolem dokola</title>
   </programme>
   <programme start="20261208191500 +0000" stop="20261208204500 +0000" channel="ČT1.webtv.sk">
@@ -3109,52 +3118,49 @@
   <programme start="20261208204500 +0000" stop="20261208211400 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Rozpleteno</title>
   </programme>
-  <programme start="20261208211400 +0000" stop="20261208211500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261208211400 +0000" stop="20261208211800 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Výsledky losování Šťastných 10 a Euromiliony</title>
   </programme>
-  <programme start="20261208211500 +0000" stop="20261208221500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261208211800 +0000" stop="20261208221700 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Panoptikum Města pražského (8/10)</title>
   </programme>
-  <programme start="20261208221500 +0000" stop="20261208225500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261208221700 +0000" stop="20261208225500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Gramohit 67</title>
   </programme>
-  <programme start="20261208225500 +0000" stop="20261208235500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261208225500 +0000" stop="20261208235700 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Ve výkonu služby III (3/6)</title>
   </programme>
-  <programme start="20261207224000 +0000" stop="20261207233000 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261207224500 +0000" stop="20261207233600 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Sisi III (3/6)</title>
   </programme>
-  <programme start="20261207233000 +0000" stop="20261208002500 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261207233600 +0000" stop="20261208003100 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Kaddáfí: Šílenství diktátora</title>
   </programme>
-  <programme start="20261208002500 +0000" stop="20261208012000 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208003100 +0000" stop="20261208012500 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Krása arménských národních parků</title>
   </programme>
-  <programme start="20261208012000 +0000" stop="20261208014000 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208012500 +0000" stop="20261208014500 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Ztracené adresy</title>
   </programme>
-  <programme start="20261208014000 +0000" stop="20261208015500 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208014500 +0000" stop="20261208020300 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Zatopené osudy</title>
   </programme>
-  <programme start="20261208015500 +0000" stop="20261208020000 +0000" channel="ČT2.webtv.sk">
-    <title lang="id">Postřehy odjinud</title>
-  </programme>
-  <programme start="20261208020000 +0000" stop="20261208023000 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208020300 +0000" stop="20261208023100 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Před půlnocí</title>
   </programme>
-  <programme start="20261208023000 +0000" stop="20261208025500 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208023100 +0000" stop="20261208025800 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Krajina logistických hal</title>
   </programme>
-  <programme start="20261208025500 +0000" stop="20261208032500 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208025800 +0000" stop="20261208032500 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Hranice dokořán - Rozmówki polsko-czeskie</title>
   </programme>
-  <programme start="20261208032500 +0000" stop="20261208035000 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208032500 +0000" stop="20261208035100 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Televizáci ze Sněženky</title>
   </programme>
-  <programme start="20261208035000 +0000" stop="20261208041500 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208035100 +0000" stop="20261208041800 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Televizní klub neslyšících</title>
   </programme>
-  <programme start="20261208041500 +0000" stop="20261208044500 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208041800 +0000" stop="20261208044500 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Přírodní divy Bílých Karpat (11/12)</title>
   </programme>
   <programme start="20261208044500 +0000" stop="20261208045900 +0000" channel="ČT2.webtv.sk">
@@ -3184,37 +3190,37 @@
   <programme start="20261208113800 +0000" stop="20261208114500 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Nedej se: Občanské noviny</title>
   </programme>
-  <programme start="20261208114500 +0000" stop="20261208121000 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208114500 +0000" stop="20261208121300 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Člověk z ráje</title>
   </programme>
-  <programme start="20261208121000 +0000" stop="20261208124000 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208121300 +0000" stop="20261208124300 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Olivový olej - zelené zlato Středomoří</title>
   </programme>
-  <programme start="20261208124000 +0000" stop="20261208133500 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208124300 +0000" stop="20261208133500 +0000" channel="ČT2.webtv.sk">
     <title lang="id">William a Harry: vzestup a pád (2/3)</title>
   </programme>
-  <programme start="20261208133500 +0000" stop="20261208143000 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208133500 +0000" stop="20261208143100 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Starobylé stavby III</title>
   </programme>
-  <programme start="20261208143000 +0000" stop="20261208152500 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208143100 +0000" stop="20261208152500 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Patrick a vorvaň</title>
   </programme>
-  <programme start="20261208152500 +0000" stop="20261208155000 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208152500 +0000" stop="20261208155200 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Svědkové času II. - Antická Anatolie (3/3)</title>
   </programme>
-  <programme start="20261208155000 +0000" stop="20261208164500 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208155200 +0000" stop="20261208164600 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Krásy a taje Jižní Afriky</title>
   </programme>
-  <programme start="20261208164500 +0000" stop="20261208173500 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208164600 +0000" stop="20261208173500 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Přírodní krásy Jižní Koreje (2/2)</title>
   </programme>
-  <programme start="20261208173500 +0000" stop="20261208180000 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208173500 +0000" stop="20261208180100 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Manu a Matěj na cestě po Toskánsku (9/10)</title>
   </programme>
-  <programme start="20261208180000 +0000" stop="20261208181000 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208180100 +0000" stop="20261208181200 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Cyklotoulky</title>
   </programme>
-  <programme start="20261208181000 +0000" stop="20261208184000 +0000" channel="ČT2.webtv.sk">
+  <programme start="20261208181200 +0000" stop="20261208184000 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Křesťanský magazín</title>
   </programme>
   <programme start="20261208184000 +0000" stop="20261208185000 +0000" channel="ČT2.webtv.sk">
@@ -5239,58 +5245,67 @@
   <programme start="20261208213000 +0000" stop="20261208230000 +0000" channel="Golf Channel.webtv.sk">
     <title lang="id">Nedbank Golf Challenge in honour of Gary Player</title>
   </programme>
-  <programme start="20261207230000 +0000" stop="20261207234300 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261207224000 +0000" stop="20261207232300 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Záchranáři z Yukonu I (8)</title>
   </programme>
-  <programme start="20261207234300 +0000" stop="20261208002800 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261207232300 +0000" stop="20261208000800 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Nejpodivnější nálezy III (6)</title>
   </programme>
-  <programme start="20261208002800 +0000" stop="20261208011400 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208000800 +0000" stop="20261208003200 +0000" channel="National Geographic Channel.webtv.sk">
+    <title lang="id">To nejlepší z 80. let I (5)</title>
+  </programme>
+  <programme start="20261208003200 +0000" stop="20261208011900 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Vteřiny před katastrofou VI (3)</title>
   </programme>
-  <programme start="20261208011400 +0000" stop="20261208020000 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208011900 +0000" stop="20261208020400 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Záchrana na zledovatělé silnici VIII (2)</title>
   </programme>
-  <programme start="20261208020000 +0000" stop="20261208024500 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208020400 +0000" stop="20261208024700 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Vyšetřování leteckých neštěstí XXIV (1)</title>
   </programme>
-  <programme start="20261208024500 +0000" stop="20261208033100 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208024700 +0000" stop="20261208033200 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Zákulisí letiště Melbourne I (6)</title>
   </programme>
-  <programme start="20261208033100 +0000" stop="20261208041600 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208033200 +0000" stop="20261208041700 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Katastrofy pod drobnohledem I (6)</title>
   </programme>
-  <programme start="20261208041600 +0000" stop="20261208050000 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208041700 +0000" stop="20261208050000 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Aljašští domorodci III (4)</title>
   </programme>
-  <programme start="20261208050000 +0000" stop="20261208060000 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208050000 +0000" stop="20261208055000 +0000" channel="National Geographic Channel.webtv.sk">
+    <title lang="id">Tucci v Itálii I (2)</title>
+  </programme>
+  <programme start="20261208055000 +0000" stop="20261208064000 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Pomozte autům IX (3)</title>
   </programme>
-  <programme start="20261208060000 +0000" stop="20261208070000 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208064000 +0000" stop="20261208073000 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Záchrana na zledovatělé silnici VIII (3)</title>
   </programme>
-  <programme start="20261208070000 +0000" stop="20261208080000 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208073000 +0000" stop="20261208082000 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Stavíme Evropu - výběr I (1)</title>
   </programme>
-  <programme start="20261208080000 +0000" stop="20261208090000 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208082000 +0000" stop="20261208091000 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Jak chytit pašeráka IX (4)</title>
   </programme>
-  <programme start="20261208090000 +0000" stop="20261208100000 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208091000 +0000" stop="20261208100000 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Vyšetřování leteckých neštěstí XXII (2)</title>
   </programme>
-  <programme start="20261208100000 +0000" stop="20261208110000 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208100000 +0000" stop="20261208105000 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Vyšetřování leteckých neštěstí: Zvláštní vydání IV (2)</title>
   </programme>
-  <programme start="20261208110000 +0000" stop="20261208120000 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208105000 +0000" stop="20261208114000 +0000" channel="National Geographic Channel.webtv.sk">
+    <title lang="id">Ztracené poklady Egypta VI (6)</title>
+  </programme>
+  <programme start="20261208114000 +0000" stop="20261208123000 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Evropa z výšky I (2)</title>
   </programme>
-  <programme start="20261208120000 +0000" stop="20261208130000 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208123000 +0000" stop="20261208132000 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Aljaška: Noví osadníci IV (1)</title>
   </programme>
-  <programme start="20261208130000 +0000" stop="20261208140000 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208132000 +0000" stop="20261208141000 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Aljaška: Noví osadníci IV (2)</title>
   </programme>
-  <programme start="20261208140000 +0000" stop="20261208150000 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208141000 +0000" stop="20261208150000 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Fotbalový stadion Realu Madrid</title>
   </programme>
   <programme start="20261208150000 +0000" stop="20261208160000 +0000" channel="National Geographic Channel.webtv.sk">
@@ -5311,11 +5326,14 @@
   <programme start="20261208200000 +0000" stop="20261208210000 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Druhá světová válka: Peklo v hlubinách IV (6)</title>
   </programme>
-  <programme start="20261208210000 +0000" stop="20261208220000 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208210000 +0000" stop="20261208215000 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">2. světová válka z výšky IV (1)</title>
   </programme>
-  <programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="National Geographic Channel.webtv.sk">
+  <programme start="20261208215000 +0000" stop="20261208224000 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Příběh letců Red Tails</title>
+  </programme>
+  <programme start="20261208224000 +0000" stop="20261208232500 +0000" channel="National Geographic Channel.webtv.sk">
+    <title lang="id">Holokaust v plné hrůze</title>
   </programme>
   <programme start="20261207225100 +0000" stop="20261207231300 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Zrozeni přežít I (6)</title>
@@ -16742,7 +16760,7 @@
     <title lang="id">News Live</title>
   </programme>
   <programme start="20261208193000 +0000" stop="20261208200000 +0000" channel="Al Jazeera English.webtv.sk">
-    <title lang="id">Counting the Cost</title>
+    <title lang="id">The Full Report</title>
   </programme>
   <programme start="20261208200000 +0000" stop="20261208210000 +0000" channel="Al Jazeera English.webtv.sk">
     <title lang="id">Al Jazeera World</title>
@@ -17752,8 +17770,116 @@
   <programme start="20261208225500 +0000" stop="20261208230000 +0000" channel="Rai Uno.webtv.sk">
     <title lang="id">Tg1</title>
   </programme>
-  <programme start="20261207201500 +0000" stop="20261207231500 +0000" channel="Rai Tre.webtv.sk">
-    <title lang="id">Lo stato delle cose</title>
+  <programme start="20261207230000 +0000" stop="20261208000000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Tg3 Linea Notte</title>
+  </programme>
+  <programme start="20261208000000 +0000" stop="20261208000500 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Meteo 3</title>
+  </programme>
+  <programme start="20261208000500 +0000" stop="20261208001500 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Parlamento Magazine</title>
+  </programme>
+  <programme start="20261208001500 +0000" stop="20261208010000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">O anche no</title>
+  </programme>
+  <programme start="20261208010000 +0000" stop="20261208013000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Sorgente di vita</title>
+  </programme>
+  <programme start="20261208013000 +0000" stop="20261208050000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">RaiNews</title>
+  </programme>
+  <programme start="20261208050000 +0000" stop="20261208060000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">RaiNews</title>
+  </programme>
+  <programme start="20261208060000 +0000" stop="20261208063000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">TGR Buongiorno Italia</title>
+  </programme>
+  <programme start="20261208063000 +0000" stop="20261208070000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">TGR Buongiorno Regione</title>
+  </programme>
+  <programme start="20261208070000 +0000" stop="20261208085000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Agora</title>
+  </programme>
+  <programme start="20261208085000 +0000" stop="20261208094500 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Agora Extra</title>
+  </programme>
+  <programme start="20261208094500 +0000" stop="20261208105500 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Elisir</title>
+  </programme>
+  <programme start="20261208105500 +0000" stop="20261208110000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Meteo 3</title>
+  </programme>
+  <programme start="20261208110000 +0000" stop="20261208112500 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Tg3</title>
+  </programme>
+  <programme start="20261208112500 +0000" stop="20261208114500 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">TG3 Fuori TG</title>
+  </programme>
+  <programme start="20261208114500 +0000" stop="20261208122000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Quante storie</title>
+  </programme>
+  <programme start="20261208122000 +0000" stop="20261208130000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Passato e Presente</title>
+  </programme>
+  <programme start="20261208130000 +0000" stop="20261208131900 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Tg Regione</title>
+  </programme>
+  <programme start="20261208131900 +0000" stop="20261208132000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Tg Regione Meteo</title>
+  </programme>
+  <programme start="20261208132000 +0000" stop="20261208134900 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Tg3</title>
+  </programme>
+  <programme start="20261208134900 +0000" stop="20261208135000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Meteo 3</title>
+  </programme>
+  <programme start="20261208135000 +0000" stop="20261208140500 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">TGR Leonardo</title>
+  </programme>
+  <programme start="20261208140500 +0000" stop="20261208141500 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">TGR Piazza Affari</title>
+  </programme>
+  <programme start="20261208141500 +0000" stop="20261208142000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">TG3 LIS</title>
+  </programme>
+  <programme start="20261208142000 +0000" stop="20261208142500 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Tg Parlamento</title>
+  </programme>
+  <programme start="20261208142500 +0000" stop="20261208151500 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Cinema e Luce</title>
+  </programme>
+  <programme start="20261208151500 +0000" stop="20261208160000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Geo</title>
+  </programme>
+  <programme start="20261208160000 +0000" stop="20261208180000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Geo</title>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208183000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Tg3</title>
+  </programme>
+  <programme start="20261208183000 +0000" stop="20261208185100 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Tg Regione</title>
+  </programme>
+  <programme start="20261208185100 +0000" stop="20261208190000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Tg Regione Meteo</title>
+  </programme>
+  <programme start="20261208190000 +0000" stop="20261208191500 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Blob</title>
+  </programme>
+  <programme start="20261208191500 +0000" stop="20261208193500 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Nuovi Eroi</title>
+  </programme>
+  <programme start="20261208193500 +0000" stop="20261208194500 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Il cavallo e la torre</title>
+  </programme>
+  <programme start="20261208194500 +0000" stop="20261208201500 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Un posto al sole XXX</title>
+  </programme>
+  <programme start="20261208201500 +0000" stop="20261208221000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Indovina chi viene a cena XIII</title>
+  </programme>
+  <programme start="20261208221000 +0000" stop="20261208230000 +0000" channel="Rai Tre.webtv.sk">
+    <title lang="id">Dottori in corsia VII (1)</title>
   </programme>
   <programme start="20261207230000 +0000" stop="20261208050000 +0000" channel="Óčko.webtv.sk">
     <title lang="id">ÓČKO FLIRT</title>

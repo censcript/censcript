@@ -220,20 +220,20 @@
     <desc lang="id">Rasa sakit dan cinta di ingatakanku akan terus kekal. Dan Sekarang, cinta itu kembali dengan wajah yang lain..? Wajah Cinta Yang lain dibintangi oleh Dinda Kirana, Ibrahim Risyad, Oka Antara, Aulia Sarah, Andi Anissa, dan Andri Mashadi.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/62MNXKMdQpqbQQ2C05LyzIJuJsM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/410050/14e87b.jpg"/>
   </programme>
-  <programme channel="204" start="20261206140900 +0000" stop="20261206160000 +0000">
+  <programme channel="204" start="20261206140900 +0000" stop="20261206160400 +0000">
     <title lang="id">Kesetiaan</title>
     <desc lang="id">Nadya (ANGGIKA BOLSTERLI), seorang dosen sukses, telah menikah dengan Pram (OMAR DANIEL). Setelah Pram kehilangan pekerjaan dan berkali-kali gagal membangun bisnis karena insiden kecelakaan di masa lalu, Nadya menjadi tulang punggung keluarga. Merasa rendah diri, Pram berubah menjadi suami toxic yang suka merendahkan, mengontrol, dan selalu cemburu dengan istrinya, apalagi ada Aris (RIONALDO STOCKHORST) mantan pacar Nadya yang juga menjadi dosen di kampus, semakin membuat Pram menjadi insecure sebagai suami Nadya. Namun semua berubah ketika Nadya membawa Citra (KEYSHA ANGELICA), mahasiswinya yang sedang mengalami kesulitan hidup untuk tinggal di kostan milik Pram dan Nadya. Pram yang merasa minder dengan istrinya ternyata menemukan kenyamanan yang ia dambakan ketika bersama Citra??? Saksikan keseruan ceritanya dalam SINETRON TERBARU KESETIAAN</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/KVTJ-RPVh_sMukzpFnuK0Rk8JEo=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/416099/f74fe5.jpg"/>
   </programme>
-  <programme channel="204" start="20261206160000 +0000" stop="20261206183000 +0000">
-    <title lang="id">Spurs Vs Arsenal - Premier League - Live</title>
+  <programme channel="204" start="20261206160400 +0000" stop="20261206182800 +0000">
+    <title lang="id">Tottenham Hotspurs vs Arsenal : Premier League 2026/27</title>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
-  <programme channel="204" start="20261206160000 +0000" stop="20261206183000 +0000">
-    <title lang="id">Spurs Vs Arsenal - Premier League - Live</title>
+  <programme channel="204" start="20261206160400 +0000" stop="20261206182800 +0000">
+    <title lang="id">Tottenham Hotspurs vs Arsenal : Premier League 2026/27</title>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
-  <programme channel="204" start="20261206183000 +0000" stop="20261206194500 +0000">
+  <programme channel="204" start="20261206182800 +0000" stop="20261206194500 +0000">
     <title lang="id">Sinema Malam: Ada Cinta Di Pulau Bali</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
@@ -727,27 +727,27 @@
     <desc lang="id">Laskar Cisadane incar 3 poin demi menggusur PERSIJA di puncak klasemen!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/0KtjVWEQtuNYkfQE8GjcxTyM5Mo=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5477286/e7a7c3.jpg"/>
   </programme>
-  <programme channel="205" start="20261206141000 +0000" stop="20261206160000 +0000">
+  <programme channel="205" start="20261206141000 +0000" stop="20261206162000 +0000">
     <title lang="id">PERSEBAYA Surabaya vs PERSIB - BRI Super League</title>
     <desc lang="id">Bri Super League 2026/27</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261206160000 +0000" stop="20261206180000 +0000">
-    <title lang="id">Mega Film Asia: The Roundup: No Way Out</title>
+  <programme channel="205" start="20261206162000 +0000" stop="20261206181800 +0000">
+    <title lang="id">Mega Film Asia: Second Life</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/Ks7TVK_lUtul1aLlm7QZZksIQ2Q=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5469304/f87c3c.png"/>
   </programme>
-  <programme channel="205" start="20261206160000 +0000" stop="20261206180000 +0000">
-    <title lang="id">Mega Film Asia: The Roundup: No Way Out</title>
+  <programme channel="205" start="20261206162000 +0000" stop="20261206181800 +0000">
+    <title lang="id">Mega Film Asia: Second Life</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/Ks7TVK_lUtul1aLlm7QZZksIQ2Q=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5469304/f87c3c.png"/>
   </programme>
-  <programme channel="205" start="20261206180000 +0000" stop="20261206200000 +0000">
+  <programme channel="205" start="20261206181800 +0000" stop="20261206200200 +0000">
     <title lang="id">Mega Film Asia: Wu Xia</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/c1oKd7buTVfJ7liR-VEx_NddaJI=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5469305/bbe01d.png"/>
   </programme>
-  <programme channel="205" start="20261206200000 +0000" stop="20261206213000 +0000">
+  <programme channel="205" start="20261206200200 +0000" stop="20261206213000 +0000">
     <title lang="id">Mega Film Asia: Shanghai Affairs</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/BL5tiZPE21eUrUnwJ-4NE1c0Ml0=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5469306/48f416.png"/>
@@ -872,10 +872,10 @@
     <desc lang="id">FTV Yang Diambil Dari Kisah Kehidupan Sehari-Hari Pemirsa Yang Penuh Intrik, Konflik Dan Pengkhianatan Untuk Memberikan Berbagai Pelajaran Hidup.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261208080000 +0000" stop="20261208103000 +0000">
-    <title lang="id">Bri Super League 2026/27</title>
-    <desc lang="id">Bri Super League 2026/27</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
+  <programme channel="205" start="20261208083000 +0000" stop="20261208103000 +0000">
+    <title lang="id">PSM Makassar vs PERSIK Kediri - BRI Super League</title>
+    <desc lang="id">Nonton streaming pertandingan seru PSM Makassar vs PERSIK Kediri - BRI Super League. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/cphMbmk_U4HaTlNHd-2tWLZzapk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5487374/3ee72a.jpg"/>
   </programme>
   <programme channel="205" start="20261208103000 +0000" stop="20261208113000 +0000">
     <title lang="id">Merangkai Kisah Indah</title>
@@ -11222,17 +11222,12 @@
     <desc lang="id">FORMULA 1 ETIHAD AIRWAYS ABU DHABI GRAND PRIX 2026</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
   </programme>
-  <programme channel="6299" start="20261206163000 +0000" stop="20261206165000 +0000">
-    <title lang="id">Villarreal vs Atletico Madrid : LaLiga Match Highlights 2024/25</title>
-    <desc lang="id">Villarreal vs Atletico Madrid</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
-  </programme>
-  <programme channel="6299" start="20261206165000 +0000" stop="20261206172500 +0000">
+  <programme channel="6299" start="20261206163000 +0000" stop="20261206172500 +0000">
     <title lang="id">Jarama : FIA European Truck Racing Championship Highlights 2026</title>
     <desc lang="id">Jarama</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
   </programme>
-  <programme channel="6299" start="20261206165000 +0000" stop="20261206172500 +0000">
+  <programme channel="6299" start="20261206163000 +0000" stop="20261206172500 +0000">
     <title lang="id">Jarama : FIA European Truck Racing Championship Highlights 2026</title>
     <desc lang="id">Jarama</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
@@ -11247,12 +11242,12 @@
     <desc lang="id">Real Sociedad vs Rayo Vallecano</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
   </programme>
-  <programme channel="6299" start="20261206195500 +0000" stop="20261206220000 +0000">
+  <programme channel="6299" start="20261206195500 +0000" stop="20261206220600 +0000">
     <title lang="id">Atletico Madrid vs Real Betis - LaLiga</title>
     <desc lang="id">Mampukah counter-pressing Real Betis memaksa kesalahan distribusi bola sejak awal laga?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/IkIjRk8naqB1JutWxkFm-Pa7ARg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5479226/64dfe0.jpg"/>
   </programme>
-  <programme channel="6299" start="20261206220000 +0000" stop="20261207000000 +0000">
+  <programme channel="6299" start="20261206220600 +0000" stop="20261207000000 +0000">
     <title lang="id">Nations Cup World Finals, Tokyo : Gran Turismo World Series 2026</title>
     <desc lang="id">Nations Cup World Finals, Tokyo</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
@@ -11936,12 +11931,12 @@
     <title lang="id">Filler</title>
     <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
   </programme>
-  <programme channel="6685" start="20261206132500 +0000" stop="20261206153000 +0000">
+  <programme channel="6685" start="20261206132500 +0000" stop="20261206152400 +0000">
     <title lang="id">Ajax vs Utrecht - Eredivisie</title>
     <desc lang="id">9 laga tanpa kekalahan, mampukah Ajax mempertahankan keangkeran Johan Cruijff Arena saat menjamu FC Utrecht?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/KiFd75ZAfFn4iVcwiRhPzylz1ow=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5479405/25063e.jpg"/>
   </programme>
-  <programme channel="6685" start="20261206153000 +0000" stop="20261206160000 +0000">
+  <programme channel="6685" start="20261206152400 +0000" stop="20261206160000 +0000">
     <title lang="id">Highlight - Show 17 : EFL 2026/27</title>
     <desc lang="id">Highlight - Show 17</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
@@ -12599,17 +12594,17 @@
     <desc lang="id">NEWCASTLE vs SUNDERLAND</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/IL9iR4zOR2RhBXo3fgRZEI0eA8k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9182/champions-tv-5-829fa0.png"/>
   </programme>
-  <programme channel="9182" start="20261206161000 +0000" stop="20261206183000 +0000">
+  <programme channel="9182" start="20261206161200 +0000" stop="20261206183200 +0000">
     <title lang="id">Tottenham Hotspur vs Arsenal : [LIVE] Premier League 2026/27</title>
     <desc lang="id">TOTTENHAM HOTSPUR vs ARSENAL</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/IL9iR4zOR2RhBXo3fgRZEI0eA8k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9182/champions-tv-5-829fa0.png"/>
   </programme>
-  <programme channel="9182" start="20261206161000 +0000" stop="20261206183000 +0000">
+  <programme channel="9182" start="20261206161200 +0000" stop="20261206183200 +0000">
     <title lang="id">Tottenham Hotspur vs Arsenal : [LIVE] Premier League 2026/27</title>
     <desc lang="id">TOTTENHAM HOTSPUR vs ARSENAL</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/IL9iR4zOR2RhBXo3fgRZEI0eA8k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9182/champions-tv-5-829fa0.png"/>
   </programme>
-  <programme channel="9182" start="20261206183000 +0000" stop="20261206193000 +0000">
+  <programme channel="9182" start="20261206183200 +0000" stop="20261206193000 +0000">
     <title lang="id">Matchweek 14 : The Saturday Wrap 2026/27</title>
     <desc lang="id">MATCHWEEK 14</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/IL9iR4zOR2RhBXo3fgRZEI0eA8k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9182/champions-tv-5-829fa0.png"/>
@@ -13949,12 +13944,12 @@
     <desc lang="id">Nonton streaming pertandingan seru Genoa vs Torino - Serie A. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/azA1AX7UI8JxLev6SBlK2ix1YwA=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5479009/dd91aa.jpg"/>
   </programme>
-  <programme channel="6786" start="20261206133000 +0000" stop="20261206134500 +0000">
+  <programme channel="6786" start="20261206133000 +0000" stop="20261206134300 +0000">
     <title lang="id">7 : Made in Italy</title>
     <desc lang="id">7</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261206134500 +0000" stop="20261206160000 +0000">
+  <programme channel="6786" start="20261206134300 +0000" stop="20261206160000 +0000">
     <title lang="id">Lazio vs Atalanta - Serie A</title>
     <desc lang="id">Masihkah Lazio mempertahankan pucuk klasemen Serie A usai menjamu anak asuh Maurizio Sarri?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/ja50NLRiSfzgLnYvU12vRgAex9g=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5479010/858456.jpg"/>
@@ -13969,25 +13964,437 @@
     <desc lang="id">9</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261206164500 +0000" stop="20261206190000 +0000">
+  <programme channel="6786" start="20261206164500 +0000" stop="20261206185200 +0000">
     <title lang="id">Juventus vs Udinese - Serie A</title>
     <desc lang="id">Nonton dan saksikan aksi I Bianconeri menjamu Le Zebrette di Allianz Stadium pada lanjutan Serie A!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/4N0Or-Sanq8-Clr02E4RExgXRYk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5484733/597f65.jpg"/>
   </programme>
-  <programme channel="6786" start="20261206164500 +0000" stop="20261206190000 +0000">
+  <programme channel="6786" start="20261206164500 +0000" stop="20261206185200 +0000">
     <title lang="id">Juventus vs Udinese - Serie A</title>
     <desc lang="id">Nonton dan saksikan aksi I Bianconeri menjamu Le Zebrette di Allianz Stadium pada lanjutan Serie A!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/4N0Or-Sanq8-Clr02E4RExgXRYk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5484733/597f65.jpg"/>
   </programme>
-  <programme channel="6786" start="20261207012000 +0000" stop="20261207045000 +0000">
+  <programme channel="6786" start="20261206185200 +0000" stop="20261206193000 +0000">
+    <title lang="id">Show 12 : NFL Extra 2026/27</title>
+    <desc lang="id">Show 12</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261206193000 +0000" stop="20261206215000 +0000">
+    <title lang="id">Milan vs Parma - Serie A</title>
+    <desc lang="id">Mampukah low block disiplin Parma meredam progresi bola cepat AC Milan?</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/Fq4ic502DxOoCkoGcUw_SZdW35M=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5484735/9bfc1a.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261206215000 +0000" stop="20261207010000 +0000">
+    <title lang="id">Buffalo Bills @ New England Patriots : NFL 2026/27</title>
+    <desc lang="id">Buffalo Bills @ New England Patriots</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261207010000 +0000" stop="20261207011000 +0000">
+    <title lang="id">Filler NFL</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261207011000 +0000" stop="20261207043000 +0000">
     <title lang="id">Houston Texans vs Pittsburgh Steelers - NFL</title>
     <desc lang="id">C.J. Stroud dan David Montgomery siap memimpin serangan Houston Texans!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/fvklgIn67u9RCtjNRAOSd-sTrjQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5485981/e9cac5.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261207043000 +0000" stop="20261207063000 +0000">
+    <title lang="id">JUVENTUS vs UDINESE : Serie A 2026/27</title>
+    <desc lang="id">JUVENTUS vs UDINESE</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261207063000 +0000" stop="20261207083000 +0000">
+    <title lang="id">MILAN vs PARMA : Serie A 2026/27</title>
+    <desc lang="id">MILAN vs PARMA</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261207083000 +0000" stop="20261207090000 +0000">
+    <title lang="id">WTA FINALS 2026 Highlight</title>
+    <desc lang="id">WTA FINALS 2026 Highlight</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261207090000 +0000" stop="20261207120000 +0000">
+    <title lang="id">Cincinnati Bengals @ Cleveland Browns : NFL 2026/27</title>
+    <desc lang="id">Cincinnati Bengals @ Cleveland Browns</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261207120000 +0000" stop="20261207150000 +0000">
+    <title lang="id">Buffalo Bills @ New England Patriots : NFL 2026/27</title>
+    <desc lang="id">Buffalo Bills @ New England Patriots</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261207150000 +0000" stop="20261207170000 +0000">
+    <title lang="id">MONZA vs COMO : Serie A 2026/27</title>
+    <desc lang="id">MONZA vs COMO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261207150000 +0000" stop="20261207170000 +0000">
+    <title lang="id">MONZA vs COMO : Serie A 2026/27</title>
+    <desc lang="id">MONZA vs COMO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261207170000 +0000" stop="20261207171500 +0000">
+    <title lang="id">Made in Italy</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261207171500 +0000" stop="20261207193000 +0000">
+    <title lang="id">VENEZIA vs SASSUOLO : [LIVE] Serie A 2026/27</title>
+    <desc lang="id">VENEZIA vs SASSUOLO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261207193000 +0000" stop="20261207215000 +0000">
+    <title lang="id">FIORENTINA vs CAGLIARI : [LIVE] Serie A 2026/27</title>
+    <desc lang="id">FIORENTINA vs CAGLIARI</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261207215000 +0000" stop="20261207220000 +0000">
+    <title lang="id">Filler</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261207220000 +0000" stop="20261208010000 +0000">
+    <title lang="id">Houston Texans @ Pittsburgh Steelers : NFL 2026/27</title>
+    <desc lang="id">Houston Texans @ Pittsburgh Steelers</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261208010000 +0000" stop="20261208011500 +0000">
+    <title lang="id">Filler</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
   <programme channel="6786" start="20261208011500 +0000" stop="20261208044500 +0000">
     <title lang="id">Dallas Cowboys vs Seattle Seahawks - NFL</title>
     <desc lang="id">Barisan pertahanan Seattle siap membendung laju serangan Dallas!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/oHfxeTaFr6LJ4ehSK77RCNAORaQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5485982/e20ec9.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261208044500 +0000" stop="20261208063000 +0000">
+    <title lang="id">Serie A 2026/27</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261208063000 +0000" stop="20261208083000 +0000">
+    <title lang="id">FIORENTINA vs CAGLIARI : Serie A 2026/27</title>
+    <desc lang="id">FIORENTINA vs CAGLIARI</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261208083000 +0000" stop="20261208090000 +0000">
+    <title lang="id">Full Impact - Round 13 : Serie A 2026/27 - Highlight</title>
+    <desc lang="id">Full Impact - Round 13</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261208090000 +0000" stop="20261208120000 +0000">
+    <title lang="id">Kansas City Chiefs @ Los Angeles Rams : NFL 2026/27</title>
+    <desc lang="id">Kansas City Chiefs @ Los Angeles Rams</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261208120000 +0000" stop="20261208150000 +0000">
+    <title lang="id">Dallas Cowboys @ Seattle Seahawks : NFL 2026/27</title>
+    <desc lang="id">Dallas Cowboys @ Seattle Seahawks</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261208150000 +0000" stop="20261208170000 +0000">
+    <title lang="id">FROSINONE vs INTER : Serie A 2026/27</title>
+    <desc lang="id">FROSINONE vs INTER</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261208150000 +0000" stop="20261208170000 +0000">
+    <title lang="id">FROSINONE vs INTER : Serie A 2026/27</title>
+    <desc lang="id">FROSINONE vs INTER</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261208170000 +0000" stop="20261208190000 +0000">
+    <title lang="id">JUVENTUS vs UDINESE : Serie A 2026/27</title>
+    <desc lang="id">JUVENTUS vs UDINESE</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261208190000 +0000" stop="20261208210000 +0000">
+    <title lang="id">MILAN vs PARMA : Serie A 2026/27</title>
+    <desc lang="id">MILAN vs PARMA</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261208210000 +0000" stop="20261209000000 +0000">
+    <title lang="id">Cincinnati Bengals @ Cleveland Browns : NFL 2026/27</title>
+    <desc lang="id">Cincinnati Bengals @ Cleveland Browns</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261209000000 +0000" stop="20261209010000 +0000">
+    <title lang="id">Show 10 : NFL Game Day 2026/27</title>
+    <desc lang="id">Show 10</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261209010000 +0000" stop="20261209013000 +0000">
+    <title lang="id">Full Impact - Round 12 : Serie A 2026/27 - Highlight</title>
+    <desc lang="id">Full Impact - Round 12</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261209013000 +0000" stop="20261209043000 +0000">
+    <title lang="id">Buffalo Bills @ New England Patriots : NFL 2026/27</title>
+    <desc lang="id">Buffalo Bills @ New England Patriots</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261209043000 +0000" stop="20261209063000 +0000">
+    <title lang="id">GENOA vs TORINO : Serie A 2026/27</title>
+    <desc lang="id">GENOA vs TORINO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261209063000 +0000" stop="20261209083000 +0000">
+    <title lang="id">BOLOGNA vs ROMA : Serie A 2026/27</title>
+    <desc lang="id">BOLOGNA vs ROMA</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261209083000 +0000" stop="20261209090000 +0000">
+    <title lang="id">Full Impact - Round 14 : Serie A 2026/27 - Highlight</title>
+    <desc lang="id">Full Impact - Round 14</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261209090000 +0000" stop="20261209120000 +0000">
+    <title lang="id">Houston Texans @ Pittsburgh Steelers : NFL 2026/27</title>
+    <desc lang="id">Houston Texans @ Pittsburgh Steelers</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261209120000 +0000" stop="20261209150000 +0000">
+    <title lang="id">Cincinnati Bengals @ Cleveland Browns : NFL 2026/27</title>
+    <desc lang="id">Cincinnati Bengals @ Cleveland Browns</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261209150000 +0000" stop="20261209170000 +0000">
+    <title lang="id">LAZIO vs ATALANTA : Serie A 2026/27</title>
+    <desc lang="id">LAZIO vs ATALANTA</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261209150000 +0000" stop="20261209170000 +0000">
+    <title lang="id">LAZIO vs ATALANTA : Serie A 2026/27</title>
+    <desc lang="id">LAZIO vs ATALANTA</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261209170000 +0000" stop="20261209190000 +0000">
+    <title lang="id">VENEZIA vs SASSUOLO : Serie A 2026/27</title>
+    <desc lang="id">VENEZIA vs SASSUOLO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261209190000 +0000" stop="20261209210000 +0000">
+    <title lang="id">FIORENTINA vs CAGLIARI : Serie A 2026/27</title>
+    <desc lang="id">FIORENTINA vs CAGLIARI</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261209210000 +0000" stop="20261210000000 +0000">
+    <title lang="id">Kansas City Chiefs @ Los Angeles Rams : NFL 2026/27</title>
+    <desc lang="id">Kansas City Chiefs @ Los Angeles Rams</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210000000 +0000" stop="20261210010000 +0000">
+    <title lang="id">Show 11 : NFL Game Day 2026/27</title>
+    <desc lang="id">Show 11</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210010000 +0000" stop="20261210013000 +0000">
+    <title lang="id">Full Impact - Round 13 : Serie A 2026/27 - Highlight</title>
+    <desc lang="id">Full Impact - Round 13</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210013000 +0000" stop="20261210043000 +0000">
+    <title lang="id">Dallas Cowboys @ Seattle Seahawks : NFL 2026/27</title>
+    <desc lang="id">Dallas Cowboys @ Seattle Seahawks</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210043000 +0000" stop="20261210063000 +0000">
+    <title lang="id">NAPOLI vs LECCE : Serie A 2026/27</title>
+    <desc lang="id">NAPOLI vs LECCE</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210063000 +0000" stop="20261210083000 +0000">
+    <title lang="id">MONZA vs COMO : Serie A 2026/27</title>
+    <desc lang="id">MONZA vs COMO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210083000 +0000" stop="20261210090000 +0000">
+    <title lang="id">Show 12 : NFL Extra 2026/27</title>
+    <desc lang="id">Show 12</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210090000 +0000" stop="20261210110000 +0000">
+    <title lang="id">VENEZIA vs SASSUOLO : Serie A 2026/27</title>
+    <desc lang="id">VENEZIA vs SASSUOLO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210110000 +0000" stop="20261210130000 +0000">
+    <title lang="id">JUVENTUS vs UDINESE : Serie A 2026/27</title>
+    <desc lang="id">JUVENTUS vs UDINESE</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210130000 +0000" stop="20261210140000 +0000">
+    <title lang="id">Show 12 : NFL Game Day 2026/27</title>
+    <desc lang="id">Show 12</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210140000 +0000" stop="20261210143000 +0000">
+    <title lang="id">Full Impact - Round 13 : Serie A 2026/27 - Highlight</title>
+    <desc lang="id">Full Impact - Round 13</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210143000 +0000" stop="20261210150000 +0000">
+    <title lang="id">Full Impact - Round 14 : Serie A 2026/27 - Highlight</title>
+    <desc lang="id">Full Impact - Round 14</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210150000 +0000" stop="20261210170000 +0000">
+    <title lang="id">BOLOGNA vs ROMA : Serie A 2026/27</title>
+    <desc lang="id">BOLOGNA vs ROMA</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210150000 +0000" stop="20261210170000 +0000">
+    <title lang="id">BOLOGNA vs ROMA : Serie A 2026/27</title>
+    <desc lang="id">BOLOGNA vs ROMA</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210170000 +0000" stop="20261210190000 +0000">
+    <title lang="id">GENOA vs TORINO : Serie A 2026/27</title>
+    <desc lang="id">GENOA vs TORINO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210190000 +0000" stop="20261210210000 +0000">
+    <title lang="id">BOLOGNA vs ROMA : Serie A 2026/27</title>
+    <desc lang="id">BOLOGNA vs ROMA</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261210210000 +0000" stop="20261211000000 +0000">
+    <title lang="id">Houston Texans @ Pittsburgh Steelers : NFL 2026/27</title>
+    <desc lang="id">Houston Texans @ Pittsburgh Steelers</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211000000 +0000" stop="20261211010000 +0000">
+    <title lang="id">Show 12 : NFL Game Day 2026/27</title>
+    <desc lang="id">Show 12</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211010000 +0000" stop="20261211011000 +0000">
+    <title lang="id">Filler NFL</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211011000 +0000" stop="20261211042000 +0000">
+    <title lang="id">Minnesota Vikings @ New England Patriots : [LIVE] NFL 2026/27</title>
+    <desc lang="id">Minnesota Vikings @ New England Patriots</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211042000 +0000" stop="20261211043000 +0000">
+    <title lang="id">Filler NFL</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211043000 +0000" stop="20261211063000 +0000">
+    <title lang="id">LAZIO vs ATALANTA : Serie A 2026/27</title>
+    <desc lang="id">LAZIO vs ATALANTA</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211063000 +0000" stop="20261211083000 +0000">
+    <title lang="id">FROSINONE vs INTER : Serie A 2026/27</title>
+    <desc lang="id">FROSINONE vs INTER</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211083000 +0000" stop="20261211090000 +0000">
+    <title lang="id">Inside - Round 15 : Serie A 2026/27 - Preview</title>
+    <desc lang="id">Inside - Round 15</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211090000 +0000" stop="20261211120000 +0000">
+    <title lang="id">Cincinnati Bengals @ Cleveland Browns : NFL 2026/27</title>
+    <desc lang="id">Cincinnati Bengals @ Cleveland Browns</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211120000 +0000" stop="20261211150000 +0000">
+    <title lang="id">Minnesota Vikings @ New England Patriots : NFL 2026/27</title>
+    <desc lang="id">Minnesota Vikings @ New England Patriots</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211150000 +0000" stop="20261211170000 +0000">
+    <title lang="id">VENEZIA vs SASSUOLO : Serie A 2026/27</title>
+    <desc lang="id">VENEZIA vs SASSUOLO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211150000 +0000" stop="20261211170000 +0000">
+    <title lang="id">VENEZIA vs SASSUOLO : Serie A 2026/27</title>
+    <desc lang="id">VENEZIA vs SASSUOLO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211170000 +0000" stop="20261211190000 +0000">
+    <title lang="id">MONZA vs COMO : Serie A 2026/27</title>
+    <desc lang="id">MONZA vs COMO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211190000 +0000" stop="20261211193000 +0000">
+    <title lang="id">Inside - Round 15 : Serie A 2026/27 - Preview</title>
+    <desc lang="id">Inside - Round 15</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211193000 +0000" stop="20261211214000 +0000">
+    <title lang="id">UDINESE vs FROSINONE : [LIVE] Serie A 2026/27</title>
+    <desc lang="id">UDINESE vs FROSINONE</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211214000 +0000" stop="20261211220000 +0000">
+    <title lang="id">Filler</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261211220000 +0000" stop="20261212010000 +0000">
+    <title lang="id">Cincinnati Bengals @ Cleveland Browns : NFL 2026/27</title>
+    <desc lang="id">Cincinnati Bengals @ Cleveland Browns</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261212010000 +0000" stop="20261212030000 +0000">
+    <title lang="id">MILAN vs PARMA : Serie A 2026/27</title>
+    <desc lang="id">MILAN vs PARMA</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261212030000 +0000" stop="20261212050000 +0000">
+    <title lang="id">UDINESE vs FROSINONE : Serie A 2026/27</title>
+    <desc lang="id">UDINESE vs FROSINONE</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261212050000 +0000" stop="20261212080000 +0000">
+    <title lang="id">Minnesota Vikings @ New England Patriots : NFL 2026/27</title>
+    <desc lang="id">Minnesota Vikings @ New England Patriots</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261212080000 +0000" stop="20261212090000 +0000">
+    <title lang="id">Show 13 : NFL Game Day 2026/27</title>
+    <desc lang="id">Show 13</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261212090000 +0000" stop="20261212110000 +0000">
+    <title lang="id">VENEZIA vs SASSUOLO : Serie A 2026/27</title>
+    <desc lang="id">VENEZIA vs SASSUOLO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261212110000 +0000" stop="20261212130000 +0000">
+    <title lang="id">UDINESE vs FROSINONE : Serie A 2026/27</title>
+    <desc lang="id">UDINESE vs FROSINONE</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261212130000 +0000" stop="20261212133000 +0000">
+    <title lang="id">Show 13 : NFL Extra 2026/27</title>
+    <desc lang="id">Show 13</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261212133000 +0000" stop="20261212134500 +0000">
+    <title lang="id">8 : Made in Italy</title>
+    <desc lang="id">8</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261212134500 +0000" stop="20261212160000 +0000">
+    <title lang="id">CAGLIARI vs VENEZIA : [LIVE] Serie A 2026/27</title>
+    <desc lang="id">CAGLIARI vs VENEZIA</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261212160000 +0000" stop="20261212163000 +0000">
+    <title lang="id">Inside - Round 15 : Serie A 2026/27 - Preview</title>
+    <desc lang="id">Inside - Round 15</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261212163000 +0000" stop="20261212164500 +0000">
+    <title lang="id">10 : Made in Italy</title>
+    <desc lang="id">10</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261212164500 +0000" stop="20261212170000 +0000">
+    <title lang="id">LECCE vs SASSUOLO : [LIVE] Serie A 2026/27</title>
+    <desc lang="id">LECCE vs SASSUOLO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
   <programme channel="17875" start="20261205151000 +0000" stop="20261205171500 +0000">
     <title lang="id">Rayo Vallecano vs Levante - LaLiga</title>
@@ -14991,24 +15398,17 @@
     <title lang="id">Filler Ligue 1 2026/27</title>
     <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
   </programme>
-  <programme channel="6686" start="20261206132500 +0000" stop="20261206153000 +0000">
+  <programme channel="6686" start="20261206132500 +0000" stop="20261206153900 +0000">
     <title lang="id">Go Ahead Eagles vs Twente - Eredivisie</title>
     <desc lang="id">Sanggupkah Twente membungkam gemuruh De Adelaarshorst yang terkenal panas dan angker?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/42aDD27MeEGJvP-GSnFM15eP494=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5479407/34c41b.jpg"/>
   </programme>
-  <programme channel="6686" start="20261206153000 +0000" stop="20261206163000 +0000">
-    <title lang="id">Highlight : Sail Grand Prix 2026</title>
-    <desc lang="id">HIGHLIGHT</desc>
+  <programme channel="6686" start="20261206153900 +0000" stop="20261206170000 +0000">
+    <title lang="id">FA cup</title>
     <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
   </programme>
-  <programme channel="6686" start="20261206163000 +0000" stop="20261206170000 +0000">
-    <title lang="id">Boxing Men'S 60Kg : 20Th Asian Games Aichi-Nagoya 2026</title>
-    <desc lang="id">BOXING MEN'S 60KG</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
-  </programme>
-  <programme channel="6686" start="20261206163000 +0000" stop="20261206170000 +0000">
-    <title lang="id">Boxing Men'S 60Kg : 20Th Asian Games Aichi-Nagoya 2026</title>
-    <desc lang="id">BOXING MEN'S 60KG</desc>
+  <programme channel="6686" start="20261206153900 +0000" stop="20261206170000 +0000">
+    <title lang="id">FA cup</title>
     <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
   </programme>
   <programme channel="6686" start="20261206170000 +0000" stop="20261206190000 +0000">
@@ -15461,26 +15861,26 @@
     <desc lang="id">Preview - Matchday 13</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nlnibO0uAP7jbvzqilD2waGzXjs=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9183/champions-tv-6-646d1e.png"/>
   </programme>
-  <programme channel="9183" start="20261206133000 +0000" stop="20261206160000 +0000">
+  <programme channel="9183" start="20261206133000 +0000" stop="20261206155800 +0000">
     <title lang="id">Everton vs Fulham - Premier League</title>
     <desc lang="id">Mampukah atmosfer Hill Dickinson Stadium membakar semangat Everton saat hadapi Fulham nanti?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/bb0Rxag6W1QuCodkGQzf81m_xNY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5479003/8780bf.jpg"/>
   </programme>
-  <programme channel="9183" start="20261206160000 +0000" stop="20261206161000 +0000">
+  <programme channel="9183" start="20261206155800 +0000" stop="20261206161000 +0000">
     <title lang="id">Filler</title>
     <icon src="https://thumbor.prod.vidiocdn.com/nlnibO0uAP7jbvzqilD2waGzXjs=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9183/champions-tv-6-646d1e.png"/>
   </programme>
-  <programme channel="9183" start="20261206161000 +0000" stop="20261206181000 +0000">
+  <programme channel="9183" start="20261206161000 +0000" stop="20261206181600 +0000">
     <title lang="id">Rennes vs Brest - Ligue 1</title>
     <desc lang="id">Nonton streaming pertandingan seru Rennes vs Brest - Ligue 1. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/jwEhN0vt1cdk7pztcNdJR3RGM3E=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5479596/880e71.jpg"/>
   </programme>
-  <programme channel="9183" start="20261206161000 +0000" stop="20261206181000 +0000">
+  <programme channel="9183" start="20261206161000 +0000" stop="20261206181600 +0000">
     <title lang="id">Rennes vs Brest - Ligue 1</title>
     <desc lang="id">Nonton streaming pertandingan seru Rennes vs Brest - Ligue 1. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/jwEhN0vt1cdk7pztcNdJR3RGM3E=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5479596/880e71.jpg"/>
   </programme>
-  <programme channel="9183" start="20261206181000 +0000" stop="20261206193000 +0000">
+  <programme channel="9183" start="20261206181600 +0000" stop="20261206193000 +0000">
     <title lang="id">Plymouth vs Parkway Barnet : [LIVE] Emirates FA Cup 2026</title>
     <desc lang="id">Plymouth vs Parkway Barnet</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nlnibO0uAP7jbvzqilD2waGzXjs=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9183/champions-tv-6-646d1e.png"/>

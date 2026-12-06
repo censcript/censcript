@@ -358,11 +358,14 @@
 <programme start="20261206120000 +0000" stop="20261206143000 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Live: Match of the Day - FA Cup, Second Round: Salisbury v Blackpool</title>
 </programme>
-<programme start="20261206143000 +0000" stop="20261206160000 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261206143000 +0000" stop="20261206161000 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Live: UK Championship Snooker - Day 9</title>
 </programme>
-<programme start="20261206160000 +0000" stop="20261206170000 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261206161000 +0000" stop="20261206163000 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Flog It!</title>
+</programme>
+<programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="BBC_TWO_HD.virginmediatv">
+    <title>Flog It! - Ragley Hall 7</title>
 </programme>
 <programme start="20261206170000 +0000" stop="20261206173000 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Oul Treasures - Episode 2</title>
@@ -4126,20 +4129,14 @@
 <programme start="20261206150000 +0000" stop="20261206160000 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>Live: Formula 1 - Abu Dhabi Grand Prix: Chequered Flag</title>
 </programme>
-<programme start="20261206160000 +0000" stop="20261206163000 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
+<programme start="20261206160000 +0000" stop="20261206165500 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>Ted&#039;s Notebook - Abu Dhabi Grand Prix: Race</title>
 </programme>
-<programme start="20261206163000 +0000" stop="20261206163500 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
+<programme start="20261206165500 +0000" stop="20261206170000 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>Flying Lap: Abu Dhabi</title>
 </programme>
-<programme start="20261206163500 +0000" stop="20261206173500 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
+<programme start="20261206170000 +0000" stop="20261206180500 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>Formula 1 - Abu Dhabi Grand Prix: Highlights</title>
-</programme>
-<programme start="20261206173500 +0000" stop="20261206174000 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
-    <title>Flying Lap: Abu Dhabi</title>
-</programme>
-<programme start="20261206174000 +0000" stop="20261206195500 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
-    <title>Formula 1 - Abu Dhabi Grand Prix: Race</title>
 </programme>
 <programme start="20261206000000 +0000" stop="20261206010000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
     <title>UEFA Europa and Conference League Magazine - Episode 6</title>
@@ -4192,11 +4189,8 @@
 <programme start="20261206120000 +0000" stop="20261206143000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>Live: FA Cup Football - Second Round: Salisbury v Blackpool</title>
 </programme>
-<programme start="20261206143000 +0000" stop="20261206173000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
+<programme start="20261206143000 +0000" stop="20261206180000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>Live: FA Cup Football - Second Round: Crewe Alexandra v Plymouth Argyle</title>
-</programme>
-<programme start="20261206173000 +0000" stop="20261206180000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
-    <title>UEFA Champions League Magazine - Episode 14</title>
 </programme>
 <programme start="20261206000000 +0000" stop="20261206013000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
     <title>British Superbikes Motorcycle Racing - Season Review</title>
@@ -4789,20 +4783,14 @@
 <programme start="20261206150000 +0000" stop="20261206160000 +0000" channel="Sky_Sports_F1.virginmediatv">
     <title>Live: Formula 1 - Abu Dhabi Grand Prix: Chequered Flag</title>
 </programme>
-<programme start="20261206160000 +0000" stop="20261206163000 +0000" channel="Sky_Sports_F1.virginmediatv">
+<programme start="20261206160000 +0000" stop="20261206165500 +0000" channel="Sky_Sports_F1.virginmediatv">
     <title>Ted&#039;s Notebook - Abu Dhabi Grand Prix: Race</title>
 </programme>
-<programme start="20261206163000 +0000" stop="20261206163500 +0000" channel="Sky_Sports_F1.virginmediatv">
+<programme start="20261206165500 +0000" stop="20261206170000 +0000" channel="Sky_Sports_F1.virginmediatv">
     <title>Flying Lap: Abu Dhabi</title>
 </programme>
-<programme start="20261206163500 +0000" stop="20261206173500 +0000" channel="Sky_Sports_F1.virginmediatv">
+<programme start="20261206170000 +0000" stop="20261206180500 +0000" channel="Sky_Sports_F1.virginmediatv">
     <title>Formula 1 - Abu Dhabi Grand Prix: Highlights</title>
-</programme>
-<programme start="20261206173500 +0000" stop="20261206174000 +0000" channel="Sky_Sports_F1.virginmediatv">
-    <title>Flying Lap: Abu Dhabi</title>
-</programme>
-<programme start="20261206174000 +0000" stop="20261206195500 +0000" channel="Sky_Sports_F1.virginmediatv">
-    <title>Formula 1 - Abu Dhabi Grand Prix: Race</title>
 </programme>
 <programme start="20261205231500 +0000" stop="20261206012800 +0000" channel="TG4+1_HD.virginmediatv">
     <title>Beaches</title>
@@ -5638,7 +5626,7 @@
 <programme start="20261205185800 +0000" stop="20261206025800 +0000" channel="CBBC.virginmediatv">
     <title>This is CBBC!</title>
 </programme>
-<programme start="20261206025800 +0000" stop="20261206070000 +0000" channel="CBBC.virginmediatv">
+<programme start="20261206025800 +0000" stop="20261206060000 +0000" channel="CBBC.virginmediatv">
     <title>This is CBBC!</title>
 </programme>
 <programme start="20261206114000 +0000" stop="20261206121000 +0000" channel="CBBC.virginmediatv">
