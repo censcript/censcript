@@ -610,9 +610,6 @@
 <programme start="20261207114500 +0000" stop="20261207121500 +0000" channel="Trans 7.vision">
 <title>Secret Story</title>
 </programme>
-<programme start="20261205230000 +0000" stop="20261206023000 +0000" channel="ANTV.vision">
-<title>Gunday</title>
-</programme>
 <programme start="20261206023000 +0000" stop="20261206060000 +0000" channel="ANTV.vision">
 <title>Taarzan: The Wonder Car</title>
 </programme>
@@ -672,9 +669,6 @@
 </programme>
 <programme start="20261206003000 +0000" stop="20261206013000 +0000" channel="RTV.vision">
 <title>Yaiba Samurai Legend</title>
-</programme>
-<programme start="20261206013000 +0000" stop="20261206020000 +0000" channel="RTV.vision">
-<title>Cerita Anak Indonesia Yoo Yoo</title>
 </programme>
 <programme start="20261206020000 +0000" stop="20261206033000 +0000" channel="RTV.vision">
 <title>Adit Sopo Jarwo</title>
@@ -774,18 +768,6 @@
 </programme>
 <programme start="20261205233000 +0000" stop="20261206010000 +0000" channel="TVOne.vision">
 <title>Apa Kabar Indonesia Pagi</title>
-</programme>
-<programme start="20261206010000 +0000" stop="20261206013000 +0000" channel="TVOne.vision">
-<title>Inspirasi Pagi</title>
-</programme>
-<programme start="20261206013000 +0000" stop="20261206023000 +0000" channel="TVOne.vision">
-<title>Antara</title>
-</programme>
-<programme start="20261206023000 +0000" stop="20261206030000 +0000" channel="TVOne.vision">
-<title>Ulas-Utas</title>
-</programme>
-<programme start="20261206030000 +0000" stop="20261206033000 +0000" channel="TVOne.vision">
-<title>Indonesia Plus</title>
 </programme>
 <programme start="20261206033000 +0000" stop="20261206040000 +0000" channel="TVOne.vision">
 <title>Dunia Dalam Kamera</title>
@@ -1496,5 +1478,23 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261206180000 +0000" stop="20261206184500 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261206184500 +0000" stop="20261206190000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261206210000 +0000" stop="20261206213000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261206213000 +0000" stop="20261206230000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261206230000 +0000" stop="20261207003000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261207003000 +0000" stop="20261207020000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>

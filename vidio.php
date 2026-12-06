@@ -220,16 +220,16 @@
     <desc lang="id">Rasa sakit dan cinta di ingatakanku akan terus kekal. Dan Sekarang, cinta itu kembali dengan wajah yang lain..? Wajah Cinta Yang lain dibintangi oleh Dinda Kirana, Ibrahim Risyad, Oka Antara, Aulia Sarah, Andi Anissa, dan Andri Mashadi.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/62MNXKMdQpqbQQ2C05LyzIJuJsM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/410050/14e87b.jpg"/>
   </programme>
-  <programme channel="204" start="20261206140900 +0000" stop="20261206160400 +0000">
+  <programme channel="204" start="20261206140900 +0000" stop="20261206160000 +0000">
     <title lang="id">Kesetiaan</title>
     <desc lang="id">Nadya (ANGGIKA BOLSTERLI), seorang dosen sukses, telah menikah dengan Pram (OMAR DANIEL). Setelah Pram kehilangan pekerjaan dan berkali-kali gagal membangun bisnis karena insiden kecelakaan di masa lalu, Nadya menjadi tulang punggung keluarga. Merasa rendah diri, Pram berubah menjadi suami toxic yang suka merendahkan, mengontrol, dan selalu cemburu dengan istrinya, apalagi ada Aris (RIONALDO STOCKHORST) mantan pacar Nadya yang juga menjadi dosen di kampus, semakin membuat Pram menjadi insecure sebagai suami Nadya. Namun semua berubah ketika Nadya membawa Citra (KEYSHA ANGELICA), mahasiswinya yang sedang mengalami kesulitan hidup untuk tinggal di kostan milik Pram dan Nadya. Pram yang merasa minder dengan istrinya ternyata menemukan kenyamanan yang ia dambakan ketika bersama Citra??? Saksikan keseruan ceritanya dalam SINETRON TERBARU KESETIAAN</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/KVTJ-RPVh_sMukzpFnuK0Rk8JEo=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/416099/f74fe5.jpg"/>
   </programme>
-  <programme channel="204" start="20261206160400 +0000" stop="20261206183000 +0000">
+  <programme channel="204" start="20261206160000 +0000" stop="20261206183000 +0000">
     <title lang="id">Spurs Vs Arsenal - Premier League - Live</title>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
-  <programme channel="204" start="20261206160400 +0000" stop="20261206183000 +0000">
+  <programme channel="204" start="20261206160000 +0000" stop="20261206183000 +0000">
     <title lang="id">Spurs Vs Arsenal - Premier League - Live</title>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
@@ -265,15 +265,14 @@
     <desc lang="id">Merangkum berbagai peristiwa mengejutkan, kejadian unik, dan momen viral di masyarakat dengan gaya dan sudut pandang netizen Indonesia. Tayang setiap hari, hanya di SCTV.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
-  <programme channel="204" start="20261207010800 +0000" stop="20261207025400 +0000">
-    <title lang="id">Mermaid In Love</title>
-    <desc lang="id">Ariel (Amanda Manopo), putri duyung yang penasaran dengan kehidupan manusia di darat dan selalu membawa ponsel dengan casing anti air. Ariel menggunakan cincin milik Madam Mermaid untuk berubah menjadi manusia dan pergi ke darat, lalu bertemu serta menjalin kedekatan dengan Erick (Angga Aldi Yunanda) dan Troy (Esa Sigit)....Bagaimanakah keseruan dan kisah selengkapnya?, saksikan hanya di SCTV. Tayang setiap hari.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+  <programme channel="204" start="20261207010800 +0000" stop="20261207030000 +0000">
+    <title lang="id">Mermaid in Love</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/lA7TN8zp0fzqV7d9k2Xxmy_Efeo=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5485233/fdb1c4.jpg"/>
   </programme>
-  <programme channel="204" start="20261207025400 +0000" stop="20261207044800 +0000">
+  <programme channel="204" start="20261207030000 +0000" stop="20261207044800 +0000">
     <title lang="id">FTV Pagi: Bangun Siang Cinta Dipatok Ayam</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/3iHl1j_AXe67WHdN9a8hzOd1C4U=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5485143/cf2508.jpg"/>
   </programme>
   <programme channel="204" start="20261207044800 +0000" stop="20261207052500 +0000">
     <title lang="id">Liputan 6 Siang</title>
@@ -708,12 +707,12 @@
     <desc lang="id">FTV Yang Diambil Dari Kisah Kehidupan Sehari-Hari Pemirsa Yang Penuh Intrik, Konflik Dan Pengkhianatan Untuk Memberikan Berbagai Pelajaran Hidup. Saksikan Setiap Hari Pukul 13.30 Wib, Hanya Di Indosiar.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261206063000 +0000" stop="20261206080000 +0000">
+  <programme channel="205" start="20261206063000 +0000" stop="20261206075400 +0000">
     <title lang="id">Kisah Nyata: Ujian Pernikahan Di Awal Bahagia</title>
     <desc lang="id">FTV Yang Diambil Dari Kisah Kehidupan Sehari-Hari Pemirsa Yang Penuh Intrik, Konflik Dan Pengkhianatan Untuk Memberikan Berbagai Pelajaran Hidup.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261206080000 +0000" stop="20261206104000 +0000">
+  <programme channel="205" start="20261206075400 +0000" stop="20261206104000 +0000">
     <title lang="id">PERSEBAYA Surabaya vs PERSIB - BRI Super League</title>
     <desc lang="id">Bri Super League 2026/27</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
@@ -2325,27 +2324,22 @@
     <desc lang="id">Sinema Spesial (Western) : Best Of The Best Iv</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261205183000 +0000" stop="20261205193000 +0000">
+  <programme channel="782" start="20261205184900 +0000" stop="20261205205200 +0000">
     <title lang="id">Garis Tangan</title>
     <desc lang="id">Garis Tangan</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261205193000 +0000" stop="20261205210000 +0000">
-    <title lang="id">Garis Tangan</title>
-    <desc lang="id">Garis Tangan</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
-  </programme>
-  <programme channel="782" start="20261205210000 +0000" stop="20261205220000 +0000">
+  <programme channel="782" start="20261205205200 +0000" stop="20261205221200 +0000">
     <title lang="id">Karma</title>
     <desc lang="id">Karma</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261205220000 +0000" stop="20261205230000 +0000">
+  <programme channel="782" start="20261205221200 +0000" stop="20261205230200 +0000">
     <title lang="id">Bikin Mewek</title>
     <desc lang="id">Bikin Mewek</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261205230000 +0000" stop="20261206023000 +0000">
+  <programme channel="782" start="20261205230200 +0000" stop="20261206023000 +0000">
     <title lang="id">Mega Bollywood : Gunday</title>
     <desc lang="id">Mega Bollywood : Gunday</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
@@ -9679,12 +9673,12 @@
     <desc lang="id">Valencia vs Barcelona</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
   </programme>
-  <programme channel="6299" start="20261205195500 +0000" stop="20261205220000 +0000">
+  <programme channel="6299" start="20261205195500 +0000" stop="20261205220500 +0000">
     <title lang="id">Barcelona vs Celta Vigo - LaLiga</title>
     <desc lang="id">Mampukah Barcelona mempertegas takhta puncak saat menjamu Celta Vigo dini hari nanti?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/Qbum-FJ1d6BL_a8HBMpMR1Kcirs=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5478130/43ab07.jpg"/>
   </programme>
-  <programme channel="6299" start="20261205220000 +0000" stop="20261205235000 +0000">
+  <programme channel="6299" start="20261205220500 +0000" stop="20261205235000 +0000">
     <title lang="id">Racing de Santander vs Deportivo : LaLiga 2026/27</title>
     <desc lang="id">Racing de Santander vs Deportivo</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
@@ -9960,19 +9954,19 @@
     <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
   </programme>
   <programme channel="6299" start="20261208125500 +0000" stop="20261208145500 +0000">
-    <title lang="id">Napoli vs Club Brugge - MD6 : UEFA Youth League 2026/27</title>
-    <desc lang="id">Napoli vs Club Brugge - MD6</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
+    <title lang="id">Napoli vs Club Brugge - UEFA Youth League</title>
+    <desc lang="id">Nonton streaming pertandingan seru Napoli vs Club Brugge - UEFA Youth League. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/BN0FvvXmmWxV0a1T3S8rc0WQeKM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5485228/deb2d5.jpg"/>
   </programme>
   <programme channel="6299" start="20261208145500 +0000" stop="20261208170000 +0000">
-    <title lang="id">Bayern vs Slavia Prague - MD6 : UEFA Youth League 2026/27</title>
-    <desc lang="id">Bayern vs Slavia Prague - MD6</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
+    <title lang="id">Bayern vs Slavia Praha - UEFA Youth League</title>
+    <desc lang="id">Nonton streaming pertandingan seru Bayern vs Slavia Praha - UEFA Youth League. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/PN4a9KZgP3mDHybZYH4rZoQ6C8E=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5485229/a1b22b.jpg"/>
   </programme>
   <programme channel="6299" start="20261208145500 +0000" stop="20261208170000 +0000">
-    <title lang="id">Bayern vs Slavia Prague - MD6 : UEFA Youth League 2026/27</title>
-    <desc lang="id">Bayern vs Slavia Prague - MD6</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
+    <title lang="id">Bayern vs Slavia Praha - UEFA Youth League</title>
+    <desc lang="id">Nonton streaming pertandingan seru Bayern vs Slavia Praha - UEFA Youth League. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/PN4a9KZgP3mDHybZYH4rZoQ6C8E=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5485229/a1b22b.jpg"/>
   </programme>
   <programme channel="6299" start="20261208170000 +0000" stop="20261208174000 +0000">
     <title lang="id">Tue, MD6 : The UCL Preview Show 2026/27</title>
@@ -9985,9 +9979,9 @@
     <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
   </programme>
   <programme channel="6299" start="20261208195500 +0000" stop="20261208220000 +0000">
-    <title lang="id">Barcelona vs Man City - MD6 : UEFA Champions League 2026/27</title>
-    <desc lang="id">Barcelona vs Man City - MD6</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
+    <title lang="id">Barcelona vs Man City - UEFA Champions League</title>
+    <desc lang="id">Big Match di liga Champions, Flick atau Maresca yang mampu amankan tiga poin?</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/qQPDo9eynTMzKVk_CczXkJta5dA=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5485230/6a9f9f.jpg"/>
   </programme>
   <programme channel="6299" start="20261208220000 +0000" stop="20261208224500 +0000">
     <title lang="id">Tue, MD6 : The UCL Review Show 2026/27</title>
@@ -10507,16 +10501,12 @@
     <title lang="id">Filler</title>
     <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
   </programme>
-  <programme channel="6685" start="20261206175000 +0000" stop="20261206210000 +0000">
-    <title lang="id">Cincinnati Bengals @ Cleveland Browns : [LIVE] NFL 2026/27</title>
-    <desc lang="id">Cincinnati Bengals @ Cleveland Browns</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  <programme channel="6685" start="20261206175000 +0000" stop="20261206213000 +0000">
+    <title lang="id">Cincinnati Bengals vs Cleveland Browns - NFL</title>
+    <desc lang="id">Sanggupkah Browns menghentikan laju pemuncak AFC North, Cincinnati Bengals?</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/3zEqQ7B3tPHQVH3-LT4eTdLEcL8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5485227/0ac81d.jpg"/>
   </programme>
-  <programme channel="6685" start="20261206210000 +0000" stop="20261206211500 +0000">
-    <title lang="id">Filler</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
-  </programme>
-  <programme channel="6685" start="20261206211500 +0000" stop="20261207003000 +0000">
+  <programme channel="6685" start="20261206213000 +0000" stop="20261207003000 +0000">
     <title lang="id">Buffalo Bills @ New England Patriots : [LIVE] NFL 2026/27</title>
     <desc lang="id">Buffalo Bills @ New England Patriots</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
@@ -11506,14 +11496,14 @@
     <icon src="https://thumbor.prod.vidiocdn.com/xiN-u5MIG7jgOVE2tB_TUIynz7k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6317/bein-3-616b1c.jpg"/>
   </programme>
   <programme channel="6317" start="20261208174000 +0000" stop="20261208195500 +0000">
-    <title lang="id">Villarreal vs Sabah FK - MD6 : UEFA Champions League 2026/27</title>
-    <desc lang="id">Villarreal vs Sabah FK - MD6</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/xiN-u5MIG7jgOVE2tB_TUIynz7k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6317/bein-3-616b1c.jpg"/>
+    <title lang="id">Villarreal vs Sabah FK - UEFA Champions League</title>
+    <desc lang="id">El Submarino Amarillo siap menjamu Bayquslar di Estadio de la Ceramica demi amankan poin di Liga Champions!</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/fcYaOGzbXckk4VAw1IUlebl3Oko=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5485231/83ef62.jpg"/>
   </programme>
   <programme channel="6317" start="20261208195500 +0000" stop="20261208220000 +0000">
-    <title lang="id">Aston Villa vs PSG - MD6 : UEFA Champions League 2026/27</title>
-    <desc lang="id">Aston Villa vs PSG - MD6</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/xiN-u5MIG7jgOVE2tB_TUIynz7k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6317/bein-3-616b1c.jpg"/>
+    <title lang="id">Aston Villa vs PSG - UEFA Champions League</title>
+    <desc lang="id">PSG bertandang ke Villa Park dengan membawa catatan tak pernah terkalahankan di Champions League!</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/iZw_E3vGxSRn-RTXKiFYUCaeTXI=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5485232/b9b064.jpg"/>
   </programme>
   <programme channel="6317" start="20261208220000 +0000" stop="20261208235000 +0000">
     <title lang="id">Villarreal vs Sabah FK - MD6 : UEFA Champions League 2026/27</title>

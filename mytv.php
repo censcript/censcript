@@ -13,28 +13,28 @@
     <programme start="20261206021000 +0000" stop="20261206024000 +0000" channel="VTV1 HD.mytv">
         <title> Khám phá Việt Nam: Mạch nguồn văn hóa Phố Hiến </title>
     </programme>
-    <programme start="20261206024000 +0000" stop="20261206030000 +0000" channel="VTV1 HD.mytv">
+    <programme start="20261206024000 +0000" stop="20261206030100 +0000" channel="VTV1 HD.mytv">
         <title> Hiểu sâu - Sống chất: Phía sau chữ Ghét của con </title>
     </programme>
-    <programme start="20261206030000 +0000" stop="20261206033000 +0000" channel="VTV1 HD.mytv">
+    <programme start="20261206030100 +0000" stop="20261206033200 +0000" channel="VTV1 HD.mytv">
         <title> Khám phá Việt Nam: Văn hóa Đông Sơn trên bảo vật xứ Thanh </title>
     </programme>
-    <programme start="20261206033000 +0000" stop="20261206034500 +0000" channel="VTV1 HD.mytv">
+    <programme start="20261206033200 +0000" stop="20261206034600 +0000" channel="VTV1 HD.mytv">
         <title> VTV Sống khỏe: Giành giật sự sống từ tay tử thần </title>
     </programme>
-    <programme start="20261206034500 +0000" stop="20261206043000 +0000" channel="VTV1 HD.mytv">
+    <programme start="20261206034600 +0000" stop="20261206043000 +0000" channel="VTV1 HD.mytv">
         <title> Phim truyện: Cuộc đời vẫn đẹp sao - Tập 16 </title>
     </programme>
-    <programme start="20261206043000 +0000" stop="20261206051500 +0000" channel="VTV1 HD.mytv">
+    <programme start="20261206043000 +0000" stop="20261206051400 +0000" channel="VTV1 HD.mytv">
         <title> Phim truyện: Cuộc đời vẫn đẹp sao - Tập 17 </title>
     </programme>
-    <programme start="20261206051500 +0000" stop="20261206060500 +0000" channel="VTV1 HD.mytv">
+    <programme start="20261206051400 +0000" stop="20261206060500 +0000" channel="VTV1 HD.mytv">
         <title> S - Việt Nam: Về xứ Huế nghe chuyện làm nghề mõ </title>
     </programme>
-    <programme start="20261206060500 +0000" stop="20261206061000 +0000" channel="VTV1 HD.mytv">
+    <programme start="20261206060500 +0000" stop="20261206060900 +0000" channel="VTV1 HD.mytv">
         <title> Vì cộng đồng: Nối nhịp cầu lương giáo </title>
     </programme>
-    <programme start="20261206061000 +0000" stop="20261206063000 +0000" channel="VTV1 HD.mytv">
+    <programme start="20261206060900 +0000" stop="20261206063000 +0000" channel="VTV1 HD.mytv">
         <title> Chào buổi sáng </title>
     </programme>
     <programme start="20261206063000 +0000" stop="20261206080000 +0000" channel="VTV1 HD.mytv">
