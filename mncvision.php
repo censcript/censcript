@@ -376,41 +376,41 @@
 <programme start="20261206173000 +0000" stop="20261206190000 +0000" channel="ANTV.mncvision">
     <title>The Shooter</title>
 </programme>
-<programme start="20261206190000 +0000" stop="20261206210000 +0000" channel="ANTV.mncvision">
-    <title>ANTV</title>
+<programme start="20261206190000 +0000" stop="20261206203000 +0000" channel="ANTV.mncvision">
+    <title>Karma</title>
 </programme>
-<programme start="20261206210000 +0000" stop="20261206220000 +0000" channel="ANTV.mncvision">
-    <title>ANTV</title>
+<programme start="20261206203000 +0000" stop="20261206213000 +0000" channel="ANTV.mncvision">
+    <title>Bikin Mewek</title>
 </programme>
-<programme start="20261206220000 +0000" stop="20261206230000 +0000" channel="ANTV.mncvision">
-    <title>ANTV</title>
+<programme start="20261206213000 +0000" stop="20261206230000 +0000" channel="ANTV.mncvision">
+    <title>Hati Ke Hati Bersama Mamah...</title>
 </programme>
-<programme start="20261206230000 +0000" stop="20261207003000 +0000" channel="ANTV.mncvision">
-    <title>ANTV</title>
+<programme start="20261206230000 +0000" stop="20261207023000 +0000" channel="ANTV.mncvision">
+    <title>Radha Mohan</title>
 </programme>
-<programme start="20261207003000 +0000" stop="20261207030000 +0000" channel="ANTV.mncvision">
-    <title>ANTV</title>
+<programme start="20261207023000 +0000" stop="20261207060000 +0000" channel="ANTV.mncvision">
+    <title>Dil Hai Tumhara</title>
 </programme>
-<programme start="20261207030000 +0000" stop="20261207060000 +0000" channel="ANTV.mncvision">
-    <title>ANTV</title>
+<programme start="20261207060000 +0000" stop="20261207070000 +0000" channel="ANTV.mncvision">
+    <title>Mannat</title>
 </programme>
-<programme start="20261207060000 +0000" stop="20261207073000 +0000" channel="ANTV.mncvision">
-    <title>ANTV</title>
+<programme start="20261207070000 +0000" stop="20261207080000 +0000" channel="ANTV.mncvision">
+    <title>Jhanak</title>
 </programme>
-<programme start="20261207073000 +0000" stop="20261207093000 +0000" channel="ANTV.mncvision">
-    <title>ANTV</title>
+<programme start="20261207080000 +0000" stop="20261207101500 +0000" channel="ANTV.mncvision">
+    <title>Sayali</title>
 </programme>
-<programme start="20261207093000 +0000" stop="20261207104500 +0000" channel="ANTV.mncvision">
-    <title>ANTV</title>
+<programme start="20261207101500 +0000" stop="20261207121500 +0000" channel="ANTV.mncvision">
+    <title>Bajing Ireng &amp; Jaka Sembung</title>
 </programme>
-<programme start="20261207104500 +0000" stop="20261207131500 +0000" channel="ANTV.mncvision">
-    <title>ANTV</title>
+<programme start="20261207121500 +0000" stop="20261207131500 +0000" channel="ANTV.mncvision">
+    <title>Pursuit Of Jade</title>
 </programme>
 <programme start="20261207131500 +0000" stop="20261207150000 +0000" channel="ANTV.mncvision">
-    <title>ANTV</title>
+    <title>Alas Roban: Yang Hilang Tak...</title>
 </programme>
 <programme start="20261207150000 +0000" stop="20261207153000 +0000" channel="ANTV.mncvision">
-    <title>ANTV</title>
+    <title>The Adventurers</title>
 </programme>
 <programme start="20261206170000 +0000" stop="20261206180000 +0000" channel="Arirang.mncvision">
     <title>Simply K-Pop 2026</title>
@@ -4708,8 +4708,11 @@
 <programme start="20261207063000 +0000" stop="20261207070000 +0000" channel="JAKTV.mncvision">
     <title>Kara Dan Mayi</title>
 </programme>
-<programme start="20261207070000 +0000" stop="20261207080000 +0000" channel="JAKTV.mncvision">
-    <title>Medika Natura</title>
+<programme start="20261207070000 +0000" stop="20261207073000 +0000" channel="JAKTV.mncvision">
+    <title>Chess Player</title>
+</programme>
+<programme start="20261207073000 +0000" stop="20261207080000 +0000" channel="JAKTV.mncvision">
+    <title>Dunia Kita</title>
 </programme>
 <programme start="20261207080000 +0000" stop="20261207090000 +0000" channel="JAKTV.mncvision">
     <title>The Youth Doctor</title>
@@ -4741,8 +4744,11 @@
 <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="JAKTV.mncvision">
     <title>Be Together</title>
 </programme>
-<programme start="20261207140000 +0000" stop="20261207150000 +0000" channel="JAKTV.mncvision">
-    <title>Medika Natura</title>
+<programme start="20261207140000 +0000" stop="20261207143000 +0000" channel="JAKTV.mncvision">
+    <title>Korean Cook-Off</title>
+</programme>
+<programme start="20261207143000 +0000" stop="20261207150000 +0000" channel="JAKTV.mncvision">
+    <title>K-FOOD: Gyeongbuk</title>
 </programme>
 <programme start="20261207150000 +0000" stop="20261207153000 +0000" channel="JAKTV.mncvision">
     <title>Euromaxx</title>
