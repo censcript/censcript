@@ -9295,43 +9295,43 @@
   <programme start="20261208231000 +0000" stop="20261208233000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Max a Mezirytíři IV (4)</title>
   </programme>
-  <programme start="20261208233000 +0000" stop="20261208235000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261208233000 +0000" stop="20261208234500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Max a Mezirytíři IV (5)</title>
   </programme>
-  <programme start="20261208235000 +0000" stop="20261209001000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261208234500 +0000" stop="20261209001000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Nej a Nejnejka I (7)</title>
   </programme>
-  <programme start="20261209001000 +0000" stop="20261209003500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209001000 +0000" stop="20261209003000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Nej a Nejnejka I (8)</title>
   </programme>
-  <programme start="20261209003500 +0000" stop="20261209005500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209003000 +0000" stop="20261209005000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Nej a Nejnejka I (9)</title>
   </programme>
-  <programme start="20261209005500 +0000" stop="20261209011500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209005000 +0000" stop="20261209011000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Harvey Zobák II (20)</title>
   </programme>
-  <programme start="20261209011500 +0000" stop="20261209013500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209011000 +0000" stop="20261209013500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Wallykazam! I (12)</title>
   </programme>
-  <programme start="20261209013500 +0000" stop="20261209020000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209013500 +0000" stop="20261209015500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Top Wing: ptačí kadeti I (11)</title>
   </programme>
-  <programme start="20261209020000 +0000" stop="20261209022000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209015500 +0000" stop="20261209021500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Avatar: Legenda o Aangovi II (16)</title>
   </programme>
-  <programme start="20261209022000 +0000" stop="20261209024500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209021500 +0000" stop="20261209024000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách II (28)</title>
   </programme>
-  <programme start="20261209024500 +0000" stop="20261209025500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209024000 +0000" stop="20261209025000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách II (29)</title>
   </programme>
-  <programme start="20261209025500 +0000" stop="20261209031500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209025000 +0000" stop="20261209031500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VII (138)</title>
   </programme>
-  <programme start="20261209031500 +0000" stop="20261209034000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209031500 +0000" stop="20261209033500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VII (139)</title>
   </programme>
-  <programme start="20261209034000 +0000" stop="20261209040000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209033500 +0000" stop="20261209040000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VII (140)</title>
   </programme>
   <programme start="20261209040000 +0000" stop="20261209042000 +0000" channel="Nicktoons.webtv.sk">
@@ -9349,10 +9349,10 @@
   <programme start="20261209052000 +0000" stop="20261209054000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Korálový tábor: Spongebob na dně mládí I (12)</title>
   </programme>
-  <programme start="20261209054000 +0000" stop="20261209060500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209054000 +0000" stop="20261209060000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Korálový tábor: Spongebob na dně mládí I (7)</title>
   </programme>
-  <programme start="20261209060500 +0000" stop="20261209061500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209060000 +0000" stop="20261209061500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Show Patricka Hvězdice II (4)</title>
   </programme>
   <programme start="20261209061500 +0000" stop="20261209063500 +0000" channel="Nicktoons.webtv.sk">
@@ -9370,10 +9370,10 @@
   <programme start="20261209074500 +0000" stop="20261209075500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi X (5)</title>
   </programme>
-  <programme start="20261209075500 +0000" stop="20261209080500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209075500 +0000" stop="20261209081000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi IX (2)</title>
   </programme>
-  <programme start="20261209080500 +0000" stop="20261209082000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209081000 +0000" stop="20261209082000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi X (8)</title>
   </programme>
   <programme start="20261209082000 +0000" stop="20261209083000 +0000" channel="Nicktoons.webtv.sk">
@@ -9385,10 +9385,10 @@
   <programme start="20261209085500 +0000" stop="20261209091500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Sonic Prime I (10)</title>
   </programme>
-  <programme start="20261209091500 +0000" stop="20261209092500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209091500 +0000" stop="20261209093000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Pinky Malinky I (6)</title>
   </programme>
-  <programme start="20261209092500 +0000" stop="20261209095000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209093000 +0000" stop="20261209095000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Pinky Malinky I (20)</title>
   </programme>
   <programme start="20261209095000 +0000" stop="20261209101000 +0000" channel="Nicktoons.webtv.sk">
@@ -9406,10 +9406,10 @@
   <programme start="20261209112000 +0000" stop="20261209113000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi VI (23)</title>
   </programme>
-  <programme start="20261209113000 +0000" stop="20261209115000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209113000 +0000" stop="20261209115500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Divoká smečka Wylde-Pakových I (1)</title>
   </programme>
-  <programme start="20261209115000 +0000" stop="20261209121500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209115500 +0000" stop="20261209121500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách XII (246)</title>
   </programme>
   <programme start="20261209121500 +0000" stop="20261209124000 +0000" channel="Nicktoons.webtv.sk">
@@ -9433,22 +9433,22 @@
   <programme start="20261209142000 +0000" stop="20261209144500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách XI (241)</title>
   </programme>
-  <programme start="20261209144500 +0000" stop="20261209150000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209144500 +0000" stop="20261209145500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách XI (217)</title>
   </programme>
-  <programme start="20261209150000 +0000" stop="20261209152000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209145500 +0000" stop="20261209151500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Kámen, nůžky, papír I (7)</title>
   </programme>
-  <programme start="20261209152000 +0000" stop="20261209153000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209151500 +0000" stop="20261209153000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Kámen, Papír, Nůžky II (4)</title>
   </programme>
-  <programme start="20261209153000 +0000" stop="20261209154500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209153000 +0000" stop="20261209154000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi X (8)</title>
   </programme>
-  <programme start="20261209154500 +0000" stop="20261209155500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209154000 +0000" stop="20261209155000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi X (12)</title>
   </programme>
-  <programme start="20261209155500 +0000" stop="20261209160500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209155000 +0000" stop="20261209160500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi X (12)</title>
   </programme>
   <programme start="20261209160500 +0000" stop="20261209161500 +0000" channel="Nicktoons.webtv.sk">
@@ -9466,10 +9466,10 @@
   <programme start="20261209172000 +0000" stop="20261209174500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VII (149)</title>
   </programme>
-  <programme start="20261209174500 +0000" stop="20261209180000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209174500 +0000" stop="20261209175500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VI (105)</title>
   </programme>
-  <programme start="20261209180000 +0000" stop="20261209182000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209175500 +0000" stop="20261209182000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Pinky Malinky I (20)</title>
   </programme>
   <programme start="20261209182000 +0000" stop="20261209183000 +0000" channel="Nicktoons.webtv.sk">
@@ -9481,10 +9481,10 @@
   <programme start="20261209185500 +0000" stop="20261209190500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi III (7)</title>
   </programme>
-  <programme start="20261209190500 +0000" stop="20261209192500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209190500 +0000" stop="20261209193000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi VII (12)</title>
   </programme>
-  <programme start="20261209192500 +0000" stop="20261209195000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209193000 +0000" stop="20261209195000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Divoká smečka Wylde-Pakových II (8)</title>
   </programme>
   <programme start="20261209195000 +0000" stop="20261209201000 +0000" channel="Nicktoons.webtv.sk">
@@ -9505,10 +9505,10 @@
   <programme start="20261209214000 +0000" stop="20261209220500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách XIV (306)</title>
   </programme>
-  <programme start="20261209220500 +0000" stop="20261209222500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209220500 +0000" stop="20261209223000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VI (110)</title>
   </programme>
-  <programme start="20261209222500 +0000" stop="20261209225000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261209223000 +0000" stop="20261209225000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Příběy Želv ninja I (8)</title>
   </programme>
   <programme start="20261209225000 +0000" stop="20261209231000 +0000" channel="Nicktoons.webtv.sk">

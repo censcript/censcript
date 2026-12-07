@@ -1,69 +1,7 @@
 <!-- Fetching EPG from 2026-12-07 00:00:00 to 2026-12-08 00:00:00 MYT -->
-<!-- Total programs: 72, Total pages: 8 -->
+<!-- Total programs: 71, Total pages: 8 -->
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="UnifiTV EPG Parser" generator-info-url="https://unifitv.com.my/">
-  <channel id="unknown.unifitv">
-    <display-name>UFC PPV</display-name>
-  </channel>
-  <programme start="20261206103000 +0000" stop="20261206163000 +0000" channel="unknown.unifitv">
-    <title lang="en">(R) UFC Fight Night - Adesanya vs Kopylov​</title>
-    <desc lang="en">Due to a late change in the fight card, Israel Adesanya will now face Roman Kopylov following Shara Magomedov's withdrawal due to illness.
-The co-main event will feature Ian Machado Garry taking on former Bellator champion Yaroslav Amosov.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261206163000 +0000" stop="20261206170000 +0000" channel="unknown.unifitv">
-    <title lang="en">Unifi TV Promo</title>
-    <desc lang="en">Catch all the latest promotion, movies and series only on Unifi TV 2.0</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261206170000 +0000" stop="20261206230000 +0000" channel="unknown.unifitv">
-    <title lang="en">(R) UFC Fight Night - Adesanya vs Kopylov​</title>
-    <desc lang="en">Due to a late change in the fight card, Israel Adesanya will now face Roman Kopylov following Shara Magomedov's withdrawal due to illness.
-The co-main event will feature Ian Machado Garry taking on former Bellator champion Yaroslav Amosov.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261206230000 +0000" stop="20261206233000 +0000" channel="unknown.unifitv">
-    <title lang="en">Unifi TV Promo</title>
-    <desc lang="en">Catch all the latest promotion, movies and series only on Unifi TV 2.0</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261206233000 +0000" stop="20261207053000 +0000" channel="unknown.unifitv">
-    <title lang="en">(R) UFC Fight Night - Adesanya vs Kopylov​</title>
-    <desc lang="en">Due to a late change in the fight card, Israel Adesanya will now face Roman Kopylov following Shara Magomedov's withdrawal due to illness.
-The co-main event will feature Ian Machado Garry taking on former Bellator champion Yaroslav Amosov.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261207053000 +0000" stop="20261207060000 +0000" channel="unknown.unifitv">
-    <title lang="en">Unifi TV Promo</title>
-    <desc lang="en">Catch all the latest promotion, movies and series only on Unifi TV 2.0</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261207060000 +0000" stop="20261207120000 +0000" channel="unknown.unifitv">
-    <title lang="en">(R) UFC Fight Night - Adesanya vs Kopylov​</title>
-    <desc lang="en">Due to a late change in the fight card, Israel Adesanya will now face Roman Kopylov following Shara Magomedov's withdrawal due to illness.
-The co-main event will feature Ian Machado Garry taking on former Bellator champion Yaroslav Amosov.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261207120000 +0000" stop="20261207123000 +0000" channel="unknown.unifitv">
-    <title lang="en">Unifi TV Promo</title>
-    <desc lang="en">Catch all the latest promotion, movies and series only on Unifi TV 2.0</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261207123000 +0000" stop="20261207130000 +0000" channel="unknown.unifitv">
-    <title lang="en">UFC Connected "Origins: Randy Brown, Locked In: Ailin Perez, Fighting For Change: Ode Osbourne</title>
-    <desc lang="en">Randy Brown unveils the hardships of his turbulent upbringing in Spanish Town, Jamaica, and his remarkable rise to the pinnacle of MMA.  Argentinian Ailin Perez opens up about her fierce drive for competition in the UFC Women’s Bantamweight Division.  Ode Osbourne participates in a youth mentorship program, where he delivers an impactful message to the SASA Squad Foundation.</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261207130000 +0000" stop="20261207133000 +0000" channel="unknown.unifitv">
-    <title lang="en">Unifi TV Promo</title>
-    <desc lang="en">Catch all the latest promotion, movies and series only on Unifi TV 2.0</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme start="20261207133000 +0000" stop="20261207140000 +0000" channel="unknown.unifitv">
-    <title lang="en">Catch Next UFC PPV</title>
-    <desc lang="en">Don’t Miss the Action! Catch Every Epic UFC Moment Live with UFC PPV for Only RM1!</desc>
-    <category lang="en">Sports</category>
-  </programme>
   <channel id="inspirasi.unifitv">
     <display-name>Inspirasi</display-name>
   </channel>
@@ -1863,6 +1801,9 @@ The co-main event will feature Ian Machado Garry taking on former Bellator champ
     <episode-num system="xmltv_ns">0.9.</episode-num>
     <episode-num system="onscreen">S1E10</episode-num>
   </programme>
+  <channel id="unknown.unifitv">
+    <display-name>Sukan+</display-name>
+  </channel>
   <programme start="20261206154500 +0000" stop="20261206160000 +0000" channel="unknown.unifitv">
     <title lang="en">KAPSUL RTM SPORTS</title>
     <desc lang="en">Himpunan kapsul,promo dan selingan.</desc>

@@ -427,23 +427,26 @@
 <programme start="20261207171500 +0000" stop="20261207180000 +0000" channel="BBC1_HD.virginmediatv">
     <title>Pointless - Episode 10</title>
 </programme>
-<programme start="20261207000000 +0000" stop="20261207020500 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261206221500 +0000" stop="20261207001500 +0000" channel="BBC_TWO_HD.virginmediatv">
+    <title>The Boys in the Boat</title>
+</programme>
+<programme start="20261207001500 +0000" stop="20261207022000 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Being There</title>
 </programme>
-<programme start="20261207020500 +0000" stop="20261207030500 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261207022000 +0000" stop="20261207032000 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Question Time</title>
 </programme>
-<programme start="20261207030500 +0000" stop="20261207035000 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261207032000 +0000" stop="20261207040500 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Honey - Episode 5</title>
 </programme>
-<programme start="20261207035000 +0000" stop="20261207063500 +0000" channel="BBC_TWO_HD.virginmediatv">
+<programme start="20261207040500 +0000" stop="20261207063500 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>This Is BBC TWO</title>
 </programme>
 <programme start="20261207090000 +0000" stop="20261207121500 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>BBC News</title>
 </programme>
 <programme start="20261207121500 +0000" stop="20261207130000 +0000" channel="BBC_TWO_HD.virginmediatv">
-    <title>Politics Live</title>
+    <title>Politics Live - 07/12/2026</title>
 </programme>
 <programme start="20261207130000 +0000" stop="20261207134500 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Impossible - Episode 21</title>
@@ -818,7 +821,7 @@
     <title>Murders That Shocked the Nation - Derek Bentley</title>
 </programme>
 <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="Sky_Crime_HD.virginmediatv">
-    <title>Britain&#039;s Most Evil Killers - Episode 1</title>
+    <title>Britain&#039;s Most Evil Killers - Victorino Chua</title>
 </programme>
 <programme start="20261207030000 +0000" stop="20261207040000 +0000" channel="Sky_Crime_HD.virginmediatv">
     <title>Murdered at First Sight - Cruel Intentions: Reagan Tokes</title>
@@ -3005,7 +3008,7 @@
     <title>Expedition: Saving Our Seas</title>
 </programme>
 <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="National_Geographic_HD.virginmediatv">
-    <title>Plane Crash Recreated - Air France 4590 / Paris</title>
+    <title>Plane Crash Recreated - Air France 4590 / Paryż</title>
 </programme>
 <programme start="20261207140000 +0000" stop="20261207150000 +0000" channel="National_Geographic_HD.virginmediatv">
     <title>Erased: WW2&#039;s Heroes of Color - Pearl Harbor</title>
@@ -3914,7 +3917,7 @@
     <title>ICC Women&#039;s World Cup Cricket - Semi-Final: England v South Africa</title>
 </programme>
 <programme start="20261207053000 +0000" stop="20261207054500 +0000" channel="Sky_Sports_Cricket_HD.virginmediatv">
-    <title>ICC Women&#039;s World Cup Cricket - 2017: England v India</title>
+    <title>Women&#039;s ICC World T20 - Final 2017: England v India</title>
 </programme>
 <programme start="20261207054500 +0000" stop="20261207060000 +0000" channel="Sky_Sports_Cricket_HD.virginmediatv">
     <title>ICC Women&#039;s World Cup Cricket - 2009: New Zealand v England</title>
@@ -3922,17 +3925,14 @@
 <programme start="20261207110000 +0000" stop="20261207193000 +0000" channel="Sky_Sports_Cricket_HD.virginmediatv">
     <title>Live: One-Day International Cricket - 3rd ODI: South Africa v Bangladesh</title>
 </programme>
-<programme start="20261206233000 +0000" stop="20261207003000 +0000" channel="Sky_Sports_Golf_HD.virginmediatv">
-    <title>Open de España Femenino, Ladies European Tour Golf - Highlights</title>
-</programme>
-<programme start="20261207003000 +0000" stop="20261207013000 +0000" channel="Sky_Sports_Golf_HD.virginmediatv">
-    <title>WTGL - New York Golf Club v Motor City Golf Club</title>
-</programme>
-<programme start="20261207013000 +0000" stop="20261207033000 +0000" channel="Sky_Sports_Golf_HD.virginmediatv">
+<programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="Sky_Sports_Golf_HD.virginmediatv">
     <title>Live: WTGL - Atlanta Drive Golf Club v Los Angeles Golf Club</title>
 </programme>
-<programme start="20261207033000 +0000" stop="20261207040000 +0000" channel="Sky_Sports_Golf_HD.virginmediatv">
-    <title>The Golf Fitness Show</title>
+<programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="Sky_Sports_Golf_HD.virginmediatv">
+    <title>Open de España Femenino, Ladies European Tour Golf - Highlights</title>
+</programme>
+<programme start="20261207030000 +0000" stop="20261207040000 +0000" channel="Sky_Sports_Golf_HD.virginmediatv">
+    <title>WTGL - New York Golf Club v Motor City Golf Club</title>
 </programme>
 <programme start="20261207040000 +0000" stop="20261207043000 +0000" channel="Sky_Sports_Golf_HD.virginmediatv">
     <title>School of Golf - Chapter 8: Majors Unclassified</title>
@@ -4091,7 +4091,7 @@
     <title>The Premier League Show - Episode 170</title>
 </programme>
 <programme start="20261206173000 +0000" stop="20261207003000 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
-    <title>NFL RedZone - Episode 22</title>
+    <title>NFL RedZone - Episode 9</title>
 </programme>
 <programme start="20261207003000 +0000" stop="20261207004500 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
     <title>Darts Gold - 1995 World Championship Semi-Final: Taylor v Lowe</title>
@@ -4210,10 +4210,10 @@
 <programme start="20261207020000 +0000" stop="20261207070000 +0000" channel="Sky_Sports_Racing_HD.virginmediatv">
     <title>Live: Australian Racing</title>
 </programme>
-<programme start="20261207113000 +0000" stop="20261207161500 +0000" channel="Sky_Sports_Racing_HD.virginmediatv">
+<programme start="20261207110000 +0000" stop="20261207163000 +0000" channel="Sky_Sports_Racing_HD.virginmediatv">
     <title>Live: Raceday</title>
 </programme>
-<programme start="20261207161500 +0000" stop="20261207210000 +0000" channel="Sky_Sports_Racing_HD.virginmediatv">
+<programme start="20261207163000 +0000" stop="20261207210000 +0000" channel="Sky_Sports_Racing_HD.virginmediatv">
     <title>Live: Raceday - Monday Night Racing</title>
 </programme>
 <programme start="20261207000000 +0000" stop="20261207010000 +0000" channel="Racing_UK.virginmediatv">
@@ -4298,16 +4298,16 @@
     <title>Match Day Review - Premier League: Manchester United v Coventry City</title>
 </programme>
 <programme start="20261207123000 +0000" stop="20261207130000 +0000" channel="MUTV.virginmediatv">
-    <title>Premier League Highlights - Newcastle United v Manchester United</title>
+    <title>Premier League 2 - Highlight: Manchester United U21 v Crystal Palace U21</title>
 </programme>
 <programme start="20261207130000 +0000" stop="20261207133000 +0000" channel="MUTV.virginmediatv">
     <title>UEFA Champions League Football - Highlights: League Phase - Sporting CP v Manchester United</title>
 </programme>
-<programme start="20261207133000 +0000" stop="20261207140000 +0000" channel="MUTV.virginmediatv">
-    <title>FA Youth Cup - Highlights: Burnley v Manchester United</title>
+<programme start="20261207133000 +0000" stop="20261207134500 +0000" channel="MUTV.virginmediatv">
+    <title>Top 20 Goals - European Goals at Old Trafford</title>
 </programme>
-<programme start="20261207140000 +0000" stop="20261207143000 +0000" channel="MUTV.virginmediatv">
-    <title>FA Women&#039;s League Cup - Highlights: Manchester United v Everton</title>
+<programme start="20261207134500 +0000" stop="20261207143000 +0000" channel="MUTV.virginmediatv">
+    <title>Live: Manager&#039;s Press Conference</title>
 </programme>
 <programme start="20261207143000 +0000" stop="20261207144500 +0000" channel="MUTV.virginmediatv">
     <title>Player Spotlight - Nani: Building Dreams</title>
@@ -4351,22 +4351,22 @@
 <programme start="20261207053000 +0000" stop="20261207060000 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>Formula 1 - The Best of Hungary 2026</title>
 </programme>
-<programme start="20261207110000 +0000" stop="20261207121500 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
+<programme start="20261207113000 +0000" stop="20261207124500 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>Formula 1 - Abu Dhabi Grand Prix: 1st Practice</title>
 </programme>
-<programme start="20261207121500 +0000" stop="20261207133000 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
+<programme start="20261207124500 +0000" stop="20261207135500 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>Formula 1 - Abu Dhabi Grand Prix: 2nd Practice</title>
 </programme>
-<programme start="20261207133000 +0000" stop="20261207143000 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
+<programme start="20261207135500 +0000" stop="20261207150000 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>The F1 Show - Abu Dhabi</title>
 </programme>
-<programme start="20261207143000 +0000" stop="20261207154500 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
+<programme start="20261207150000 +0000" stop="20261207161000 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>Formula 1 - Abu Dhabi Grand Prix: 3rd Practice</title>
 </programme>
-<programme start="20261207154500 +0000" stop="20261207160000 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
+<programme start="20261207161000 +0000" stop="20261207162500 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>Simon &amp; Naomi with Liam Lawson</title>
 </programme>
-<programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
+<programme start="20261207162500 +0000" stop="20261207183000 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>Formula 1 - Abu Dhabi Grand Prix: Qualifying</title>
 </programme>
 <programme start="20261207000000 +0000" stop="20261207010000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
@@ -4799,7 +4799,7 @@
     <title>ICC Women&#039;s World Cup Cricket - Semi-Final: England v South Africa</title>
 </programme>
 <programme start="20261207053000 +0000" stop="20261207054500 +0000" channel="Sky_Sports_Cricket.virginmediatv">
-    <title>ICC Women&#039;s World Cup Cricket - 2017: England v India</title>
+    <title>Women&#039;s ICC World T20 - Final 2017: England v India</title>
 </programme>
 <programme start="20261207054500 +0000" stop="20261207060000 +0000" channel="Sky_Sports_Cricket.virginmediatv">
     <title>ICC Women&#039;s World Cup Cricket - 2009: New Zealand v England</title>
@@ -4807,17 +4807,14 @@
 <programme start="20261207110000 +0000" stop="20261207193000 +0000" channel="Sky_Sports_Cricket.virginmediatv">
     <title>Live: One-Day International Cricket - 3rd ODI: South Africa v Bangladesh</title>
 </programme>
-<programme start="20261206233000 +0000" stop="20261207003000 +0000" channel="Sky_Sports_Golf.virginmediatv">
-    <title>Open de España Femenino, Ladies European Tour Golf - Highlights</title>
-</programme>
-<programme start="20261207003000 +0000" stop="20261207013000 +0000" channel="Sky_Sports_Golf.virginmediatv">
-    <title>WTGL - New York Golf Club v Motor City Golf Club</title>
-</programme>
-<programme start="20261207013000 +0000" stop="20261207033000 +0000" channel="Sky_Sports_Golf.virginmediatv">
+<programme start="20261207000000 +0000" stop="20261207020000 +0000" channel="Sky_Sports_Golf.virginmediatv">
     <title>Live: WTGL - Atlanta Drive Golf Club v Los Angeles Golf Club</title>
 </programme>
-<programme start="20261207033000 +0000" stop="20261207040000 +0000" channel="Sky_Sports_Golf.virginmediatv">
-    <title>The Golf Fitness Show</title>
+<programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="Sky_Sports_Golf.virginmediatv">
+    <title>Open de España Femenino, Ladies European Tour Golf - Highlights</title>
+</programme>
+<programme start="20261207030000 +0000" stop="20261207040000 +0000" channel="Sky_Sports_Golf.virginmediatv">
+    <title>WTGL - New York Golf Club v Motor City Golf Club</title>
 </programme>
 <programme start="20261207040000 +0000" stop="20261207043000 +0000" channel="Sky_Sports_Golf.virginmediatv">
     <title>School of Golf - Chapter 8: Majors Unclassified</title>
@@ -4976,7 +4973,7 @@
     <title>The Premier League Show - Episode 170</title>
 </programme>
 <programme start="20261206173000 +0000" stop="20261207003000 +0000" channel="Sky_Sports_Mix.virginmediatv">
-    <title>NFL RedZone - Episode 22</title>
+    <title>NFL RedZone - Episode 9</title>
 </programme>
 <programme start="20261207003000 +0000" stop="20261207004500 +0000" channel="Sky_Sports_Mix.virginmediatv">
     <title>Darts Gold - 1995 World Championship Semi-Final: Taylor v Lowe</title>
@@ -5107,22 +5104,22 @@
 <programme start="20261207053000 +0000" stop="20261207060000 +0000" channel="Sky_Sports_F1.virginmediatv">
     <title>Formula 1 - The Best of Hungary 2026</title>
 </programme>
-<programme start="20261207110000 +0000" stop="20261207121500 +0000" channel="Sky_Sports_F1.virginmediatv">
+<programme start="20261207113000 +0000" stop="20261207124500 +0000" channel="Sky_Sports_F1.virginmediatv">
     <title>Formula 1 - Abu Dhabi Grand Prix: 1st Practice</title>
 </programme>
-<programme start="20261207121500 +0000" stop="20261207133000 +0000" channel="Sky_Sports_F1.virginmediatv">
+<programme start="20261207124500 +0000" stop="20261207135500 +0000" channel="Sky_Sports_F1.virginmediatv">
     <title>Formula 1 - Abu Dhabi Grand Prix: 2nd Practice</title>
 </programme>
-<programme start="20261207133000 +0000" stop="20261207143000 +0000" channel="Sky_Sports_F1.virginmediatv">
+<programme start="20261207135500 +0000" stop="20261207150000 +0000" channel="Sky_Sports_F1.virginmediatv">
     <title>The F1 Show - Abu Dhabi</title>
 </programme>
-<programme start="20261207143000 +0000" stop="20261207154500 +0000" channel="Sky_Sports_F1.virginmediatv">
+<programme start="20261207150000 +0000" stop="20261207161000 +0000" channel="Sky_Sports_F1.virginmediatv">
     <title>Formula 1 - Abu Dhabi Grand Prix: 3rd Practice</title>
 </programme>
-<programme start="20261207154500 +0000" stop="20261207160000 +0000" channel="Sky_Sports_F1.virginmediatv">
+<programme start="20261207161000 +0000" stop="20261207162500 +0000" channel="Sky_Sports_F1.virginmediatv">
     <title>Simon &amp; Naomi with Liam Lawson</title>
 </programme>
-<programme start="20261207160000 +0000" stop="20261207180000 +0000" channel="Sky_Sports_F1.virginmediatv">
+<programme start="20261207162500 +0000" stop="20261207183000 +0000" channel="Sky_Sports_F1.virginmediatv">
     <title>Formula 1 - Abu Dhabi Grand Prix: Qualifying</title>
 </programme>
 <programme start="20261207000000 +0000" stop="20261207005300 +0000" channel="TG4+1_HD.virginmediatv">
@@ -6758,7 +6755,7 @@
     <title>Murders That Shocked the Nation - Derek Bentley</title>
 </programme>
 <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="Sky_Crime.virginmediatv">
-    <title>Britain&#039;s Most Evil Killers - Episode 1</title>
+    <title>Britain&#039;s Most Evil Killers - Victorino Chua</title>
 </programme>
 <programme start="20261207030000 +0000" stop="20261207040000 +0000" channel="Sky_Crime.virginmediatv">
     <title>Murdered at First Sight - Cruel Intentions: Reagan Tokes</title>
@@ -7004,7 +7001,7 @@
     <title>Expedition: Saving Our Seas</title>
 </programme>
 <programme start="20261207130000 +0000" stop="20261207140000 +0000" channel="National_Geographic.virginmediatv">
-    <title>Plane Crash Recreated - Air France 4590 / Paris</title>
+    <title>Plane Crash Recreated - Air France 4590 / Paryż</title>
 </programme>
 <programme start="20261207140000 +0000" stop="20261207150000 +0000" channel="National_Geographic.virginmediatv">
     <title>Erased: WW2&#039;s Heroes of Color - Pearl Harbor</title>
@@ -7403,16 +7400,13 @@
     <title>My Time With Jesus - The Immaculate Conception of Mary</title>
 </programme>
 <programme start="20261207160000 +0000" stop="20261207163000 +0000" channel="EWTN.virginmediatv">
-    <title>My Catholic Family - Saint Margaret Clitherow And The 40 Martyrs Of England</title>
-</programme>
-<programme start="20261207163000 +0000" stop="20261207170000 +0000" channel="EWTN.virginmediatv">
     <title>We Are Catholic - The Virgin Mary</title>
 </programme>
-<programme start="20261207170000 +0000" stop="20261207173000 +0000" channel="EWTN.virginmediatv">
-    <title>Savoring Our Faith - Marian Feast Days</title>
+<programme start="20261207163000 +0000" stop="20261207174500 +0000" channel="EWTN.virginmediatv">
+    <title>Inauguration Ceremony of The Nativity Scene and Lightining of The Christmas Tree</title>
 </programme>
-<programme start="20261207173000 +0000" stop="20261207180000 +0000" channel="EWTN.virginmediatv">
-    <title>Croatia: On A Sea of Prayer</title>
+<programme start="20261207174500 +0000" stop="20261207180000 +0000" channel="EWTN.virginmediatv">
+    <title>Art of Faith With Fr. Patrick Van Der Vorst - The Hidden Christian Faith of the Houses of Parliament</title>
 </programme>
 <programme start="20261207000000 +0000" stop="20261207003000 +0000" channel="The_God_Channel.virginmediatv">
     <title>You Matter With Dean Sikes</title>
@@ -7511,7 +7505,7 @@
     <title>Tumm Se Tumm Tak - Episode 325</title>
 </programme>
 <programme start="20261207040000 +0000" stop="20261207043000 +0000" channel="Zee_TV.virginmediatv">
-    <title>Ganga Mai Ki Betiyaan - Episode 103</title>
+    <title>Ganga Mai Ki Betiyan - Episode 103</title>
 </programme>
 <programme start="20261207043000 +0000" stop="20261207053000 +0000" channel="Zee_TV.virginmediatv">
     <title>Lakshmi Nivas - Episode 23</title>
