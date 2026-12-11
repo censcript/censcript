@@ -788,10 +788,10 @@
         <title>No Programme available now. Next Broadcast on 16th December, Wednesday 4.00am. Carabao Cup 2026/27 Quarter-final: Manchester City vs Bradford</title>
     </programme>
     <programme start="20261210160000 +0000" stop="20261211160000 +0000" channel="Live 5.mewatch">
-        <title>No Programme available now. Next Broadcast on 13th December, Sunday 08.30pm. FIFA U-17 World Cup Qatar 2026™ Bronze Final</title>
+        <title>No Programme available now. Next Broadcast on 13th December, Sunday 08.30pm. FIFA U-17 World Cup Qatar 2026™ Bronze Final: Senegal vs France</title>
     </programme>
     <programme start="20261211160000 +0000" stop="20261212160000 +0000" channel="Live 5.mewatch">
-        <title>No Programme available now. Next Broadcast on 13th December, Sunday 08.30pm. FIFA U-17 World Cup Qatar 2026™ Bronze Final</title>
+        <title>No Programme available now. Next Broadcast on 13th December, Sunday 08.30pm. FIFA U-17 World Cup Qatar 2026™ Bronze Final: Senegal vs France</title>
     </programme>
     <programme start="20261210153000 +0000" stop="20261210180000 +0000" channel="Live 6.mewatch">
         <title>FIFA U-17 World Cup Qatar 2026™ Semi-final: Fance vs Italy</title>

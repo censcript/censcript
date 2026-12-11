@@ -37,19 +37,19 @@
     <programme start="20261211061000 +0000" stop="20261211063000 +0000" channel="VTV1 HD.mytv">
         <title> Chào buổi sáng </title>
     </programme>
-    <programme start="20261211063000 +0000" stop="20261211080000 +0000" channel="VTV1 HD.mytv">
+    <programme start="20261211063000 +0000" stop="20261211075900 +0000" channel="VTV1 HD.mytv">
         <title> Tài chính - Kinh doanh </title>
     </programme>
-    <programme start="20261211080000 +0000" stop="20261211082500 +0000" channel="VTV1 HD.mytv">
+    <programme start="20261211075900 +0000" stop="20261211082300 +0000" channel="VTV1 HD.mytv">
         <title> Việt Nam đa sắc </title>
     </programme>
-    <programme start="20261211082500 +0000" stop="20261211083000 +0000" channel="VTV1 HD.mytv">
+    <programme start="20261211082300 +0000" stop="20261211083000 +0000" channel="VTV1 HD.mytv">
         <title> Tiêu điểm chính sách: Cơ chế mới cho Đà Nẵng bứt phá </title>
     </programme>
-    <programme start="20261211083000 +0000" stop="20261211084500 +0000" channel="VTV1 HD.mytv">
+    <programme start="20261211083000 +0000" stop="20261211084400 +0000" channel="VTV1 HD.mytv">
         <title> Sắc màu các dân tộc: Mạch nguồn tự hào </title>
     </programme>
-    <programme start="20261211084500 +0000" stop="20261211091500 +0000" channel="VTV1 HD.mytv">
+    <programme start="20261211084400 +0000" stop="20261211091500 +0000" channel="VTV1 HD.mytv">
         <title> Mạch nguồn bất tận: Ngày ấy cổng trời </title>
     </programme>
     <programme start="20261211091500 +0000" stop="20261211094500 +0000" channel="VTV1 HD.mytv">

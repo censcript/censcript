@@ -2906,11 +2906,11 @@
     <category lang="en">Documentary</category>
   </programme>
   <programme start="20261211043000 +0000" stop="20261211050000 +0000" channel="tvs.unifitv">
-    <title lang="en">Dokumentari Khas: Langkah Premier</title>
-    <desc lang="en">Dokumentari Khas: Langkah Premier mendokumentasikan perjalanan pembangunan Sarawak serta menampilkan pencapian, dasar, visi kepimpinan negeri dalam merealisasikon agenda Sarawak Maju Makmur.</desc>
+    <title lang="en">Cinta Beradat</title>
+    <desc lang="en">Cinta Beradat menyelami keunikan ritual perkahwinan etnik minoriti di Sarawak yang kian ditelan zaman. Melalui lakonan semula pasangan fiksyen, penonton dibawa merasai debaran merisik, kemeriahan majlis, dan falsafah di sebalik setiap adat.</desc>
     <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261211050000 +0000" stop="20261211051500 +0000" channel="tvs.unifitv">
     <title lang="en">A Legacy</title>
@@ -2951,24 +2951,10 @@
     <desc lang="en">TVS Ringkas brings the latest breaking news, offering quick and essential updates from both within the country and around the globe.</desc>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261211080500 +0000" stop="20261211081500 +0000" channel="tvs.unifitv">
-    <title lang="en">TVS Fillers</title>
-    <desc lang="en">TVS Fillers delivers quick, engaging segments on Sarawakian culture, local trends, and more, keeping viewers entertained between programs.</desc>
-    <category lang="en">Culture</category>
-  </programme>
-  <programme start="20261211081500 +0000" stop="20261211083000 +0000" channel="tvs.unifitv">
+  <programme start="20261211080500 +0000" stop="20261211090000 +0000" channel="tvs.unifitv">
     <title lang="en">Dokumentari Khas: Langkah Premier</title>
     <desc lang="en">Dokumentari Khas: Langkah Premier mendokumentasikan perjalanan pembangunan Sarawak serta menampilkan pencapian, dasar, visi kepimpinan negeri dalam merealisasikon agenda Sarawak Maju Makmur.</desc>
     <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">0.2.</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
-  </programme>
-  <programme start="20261211083000 +0000" stop="20261211090000 +0000" channel="tvs.unifitv">
-    <title lang="en">Startup Sarawak</title>
-    <desc lang="en">Startup Sarawak' brings together digital entrepreneurs and other stakeholders in promoting the development of digital startup companies and initiatives in positioning Sarawak as the preferred startup hub for technology and entrepreneurs development.</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-    <episode-num system="onscreen">S1E5</episode-num>
   </programme>
   <programme start="20261211090000 +0000" stop="20261211093000 +0000" channel="tvs.unifitv">
     <title lang="en">(L) Berita Wilayah TVS</title>
@@ -3027,11 +3013,9 @@
     <episode-num system="onscreen">S1E24</episode-num>
   </programme>
   <programme start="20261211133000 +0000" stop="20261211143000 +0000" channel="tvs.unifitv">
-    <title lang="en">Inside the Women's Prison</title>
-    <desc lang="en">Rancangan dokumentari ini mengupas aspek kawalan keselamatan penjara, kehidupan, rutin harian serta usaha pemulihan banduan wanita yang menjalani hukuman di Institution A4, Kompleks Penjara Changi, Singapura.</desc>
+    <title lang="en">Dokumentari Khas: Langkah Premier</title>
+    <desc lang="en">Dokumentari Khas: Langkah Premier mendokumentasikan perjalanan pembangunan Sarawak serta menampilkan pencapian, dasar, visi kepimpinan negeri dalam merealisasikon agenda Sarawak Maju Makmur.</desc>
     <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
   </programme>
   <programme start="20261211143000 +0000" stop="20261211150000 +0000" channel="tvs.unifitv">
     <title lang="en">(L) TVS Nightline</title>
@@ -3039,11 +3023,11 @@
     <category lang="en">News</category>
   </programme>
   <programme start="20261211150000 +0000" stop="20261211160000 +0000" channel="tvs.unifitv">
-    <title lang="en">The Cube</title>
-    <desc lang="en">The challenges appear to be simple - but games become fraught with extraordinary pressure and tension when played inside The Cube</desc>
-    <category lang="en">Culture</category>
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-    <episode-num system="onscreen">S1E7</episode-num>
+    <title lang="en">Inside the Women's Prison</title>
+    <desc lang="en">Rancangan dokumentari ini mengupas aspek kawalan keselamatan penjara, kehidupan, rutin harian serta usaha pemulihan banduan wanita yang menjalani hukuman di Institution A4, Kompleks Penjara Changi, Singapura.</desc>
+    <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.1.</episode-num>
+    <episode-num system="onscreen">S1E2</episode-num>
   </programme>
   <programme start="20261211160000 +0000" stop="20261211161500 +0000" channel="tvs.unifitv">
     <title lang="en">TVS Fillers</title>
@@ -12768,7 +12752,7 @@
     <display-name>Al Jazeera</display-name>
   </channel>
   <programme start="20261210150300 +0000" stop="20261210160300 +0000" channel="aljazeera.unifitv">
-    <title lang="en">NEWSHOUR: The Wider</title>
+    <title lang="en">NEWSHOUR: The Wider Story</title>
     <desc lang="en">A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.</desc>
     <category lang="en">News</category>
   </programme>
@@ -12806,13 +12790,11 @@
   </programme>
   <programme start="20261210193300 +0000" stop="20261210200300 +0000" channel="aljazeera.unifitv">
     <title lang="en">Talk to Al Jazeera</title>
-    <desc lang="en">One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.</desc>
+    <desc lang="en">Iran's Foreign Minister says Iran will not be prevented from defending itself.</desc>
     <category lang="en">News</category>
-    <episode-num system="xmltv_ns">0.509.</episode-num>
-    <episode-num system="onscreen">S1E510</episode-num>
   </programme>
   <programme start="20261210200300 +0000" stop="20261210210300 +0000" channel="aljazeera.unifitv">
-    <title lang="en">Malcolm X: Justice</title>
+    <title lang="en">Malcolm X: Justice By Any Means</title>
     <desc lang="en">From prisoner to icon: Malcolm X's story, FBI surveillance and unsolved assassination — his family still fights for answers. Who really killed him?</desc>
     <category lang="en">News</category>
   </programme>
@@ -12945,12 +12927,12 @@
     <episode-num system="onscreen">S1E1524</episode-num>
   </programme>
   <programme start="20261211120300 +0000" stop="20261211130300 +0000" channel="aljazeera.unifitv">
-    <title lang="en">Malcolm X: Justice</title>
+    <title lang="en">Malcolm X: Justice By Any Means</title>
     <desc lang="en">From prisoner to icon: Malcolm X's story, FBI surveillance and unsolved assassination — his family still fights for answers. Who really killed him?</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261211130300 +0000" stop="20261211140300 +0000" channel="aljazeera.unifitv">
-    <title lang="en">NEWSHOUR: The World</title>
+    <title lang="en">NEWSHOUR: The World Now</title>
     <desc lang="en">A fast-paced, live global news show capturing the latest developments as they unfold.</desc>
     <category lang="en">News</category>
   </programme>
@@ -12965,7 +12947,7 @@
     <category lang="en">News</category>
   </programme>
   <programme start="20261211150300 +0000" stop="20261211160300 +0000" channel="aljazeera.unifitv">
-    <title lang="en">NEWSHOUR: The Wider</title>
+    <title lang="en">NEWSHOUR: The Wider Story</title>
     <desc lang="en">A deeper look at the major stories, unpacking the unanswered questions and making sense of the developments shaping the headlines.</desc>
     <category lang="en">News</category>
   </programme>
@@ -14058,21 +14040,35 @@
   <channel id="abcaustralia.unifitv">
     <display-name>ABC Australia</display-name>
   </channel>
-  <programme start="20261210151000 +0000" stop="20261210164500 +0000" channel="abcaustralia.unifitv">
+  <programme start="20261210152000 +0000" stop="20261210162000 +0000" channel="abcaustralia.unifitv">
     <title lang="en">A Brief History Of Cricket Down Und - Rivalries</title>
     <desc lang="en">During the 90's a shake-up was happening in cricket's international pecking order and the shift saw some old rivalaries go off the boil, while new ones emerged that ignited a new excitement on and off the field.</desc>
     <category lang="en">Sports</category>
     <episode-num system="xmltv_ns">1.4.</episode-num>
     <episode-num system="onscreen">S2E5</episode-num>
   </programme>
-  <programme start="20261210164500 +0000" stop="20261210173500 +0000" channel="abcaustralia.unifitv">
+  <programme start="20261210162000 +0000" stop="20261210163500 +0000" channel="abcaustralia.unifitv">
+    <title lang="en">Jim Maxwell's Ashes Memories - 2006 - Shane Warne bowls Australia to series victory at the Adelaide Oval</title>
+    <desc lang="en">Ashes history is littered with moments that have defined and intensified the rivalry between the two nations. Jim Maxwell and Corbin Middlemas look back to 2006 when Shane Warne bowled Australia to a series win in Adelaide.</desc>
+    <category lang="en">Current Affairs</category>
+    <episode-num system="xmltv_ns">2024.4.</episode-num>
+    <episode-num system="onscreen">S2025E5</episode-num>
+  </programme>
+  <programme start="20261210163500 +0000" stop="20261210165000 +0000" channel="abcaustralia.unifitv">
+    <title lang="en">Jim Maxwell's Ashes Memories - 2005 - The nailbiter at Edgbaston</title>
+    <desc lang="en">Jim Maxwell bowls an over of memories with his six favourite Ashes Moments. The final one comes from 2005 at Edgbaston, as England claimed an astonishing victory that spawned the iconic Brett Lee/Andrew Flintoff photo.</desc>
+    <category lang="en">Current Affairs</category>
+    <episode-num system="xmltv_ns">2024.5.</episode-num>
+    <episode-num system="onscreen">S2025E6</episode-num>
+  </programme>
+  <programme start="20261210165000 +0000" stop="20261210174000 +0000" channel="abcaustralia.unifitv">
     <title lang="en">End Game with Tony Armstrong</title>
     <desc lang="en">Tony investigates how athlete activism can combat racism in sport, questioning why Australia often resists outspoken athletes like Adam Goodes.</desc>
     <category lang="en">Cultural</category>
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <episode-num system="onscreen">S1E2</episode-num>
   </programme>
-  <programme start="20261210173500 +0000" stop="20261210180500 +0000" channel="abcaustralia.unifitv">
+  <programme start="20261210174000 +0000" stop="20261210180500 +0000" channel="abcaustralia.unifitv">
     <title lang="en">Our Medicine</title>
     <desc lang="en">Dr. Monty Chugg manages a fast-paced night in emergency; Keisha has a GP practical exam; paramedic George and cadet Rob escort a patient back to hospital.</desc>
     <category lang="en">Factual</category>
@@ -14088,7 +14084,7 @@
   </programme>
   <programme start="20261210190500 +0000" stop="20261210200500 +0000" channel="abcaustralia.unifitv">
     <title lang="en">News Breakfast</title>
-    <desc lang="en">News Breakfast gives you the morning advantage. James Glenday and Emma Rebellato bring you the latest news, sport and weather from Australia's most trusted source. Don't just start your day informed, start your day in front.</desc>
+    <desc lang="en">News Breakfast gives you the morning advantage. James Glenday and Emma Rebellato bring you the latest news, sport with Catherine Murphy and weather with Nate Byrne. Don't just start your day informed, start your day in front.</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">2025.246.</episode-num>
     <episode-num system="onscreen">S2026E247</episode-num>
@@ -14102,14 +14098,14 @@
   </programme>
   <programme start="20261210220500 +0000" stop="20261211010500 +0000" channel="abcaustralia.unifitv">
     <title lang="en">ABC News Mornings</title>
-    <desc lang="en">Stay in the know with what's happening this morning. ABC News brings you up-to-the-minute news to fuel your daily conversations so you can stay connected and follow the discussion across the day. Presented by Gemma Veness.</desc>
+    <desc lang="en">Stay in the know with what's going on this morning. ABC News brings you up-to-the-minute news to fuel your daily conversations so you can stay connected and follow the discussion across the day. Presented by Kathryn Robinson.</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">2025.246.</episode-num>
     <episode-num system="onscreen">S2026E247</episode-num>
   </programme>
   <programme start="20261211010500 +0000" stop="20261211020500 +0000" channel="abcaustralia.unifitv">
     <title lang="en">ABC News At Noon</title>
-    <desc lang="en">The leading news at lunchtime. Ros Childs brings you the day's top stories and the latest news as it unfolds, with reporters in the community across Australia and around the world reporting on the issues that matter to you.</desc>
+    <desc lang="en">The leading news at lunchtime. Fauziah Ibrahim brings you the day's top stories and the latest news as it unfolds, with reporters in the community across Australia and around the world reporting on the issues that matter.</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">2025.246.</episode-num>
     <episode-num system="onscreen">S2026E247</episode-num>
@@ -14135,19 +14131,25 @@
     <episode-num system="xmltv_ns">0.3.</episode-num>
     <episode-num system="onscreen">S1E4</episode-num>
   </programme>
-  <programme start="20261211040000 +0000" stop="20261211043500 +0000" channel="abcaustralia.unifitv">
+  <programme start="20261211040000 +0000" stop="20261211042500 +0000" channel="abcaustralia.unifitv">
     <title lang="en">Every Bite Takes You Home - Roaa &amp; Sami Mansour</title>
     <desc lang="en">Roaa and Sami Mansour talk about leaving Syria and starting a shawarama food truck in Melbourne. They prepare a feast to thank their family and friends for helping them resettle.</desc>
     <category lang="en">Factual</category>
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
+  <programme start="20261211042500 +0000" stop="20261211043500 +0000" channel="abcaustralia.unifitv">
+    <title lang="en">Culture By Design Shorts - Vietnam, Vun Art Social Collective</title>
+    <desc lang="en">Culture By Design is a creative, cultural journey across Asia to meet the visionaries shaping the future of design, hosted by Professor of Architecture, Anthony Burke.</desc>
+    <episode-num system="xmltv_ns">1.5.</episode-num>
+    <episode-num system="onscreen">S2E6</episode-num>
+  </programme>
   <programme start="20261211043500 +0000" stop="20261211050500 +0000" channel="abcaustralia.unifitv">
     <title lang="en">That Pacific Sports Show</title>
-    <desc lang="en">That Pacific Sports Show</desc>
+    <desc lang="en">Former PNG Olympian Toea Wisil and former Vanuatu national cricket Captain Selina Solman have moved into regional areas to help provide for their families but also to give back to the close-knit communities they now live in.</desc>
     <category lang="en">Sports</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
+    <episode-num system="xmltv_ns">2025.2.</episode-num>
+    <episode-num system="onscreen">S2026E3</episode-num>
   </programme>
   <programme start="20261211050500 +0000" stop="20261211053500 +0000" channel="abcaustralia.unifitv">
     <title lang="en">Crime Night!</title>
@@ -14191,19 +14193,25 @@
     <episode-num system="xmltv_ns">2025.344.</episode-num>
     <episode-num system="onscreen">S2026E345</episode-num>
   </programme>
-  <programme start="20261211083500 +0000" stop="20261211094000 +0000" channel="abcaustralia.unifitv">
+  <programme start="20261211083500 +0000" stop="20261211093500 +0000" channel="abcaustralia.unifitv">
     <title lang="en">Shaun Micallef's Origin Odyssey - Dilruk Jayasinha</title>
     <desc lang="en">Melbourne local comedian Dilruk Jayasinha travels home to Sri Lanka alongside host Shaun Micallef to better understand his rich heritage, and how it has influenced his life in Australia today.</desc>
     <category lang="en">Factual</category>
     <episode-num system="xmltv_ns">0.3.</episode-num>
     <episode-num system="onscreen">S1E4</episode-num>
   </programme>
-  <programme start="20261211094000 +0000" stop="20261211100500 +0000" channel="abcaustralia.unifitv">
+  <programme start="20261211093500 +0000" stop="20261211095500 +0000" channel="abcaustralia.unifitv">
     <title lang="en">Every Bite Takes You Home - Roaa &amp; Sami Mansour</title>
     <desc lang="en">Roaa and Sami Mansour talk about leaving Syria and starting a shawarama food truck in Melbourne. They prepare a feast to thank their family and friends for helping them resettle.</desc>
     <category lang="en">Factual</category>
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
+  </programme>
+  <programme start="20261211095500 +0000" stop="20261211100500 +0000" channel="abcaustralia.unifitv">
+    <title lang="en">Culture By Design Shorts - Vietnam, Thuy Design House</title>
+    <desc lang="en">Culture By Design is a creative, cultural journey across Asia to meet the visionaries shaping the future of design, hosted by Professor of Architecture, Anthony Burke.</desc>
+    <episode-num system="xmltv_ns">1.8.</episode-num>
+    <episode-num system="onscreen">S2E9</episode-num>
   </programme>
   <programme start="20261211100500 +0000" stop="20261211103500 +0000" channel="abcaustralia.unifitv">
     <title lang="en">The World</title>
@@ -14242,14 +14250,14 @@
   </programme>
   <programme start="20261211133000 +0000" stop="20261211134500 +0000" channel="abcaustralia.unifitv">
     <title lang="en">ABC Late News</title>
-    <desc lang="en">End your day with the latest on the day's top stories. ABC News has reporters across Australia and around the globe to uncover what's happening and why it matters.</desc>
+    <desc lang="en">End your day with the latest on the day's top stories. ABC News has reporters across Australia and around the globe to uncover what's happening and why it matters. Presented by Craig Smart in Perth.</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">2025.246.</episode-num>
     <episode-num system="onscreen">S2026E247</episode-num>
   </programme>
   <programme start="20261211134500 +0000" stop="20261211141500 +0000" channel="abcaustralia.unifitv">
     <title lang="en">Asia News Week - Best Of 2026</title>
-    <desc lang="en">In this end of season special, Yvonne Yong takes a look back at some of our most popular stories from the year, covering what's trending and making an impact on people and culture across the Asia region. (Final for 2026)</desc>
+    <desc lang="en">From China's advancements in humanoid robots and the workers training them, to Indonesia's Australian-inspired coffee scene and Singapore's hawker heritage, join Yvonne Yong for the best of Asia News Week from 2026. (Final)</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">2025.46.</episode-num>
     <episode-num system="onscreen">S2026E47</episode-num>
@@ -14287,7 +14295,7 @@
   </channel>
   <programme start="20261210153300 +0000" stop="20261210160300 +0000" channel="dw.unifitv">
     <title lang="en">In Good Shape</title>
-    <desc lang="en">In Good Shape</desc>
+    <desc lang="en">When your head hurts, the cause isn't always obvious: is it the changing weather, stress or screens? Find out when painkillers help and when it's better to see a doctor.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -14301,7 +14309,7 @@
   </programme>
   <programme start="20261210163300 +0000" stop="20261210170300 +0000" channel="dw.unifitv">
     <title lang="en">Focus on Europe</title>
-    <desc lang="en">Focus on Europe</desc>
+    <desc lang="en">AI and Europe's weak economy are making it harder for graduates to start their careers. +++ In Greece, many apartments stand empty, yet rents remain unaffordable for many.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -14314,8 +14322,8 @@
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261210171800 +0000" stop="20261210173300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW-online Content</title>
-    <desc lang="en">Best of DW-online Content</desc>
+    <title lang="en">Culture Insights</title>
+    <desc lang="en">Sandra Hüller never wanted to be a typical celebrity. Yet the German actress has become one of the most acclaimed performers of global Cinema.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -14335,9 +14343,9 @@
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261210183300 +0000" stop="20261210190300 +0000" channel="dw.unifitv">
-    <title lang="en">Global Us</title>
-    <desc lang="en">Global Us</desc>
-    <category lang="en">Magazine</category>
+    <title lang="en">Berlin Briefing</title>
+    <desc lang="en">The far-right Alternative for Germany (AfD) has taken power in a German state for the first time. How does this historic breakthrough relate to Trump's MAGA movement and the AfD's Russia-friendly politics?</desc>
+    <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
@@ -14356,15 +14364,15 @@
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261210191800 +0000" stop="20261210193300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW-online Content</title>
-    <desc lang="en">Best of DW-online Content</desc>
+    <title lang="en">Culture Insights</title>
+    <desc lang="en">Sandra Hüller never wanted to be a typical celebrity. Yet the German actress has become one of the most acclaimed performers of global Cinema.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261210193300 +0000" stop="20261210200300 +0000" channel="dw.unifitv">
     <title lang="en">Focus on Europe</title>
-    <desc lang="en">Focus on Europe</desc>
+    <desc lang="en">AI and Europe's weak economy are making it harder for graduates to start their careers. +++ In Greece, many apartments stand empty, yet rents remain unaffordable for many.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -14420,7 +14428,7 @@
   </programme>
   <programme start="20261210223300 +0000" stop="20261210230300 +0000" channel="dw.unifitv">
     <title lang="en">In Good Shape</title>
-    <desc lang="en">In Good Shape</desc>
+    <desc lang="en">When your head hurts, the cause isn't always obvious: is it the changing weather, stress or screens? Find out when painkillers help and when it's better to see a doctor.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -14440,16 +14448,16 @@
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261210231800 +0000" stop="20261210233300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW-online Content</title>
-    <desc lang="en">Best of DW-online Content</desc>
+    <title lang="en">Culture Insights</title>
+    <desc lang="en">Sandra Hüller never wanted to be a typical celebrity. Yet the German actress has become one of the most acclaimed performers of global Cinema.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261210233300 +0000" stop="20261211000300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW Podcasts</title>
-    <desc lang="en">Select DW podcasts enrich the program with current analyses of world politics and its influence on our daily lives. There will also be space in the program for lively discussions about social standards and taboos.</desc>
-    <category lang="en">Documentary</category>
+    <title lang="en">Made in Germany</title>
+    <desc lang="en">From India's AI ambitions and online gambling to satellite communications and Jordan's tourism downturn, global change is creating new opportunities and risks.</desc>
+    <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
@@ -14511,7 +14519,7 @@
   </programme>
   <programme start="20261211023300 +0000" stop="20261211030300 +0000" channel="dw.unifitv">
     <title lang="en">Focus on Europe</title>
-    <desc lang="en">Focus on Europe</desc>
+    <desc lang="en">AI and Europe's weak economy are making it harder for graduates to start their careers. +++ In Greece, many apartments stand empty, yet rents remain unaffordable for many.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -14531,15 +14539,15 @@
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261211031800 +0000" stop="20261211033300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW-online Content</title>
-    <desc lang="en">Best of DW-online Content</desc>
+    <title lang="en">Culture Insights</title>
+    <desc lang="en">Sandra Hüller never wanted to be a typical celebrity. Yet the German actress has become one of the most acclaimed performers of global Cinema.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261211033300 +0000" stop="20261211040300 +0000" channel="dw.unifitv">
     <title lang="en">Made in Germany</title>
-    <desc lang="en">Made in Germany</desc>
+    <desc lang="en">From India's AI ambitions and online gambling to satellite communications and Jordan's tourism downturn, global change is creating new opportunities and risks.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -14601,15 +14609,15 @@
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261211061800 +0000" stop="20261211063300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW-online Content</title>
-    <desc lang="en">Best of DW-online Content</desc>
+    <title lang="en">Culture Insights</title>
+    <desc lang="en">Sandra Hüller never wanted to be a typical celebrity. Yet the German actress has become one of the most acclaimed performers of global Cinema.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261211063300 +0000" stop="20261211070300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW Podcasts</title>
-    <desc lang="en">Select DW podcasts enrich the program with current analyses of world politics and its influence on our daily lives. There will also be space in the program for lively discussions about social standards and taboos.</desc>
+    <title lang="en">Berlin Briefing</title>
+    <desc lang="en">The far-right Alternative for Germany (AfD) has taken power in a German state for the first time. How does this historic breakthrough relate to Trump's MAGA movement and the AfD's Russia-friendly politics?</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -14621,17 +14629,17 @@
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
-  <programme start="20261211070500 +0000" stop="20261211071800 +0000" channel="dw.unifitv">
-    <title lang="en">DW News Focus</title>
-    <desc lang="en">DW News Focus</desc>
-    <category lang="en">News</category>
+  <programme start="20261211070500 +0000" stop="20261211073300 +0000" channel="dw.unifitv">
+    <title lang="en">Made in Germany</title>
+    <desc lang="en">From India's AI ambitions and online gambling to satellite communications and Jordan's tourism downturn, global change is creating new opportunities and risks.</desc>
+    <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
-  <programme start="20261211071800 +0000" stop="20261211080300 +0000" channel="dw.unifitv">
-    <title lang="en">DocFilm</title>
-    <desc lang="en">To what extent do German hospitals rely on foreign healthcare professionals? This film looks at expert opinions and the personal experiences of doctors from abroad, to highlight the structural challenges facing the German hospital system.</desc>
-    <category lang="en">Documentary</category>
+  <programme start="20261211073300 +0000" stop="20261211080300 +0000" channel="dw.unifitv">
+    <title lang="en">Focus on Europe</title>
+    <desc lang="en">AI and Europe's weak economy are making it harder for graduates to start their careers. +++ In Greece, many apartments stand empty, yet rents remain unaffordable for many.</desc>
+    <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
@@ -14643,16 +14651,16 @@
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261211080500 +0000" stop="20261211083300 +0000" channel="dw.unifitv">
-    <title lang="en">REV</title>
-    <desc lang="en">REV</desc>
+    <title lang="en">Eco India</title>
+    <desc lang="en">Across India, children are navigating extreme heat, floods and difficult terrain just to get to school. Can climate-resilient infrastructure help safeguard their education?</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261211083300 +0000" stop="20261211090300 +0000" channel="dw.unifitv">
-    <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
-    <category lang="en">News</category>
+    <title lang="en">Close up</title>
+    <desc lang="en">Germany is home to some 1.9 million vacant apartments, but in many cities there's a housing shortage. Why do property owners leave homes empty despite the urgent need for new apartments?</desc>
+    <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
@@ -14707,15 +14715,15 @@
   </programme>
   <programme start="20261211110500 +0000" stop="20261211113300 +0000" channel="dw.unifitv">
     <title lang="en">Made in Germany</title>
-    <desc lang="en">Made in Germany</desc>
+    <desc lang="en">From India's AI ambitions and online gambling to satellite communications and Jordan's tourism downturn, global change is creating new opportunities and risks.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261211113300 +0000" stop="20261211120300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW Podcasts</title>
-    <desc lang="en">Select DW podcasts enrich the program with current analyses of world politics and its influence on our daily lives. There will also be space in the program for lively discussions about social standards and taboos.</desc>
-    <category lang="en">Documentary</category>
+    <title lang="en">Focus on Europe</title>
+    <desc lang="en">AI and Europe's weak economy are making it harder for graduates to start their careers. +++ In Greece, many apartments stand empty, yet rents remain unaffordable for many.</desc>
+    <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
@@ -14755,15 +14763,15 @@
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261211131800 +0000" stop="20261211133300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW-online Content</title>
-    <desc lang="en">Best of DW-online Content</desc>
+    <title lang="en">Hooked</title>
+    <desc lang="en">Cannabis:_x000D_ Frank thought cannabis was just chill — until it took over every day. A story of losing control and fighting back.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261211133300 +0000" stop="20261211140300 +0000" channel="dw.unifitv">
     <title lang="en">In Good Shape</title>
-    <desc lang="en">In Good Shape</desc>
+    <desc lang="en">Pets can comfort, heal, and even help people overcome trauma and anxiety. But they can also spread disease and cause serious injury. This week, In Good Shape explores the surprising ways animals affect our health.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>

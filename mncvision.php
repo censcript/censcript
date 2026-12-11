@@ -52,10 +52,10 @@
 <programme start="20261211080000 +0000" stop="20261211083000 +0000" channel="ABC Australia.mncvision">
     <title>ABC National News</title>
 </programme>
-<programme start="20261211083000 +0000" stop="20261211093000 +0000" channel="ABC Australia.mncvision">
+<programme start="20261211083000 +0000" stop="20261211092500 +0000" channel="ABC Australia.mncvision">
     <title>Shaun Micallef&#039;s Origin Odyssey</title>
 </programme>
-<programme start="20261211093000 +0000" stop="20261211095000 +0000" channel="ABC Australia.mncvision">
+<programme start="20261211092500 +0000" stop="20261211095000 +0000" channel="ABC Australia.mncvision">
     <title>Every Bite Takes You Home</title>
 </programme>
 <programme start="20261211095000 +0000" stop="20261211100000 +0000" channel="ABC Australia.mncvision">
@@ -82,10 +82,10 @@
 <programme start="20261211134000 +0000" stop="20261211141000 +0000" channel="ABC Australia.mncvision">
     <title>Asia News Week</title>
 </programme>
-<programme start="20261211141000 +0000" stop="20261211144000 +0000" channel="ABC Australia.mncvision">
+<programme start="20261211141000 +0000" stop="20261211143500 +0000" channel="ABC Australia.mncvision">
     <title>The World</title>
 </programme>
-<programme start="20261211144000 +0000" stop="20261211150500 +0000" channel="ABC Australia.mncvision">
+<programme start="20261211143500 +0000" stop="20261211150500 +0000" channel="ABC Australia.mncvision">
     <title>Dream Gardens</title>
 </programme>
 <programme start="20261211150500 +0000" stop="20261211153500 +0000" channel="ABC Australia.mncvision">
@@ -412,10 +412,10 @@
 <programme start="20261211060000 +0000" stop="20261211070000 +0000" channel="ANTV.mncvision">
     <title>Mannat</title>
 </programme>
-<programme start="20261211070000 +0000" stop="20261211080000 +0000" channel="ANTV.mncvision">
+<programme start="20261211070000 +0000" stop="20261211083000 +0000" channel="ANTV.mncvision">
     <title>Jhanak</title>
 </programme>
-<programme start="20261211080000 +0000" stop="20261211101500 +0000" channel="ANTV.mncvision">
+<programme start="20261211083000 +0000" stop="20261211101500 +0000" channel="ANTV.mncvision">
     <title>Sayali</title>
 </programme>
 <programme start="20261211101500 +0000" stop="20261211121500 +0000" channel="ANTV.mncvision">
@@ -1357,14 +1357,8 @@
 <programme start="20261211133000 +0000" stop="20261211140000 +0000" channel="beIN Sports 3.mncvision">
     <title>MUTV Treble 20: NEW Vs MUN</title>
 </programme>
-<programme start="20261211140000 +0000" stop="20261211155000 +0000" channel="beIN Sports 3.mncvision">
-    <title>UEL 2026/27: LEV Vs BJK</title>
-</programme>
-<programme start="20261211155000 +0000" stop="20261211164900 +0000" channel="beIN Sports 3.mncvision">
-    <title>UCL Highlights 2026/27</title>
-</programme>
-<programme start="20261211164900 +0000" stop="20261210171900 +0000" channel="beIN Sports 3.mncvision">
-    <title>IFF Men&#039;s World Floorball (L)</title>
+<programme start="20261211140000 +0000" stop="20261211143000 +0000" channel="beIN Sports 3.mncvision">
+    <title>PFL 2026: PFL MENA 12 (L)</title>
 </programme>
 <programme start="20261210173000 +0000" stop="20261210174000 +0000" channel="beIN Sports 3 HD.mncvision">
     <title>UEL Classic Matches: WOB Vs INT</title>
@@ -1423,14 +1417,8 @@
 <programme start="20261211133000 +0000" stop="20261211140000 +0000" channel="beIN Sports 3 HD.mncvision">
     <title>MUTV Treble 20: NEW Vs MUN</title>
 </programme>
-<programme start="20261211140000 +0000" stop="20261211155000 +0000" channel="beIN Sports 3 HD.mncvision">
-    <title>UEL 2026/27: LEV Vs BJK</title>
-</programme>
-<programme start="20261211155000 +0000" stop="20261211164900 +0000" channel="beIN Sports 3 HD.mncvision">
-    <title>UCL Highlights 2026/27</title>
-</programme>
-<programme start="20261211164900 +0000" stop="20261210171900 +0000" channel="beIN Sports 3 HD.mncvision">
-    <title>IFF Men&#039;s World Floorball (L)</title>
+<programme start="20261211140000 +0000" stop="20261211143000 +0000" channel="beIN Sports 3 HD.mncvision">
+    <title>PFL 2026: PFL MENA 12 (L)</title>
 </programme>
 <programme start="20261210170000 +0000" stop="20261210200000 +0000" channel="beIN SPORTS 4.mncvision">
     <title>beIN Sports 4</title>
@@ -1576,7 +1564,16 @@
 <programme start="20261211014500 +0000" stop="20261211020000 +0000" channel="BTV.mncvision">
     <title>Masak Ala Devina Hermawan</title>
 </programme>
-<programme start="20261211020000 +0000" stop="20261211023000 +0000" channel="BTV.mncvision">
+<programme start="20261211020000 +0000" stop="20261211060000 +0000" channel="BTV.mncvision">
+    <title>Sidang Pemilihan Calon Wapres</title>
+</programme>
+<programme start="20261211060000 +0000" stop="20261211100000 +0000" channel="BTV.mncvision">
+    <title>Sidang Pemilihan Calon Wapres</title>
+</programme>
+<programme start="20261211100000 +0000" stop="20261211140000 +0000" channel="BTV.mncvision">
+    <title>Sidang Pemilihan Calon Wapres</title>
+</programme>
+<programme start="20261211140000 +0000" stop="20261211143000 +0000" channel="BTV.mncvision">
     <title>Sidang Pemilihan Calon Wapres</title>
 </programme>
 <programme start="20261210175900 +0000" stop="20261210193100 +0000" channel="BUDDY STARS.mncvision">
@@ -4633,8 +4630,14 @@
 <programme start="20261211120500 +0000" stop="20261211130000 +0000" channel="iNews.mncvision">
     <title>iNews Room</title>
 </programme>
-<programme start="20261211130000 +0000" stop="20261211150000 +0000" channel="iNews.mncvision">
+<programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="iNews.mncvision">
     <title>Wapres Baru Indonesia (L)</title>
+</programme>
+<programme start="20261211140000 +0000" stop="20261211140500 +0000" channel="iNews.mncvision">
+    <title>iNews Update (L)</title>
+</programme>
+<programme start="20261211140500 +0000" stop="20261211150000 +0000" channel="iNews.mncvision">
+    <title>Breaking News (L)</title>
 </programme>
 <programme start="20261211150000 +0000" stop="20261211151000 +0000" channel="iNews.mncvision">
     <title>Breaking Goals (L)</title>
@@ -4693,8 +4696,14 @@
 <programme start="20261211120500 +0000" stop="20261211130000 +0000" channel="iNews HD.mncvision">
     <title>iNews Room</title>
 </programme>
-<programme start="20261211130000 +0000" stop="20261211150000 +0000" channel="iNews HD.mncvision">
+<programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="iNews HD.mncvision">
     <title>Wapres Baru Indonesia (L)</title>
+</programme>
+<programme start="20261211140000 +0000" stop="20261211140500 +0000" channel="iNews HD.mncvision">
+    <title>iNews Update (L)</title>
+</programme>
+<programme start="20261211140500 +0000" stop="20261211150000 +0000" channel="iNews HD.mncvision">
+    <title>Breaking News (L)</title>
 </programme>
 <programme start="20261211150000 +0000" stop="20261211151000 +0000" channel="iNews HD.mncvision">
     <title>Breaking Goals (L)</title>
@@ -5524,19 +5533,19 @@
 <programme start="20261210181500 +0000" stop="20261210190000 +0000" channel="MDTV.mncvision">
     <title>Inilah Kisahnya</title>
 </programme>
-<programme start="20261210190000 +0000" stop="20261210195500 +0000" channel="MDTV.mncvision">
+<programme start="20261210190000 +0000" stop="20261210201500 +0000" channel="MDTV.mncvision">
     <title>Di Balik Mitos</title>
 </programme>
-<programme start="20261210195500 +0000" stop="20261210215500 +0000" channel="MDTV.mncvision">
+<programme start="20261210201500 +0000" stop="20261210222500 +0000" channel="MDTV.mncvision">
     <title>Top Spot</title>
 </programme>
-<programme start="20261210215500 +0000" stop="20261210230000 +0000" channel="MDTV.mncvision">
-    <title>Saliha</title>
+<programme start="20261210222500 +0000" stop="20261210232000 +0000" channel="MDTV.mncvision">
+    <title>Resep Chef Devina</title>
 </programme>
-<programme start="20261210230000 +0000" stop="20261210235000 +0000" channel="MDTV.mncvision">
+<programme start="20261210232000 +0000" stop="20261211000500 +0000" channel="MDTV.mncvision">
     <title>Menjemput Berkah</title>
 </programme>
-<programme start="20261210235000 +0000" stop="20261211010500 +0000" channel="MDTV.mncvision">
+<programme start="20261211000500 +0000" stop="20261211010500 +0000" channel="MDTV.mncvision">
     <title>AADD: Ada Apa Dengan Dunia</title>
 </programme>
 <programme start="20261211010500 +0000" stop="20261211020000 +0000" channel="MDTV.mncvision">
@@ -5551,16 +5560,16 @@
 <programme start="20261211044500 +0000" stop="20261211070000 +0000" channel="MDTV.mncvision">
     <title>Makan Enak</title>
 </programme>
-<programme start="20261211070000 +0000" stop="20261211083500 +0000" channel="MDTV.mncvision">
+<programme start="20261211070000 +0000" stop="20261211082500 +0000" channel="MDTV.mncvision">
     <title>Laper Mata</title>
 </programme>
-<programme start="20261211083500 +0000" stop="20261211100500 +0000" channel="MDTV.mncvision">
+<programme start="20261211082500 +0000" stop="20261211100500 +0000" channel="MDTV.mncvision">
     <title>Masak Gesss!!!</title>
 </programme>
-<programme start="20261211100500 +0000" stop="20261211110000 +0000" channel="MDTV.mncvision">
+<programme start="20261211100500 +0000" stop="20261211105500 +0000" channel="MDTV.mncvision">
     <title>Marisol</title>
 </programme>
-<programme start="20261211110000 +0000" stop="20261211120000 +0000" channel="MDTV.mncvision">
+<programme start="20261211105500 +0000" stop="20261211120000 +0000" channel="MDTV.mncvision">
     <title>Cinta Paulina</title>
 </programme>
 <programme start="20261211120000 +0000" stop="20261211130000 +0000" channel="MDTV.mncvision">
@@ -5569,17 +5578,14 @@
 <programme start="20261211130000 +0000" stop="20261211140000 +0000" channel="MDTV.mncvision">
     <title>Suara Hati</title>
 </programme>
-<programme start="20261211140000 +0000" stop="20261211150500 +0000" channel="MDTV.mncvision">
+<programme start="20261211140000 +0000" stop="20261211152000 +0000" channel="MDTV.mncvision">
     <title>AADD: Ada Apa Dengan Dunia</title>
 </programme>
-<programme start="20261211150500 +0000" stop="20261211160500 +0000" channel="MDTV.mncvision">
+<programme start="20261211152000 +0000" stop="20261211161500 +0000" channel="MDTV.mncvision">
     <title>Jatanras</title>
 </programme>
-<programme start="20261211160500 +0000" stop="20261211165500 +0000" channel="MDTV.mncvision">
+<programme start="20261211161500 +0000" stop="20261211164500 +0000" channel="MDTV.mncvision">
     <title>Customs Protection</title>
-</programme>
-<programme start="20261211165500 +0000" stop="20261210172500 +0000" channel="MDTV.mncvision">
-    <title>86</title>
 </programme>
 <programme start="20261210170000 +0000" stop="20261210170500 +0000" channel="Metro TV.mncvision">
     <title>Metro TV</title>
@@ -6242,7 +6248,7 @@
     <title>Sumo: A Ring Of Community</title>
 </programme>
 <programme start="20261211075500 +0000" stop="20261211080000 +0000" channel="NHK World.mncvision">
-    <title>NHK World Selection</title>
+    <title>National Parks: Daisen-Oki</title>
 </programme>
 <programme start="20261211080000 +0000" stop="20261211083000 +0000" channel="NHK World.mncvision">
     <title>NHK Newsline</title>
@@ -6287,7 +6293,7 @@
     <title>Sumo: A Ring Of Community</title>
 </programme>
 <programme start="20261211135500 +0000" stop="20261211142500 +0000" channel="NHK World.mncvision">
-    <title>NHK World Selection</title>
+    <title>National Parks: Daisen-Oki</title>
 </programme>
 <programme start="20261210171000 +0000" stop="20261210174000 +0000" channel="NHK World Premium.mncvision">
     <title>Koyuki &amp; Fermenting Master</title>
