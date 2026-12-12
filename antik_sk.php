@@ -613,16 +613,16 @@
   <programme start="20261214215000 +0000" stop="20261214235500 +0000" channel="JOJ.webtv.sk">
     <title lang="id">Únos</title>
   </programme>
-  <programme start="20261213203000 +0000" stop="20261213231500 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261213203000 +0000" stop="20261213232000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Farma XVIII (70)</title>
   </programme>
-  <programme start="20261213231500 +0000" stop="20261214011500 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261213232000 +0000" stop="20261214011500 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">V zajatí snehovej búrky</title>
   </programme>
-  <programme start="20261214011500 +0000" stop="20261214031500 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261214011500 +0000" stop="20261214032000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Expendables: Nezničiteľní 3</title>
   </programme>
-  <programme start="20261214031500 +0000" stop="20261214050000 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261214032000 +0000" stop="20261214050000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">V zajatí snehovej búrky</title>
   </programme>
   <programme start="20261214050000 +0000" stop="20261214060000 +0000" channel="Markíza +1.webtv.sk">
@@ -637,10 +637,10 @@
   <programme start="20261214094000 +0000" stop="20261214103500 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Rodinné prípady (8)</title>
   </programme>
-  <programme start="20261214103500 +0000" stop="20261214113000 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261214103500 +0000" stop="20261214113500 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Rodinné prípady (9)</title>
   </programme>
-  <programme start="20261214113000 +0000" stop="20261214131500 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261214113500 +0000" stop="20261214131500 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Farma XVIII (69)</title>
   </programme>
   <programme start="20261214131500 +0000" stop="20261214155500 +0000" channel="Markíza +1.webtv.sk">
@@ -850,10 +850,10 @@
   <programme start="20261213213000 +0000" stop="20261213232000 +0000" channel="Doma.webtv.sk">
     <title lang="id">Očarení Vianocami</title>
   </programme>
-  <programme start="20261213232000 +0000" stop="20261214005500 +0000" channel="Doma.webtv.sk">
+  <programme start="20261213232000 +0000" stop="20261214005000 +0000" channel="Doma.webtv.sk">
     <title lang="id">Zázračné perníčky</title>
   </programme>
-  <programme start="20261214005500 +0000" stop="20261214021500 +0000" channel="Doma.webtv.sk">
+  <programme start="20261214005000 +0000" stop="20261214021500 +0000" channel="Doma.webtv.sk">
     <title lang="id">Melódia Vianoc</title>
   </programme>
   <programme start="20261214021500 +0000" stop="20261214040000 +0000" channel="Doma.webtv.sk">
@@ -1057,7 +1057,7 @@
   <programme start="20261214212000 +0000" stop="20261215001000 +0000" channel="JOJ Plus.webtv.sk">
     <title lang="id">T-34</title>
   </programme>
-  <programme start="20261213224500 +0000" stop="20261214002000 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261213225000 +0000" stop="20261214002000 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">Highlighty Európskej a Konferenčnej ligy UEFA</title>
   </programme>
   <programme start="20261214002000 +0000" stop="20261214023000 +0000" channel="JOJ Šport.webtv.sk">
@@ -2566,8 +2566,11 @@
   <programme start="20261214160000 +0000" stop="20261214170000 +0000" channel="Šláger Originál.webtv.sk">
     <title lang="id">Zábava na Šlágru</title>
   </programme>
-  <programme start="20261214170000 +0000" stop="20261214192000 +0000" channel="Šláger Originál.webtv.sk">
+  <programme start="20261214170000 +0000" stop="20261214185000 +0000" channel="Šláger Originál.webtv.sk">
     <title lang="id">Poklady našeho archivu</title>
+  </programme>
+  <programme start="20261214185000 +0000" stop="20261214192000 +0000" channel="Šláger Originál.webtv.sk">
+    <title lang="id">Sázka na hit iii</title>
   </programme>
   <programme start="20261214192000 +0000" stop="20261214230000 +0000" channel="Šláger Originál.webtv.sk">
     <title lang="id">Večerní pořad</title>
@@ -15824,7 +15827,7 @@
     <title lang="id">Dzien w godzine</title>
   </programme>
   <programme start="20261214155500 +0000" stop="20261214160000 +0000" channel="TVP Info.webtv.sk">
-    <title lang="id">Sprawdzam to Extra 2&apos;</title>
+    <title lang="id">Sprawdzam to Extra 2&apos; (156)</title>
   </programme>
   <programme start="20261214160000 +0000" stop="20261214161500 +0000" channel="TVP Info.webtv.sk">
     <title lang="id">Teleexpress</title>
@@ -15845,7 +15848,7 @@
     <title lang="id">Kontrapunkt (682)</title>
   </programme>
   <programme start="20261214182500 +0000" stop="20261214183000 +0000" channel="TVP Info.webtv.sk">
-    <title lang="id">Sprawdzam to Extra 1&apos;</title>
+    <title lang="id">Sprawdzam to Extra 1&apos; (156)</title>
   </programme>
   <programme start="20261214183000 +0000" stop="20261214185800 +0000" channel="TVP Info.webtv.sk">
     <title lang="id">Program informacyjny 19.30</title>

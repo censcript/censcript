@@ -1,181 +1,178 @@
-    <programme start="20261212010000 +0000" stop="19700101020000 +0000" channel="VTV1 HD.mytv">
-        <title> Phim truyện: Có anh, nơi ấy bình yên - Tập 28 </title>
+    <programme start="20261213010000 +0000" stop="19700101020000 +0000" channel="VTV1 HD.mytv">
+        <title> Phim truyện: Có anh, nơi ấy bình yên - Tập 29</title>
     </programme>
-    <programme start="20261212010000 +0000" stop="20261212013000 +0000" channel="VTV1 HD.mytv">
-        <title> Ánh sáng tri thức: Khi plasma tạo ra nano vàng, nano bạc </title>
+    <programme start="20261213010000 +0000" stop="20261213013000 +0000" channel="VTV1 HD.mytv">
+        <title> Học tập và thực hành theo Bác: Khi đất đơm hoa kết trái</title>
     </programme>
-    <programme start="20261212013000 +0000" stop="20261212014500 +0000" channel="VTV1 HD.mytv">
-        <title> Văn học nghệ thuật: Những nét vẽ, những thanh âm </title>
+    <programme start="20261213013000 +0000" stop="20261213014500 +0000" channel="VTV1 HD.mytv">
+        <title> Sự lựa chọn</title>
     </programme>
-    <programme start="20261212014500 +0000" stop="20261212021400 +0000" channel="VTV1 HD.mytv">
-        <title> Phim tài liệu: Sức mạnh lòng dân </title>
+    <programme start="20261213014500 +0000" stop="20261213021000 +0000" channel="VTV1 HD.mytv">
+        <title> Tương lai xanh: Minh bạch phát thải, thúc đẩy thị trường cacbon</title>
     </programme>
-    <programme start="20261212021400 +0000" stop="20261212023900 +0000" channel="VTV1 HD.mytv">
-        <title> Khám phá Việt Nam: Mạch nguồn văn hóa Phố Hiến </title>
+    <programme start="20261213021000 +0000" stop="20261213024000 +0000" channel="VTV1 HD.mytv">
+        <title> Khám phá Việt Nam: Dấu ấn cư dân cổ xứ Thanh</title>
     </programme>
-    <programme start="20261212023900 +0000" stop="20261212030000 +0000" channel="VTV1 HD.mytv">
-        <title> Hiểu sâu - Sống chất: Phim AI - Trào lưu hay thị trường? </title>
+    <programme start="20261213024000 +0000" stop="20261213030000 +0000" channel="VTV1 HD.mytv">
+        <title> Hiểu sâu - Sống chất: Tuổi xế chiều - Làm bao nhiêu là đủ?</title>
     </programme>
-    <programme start="20261212030000 +0000" stop="20261212033000 +0000" channel="VTV1 HD.mytv">
-        <title> Khám phá Việt Nam: Người Lự ở Lai Châu </title>
+    <programme start="20261213030000 +0000" stop="20261213033000 +0000" channel="VTV1 HD.mytv">
+        <title> Khám phá Việt Nam: Sắc màu văn hóa Thái ở Pù Luông</title>
     </programme>
-    <programme start="20261212033000 +0000" stop="20261212034500 +0000" channel="VTV1 HD.mytv">
-        <title> VTV Sống khỏe: Ánh sáng 3D thắp lên nhịp đập mới </title>
+    <programme start="20261213033000 +0000" stop="20261213034400 +0000" channel="VTV1 HD.mytv">
+        <title> VTV Sống khỏe: Về già có nên ở với con</title>
     </programme>
-    <programme start="20261212034500 +0000" stop="20261212042900 +0000" channel="VTV1 HD.mytv">
-        <title> Phim truyện: Cuộc đời vẫn đẹp sao - Tập 28 </title>
+    <programme start="20261213034400 +0000" stop="20261213042900 +0000" channel="VTV1 HD.mytv">
+        <title> Phim truyện: Cuộc đời vẫn đẹp sao - Tập 30</title>
     </programme>
-    <programme start="20261212042900 +0000" stop="20261212051100 +0000" channel="VTV1 HD.mytv">
-        <title> Phim truyện: Cuộc đời vẫn đẹp sao - Tập 29 </title>
+    <programme start="20261213042900 +0000" stop="20261213050900 +0000" channel="VTV1 HD.mytv">
+        <title> Phim truyện: Cuộc đời vẫn đẹp sao - Tập 31</title>
     </programme>
-    <programme start="20261212051100 +0000" stop="20261212060300 +0000" channel="VTV1 HD.mytv">
-        <title> S - Việt Nam: Những món ăn dân dã Vĩnh Long </title>
+    <programme start="20261213050900 +0000" stop="20261213060500 +0000" channel="VTV1 HD.mytv">
+        <title> S - Việt Nam: Về xứ Huế nghe chuyện làm nghề mõ</title>
     </programme>
-    <programme start="20261212060300 +0000" stop="20261212060900 +0000" channel="VTV1 HD.mytv">
-        <title> Kinh tế bạc: Viết tiếp đam mê </title>
+    <programme start="20261213060500 +0000" stop="20261213060900 +0000" channel="VTV1 HD.mytv">
+        <title> Vì cộng đồng: Điểm tựa dưới chân Lang Biang</title>
     </programme>
-    <programme start="20261212060900 +0000" stop="20261212063000 +0000" channel="VTV1 HD.mytv">
-        <title> Chào buổi sáng </title>
+    <programme start="20261213060900 +0000" stop="20261213062400 +0000" channel="VTV1 HD.mytv">
+        <title> Hải quan Việt Nam</title>
     </programme>
-    <programme start="20261212063000 +0000" stop="20261212080000 +0000" channel="VTV1 HD.mytv">
-        <title> Tiêu điểm chính sách: Tổng rà soát hệ thống pháp luật </title>
+    <programme start="20261213062400 +0000" stop="20261213063000 +0000" channel="VTV1 HD.mytv">
+        <title> Chào buổi sáng</title>
     </programme>
-    <programme start="20261212080000 +0000" stop="20261212081500 +0000" channel="VTV1 HD.mytv">
-        <title> Tổ quốc nhìn từ biển: Có hẹn với biển xanh </title>
+    <programme start="20261213063000 +0000" stop="20261213080000 +0000" channel="VTV1 HD.mytv">
+        <title> Báo chí toàn cảnh</title>
     </programme>
-    <programme start="20261212081500 +0000" stop="20261212083000 +0000" channel="VTV1 HD.mytv">
-        <title> Không gian văn hóa nghệ thuật </title>
+    <programme start="20261213080000 +0000" stop="20261213083000 +0000" channel="VTV1 HD.mytv">
+        <title> Tiêu điểm chính sách: Văn hóa ứng xử trên không gian mạng</title>
     </programme>
-    <programme start="20261212083000 +0000" stop="20261212091500 +0000" channel="VTV1 HD.mytv">
-        <title> Sách hay thay đổi cuộc đời </title>
+    <programme start="20261213083000 +0000" stop="20261213084500 +0000" channel="VTV1 HD.mytv">
+        <title> Tổ quốc nhìn từ biển: Khơi nguồn sức sống</title>
     </programme>
-    <programme start="20261212091500 +0000" stop="20261212093000 +0000" channel="VTV1 HD.mytv">
-        <title> Tạp chí Kinh tế tuần </title>
+    <programme start="20261213084500 +0000" stop="20261213090000 +0000" channel="VTV1 HD.mytv">
+        <title> Sống mới</title>
     </programme>
-    <programme start="20261212093000 +0000" stop="20261212100000 +0000" channel="VTV1 HD.mytv">
-        <title> Thời sự </title>
+    <programme start="20261213090000 +0000" stop="20261213094000 +0000" channel="VTV1 HD.mytv">
+        <title> Đi cùng chúng tôi</title>
     </programme>
-    <programme start="20261212100000 +0000" stop="20261212100500 +0000" channel="VTV1 HD.mytv">
-        <title> Du lịch Việt Nam </title>
+    <programme start="20261213094000 +0000" stop="20261213100000 +0000" channel="VTV1 HD.mytv">
+        <title> Thời sự</title>
     </programme>
-    <programme start="20261212100500 +0000" stop="20261212101500 +0000" channel="VTV1 HD.mytv">
-        <title> Sự kiện và bình luận </title>
+    <programme start="20261213100000 +0000" stop="20261213100500 +0000" channel="VTV1 HD.mytv">
+        <title> Du lịch Việt Nam</title>
     </programme>
-    <programme start="20261212101500 +0000" stop="20261212104500 +0000" channel="VTV1 HD.mytv">
-        <title> Định giá: Tương lai của Đồng </title>
+    <programme start="20261213100500 +0000" stop="20261213101500 +0000" channel="VTV1 HD.mytv">
+        <title> Toàn cảnh thế giới</title>
     </programme>
-    <programme start="20261212104500 +0000" stop="20261212110000 +0000" channel="VTV1 HD.mytv">
-        <title> Điểm tựa cuộc sống: Tấm thẻ sinh mệnh </title>
+    <programme start="20261213101500 +0000" stop="20261213104500 +0000" channel="VTV1 HD.mytv">
+        <title> Sách hay thay đổi cuộc đời</title>
     </programme>
-    <programme start="20261212110000 +0000" stop="20261212113000 +0000" channel="VTV1 HD.mytv">
-        <title> Tương lai xanh: Minh bạch phát thải, thúc đẩy thị trường cacbon </title>
+    <programme start="20261213104500 +0000" stop="20261213110000 +0000" channel="VTV1 HD.mytv">
+        <title> VIETNAM 360: Cuộc tái thiết dòng vốn FDI</title>
     </programme>
-    <programme start="20261212113000 +0000" stop="20261212120000 +0000" channel="VTV1 HD.mytv">
-        <title> Apec 2027: Thành công hội nghị ISOM Apec 2027 </title>
+    <programme start="20261213110000 +0000" stop="20261213113000 +0000" channel="VTV1 HD.mytv">
+        <title> Phim tài liệu: Khi tự nhiên cất lời</title>
     </programme>
-    <programme start="20261212120000 +0000" stop="20261212123000 +0000" channel="VTV1 HD.mytv">
-        <title> Cuộc sống số </title>
+    <programme start="20261213113000 +0000" stop="20261213120000 +0000" channel="VTV1 HD.mytv">
+        <title> Sống xanh</title>
     </programme>
-    <programme start="20261212123000 +0000" stop="20261212124500 +0000" channel="VTV1 HD.mytv">
-        <title> Góc nhìn văn hóa </title>
+    <programme start="20261213120000 +0000" stop="20261213123000 +0000" channel="VTV1 HD.mytv">
+        <title> Cuộc sống số</title>
     </programme>
-    <programme start="20261212124500 +0000" stop="20261212130000 +0000" channel="VTV1 HD.mytv">
-        <title> Thời sự </title>
+    <programme start="20261213123000 +0000" stop="20261213124500 +0000" channel="VTV1 HD.mytv">
+        <title> Góc nhìn văn hóa</title>
     </programme>
-    <programme start="20261212130000 +0000" stop="20261212134000 +0000" channel="VTV1 HD.mytv">
-        <title> Sự lựa chọn </title>
+    <programme start="20261213124500 +0000" stop="20261213130000 +0000" channel="VTV1 HD.mytv">
+        <title> Thời sự</title>
     </programme>
-    <programme start="20261212134000 +0000" stop="20261212135500 +0000" channel="VTV1 HD.mytv">
-        <title> Cặp lá yêu thương </title>
+    <programme start="20261213130000 +0000" stop="20261213134000 +0000" channel="VTV1 HD.mytv">
+        <title> Nông nghiệp xanh: Vươn xa</title>
     </programme>
-    <programme start="20261212135500 +0000" stop="20261212140000 +0000" channel="VTV1 HD.mytv">
-        <title> VTV Sống khỏe: Cảnh báo ung thư đầu cổ </title>
+    <programme start="20261213134000 +0000" stop="20261213135500 +0000" channel="VTV1 HD.mytv">
+        <title> Cặp lá yêu thương</title>
     </programme>
-    <programme start="20261212140000 +0000" stop="20261212144500 +0000" channel="VTV1 HD.mytv">
-        <title> Phụ nữ và cuộc sống: Từ khát vọng đến bứt phá </title>
+    <programme start="20261213135500 +0000" stop="20261213140000 +0000" channel="VTV1 HD.mytv">
+        <title> VTV Sống khỏe: Điện não đồ nội sọ</title>
     </programme>
-    <programme start="20261212144500 +0000" stop="20261212150000 +0000" channel="VTV1 HD.mytv">
-        <title> An toàn thực phẩm: Trách nhiệm và hành động </title>
+    <programme start="20261213140000 +0000" stop="20261213144500 +0000" channel="VTV1 HD.mytv">
+        <title> Sống an toàn</title>
     </programme>
-    <programme start="20261212150000 +0000" stop="20261212151500 +0000" channel="VTV1 HD.mytv">
-        <title> Học tập và thực hành theo Bác: Khi đất đơm hoa kết trái </title>
+    <programme start="20261213144500 +0000" stop="20261213150000 +0000" channel="VTV1 HD.mytv">
+        <title> Kết nối giao thông: Văn hóa giao thông trong đô thị</title>
     </programme>
-    <programme start="20261212151500 +0000" stop="20261212153000 +0000" channel="VTV1 HD.mytv">
-        <title> Văn học nghệ thuật: Những nét vẽ, những thanh âm </title>
+    <programme start="20261213150000 +0000" stop="20261213151500 +0000" channel="VTV1 HD.mytv">
+        <title> Phim tài liệu: Muôn nẻo đường về</title>
     </programme>
-    <programme start="20261212153000 +0000" stop="20261212160000 +0000" channel="VTV1 HD.mytv">
-        <title> Doanh nghiệp - Doanh nhân: Tiếp sức doanh nghiệp bứt phá </title>
+    <programme start="20261213151500 +0000" stop="20261213160000 +0000" channel="VTV1 HD.mytv">
+        <title> Diễn đàn 68: Bứt phá</title>
     </programme>
-    <programme start="20261212160000 +0000" stop="20261212163000 +0000" channel="VTV1 HD.mytv">
-        <title> Trái tim cho em: Mẹ Hạnh đừng khóc - Khang sẽ ổn thôi </title>
+    <programme start="20261213160000 +0000" stop="20261213163500 +0000" channel="VTV1 HD.mytv">
+        <title> Thương hiệu quốc gia Việt Nam: Sản xuất thông minh: Yêu cầu cạnh tranh</title>
     </programme>
-    <programme start="20261212163000 +0000" stop="20261212164000 +0000" channel="VTV1 HD.mytv">
-        <title> Kết nối giao thông: Phạt nguội </title>
+    <programme start="20261213163500 +0000" stop="20261213164500 +0000" channel="VTV1 HD.mytv">
+        <title> Khuyến học - Hành trình tri thức: Ghép mảnh vụn dệt tương lai</title>
     </programme>
-    <programme start="20261212164000 +0000" stop="20261212165500 +0000" channel="VTV1 HD.mytv">
-        <title> Về quê: Cà phê thông minh thoát nghèo </title>
+    <programme start="20261213164500 +0000" stop="20261213165500 +0000" channel="VTV1 HD.mytv">
+        <title> Cùng em đến trường: Điểm tựa cho cô học trò nhỏ</title>
     </programme>
-    <programme start="20261212165500 +0000" stop="20261212170000 +0000" channel="VTV1 HD.mytv">
-        <title> Thời sự </title>
+    <programme start="20261213165500 +0000" stop="20261213170000 +0000" channel="VTV1 HD.mytv">
+        <title> Thời sự</title>
     </programme>
-    <programme start="20261212170000 +0000" stop="20261212171500 +0000" channel="VTV1 HD.mytv">
-        <title> Văn hoá CAND: 15 năm một hành trình lan tỏa </title>
+    <programme start="20261213170000 +0000" stop="20261213171500 +0000" channel="VTV1 HD.mytv">
+        <title> Văn hoá QĐND: Tự hào chiến sĩ văn hóa</title>
     </programme>
-    <programme start="20261212171500 +0000" stop="20261212174500 +0000" channel="VTV1 HD.mytv">
-        <title> Vì cộng đồng: Điểm tựa dưới chân Lang Biang </title>
+    <programme start="20261213171500 +0000" stop="20261213174500 +0000" channel="VTV1 HD.mytv">
+        <title> Kinh tế bạc: Viết tiếp đam mê</title>
     </programme>
-    <programme start="20261212174500 +0000" stop="20261212180000 +0000" channel="VTV1 HD.mytv">
-        <title> Nhật ký người Việt: Dao kéo - Lát cắt trăm năm </title>
+    <programme start="20261213174500 +0000" stop="20261213180000 +0000" channel="VTV1 HD.mytv">
+        <title> Nhật ký người Việt</title>
     </programme>
-    <programme start="20261212180000 +0000" stop="20261212180500 +0000" channel="VTV1 HD.mytv">
-        <title> Khám phá Việt Nam: Dấu ấn cư dân cổ xứ Thanh </title>
+    <programme start="20261213180000 +0000" stop="20261213180500 +0000" channel="VTV1 HD.mytv">
+        <title> Khám phá Việt Nam: Xứ Thanh - Miền ký ức cổ</title>
     </programme>
-    <programme start="20261212180500 +0000" stop="20261212182000 +0000" channel="VTV1 HD.mytv">
-        <title> Hành trình vẻ đẹp: Nét khéo người Dao Quần Chẹt </title>
+    <programme start="20261213180500 +0000" stop="20261213182000 +0000" channel="VTV1 HD.mytv">
+        <title> Hành trình vẻ đẹp: Dấu ấn văn hoá trên sắc chàm</title>
     </programme>
-    <programme start="20261212182000 +0000" stop="20261212183000 +0000" channel="VTV1 HD.mytv">
-        <title> Chuyển động 24h </title>
+    <programme start="20261213182000 +0000" stop="20261213183000 +0000" channel="VTV1 HD.mytv">
+        <title> Chuyển động 24h</title>
     </programme>
-    <programme start="20261212183000 +0000" stop="20261212190000 +0000" channel="VTV1 HD.mytv">
-        <title> Việt Nam hôm nay </title>
+    <programme start="20261213183000 +0000" stop="20261213190000 +0000" channel="VTV1 HD.mytv">
+        <title> Việt Nam hôm nay</title>
     </programme>
-    <programme start="20261212190000 +0000" stop="20261212200000 +0000" channel="VTV1 HD.mytv">
-        <title> Thời sự </title>
+    <programme start="20261213190000 +0000" stop="20261213200000 +0000" channel="VTV1 HD.mytv">
+        <title> Thời sự</title>
     </programme>
-    <programme start="20261212200000 +0000" stop="20261212204000 +0000" channel="VTV1 HD.mytv">
-        <title> Thời tiết - Thể thao 24/7 </title>
+    <programme start="20261213200000 +0000" stop="20261213204000 +0000" channel="VTV1 HD.mytv">
+        <title> Thời tiết - Thể thao 24/7</title>
     </programme>
-    <programme start="20261212204000 +0000" stop="20261212205500 +0000" channel="VTV1 HD.mytv">
-        <title> Thật - Giả kiểm chứng </title>
+    <programme start="20261213204000 +0000" stop="20261213205500 +0000" channel="VTV1 HD.mytv">
+        <title> Thật - Giả kiểm chứng</title>
     </programme>
-    <programme start="20261212205500 +0000" stop="20261212210500 +0000" channel="VTV1 HD.mytv">
-        <title> Việt Nam vui khỏe </title>
+    <programme start="20261213205500 +0000" stop="20261213210000 +0000" channel="VTV1 HD.mytv">
+        <title> S - Việt Nam: Lâm Đồng sắc vàng trên phố núi</title>
     </programme>
-    <programme start="20261212210500 +0000" stop="20261212211000 +0000" channel="VTV1 HD.mytv">
-        <title> Cất cánh: Điều còn lại </title>
+    <programme start="20261213210000 +0000" stop="20261213210500 +0000" channel="VTV1 HD.mytv">
+        <title> Việt Nam vui khỏe</title>
     </programme>
-    <programme start="20261212211000 +0000" stop="20261212223000 +0000" channel="VTV1 HD.mytv">
-        <title> Thương hiệu quốc gia Việt Nam: Net-Zero 2050: Nâng tầm thương hiệu Việt </title>
+    <programme start="20261213210500 +0000" stop="20261213211000 +0000" channel="VTV1 HD.mytv">
+        <title> Việc tử tế: Vẽ ước mơ</title>
     </programme>
-    <programme start="20261212223000 +0000" stop="20261212223500 +0000" channel="VTV1 HD.mytv">
-        <title> Ánh sáng tri thức: Bay cao Việt Nam </title>
+    <programme start="20261213211000 +0000" stop="20261213223000 +0000" channel="VTV1 HD.mytv">
+        <title> Truyền hình Quân đội nhân dân</title>
     </programme>
-    <programme start="20261212223500 +0000" stop="20261212224500 +0000" channel="VTV1 HD.mytv">
-        <title> Tiêu điểm: Kích hoạt những động lực tăng trưởng </title>
+    <programme start="20261213223000 +0000" stop="20261213225000 +0000" channel="VTV1 HD.mytv">
+        <title> Quốc dân hiểu thuế: Đồng hành với hộ kinh doanh</title>
     </programme>
-    <programme start="20261212224500 +0000" stop="20261212230000 +0000" channel="VTV1 HD.mytv">
-        <title> Chuyển động cuối ngày </title>
+    <programme start="20261213225000 +0000" stop="20261213230000 +0000" channel="VTV1 HD.mytv">
+        <title> Chuyển động cuối ngày</title>
     </programme>
-    <programme start="20261212230000 +0000" stop="20261212233000 +0000" channel="VTV1 HD.mytv">
-        <title> Văn học nghệ thuật: Những nét vẽ, những thanh âm </title>
+    <programme start="20261213230000 +0000" stop="20261213233000 +0000" channel="VTV1 HD.mytv">
+        <title> Giai điệu kết nối</title>
     </programme>
-    <programme start="20261212233000 +0000" stop="20261213000000 +0000" channel="VTV1 HD.mytv">
-        <title> VTV kết nối </title>
+    <programme start="20261213233000 +0000" stop="20261214001500 +0000" channel="VTV1 HD.mytv">
+        <title> Tổ quốc trong tim: Những người sống quanh ta</title>
     </programme>
-    <programme start="20261213000000 +0000" stop="20261213001500 +0000" channel="VTV1 HD.mytv">
-        <title> Hòa nhạc thính phòng: Hòa nhạc mùa đông 2026 - Phần 1 </title>
-    </programme>
-    <programme start="20261213001500 +0000" stop="20261213004500 +0000" channel="VTV1 HD.mytv">
-        <title> Khám phá Việt Nam: Dấu ấn cư dân cổ xứ Thanh</title>
+    <programme start="20261214001500 +0000" stop="20261214004500 +0000" channel="VTV1 HD.mytv">
+        <title> Khám phá Việt Nam: Xứ Thanh - Miền ký ức cổ</title>
     </programme>
     <channel>VTV1 HD</channel>

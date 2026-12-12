@@ -4213,7 +4213,7 @@
 <programme start="20261212011500 +0000" stop="20261212021500 +0000" channel="TNT_Sports_1_HD.virginmediatv">
     <title>Test Cricket - 1st Test, Day 3: Australia v New Zealand</title>
 </programme>
-<programme start="20261212021500 +0000" stop="20261212101500 +0000" channel="TNT_Sports_1_HD.virginmediatv">
+<programme start="20261212021500 +0000" stop="20261212100000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
     <title>Live: Test Cricket - 1st Test, Day 4: Australia v New Zealand</title>
 </programme>
 <programme start="20261212113000 +0000" stop="20261212144500 +0000" channel="TNT_Sports_1_HD.virginmediatv">
@@ -4258,10 +4258,10 @@
 <programme start="20261212123000 +0000" stop="20261212130000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>UEFA Champions League Magazine - Episode 15</title>
 </programme>
-<programme start="20261212130000 +0000" stop="20261212170000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
+<programme start="20261212130000 +0000" stop="20261212171500 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>Live: Shoot-Out Snooker - Round 3</title>
 </programme>
-<programme start="20261212170000 +0000" stop="20261212181500 +0000" channel="TNT_Sports_2_HD.virginmediatv">
+<programme start="20261212171500 +0000" stop="20261212181500 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>Live: FIS World Cup Cross-Country Skiing - Davos: Freestyle Sprint</title>
 </programme>
 <programme start="20261211234500 +0000" stop="20261212040000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
@@ -5629,7 +5629,7 @@
 <programme start="20261211185800 +0000" stop="20261212025800 +0000" channel="CBBC.virginmediatv">
     <title>This is CBBC!</title>
 </programme>
-<programme start="20261212025800 +0000" stop="20261212070000 +0000" channel="CBBC.virginmediatv">
+<programme start="20261212025800 +0000" stop="20261212060000 +0000" channel="CBBC.virginmediatv">
     <title>This is CBBC!</title>
 </programme>
 <programme start="20261212120000 +0000" stop="20261212122500 +0000" channel="CBBC.virginmediatv">
