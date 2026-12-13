@@ -613,12 +613,6 @@
 <programme start="20261214114500 +0000" stop="20261214121500 +0000" channel="Trans 7.vision">
 <title>Secret Story</title>
 </programme>
-<programme start="20261213000000 +0000" stop="20261213030000 +0000" channel="ANTV.vision">
-<title>Anjaam</title>
-</programme>
-<programme start="20261213030000 +0000" stop="20261213060000 +0000" channel="ANTV.vision">
-<title>Duplicate</title>
-</programme>
 <programme start="20261213060000 +0000" stop="20261213070000 +0000" channel="ANTV.vision">
 <title>Mannat</title>
 </programme>
@@ -627,9 +621,6 @@
 </programme>
 <programme start="20261213083000 +0000" stop="20261213101500 +0000" channel="ANTV.vision">
 <title>Sayali</title>
-</programme>
-<programme start="20261213101500 +0000" stop="20261213121500 +0000" channel="ANTV.vision">
-<title>Si Rawing</title>
 </programme>
 <programme start="20261213121500 +0000" stop="20261213131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
@@ -792,9 +783,6 @@
 </programme>
 <programme start="20261213053000 +0000" stop="20261213070000 +0000" channel="TVOne.vision">
 <title>Damai Indonesiaku</title>
-</programme>
-<programme start="20261213070000 +0000" stop="20261213080000 +0000" channel="TVOne.vision">
-<title>Benang Merah</title>
 </programme>
 <programme start="20261213080000 +0000" stop="20261213090000 +0000" channel="TVOne.vision">
 <title>Apa Kabar Indonesia Akhir Pekan</title>
@@ -1342,9 +1330,6 @@
 <programme start="20261213080000 +0000" stop="20261213090000 +0000" channel="BTV.vision">
 <title>Ruang Tengah</title>
 </programme>
-<programme start="20261213090000 +0000" stop="20261213093000 +0000" channel="BTV.vision">
-<title>Indonesia Update Ekspos</title>
-</programme>
 <programme start="20261213093000 +0000" stop="20261213100000 +0000" channel="BTV.vision">
 <title>Indonesia Update Dari Nol</title>
 </programme>
@@ -1438,9 +1423,6 @@
 <programme start="20261213010000 +0000" stop="20261213013000 +0000" channel="TVRI.vision">
 <title>Langkah Nyata</title>
 </programme>
-<programme start="20261213013000 +0000" stop="20261213030000 +0000" channel="TVRI.vision">
-<title>Misa Minggu</title>
-</programme>
 <programme start="20261213030000 +0000" stop="20261213030300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
 </programme>
@@ -1452,9 +1434,6 @@
 </programme>
 <programme start="20261213040000 +0000" stop="20261213040300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
-</programme>
-<programme start="20261213040300 +0000" stop="20261213043000 +0000" channel="TVRI.vision">
-<title>Anak Indonesia</title>
 </programme>
 <programme start="20261213043000 +0000" stop="20261213050000 +0000" channel="TVRI.vision">
 <title>Langkah Nyata</title>
@@ -1468,26 +1447,11 @@
 <programme start="20261213080000 +0000" stop="20261213080300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
 </programme>
-<programme start="20261213080300 +0000" stop="20261213090000 +0000" channel="TVRI.vision">
-<title>Kabayan Milenial</title>
-</programme>
 <programme start="20261213090000 +0000" stop="20261213090300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
 </programme>
-<programme start="20261213090300 +0000" stop="20261213093000 +0000" channel="TVRI.vision">
-<title>Spot Check</title>
-</programme>
-<programme start="20261213093000 +0000" stop="20261213100000 +0000" channel="TVRI.vision">
-<title>Cinta Selalu Pulang</title>
-</programme>
 <programme start="20261213100000 +0000" stop="20261213100300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
-</programme>
-<programme start="20261213100300 +0000" stop="20261213103000 +0000" channel="TVRI.vision">
-<title>Inspirasi Indonesia: Jatim</title>
-</programme>
-<programme start="20261213103000 +0000" stop="20261213113000 +0000" channel="TVRI.vision">
-<title>Berita Petang</title>
 </programme>
 <programme start="20261213113000 +0000" stop="20261213123000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
@@ -1496,5 +1460,41 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261213143000 +0000" stop="20261213150000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261213150000 +0000" stop="20261213160000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261213160000 +0000" stop="20261213170000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261213170000 +0000" stop="20261213190000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261213190000 +0000" stop="20261213210000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261213210000 +0000" stop="20261213230000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261213230000 +0000" stop="20261214010000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261214010000 +0000" stop="20261214030000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261214030000 +0000" stop="20261214050000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261214050000 +0000" stop="20261214070000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261214070000 +0000" stop="20261214090000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261214090000 +0000" stop="20261214110000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261214110000 +0000" stop="20261214130000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>
