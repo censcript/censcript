@@ -502,14 +502,11 @@
 <programme start="20261215090000 +0000" stop="20261215093000 +0000" channel="Trans TV.vision">
 <title>CNN Indonesia News Update</title>
 </programme>
-<programme start="20261215093000 +0000" stop="20261215103000 +0000" channel="Trans TV.vision">
+<programme start="20261215093000 +0000" stop="20261215104500 +0000" channel="Trans TV.vision">
 <title>Insert Story</title>
 </programme>
-<programme start="20261215103000 +0000" stop="20261215114500 +0000" channel="Trans TV.vision">
+<programme start="20261215104500 +0000" stop="20261215120000 +0000" channel="Trans TV.vision">
 <title>Bikin Laper</title>
-</programme>
-<programme start="20261215114500 +0000" stop="20261215124500 +0000" channel="Trans TV.vision">
-<title>Kuis Digoda (Digoyang Dangdut)</title>
 </programme>
 <programme start="20261213233000 +0000" stop="20261214003000 +0000" channel="Trans 7.vision">
 <title>Spotlite</title>
@@ -649,9 +646,6 @@
 <programme start="20261213230000 +0000" stop="20261214023000 +0000" channel="ANTV.vision">
 <title>Radha Mohan</title>
 </programme>
-<programme start="20261214023000 +0000" stop="20261214060000 +0000" channel="ANTV.vision">
-<title>Bahubali</title>
-</programme>
 <programme start="20261214060000 +0000" stop="20261214070000 +0000" channel="ANTV.vision">
 <title>Mannat</title>
 </programme>
@@ -661,20 +655,8 @@
 <programme start="20261214083000 +0000" stop="20261214101500 +0000" channel="ANTV.vision">
 <title>Sayali</title>
 </programme>
-<programme start="20261214101500 +0000" stop="20261214121500 +0000" channel="ANTV.vision">
-<title>Prabu Anglingdarma 2</title>
-</programme>
 <programme start="20261214121500 +0000" stop="20261214131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
-</programme>
-<programme start="20261214131500 +0000" stop="20261214150000 +0000" channel="ANTV.vision">
-<title>Mata Batin</title>
-</programme>
-<programme start="20261214150000 +0000" stop="20261214170000 +0000" channel="ANTV.vision">
-<title>Full Throttle</title>
-</programme>
-<programme start="20261214170000 +0000" stop="20261214183000 +0000" channel="ANTV.vision">
-<title>Bangkit Dari Lumpur</title>
 </programme>
 <programme start="20261214183000 +0000" stop="20261214193000 +0000" channel="ANTV.vision">
 <title>Garis Tangan</title>
@@ -1390,9 +1372,6 @@
 <programme start="20261214050000 +0000" stop="20261214070000 +0000" channel="BTV.vision">
 <title>Berita Satu Siang (L)</title>
 </programme>
-<programme start="20261214070000 +0000" stop="20261214074500 +0000" channel="BTV.vision">
-<title>Berita Satu: Garuda Airlines</title>
-</programme>
 <programme start="20261214074500 +0000" stop="20261214081500 +0000" channel="BTV.vision">
 <title>Jalan Dakwah</title>
 </programme>
@@ -1474,27 +1453,48 @@
 <programme start="20261215110000 +0000" stop="20261215120000 +0000" channel="BTV.vision">
 <title>Berita Satu Malam</title>
 </programme>
-<programme start="20261213230000 +0000" stop="20261214010000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
+<programme start="20261214000000 +0000" stop="20261214005700 +0000" channel="TVRI.vision">
+<title>Jendela Negeri</title>
 </programme>
-<programme start="20261214010000 +0000" stop="20261214030000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
+<programme start="20261214005700 +0000" stop="20261214010000 +0000" channel="TVRI.vision">
+<title>Extra Time Cinta, Ep 1</title>
 </programme>
-<programme start="20261214030000 +0000" stop="20261214050000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
+<programme start="20261214010000 +0000" stop="20261214013000 +0000" channel="TVRI.vision">
+<title>Langkah Nyata</title>
 </programme>
-<programme start="20261214050000 +0000" stop="20261214070000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
+<programme start="20261214013000 +0000" stop="20261214020000 +0000" channel="TVRI.vision">
+<title>Bersama Perempuan</title>
 </programme>
-<programme start="20261214070000 +0000" stop="20261214090000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
+<programme start="20261214020000 +0000" stop="20261214020300 +0000" channel="TVRI.vision">
+<title>Info Terkini</title>
 </programme>
-<programme start="20261214090000 +0000" stop="20261214110000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
+<programme start="20261214020300 +0000" stop="20261214023000 +0000" channel="TVRI.vision">
+<title>Bersama Perempuan</title>
 </programme>
-<programme start="20261214110000 +0000" stop="20261214130000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
+<programme start="20261214023000 +0000" stop="20261214023300 +0000" channel="TVRI.vision">
+<title>Extra Time Cinta, Ep 2</title>
 </programme>
-<programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
+<programme start="20261214023300 +0000" stop="20261214030000 +0000" channel="TVRI.vision">
+<title>Mimbar Agama Katolik</title>
+</programme>
+<programme start="20261214030000 +0000" stop="20261214030300 +0000" channel="TVRI.vision">
+<title>Info Terkini</title>
+</programme>
+<programme start="20261214030300 +0000" stop="20261214032700 +0000" channel="TVRI.vision">
+<title>Pesona Indonesia</title>
+</programme>
+<programme start="20261214032700 +0000" stop="20261214033000 +0000" channel="TVRI.vision">
+<title>Extra Time Cinta, Ep 3</title>
+</programme>
+<programme start="20261214033000 +0000" stop="20261214040000 +0000" channel="TVRI.vision">
+<title>Di Balik Karya Gatra Kencana</title>
+</programme>
+<programme start="20261214040000 +0000" stop="20261214040300 +0000" channel="TVRI.vision">
+<title>Info Terkini</title>
+</programme>
+<programme start="20261214040300 +0000" stop="20261214043000 +0000" channel="TVRI.vision">
+<title>Inspirasi Indonesia</title>
+</programme>
+<programme start="20261214043000 +0000" stop="20261214050000 +0000" channel="TVRI.vision">
+<title>Langkah Nyata</title>
 </programme>

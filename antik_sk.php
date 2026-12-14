@@ -7408,6 +7408,150 @@
   <programme start="20261216224000 +0000" stop="20261216233000 +0000" channel="Spektrum Home.webtv.sk">
     <title lang="id">Úžasné prostory George Clarka XII (6)</title>
   </programme>
+  <programme start="20261215230000 +0000" stop="20261215233000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Krisztián Jankovich - S gumovými rybičkami na candáty</title>
+  </programme>
+  <programme start="20261215233000 +0000" stop="20261216000000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Modrý svět VI (4)</title>
+  </programme>
+  <programme start="20261216000000 +0000" stop="20261216003000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Carp &amp; Queen</title>
+  </programme>
+  <programme start="20261216003000 +0000" stop="20261216010000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Spin &amp; Feeder</title>
+  </programme>
+  <programme start="20261216010000 +0000" stop="20261216013000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Myslivecká horečka - Lov za hranicemi</title>
+  </programme>
+  <programme start="20261216013000 +0000" stop="20261216020000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Myslivecká horečka (2)</title>
+  </programme>
+  <programme start="20261216020000 +0000" stop="20261216023000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Wilders Talk - Maďarská vs. Německá vizsla</title>
+  </programme>
+  <programme start="20261216023000 +0000" stop="20261216030000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Fishmine V (7)</title>
+  </programme>
+  <programme start="20261216030000 +0000" stop="20261216033000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Fishmine V (7)</title>
+  </programme>
+  <programme start="20261216033000 +0000" stop="20261216040000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Slow sinking method škola na rybníku Fishing and Hunting v Majosliget</title>
+  </programme>
+  <programme start="20261216040000 +0000" stop="20261216043000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Viktor Takács (1)</title>
+  </programme>
+  <programme start="20261216043000 +0000" stop="20261216050000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Myslivecká horečka - Stůl lesů a luk</title>
+  </programme>
+  <programme start="20261216050000 +0000" stop="20261216053000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Wilders Talk - Termokamera</title>
+  </programme>
+  <programme start="20261216053000 +0000" stop="20261216060000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Fishmine V (6)</title>
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216063000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Fishmine V (6)</title>
+  </programme>
+  <programme start="20261216063000 +0000" stop="20261216070000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Rybolov pod lupou (2)</title>
+  </programme>
+  <programme start="20261216070000 +0000" stop="20261216073000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Hodula Fishing - Přívlač na Mauriciu</title>
+  </programme>
+  <programme start="20261216073000 +0000" stop="20261216080000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Kuchyně milovníků ryb - Candát a sumeček africky na mexický způsob</title>
+  </programme>
+  <programme start="20261216080000 +0000" stop="20261216083000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Modrý svět III (9)</title>
+  </programme>
+  <programme start="20261216083000 +0000" stop="20261216090000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Kapři z legendárního jezera Szűcsi (1)</title>
+  </programme>
+  <programme start="20261216090000 +0000" stop="20261216093000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Kapři z legendárního jezera Szűcsi (2)</title>
+  </programme>
+  <programme start="20261216093000 +0000" stop="20261216100000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Shark Dive TV I (9)</title>
+  </programme>
+  <programme start="20261216100000 +0000" stop="20261216103000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">CarpZoom - CarpZoom novinky 2025 pro lovce kaprů</title>
+  </programme>
+  <programme start="20261216103000 +0000" stop="20261216110000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Spin &amp; Feeder</title>
+  </programme>
+  <programme start="20261216110000 +0000" stop="20261216113000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Carp &amp; Queen</title>
+  </programme>
+  <programme start="20261216113000 +0000" stop="20261216120000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Modrý svět VI (4)</title>
+  </programme>
+  <programme start="20261216120000 +0000" stop="20261216123000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">TopMix - Rybářská dobrodružství - Method feedrový lov ve studené vodě</title>
+  </programme>
+  <programme start="20261216123000 +0000" stop="20261216130000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Cralusso - Inovativní method řešení</title>
+  </programme>
+  <programme start="20261216130000 +0000" stop="20261216133000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Myslivecká horečka - Lov za hranicemi</title>
+  </programme>
+  <programme start="20261216133000 +0000" stop="20261216140000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Myslivecká horečka (2)</title>
+  </programme>
+  <programme start="20261216140000 +0000" stop="20261216143000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Wilders Talk - Maďarská vs. Německá vizsla</title>
+  </programme>
+  <programme start="20261216143000 +0000" stop="20261216150000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Malin Musetescu - Štika a čaj</title>
+  </programme>
+  <programme start="20261216150000 +0000" stop="20261216153000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Kuchyně milovníků ryb - Losos a tykev</title>
+  </programme>
+  <programme start="20261216153000 +0000" stop="20261216160000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Krisztián Jankovich -Velcí candáti nádrže Palotás</title>
+  </programme>
+  <programme start="20261216160000 +0000" stop="20261216163000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Modrý svět IV (1)</title>
+  </programme>
+  <programme start="20261216163000 +0000" stop="20261216170000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Kuchyně milovníků ryb - Částečně španělské, částečně italské</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216173000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Károly Bokor - Lov přívlačí na Balatonu</title>
+  </programme>
+  <programme start="20261216173000 +0000" stop="20261216180000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Mistr zbrojíř - Ochrana sluchu při myslivosti</title>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261216183000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Balázs Hajba - Nebezpečný lov velké zvěři v Africe</title>
+  </programme>
+  <programme start="20261216183000 +0000" stop="20261216190000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Hodula Fishing - Lov štik v dunajské Deltě</title>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216193000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Tamás Csörgő - Rybolov z obytné lodi na řece Tisza (1)</title>
+  </programme>
+  <programme start="20261216193000 +0000" stop="20261216200000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Tamás Csörgő - Rybolov z obytné lodi na řece Tisza (2)</title>
+  </programme>
+  <programme start="20261216200000 +0000" stop="20261216203000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">X. Hetland Cup</title>
+  </programme>
+  <programme start="20261216203000 +0000" stop="20261216210000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Dobrodružství se Stilianem Kadrevem - Safari v Namíbii (1)</title>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216213000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Dobrodružství se Stilianem Kadrevem - Safari v Namíbii (2)</title>
+  </programme>
+  <programme start="20261216213000 +0000" stop="20261216220000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Wilders Talk - Nastražování pastí</title>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261216223000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Kapři z legendárního jezera Szűcsi (1)</title>
+  </programme>
+  <programme start="20261216223000 +0000" stop="20261216230000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Kapři z legendárního jezera Szűcsi (2)</title>
+  </programme>
   <programme start="20261215220000 +0000" stop="20261215234000 +0000" channel="HBO.webtv.sk">
     <title lang="id">Tajemství loňského léta</title>
   </programme>
@@ -15813,6 +15957,219 @@
   </programme>
   <programme start="20261216224500 +0000" stop="20261216234000 +0000" channel="TVP Polonia.webtv.sk">
     <title lang="id">Sekielski wieczorowa pora (47)</title>
+  </programme>
+  <programme start="20261215225000 +0000" stop="20261215233000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Замінована</title>
+  </programme>
+  <programme start="20261215233000 +0000" stop="20261216020000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261216020000 +0000" stop="20261216030500 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Битва за море</title>
+  </programme>
+  <programme start="20261216030500 +0000" stop="20261216040000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20261216040000 +0000" stop="20261216041000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261216041000 +0000" stop="20261216043500 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Pеальна історія</title>
+  </programme>
+  <programme start="20261216043500 +0000" stop="20261216050000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20261216050000 +0000" stop="20261216053000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261216053000 +0000" stop="20261216060000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216061000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261216061000 +0000" stop="20261216080000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261216080000 +0000" stop="20261216081000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261216081000 +0000" stop="20261216084000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">ФронтNews</title>
+  </programme>
+  <programme start="20261216084000 +0000" stop="20261216091000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20261216091000 +0000" stop="20261216093000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Спеціальний репортаж</title>
+  </programme>
+  <programme start="20261216093000 +0000" stop="20261216100000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Ваші гроші</title>
+  </programme>
+  <programme start="20261216100000 +0000" stop="20261216101000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261216101000 +0000" stop="20261216110000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261216110000 +0000" stop="20261216113000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Деокупація. Шлях Литви</title>
+  </programme>
+  <programme start="20261216113000 +0000" stop="20261216120000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Цікава історія</title>
+  </programme>
+  <programme start="20261216120000 +0000" stop="20261216121000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261216121000 +0000" stop="20261216131500 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261216131500 +0000" stop="20261216134000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20261216134000 +0000" stop="20261216140000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Винуватці війни</title>
+  </programme>
+  <programme start="20261216140000 +0000" stop="20261216143000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261216143000 +0000" stop="20261216160000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261216160000 +0000" stop="20261216161500 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Антизомбі</title>
+  </programme>
+  <programme start="20261216161500 +0000" stop="20261216163000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Громадянська оборона</title>
+  </programme>
+  <programme start="20261216163000 +0000" stop="20261216164000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261216164000 +0000" stop="20261216174000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261216174000 +0000" stop="20261216180000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Pеальна історія</title>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261216190000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261216190000 +0000" stop="20261216193000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261216193000 +0000" stop="20261216203000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">FreeДОМ</title>
+  </programme>
+  <programme start="20261216203000 +0000" stop="20261216204000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Наш час</title>
+  </programme>
+  <programme start="20261216204000 +0000" stop="20261216212000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Сестри</title>
+  </programme>
+  <programme start="20261216212000 +0000" stop="20261216220000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261216220100 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Гімн України</title>
+  </programme>
+  <programme start="20261216220100 +0000" stop="20261216230000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20261215220000 +0000" stop="20261216000000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Відбудова</title>
+  </programme>
+  <programme start="20261216000000 +0000" stop="20261216003000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Подкаст FM Галичина</title>
+  </programme>
+  <programme start="20261216003000 +0000" stop="20261216010000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Київ сьогодні</title>
+  </programme>
+  <programme start="20261216010000 +0000" stop="20261216020000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">СвітОгляд з Євгеном Магдою</title>
+  </programme>
+  <programme start="20261216020000 +0000" stop="20261216023000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Київ сьогодні</title>
+  </programme>
+  <programme start="20261216023000 +0000" stop="20261216030000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Подкаст FM Галичина</title>
+  </programme>
+  <programme start="20261216030000 +0000" stop="20261216033000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Київ сьогодні</title>
+  </programme>
+  <programme start="20261216033000 +0000" stop="20261216050000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Історії людей поруч</title>
+  </programme>
+  <programme start="20261216050000 +0000" stop="20261216051000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Новини</title>
+  </programme>
+  <programme start="20261216051000 +0000" stop="20261216060000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Український фокус: Pанок</title>
+  </programme>
+  <programme start="20261216060000 +0000" stop="20261216061000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Новини</title>
+  </programme>
+  <programme start="20261216061000 +0000" stop="20261216070000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Український фокус: Pанок</title>
+  </programme>
+  <programme start="20261216070000 +0000" stop="20261216070100 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Хвилина мовчання</title>
+  </programme>
+  <programme start="20261216070100 +0000" stop="20261216071000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Новини</title>
+  </programme>
+  <programme start="20261216071000 +0000" stop="20261216080000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Український фокус: Pанок</title>
+  </programme>
+  <programme start="20261216080000 +0000" stop="20261216081000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Новини</title>
+  </programme>
+  <programme start="20261216081000 +0000" stop="20261216101000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Український фокус: Вечір</title>
+  </programme>
+  <programme start="20261216101000 +0000" stop="20261216103000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Варшава - Київ. Про головне</title>
+  </programme>
+  <programme start="20261216103000 +0000" stop="20261216111000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Український фокус</title>
+  </programme>
+  <programme start="20261216111000 +0000" stop="20261216121000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Євроінтеграція з Юрієм Фізером</title>
+  </programme>
+  <programme start="20261216121000 +0000" stop="20261216130000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Точка зору</title>
+  </programme>
+  <programme start="20261216130000 +0000" stop="20261216150000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Європейці з Лесею Вакулюк</title>
+  </programme>
+  <programme start="20261216150000 +0000" stop="20261216160000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Гарячі питання</title>
+  </programme>
+  <programme start="20261216160000 +0000" stop="20261216161000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Новини</title>
+  </programme>
+  <programme start="20261216161000 +0000" stop="20261216170000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Український фокус: Вечір</title>
+  </programme>
+  <programme start="20261216170000 +0000" stop="20261216171000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Новини</title>
+  </programme>
+  <programme start="20261216171000 +0000" stop="20261216180000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Український фокус: Вечір</title>
+  </programme>
+  <programme start="20261216180000 +0000" stop="20261216190500 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">BBC News Україна</title>
+  </programme>
+  <programme start="20261216190500 +0000" stop="20261216200000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Тепер головне</title>
+  </programme>
+  <programme start="20261216200000 +0000" stop="20261216210000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Свобода Live</title>
+  </programme>
+  <programme start="20261216210000 +0000" stop="20261216220000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Гарячі питання</title>
+  </programme>
+  <programme start="20261216220000 +0000" stop="20261217000000 +0000" channel="Espreso TV.webtv.sk">
+    <title lang="id">Євроінтеграція з Юрієм Фізером</title>
   </programme>
   <programme start="20261215230000 +0000" stop="20261215233000 +0000" channel="Current Time.webtv.sk">
     <title lang="id">Лицом к событию</title>

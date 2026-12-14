@@ -1108,11 +1108,8 @@
 <programme start="20261214041500 +0000" stop="20261214043500 +0000" channel="Comedy_HD.virginmediatv">
     <title>Friends - The One With the Yeti</title>
 </programme>
-<programme start="20261214043500 +0000" stop="20261214050000 +0000" channel="Comedy_HD.virginmediatv">
+<programme start="20261214043500 +0000" stop="20261214060000 +0000" channel="Comedy_HD.virginmediatv">
     <title>Friends - The One Where Ross Moves In</title>
-</programme>
-<programme start="20261214050000 +0000" stop="20261214060000 +0000" channel="Comedy_HD.virginmediatv">
-    <title>Teleshopping</title>
 </programme>
 <programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="Comedy_HD.virginmediatv">
     <title>Sabrina, the Teenage Witch - Pilot</title>
@@ -2683,8 +2680,11 @@
 <programme start="20261214173000 +0000" stop="20261214180000 +0000" channel="CNBC_HD.virginmediatv">
     <title>Fast Money Halftime Report</title>
 </programme>
-<programme start="20261214000000 +0000" stop="20261214020000 +0000" channel="CNN_HD.virginmediatv">
+<programme start="20261214000000 +0000" stop="20261214010000 +0000" channel="CNN_HD.virginmediatv">
     <title>CNN Newsroom Sunday</title>
+</programme>
+<programme start="20261214010000 +0000" stop="20261214020000 +0000" channel="CNN_HD.virginmediatv">
+    <title>Luigi Mangione: When a Murder Becomes a Meme - Episode 1</title>
 </programme>
 <programme start="20261214020000 +0000" stop="20261214030000 +0000" channel="CNN_HD.virginmediatv">
     <title>Fareed Zakaria GPS - Episode 52</title>
@@ -2836,8 +2836,8 @@
 <programme start="20261214032000 +0000" stop="20261214043000 +0000" channel="Oireachtas_TV.virginmediatv">
     <title>Joint Committee on Public Petitions and the Ombudsmen</title>
 </programme>
-<programme start="20261214043000 +0000" stop="20261214085000 +0000" channel="Oireachtas_TV.virginmediatv">
-    <title>Live: Joint Committee on Preventing and Responding to Domestic, Sexual and Gender-Based Violence</title>
+<programme start="20261214043000 +0000" stop="20261214070000 +0000" channel="Oireachtas_TV.virginmediatv">
+    <title>Joint Committee: Preventing and Responding to Domestic, Sexual and Gender-Based Violence</title>
 </programme>
 <programme start="20261214100000 +0000" stop="20261214131000 +0000" channel="Oireachtas_TV.virginmediatv">
     <title>Dáil Éireann - Dáil Éireann Motion</title>
@@ -2848,10 +2848,10 @@
 <programme start="20261214140000 +0000" stop="20261214150000 +0000" channel="Oireachtas_TV.virginmediatv">
     <title>Leaders&#039; Questions Thursday</title>
 </programme>
-<programme start="20261214150000 +0000" stop="20261214170000 +0000" channel="Oireachtas_TV.virginmediatv">
+<programme start="20261214150000 +0000" stop="20261214170500 +0000" channel="Oireachtas_TV.virginmediatv">
     <title>Private Members&#039; Business</title>
 </programme>
-<programme start="20261214170000 +0000" stop="20261214190000 +0000" channel="Oireachtas_TV.virginmediatv">
+<programme start="20261214170500 +0000" stop="20261214190500 +0000" channel="Oireachtas_TV.virginmediatv">
     <title>Private Members&#039; Business</title>
 </programme>
 <programme start="20261214000000 +0000" stop="20261214010000 +0000" channel="Discovery_HD.virginmediatv">
@@ -3796,7 +3796,7 @@
 <programme start="20261214044500 +0000" stop="20261214050000 +0000" channel="Sky_Sports_Main_Event_HD.virginmediatv">
     <title>My Icon - Nigel Owens</title>
 </programme>
-<programme start="20261214050000 +0000" stop="20261214070000 +0000" channel="Sky_Sports_Main_Event_HD.virginmediatv">
+<programme start="20261214050000 +0000" stop="20261214060000 +0000" channel="Sky_Sports_Main_Event_HD.virginmediatv">
     <title>Sky Sports News</title>
 </programme>
 <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="Sky_Sports_Main_Event_HD.virginmediatv">
@@ -3890,7 +3890,7 @@
     <title>The Premier League Show - Episode 175</title>
 </programme>
 <programme start="20261213173000 +0000" stop="20261214003000 +0000" channel="Sky_Sports_Football_HD.virginmediatv">
-    <title>NFL RedZone - Episode 23</title>
+    <title>NFL RedZone</title>
 </programme>
 <programme start="20261214003000 +0000" stop="20261214004500 +0000" channel="Sky_Sports_Football_HD.virginmediatv">
     <title>EFL Championship - Lincoln City v Norwich City</title>
@@ -3902,7 +3902,7 @@
     <title>WSL - Crystal Palace v Manchester City</title>
 </programme>
 <programme start="20261214013000 +0000" stop="20261214020000 +0000" channel="Sky_Sports_Football_HD.virginmediatv">
-    <title>WSL - Everton v Arsenal</title>
+    <title>WSL - Crystal Palace v Manchester City</title>
 </programme>
 <programme start="20261214020000 +0000" stop="20261214023000 +0000" channel="Sky_Sports_Football_HD.virginmediatv">
     <title>EFL League One - Goals</title>
@@ -4009,14 +4009,8 @@
 <programme start="20261214170000 +0000" stop="20261214180000 +0000" channel="Sky_Sports_Cricket_HD.virginmediatv">
     <title>One-Day International Cricket - 2nd ODI: South Africa v Bangladesh</title>
 </programme>
-<programme start="20261213210000 +0000" stop="20261214020000 +0000" channel="Sky_Sports_Golf_HD.virginmediatv">
+<programme start="20261213230000 +0000" stop="20261214040000 +0000" channel="Sky_Sports_Golf_HD.virginmediatv">
     <title>AfrAsia Bank Mauritius Open, DP World Tour Golf - Day 4</title>
-</programme>
-<programme start="20261214020000 +0000" stop="20261214030000 +0000" channel="Sky_Sports_Golf_HD.virginmediatv">
-    <title>World Champions Cup - Highlights</title>
-</programme>
-<programme start="20261214030000 +0000" stop="20261214040000 +0000" channel="Sky_Sports_Golf_HD.virginmediatv">
-    <title>The Open Championship Official Film - 2013</title>
 </programme>
 <programme start="20261214040000 +0000" stop="20261214043000 +0000" channel="Sky_Sports_Golf_HD.virginmediatv">
     <title>School of Golf - Chapter 3: Driving Distance</title>
@@ -4117,7 +4111,7 @@
 <programme start="20261214040000 +0000" stop="20261214050000 +0000" channel="Sky_Sports_Plus_HD.virginmediatv">
     <title>Sky Sports News</title>
 </programme>
-<programme start="20261214050000 +0000" stop="20261214070000 +0000" channel="Sky_Sports_Plus_HD.virginmediatv">
+<programme start="20261214050000 +0000" stop="20261214060000 +0000" channel="Sky_Sports_Plus_HD.virginmediatv">
     <title>Sky Sports News</title>
 </programme>
 <programme start="20261214120000 +0000" stop="20261214140000 +0000" channel="Sky_Sports_Plus_HD.virginmediatv">
@@ -4169,7 +4163,7 @@
     <title>The Premier League Show - Episode 175</title>
 </programme>
 <programme start="20261213173000 +0000" stop="20261214003000 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
-    <title>NFL RedZone - Episode 23</title>
+    <title>NFL RedZone</title>
 </programme>
 <programme start="20261214003000 +0000" stop="20261214004500 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
     <title>My Icon - Kelly Smith</title>
@@ -4457,13 +4451,10 @@
     <title>A-League Men - Western Sydney Wanderers FC v Wellington Phoenix</title>
 </programme>
 <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
-    <title>Live: Scottish Open Snooker - Round 1</title>
+    <title>Live: Scottish Open Snooker - Round 1: Mark Selby v Mateusz Baranowski</title>
 </programme>
-<programme start="20261214150000 +0000" stop="20261214170000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
-    <title>Live: Scottish Open Snooker - Round 1</title>
-</programme>
-<programme start="20261214170000 +0000" stop="20261214180000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
-    <title>Test Cricket - 1st Test, Day 5: Australia v New Zealand</title>
+<programme start="20261214150000 +0000" stop="20261214180000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
+    <title>Live: Scottish Open Snooker - Round 1: Wu Yize v Liu Hongyu</title>
 </programme>
 <programme start="20261214000000 +0000" stop="20261214003000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>FIS World Cup Ski Jumping - Titisee-Neustadt: Men&#039;s HS142</title>
@@ -4592,10 +4583,10 @@
     <title>UK Championship Snooker - Final</title>
 </programme>
 <programme start="20261214130000 +0000" stop="20261214150000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
-    <title>Live: Scottish Open Snooker - Round 1</title>
+    <title>Live: Scottish Open Snooker - Round 1: Mark Selby v Mateusz Baranowski</title>
 </programme>
 <programme start="20261214150000 +0000" stop="20261214170000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
-    <title>Live: Scottish Open Snooker - Round 1</title>
+    <title>Live: Scottish Open Snooker - Round 1: Wu Yize v Liu Hongyu</title>
 </programme>
 <programme start="20261214170000 +0000" stop="20261214173000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
     <title>UCI Cyclo-Cross World Cup - Glasgow: Women&#039;s Race</title>
@@ -4678,7 +4669,7 @@
 <programme start="20261214044500 +0000" stop="20261214050000 +0000" channel="Sky_Sports_Main_Event.virginmediatv">
     <title>My Icon - Nigel Owens</title>
 </programme>
-<programme start="20261214050000 +0000" stop="20261214070000 +0000" channel="Sky_Sports_Main_Event.virginmediatv">
+<programme start="20261214050000 +0000" stop="20261214060000 +0000" channel="Sky_Sports_Main_Event.virginmediatv">
     <title>Sky Sports News</title>
 </programme>
 <programme start="20261214120000 +0000" stop="20261214130000 +0000" channel="Sky_Sports_Main_Event.virginmediatv">
@@ -4772,7 +4763,7 @@
     <title>The Premier League Show - Episode 175</title>
 </programme>
 <programme start="20261213173000 +0000" stop="20261214003000 +0000" channel="Sky_Sports_Football.virginmediatv">
-    <title>NFL RedZone - Episode 23</title>
+    <title>NFL RedZone</title>
 </programme>
 <programme start="20261214003000 +0000" stop="20261214004500 +0000" channel="Sky_Sports_Football.virginmediatv">
     <title>EFL Championship - Lincoln City v Norwich City</title>
@@ -4784,7 +4775,7 @@
     <title>WSL - Crystal Palace v Manchester City</title>
 </programme>
 <programme start="20261214013000 +0000" stop="20261214020000 +0000" channel="Sky_Sports_Football.virginmediatv">
-    <title>WSL - Everton v Arsenal</title>
+    <title>WSL - Crystal Palace v Manchester City</title>
 </programme>
 <programme start="20261214020000 +0000" stop="20261214023000 +0000" channel="Sky_Sports_Football.virginmediatv">
     <title>EFL League One - Goals</title>
@@ -4891,14 +4882,8 @@
 <programme start="20261214170000 +0000" stop="20261214180000 +0000" channel="Sky_Sports_Cricket.virginmediatv">
     <title>One-Day International Cricket - 2nd ODI: South Africa v Bangladesh</title>
 </programme>
-<programme start="20261213210000 +0000" stop="20261214020000 +0000" channel="Sky_Sports_Golf.virginmediatv">
+<programme start="20261213230000 +0000" stop="20261214040000 +0000" channel="Sky_Sports_Golf.virginmediatv">
     <title>AfrAsia Bank Mauritius Open, DP World Tour Golf - Day 4</title>
-</programme>
-<programme start="20261214020000 +0000" stop="20261214030000 +0000" channel="Sky_Sports_Golf.virginmediatv">
-    <title>World Champions Cup - Highlights</title>
-</programme>
-<programme start="20261214030000 +0000" stop="20261214040000 +0000" channel="Sky_Sports_Golf.virginmediatv">
-    <title>The Open Championship Official Film - 2013</title>
 </programme>
 <programme start="20261214040000 +0000" stop="20261214043000 +0000" channel="Sky_Sports_Golf.virginmediatv">
     <title>School of Golf - Chapter 3: Driving Distance</title>
@@ -4999,7 +4984,7 @@
 <programme start="20261214040000 +0000" stop="20261214050000 +0000" channel="Sky_Sports_Plus.virginmediatv">
     <title>Sky Sports News</title>
 </programme>
-<programme start="20261214050000 +0000" stop="20261214070000 +0000" channel="Sky_Sports_Plus.virginmediatv">
+<programme start="20261214050000 +0000" stop="20261214060000 +0000" channel="Sky_Sports_Plus.virginmediatv">
     <title>Sky Sports News</title>
 </programme>
 <programme start="20261214120000 +0000" stop="20261214140000 +0000" channel="Sky_Sports_Plus.virginmediatv">
@@ -5051,7 +5036,7 @@
     <title>The Premier League Show - Episode 175</title>
 </programme>
 <programme start="20261213173000 +0000" stop="20261214003000 +0000" channel="Sky_Sports_Mix.virginmediatv">
-    <title>NFL RedZone - Episode 23</title>
+    <title>NFL RedZone</title>
 </programme>
 <programme start="20261214003000 +0000" stop="20261214004500 +0000" channel="Sky_Sports_Mix.virginmediatv">
     <title>My Icon - Kelly Smith</title>
@@ -6109,7 +6094,7 @@
 <programme start="20261213185800 +0000" stop="20261214025800 +0000" channel="CBBC.virginmediatv">
     <title>This is CBBC!</title>
 </programme>
-<programme start="20261214025800 +0000" stop="20261214070000 +0000" channel="CBBC.virginmediatv">
+<programme start="20261214025800 +0000" stop="20261214060000 +0000" channel="CBBC.virginmediatv">
     <title>This is CBBC!</title>
 </programme>
 <programme start="20261214115500 +0000" stop="20261214121500 +0000" channel="CBBC.virginmediatv">
@@ -7457,13 +7442,10 @@
     <title>My Catholic Family - Saint Faustina</title>
 </programme>
 <programme start="20261214163000 +0000" stop="20261214170000 +0000" channel="EWTN.virginmediatv">
-    <title>The Rosary for Kids - Joyful Mysteries</title>
-</programme>
-<programme start="20261214170000 +0000" stop="20261214173000 +0000" channel="EWTN.virginmediatv">
-    <title>Savoring Our Faith - Manila: Patrons of the Philippines</title>
-</programme>
-<programme start="20261214173000 +0000" stop="20261214180000 +0000" channel="EWTN.virginmediatv">
     <title>Alive In Christ- the Martyrs of the Church</title>
+</programme>
+<programme start="20261214170000 +0000" stop="20261214181500 +0000" channel="EWTN.virginmediatv">
+    <title>Christmas Concert In Honor of Pope Leo Xiv</title>
 </programme>
 <programme start="20261214000000 +0000" stop="20261214003000 +0000" channel="The_God_Channel.virginmediatv">
     <title>You Matter With Dean Sikes</title>
