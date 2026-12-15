@@ -203,7 +203,7 @@
     <title>Witness: Yumi</title>
 </programme>
 <programme start="20261215130000 +0000" stop="20261215140000 +0000" channel="Al Jazeera English.mncvision">
-    <title>NewsHour: The World Now</title>
+    <title>NewsHour</title>
 </programme>
 <programme start="20261215140000 +0000" stop="20261215143000 +0000" channel="Al Jazeera English.mncvision">
     <title>News (L)</title>
@@ -212,7 +212,7 @@
     <title>The Listening Post</title>
 </programme>
 <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="Al Jazeera English.mncvision">
-    <title>NewsHour: The Wider Story</title>
+    <title>NewsHour</title>
 </programme>
 <programme start="20261215160000 +0000" stop="20261215163000 +0000" channel="Al Jazeera English.mncvision">
     <title>News (L)</title>
@@ -436,11 +436,14 @@
 <programme start="20261215121500 +0000" stop="20261215131500 +0000" channel="ANTV.mncvision">
     <title>Pursuit Of Jade</title>
 </programme>
-<programme start="20261215131500 +0000" stop="20261215150000 +0000" channel="ANTV.mncvision">
-    <title>Mata Batin 2</title>
+<programme start="20261215131500 +0000" stop="20261215143000 +0000" channel="ANTV.mncvision">
+    <title>Santet 1: Pelebur Nyawa</title>
 </programme>
-<programme start="20261215150000 +0000" stop="20261215153000 +0000" channel="ANTV.mncvision">
+<programme start="20261215143000 +0000" stop="20261215163000 +0000" channel="ANTV.mncvision">
     <title>The Raid</title>
+</programme>
+<programme start="20261215163000 +0000" stop="20261214170000 +0000" channel="ANTV.mncvision">
+    <title>Pantai Selatan</title>
 </programme>
 <programme start="20261214170000 +0000" stop="20261214180000 +0000" channel="Arirang.mncvision">
     <title>PerformArts Reload</title>
@@ -3896,7 +3899,7 @@
     <title>Film Keluarga</title>
 </programme>
 <programme start="20261215133000 +0000" stop="20261215150000 +0000" channel="GTV.mncvision">
-    <title>Shark Zone</title>
+    <title>Ancient Beast: Wolf Lizard</title>
 </programme>
 <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="GTV.mncvision">
     <title>Untold Story Experiment</title>
@@ -3941,7 +3944,7 @@
     <title>Film Keluarga</title>
 </programme>
 <programme start="20261215133000 +0000" stop="20261215150000 +0000" channel="GTV HD.mncvision">
-    <title>Shark Zone</title>
+    <title>Ancient Beast: Wolf Lizard</title>
 </programme>
 <programme start="20261215150000 +0000" stop="20261215160000 +0000" channel="GTV HD.mncvision">
     <title>Untold Story Experiment</title>
@@ -7615,52 +7618,52 @@
 <programme start="20261214185900 +0000" stop="20261214200100 +0000" channel="SCTV.mncvision">
     <title>Tunanganku Cewek SMA</title>
 </programme>
-<programme start="20261214200100 +0000" stop="20261214210000 +0000" channel="SCTV.mncvision">
+<programme start="20261214200100 +0000" stop="20261214210300 +0000" channel="SCTV.mncvision">
     <title>Bidadari Kamar No.5</title>
 </programme>
-<programme start="20261214210000 +0000" stop="20261214213000 +0000" channel="SCTV.mncvision">
+<programme start="20261214210300 +0000" stop="20261214213000 +0000" channel="SCTV.mncvision">
     <title>Barakallah</title>
 </programme>
-<programme start="20261214213000 +0000" stop="20261214220000 +0000" channel="SCTV.mncvision">
+<programme start="20261214213000 +0000" stop="20261214215500 +0000" channel="SCTV.mncvision">
     <title>Buser</title>
 </programme>
-<programme start="20261214220000 +0000" stop="20261214230000 +0000" channel="SCTV.mncvision">
+<programme start="20261214215500 +0000" stop="20261214230000 +0000" channel="SCTV.mncvision">
     <title>Liputan 6 Pagi (L)</title>
 </programme>
-<programme start="20261214230000 +0000" stop="20261215001500 +0000" channel="SCTV.mncvision">
+<programme start="20261214230000 +0000" stop="20261215000700 +0000" channel="SCTV.mncvision">
     <title>Hot Shot</title>
 </programme>
-<programme start="20261215001500 +0000" stop="20261215011500 +0000" channel="SCTV.mncvision">
+<programme start="20261215000700 +0000" stop="20261215011000 +0000" channel="SCTV.mncvision">
     <title>Pop Up!</title>
 </programme>
-<programme start="20261215011500 +0000" stop="20261215030000 +0000" channel="SCTV.mncvision">
+<programme start="20261215011000 +0000" stop="20261215024900 +0000" channel="SCTV.mncvision">
     <title>Mermaid In Love</title>
 </programme>
-<programme start="20261215030000 +0000" stop="20261215050000 +0000" channel="SCTV.mncvision">
+<programme start="20261215024900 +0000" stop="20261215044300 +0000" channel="SCTV.mncvision">
     <title>Cinta Bersemi Di Sarang...</title>
 </programme>
-<programme start="20261215050000 +0000" stop="20261215053000 +0000" channel="SCTV.mncvision">
+<programme start="20261215044300 +0000" stop="20261215051700 +0000" channel="SCTV.mncvision">
     <title>Liputan 6 Siang (L)</title>
 </programme>
-<programme start="20261215053000 +0000" stop="20261215083000 +0000" channel="SCTV.mncvision">
+<programme start="20261215051700 +0000" stop="20261215083100 +0000" channel="SCTV.mncvision">
     <title>Samudra Cinta</title>
 </programme>
-<programme start="20261215083000 +0000" stop="20261215100000 +0000" channel="SCTV.mncvision">
+<programme start="20261215083100 +0000" stop="20261215100000 +0000" channel="SCTV.mncvision">
     <title>Orang Ketiga</title>
 </programme>
-<programme start="20261215100000 +0000" stop="20261215111500 +0000" channel="SCTV.mncvision">
+<programme start="20261215100000 +0000" stop="20261215112500 +0000" channel="SCTV.mncvision">
     <title>Cinta Seluas Samudra</title>
 </programme>
-<programme start="20261215111500 +0000" stop="20261215130000 +0000" channel="SCTV.mncvision">
+<programme start="20261215112500 +0000" stop="20261215130100 +0000" channel="SCTV.mncvision">
     <title>Cahaya Bidadari</title>
 </programme>
-<programme start="20261215130000 +0000" stop="20261215143000 +0000" channel="SCTV.mncvision">
+<programme start="20261215130100 +0000" stop="20261215143200 +0000" channel="SCTV.mncvision">
     <title>Wajah Cinta Yang Lain</title>
 </programme>
-<programme start="20261215143000 +0000" stop="20261215160000 +0000" channel="SCTV.mncvision">
+<programme start="20261215143200 +0000" stop="20261215155800 +0000" channel="SCTV.mncvision">
     <title>Kesetiaan</title>
 </programme>
-<programme start="20261215160000 +0000" stop="20261215163000 +0000" channel="SCTV.mncvision">
+<programme start="20261215155800 +0000" stop="20261215162800 +0000" channel="SCTV.mncvision">
     <title>Pura-Pura Sama Kamu, Kadang...</title>
 </programme>
 <programme start="20261214171000 +0000" stop="20261214183000 +0000" channel="SCTV HD.mncvision">
@@ -7672,52 +7675,52 @@
 <programme start="20261214185900 +0000" stop="20261214200100 +0000" channel="SCTV HD.mncvision">
     <title>Tunanganku Cewek SMA</title>
 </programme>
-<programme start="20261214200100 +0000" stop="20261214210000 +0000" channel="SCTV HD.mncvision">
+<programme start="20261214200100 +0000" stop="20261214210300 +0000" channel="SCTV HD.mncvision">
     <title>Bidadari Kamar No.5</title>
 </programme>
-<programme start="20261214210000 +0000" stop="20261214213000 +0000" channel="SCTV HD.mncvision">
+<programme start="20261214210300 +0000" stop="20261214213000 +0000" channel="SCTV HD.mncvision">
     <title>Barakallah</title>
 </programme>
-<programme start="20261214213000 +0000" stop="20261214220000 +0000" channel="SCTV HD.mncvision">
+<programme start="20261214213000 +0000" stop="20261214215500 +0000" channel="SCTV HD.mncvision">
     <title>Buser</title>
 </programme>
-<programme start="20261214220000 +0000" stop="20261214230000 +0000" channel="SCTV HD.mncvision">
+<programme start="20261214215500 +0000" stop="20261214230000 +0000" channel="SCTV HD.mncvision">
     <title>Liputan 6 Pagi (L)</title>
 </programme>
-<programme start="20261214230000 +0000" stop="20261215001500 +0000" channel="SCTV HD.mncvision">
+<programme start="20261214230000 +0000" stop="20261215000700 +0000" channel="SCTV HD.mncvision">
     <title>Hot Shot</title>
 </programme>
-<programme start="20261215001500 +0000" stop="20261215011500 +0000" channel="SCTV HD.mncvision">
+<programme start="20261215000700 +0000" stop="20261215011000 +0000" channel="SCTV HD.mncvision">
     <title>Pop Up!</title>
 </programme>
-<programme start="20261215011500 +0000" stop="20261215030000 +0000" channel="SCTV HD.mncvision">
+<programme start="20261215011000 +0000" stop="20261215024900 +0000" channel="SCTV HD.mncvision">
     <title>Mermaid In Love</title>
 </programme>
-<programme start="20261215030000 +0000" stop="20261215050000 +0000" channel="SCTV HD.mncvision">
+<programme start="20261215024900 +0000" stop="20261215044300 +0000" channel="SCTV HD.mncvision">
     <title>Cinta Bersemi Di Sarang...</title>
 </programme>
-<programme start="20261215050000 +0000" stop="20261215053000 +0000" channel="SCTV HD.mncvision">
+<programme start="20261215044300 +0000" stop="20261215051700 +0000" channel="SCTV HD.mncvision">
     <title>Liputan 6 Siang (L)</title>
 </programme>
-<programme start="20261215053000 +0000" stop="20261215083000 +0000" channel="SCTV HD.mncvision">
+<programme start="20261215051700 +0000" stop="20261215083100 +0000" channel="SCTV HD.mncvision">
     <title>Samudra Cinta</title>
 </programme>
-<programme start="20261215083000 +0000" stop="20261215100000 +0000" channel="SCTV HD.mncvision">
+<programme start="20261215083100 +0000" stop="20261215100000 +0000" channel="SCTV HD.mncvision">
     <title>Orang Ketiga</title>
 </programme>
-<programme start="20261215100000 +0000" stop="20261215111500 +0000" channel="SCTV HD.mncvision">
+<programme start="20261215100000 +0000" stop="20261215112500 +0000" channel="SCTV HD.mncvision">
     <title>Cinta Seluas Samudra</title>
 </programme>
-<programme start="20261215111500 +0000" stop="20261215130000 +0000" channel="SCTV HD.mncvision">
+<programme start="20261215112500 +0000" stop="20261215130100 +0000" channel="SCTV HD.mncvision">
     <title>Cahaya Bidadari</title>
 </programme>
-<programme start="20261215130000 +0000" stop="20261215143000 +0000" channel="SCTV HD.mncvision">
+<programme start="20261215130100 +0000" stop="20261215143200 +0000" channel="SCTV HD.mncvision">
     <title>Wajah Cinta Yang Lain</title>
 </programme>
-<programme start="20261215143000 +0000" stop="20261215160000 +0000" channel="SCTV HD.mncvision">
+<programme start="20261215143200 +0000" stop="20261215155800 +0000" channel="SCTV HD.mncvision">
     <title>Kesetiaan</title>
 </programme>
-<programme start="20261215160000 +0000" stop="20261215163000 +0000" channel="SCTV HD.mncvision">
+<programme start="20261215155800 +0000" stop="20261215162800 +0000" channel="SCTV HD.mncvision">
     <title>Pura-Pura Sama Kamu, Kadang...</title>
 </programme>
 <programme start="20261214173000 +0000" stop="20261214180000 +0000" channel="Sindo News TV.mncvision">
@@ -8374,11 +8377,14 @@
 <programme start="20261215082500 +0000" stop="20261215103000 +0000" channel="SPOTV.mncvision">
     <title>A-League Men: ADL Vs BRI (L)</title>
 </programme>
-<programme start="20261215103000 +0000" stop="20261215120000 +0000" channel="SPOTV.mncvision">
-    <title>STL GP Negeri Sembilan</title>
+<programme start="20261215103000 +0000" stop="20261215113000 +0000" channel="SPOTV.mncvision">
+    <title>STL 2026 GP Negeri Sembilan</title>
 </programme>
-<programme start="20261215120000 +0000" stop="20261215133000 +0000" channel="SPOTV.mncvision">
-    <title>STL GP Negeri Sembilan</title>
+<programme start="20261215113000 +0000" stop="20261215130000 +0000" channel="SPOTV.mncvision">
+    <title>STL 2026 GP Negeri Sembilan</title>
+</programme>
+<programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="SPOTV.mncvision">
+    <title>ALM Mini Match: ADL Vs MAC</title>
 </programme>
 <programme start="20261215133000 +0000" stop="20261215150000 +0000" channel="SPOTV.mncvision">
     <title>2026 PYCL Philippines S2</title>
@@ -8386,8 +8392,11 @@
 <programme start="20261215150000 +0000" stop="20261215163000 +0000" channel="SPOTV.mncvision">
     <title>2026 PYCL Philippines S2</title>
 </programme>
-<programme start="20261215163000 +0000" stop="20261214170000 +0000" channel="SPOTV.mncvision">
+<programme start="20261215163000 +0000" stop="20261215165500 +0000" channel="SPOTV.mncvision">
     <title>ALM Mini Match: ADL Vs MAC</title>
+</programme>
+<programme start="20261215165500 +0000" stop="20261214172500 +0000" channel="SPOTV.mncvision">
+    <title>Roshn Saudi League 26/27 (L)</title>
 </programme>
 <programme start="20261214180000 +0000" stop="20261214183000 +0000" channel="SPOTV 2.mncvision">
     <title>Longines Global Champions Tour</title>
@@ -8485,11 +8494,14 @@
 <programme start="20261215082500 +0000" stop="20261215103000 +0000" channel="SPOTV HD.mncvision">
     <title>A-League Men: ADL Vs BRI (L)</title>
 </programme>
-<programme start="20261215103000 +0000" stop="20261215120000 +0000" channel="SPOTV HD.mncvision">
-    <title>STL GP Negeri Sembilan</title>
+<programme start="20261215103000 +0000" stop="20261215113000 +0000" channel="SPOTV HD.mncvision">
+    <title>STL 2026 GP Negeri Sembilan</title>
 </programme>
-<programme start="20261215120000 +0000" stop="20261215133000 +0000" channel="SPOTV HD.mncvision">
-    <title>STL GP Negeri Sembilan</title>
+<programme start="20261215113000 +0000" stop="20261215130000 +0000" channel="SPOTV HD.mncvision">
+    <title>STL 2026 GP Negeri Sembilan</title>
+</programme>
+<programme start="20261215130000 +0000" stop="20261215133000 +0000" channel="SPOTV HD.mncvision">
+    <title>ALM Mini Match: ADL Vs MAC</title>
 </programme>
 <programme start="20261215133000 +0000" stop="20261215150000 +0000" channel="SPOTV HD.mncvision">
     <title>2026 PYCL Philippines S2</title>
@@ -8497,8 +8509,11 @@
 <programme start="20261215150000 +0000" stop="20261215163000 +0000" channel="SPOTV HD.mncvision">
     <title>2026 PYCL Philippines S2</title>
 </programme>
-<programme start="20261215163000 +0000" stop="20261214170000 +0000" channel="SPOTV HD.mncvision">
+<programme start="20261215163000 +0000" stop="20261215165500 +0000" channel="SPOTV HD.mncvision">
     <title>ALM Mini Match: ADL Vs MAC</title>
+</programme>
+<programme start="20261215165500 +0000" stop="20261214172500 +0000" channel="SPOTV HD.mncvision">
+    <title>Roshn Saudi League 26/27 (L)</title>
 </programme>
 <programme start="20261214174500 +0000" stop="20261214192000 +0000" channel="Studio Universal.mncvision">
     <title>Bee Movie</title>
