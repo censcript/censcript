@@ -14698,8 +14698,11 @@
   <programme start="20261218004800 +0000" stop="20261218010900 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Záznam zo zastupiteľstva PSK - 23.11.2026</title>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218044400 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261218040000 +0000" stop="20261218040900 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Otcovia púšte</title>
+  </programme>
+  <programme start="20261218040900 +0000" stop="20261218044400 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Dnes bez lopty - Tommy Pilling</title>
   </programme>
   <programme start="20261218044400 +0000" stop="20261218045000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Litmanovská Vizionárka Iveta: O čom je štastie</title>
@@ -14782,8 +14785,11 @@
   <programme start="20261218142300 +0000" stop="20261218142500 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Litmanovská Vizionárka Iveta: Slovami sa nedá vyjadriť, aká je Panna Mária</title>
   </programme>
-  <programme start="20261218142500 +0000" stop="20261218151700 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261218142500 +0000" stop="20261218143900 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Gréckokatolícky magazín - 336</title>
+  </programme>
+  <programme start="20261218143900 +0000" stop="20261218151700 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Dnes bez lopty - Tommy Pilling</title>
   </programme>
   <programme start="20261218151700 +0000" stop="20261218154500 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">NA VÝCHODE - Elite park</title>
@@ -14818,8 +14824,11 @@
   <programme start="20261218191900 +0000" stop="20261218192700 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Sobranský magazín - 597</title>
   </programme>
-  <programme start="20261218192700 +0000" stop="20261218210600 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261218192700 +0000" stop="20261218195800 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">FOLKLÓR NA VÝCHODE - FS Fiomáčik</title>
+  </programme>
+  <programme start="20261218195800 +0000" stop="20261218210600 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Dnes bez lopty - Tommy Pilling</title>
   </programme>
   <programme start="20261218210600 +0000" stop="20261218213600 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">NA VÝCHODE - Sebastian Karp</title>
@@ -15877,17 +15886,26 @@
   <programme start="20261218035500 +0000" stop="20261218040000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">Weather</title>
   </programme>
-  <programme start="20261218040000 +0000" stop="20261218041500 +0000" channel="TVP World.webtv.sk">
+  <programme start="20261218040000 +0000" stop="20261218041000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Flash</title>
   </programme>
-  <programme start="20261218041500 +0000" stop="20261218050000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Document</title>
+  <programme start="20261218041000 +0000" stop="20261218050000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">VT. DOC (2)</title>
   </programme>
   <programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News</title>
   </programme>
-  <programme start="20261218053000 +0000" stop="20261218060000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Document</title>
+  <programme start="20261218053000 +0000" stop="20261218054500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Linia ognia (15)</title>
+  </programme>
+  <programme start="20261218054500 +0000" stop="20261218054900 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
+  </programme>
+  <programme start="20261218054900 +0000" stop="20261218055500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">TVP World Special Report (22)</title>
+  </programme>
+  <programme start="20261218055500 +0000" stop="20261218060000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
   </programme>
   <programme start="20261218060000 +0000" stop="20261218061000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Flash</title>
@@ -16036,8 +16054,14 @@
   <programme start="20261218151500 +0000" stop="20261218153000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World Talks (2017)</title>
   </programme>
-  <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Document</title>
+  <programme start="20261218153000 +0000" stop="20261218154500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Linia ognia (16)</title>
+  </programme>
+  <programme start="20261218154500 +0000" stop="20261218154900 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
+  </programme>
+  <programme start="20261218154900 +0000" stop="20261218160000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">TVP World Special Report (24)</title>
   </programme>
   <programme start="20261218160000 +0000" stop="20261218161000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News</title>

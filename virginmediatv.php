@@ -458,7 +458,7 @@
     <title>This Is BBC TWO</title>
 </programme>
 <programme start="20261216111500 +0000" stop="20261216130000 +0000" channel="BBC_TWO_HD.virginmediatv">
-    <title>Politics Live</title>
+    <title>Politics Live - Will the New £150 Fee For the BBC Be A Tough Sell?</title>
 </programme>
 <programme start="20261216130000 +0000" stop="20261216134500 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Impossible - Episode 28</title>
@@ -2348,7 +2348,7 @@
     <title>Business Today</title>
 </programme>
 <programme start="20261216115500 +0000" stop="20261216130000 +0000" channel="BBC_News_24.virginmediatv">
-    <title>Politics Live</title>
+    <title>Politics Live - Will the New £150 Fee For the BBC Be A Tough Sell?</title>
 </programme>
 <programme start="20261216130000 +0000" stop="20261216140000 +0000" channel="BBC_News_24.virginmediatv">
     <title>BBC News at One</title>
@@ -4102,11 +4102,23 @@
 <programme start="20261216030000 +0000" stop="20261216031500 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
     <title>My Icon - Maggie Alphonsi</title>
 </programme>
-<programme start="20261216031500 +0000" stop="20261216140000 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
+<programme start="20261216031500 +0000" stop="20261216033000 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
+    <title>ICC T20 World Cup - 2016: England v South Africa</title>
+</programme>
+<programme start="20261216033000 +0000" stop="20261216043000 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
+    <title>IPL - Final: Royal Challengers Bengaluru v Gujarat Titans</title>
+</programme>
+<programme start="20261216043000 +0000" stop="20261216123000 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
     <title>Live: IPL - Player Auction 2027</title>
 </programme>
-<programme start="20261216031500 +0000" stop="20261216140000 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
+<programme start="20261216043000 +0000" stop="20261216123000 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
     <title>Live: IPL - Player Auction 2027</title>
+</programme>
+<programme start="20261216123000 +0000" stop="20261216133000 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
+    <title>IPL - Final: Royal Challengers Bengaluru v Gujarat Titans</title>
+</programme>
+<programme start="20261216133000 +0000" stop="20261216140000 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
+    <title>Chronicles of a Champion Golfer - Johnny Miller</title>
 </programme>
 <programme start="20261216140000 +0000" stop="20261216141500 +0000" channel="Sky_Sports_Mix_HD.virginmediatv">
     <title>My Icon - Heather Fisher</title>
@@ -4499,10 +4511,10 @@
     <title>Shoot-Out Snooker - Highlights</title>
 </programme>
 <programme start="20261216130000 +0000" stop="20261216150000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
-    <title>Live: Scottish Open Snooker - Round 2</title>
+    <title>Live: Scottish Open Snooker - Round 2: Yuan Sijun v Wu Yize</title>
 </programme>
 <programme start="20261216150000 +0000" stop="20261216170000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
-    <title>Live: Scottish Open Snooker - Round 2</title>
+    <title>Live: Scottish Open Snooker - Round 2: Hossein Vafaei v Kyren Wilson</title>
 </programme>
 <programme start="20261216170000 +0000" stop="20261216173000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
     <title>The Spirit of Yachting - SailGP</title>
@@ -4912,11 +4924,23 @@
 <programme start="20261216030000 +0000" stop="20261216031500 +0000" channel="Sky_Sports_Mix.virginmediatv">
     <title>My Icon - Maggie Alphonsi</title>
 </programme>
-<programme start="20261216031500 +0000" stop="20261216140000 +0000" channel="Sky_Sports_Mix.virginmediatv">
+<programme start="20261216031500 +0000" stop="20261216033000 +0000" channel="Sky_Sports_Mix.virginmediatv">
+    <title>ICC T20 World Cup - 2016: England v South Africa</title>
+</programme>
+<programme start="20261216033000 +0000" stop="20261216043000 +0000" channel="Sky_Sports_Mix.virginmediatv">
+    <title>IPL - Final: Royal Challengers Bengaluru v Gujarat Titans</title>
+</programme>
+<programme start="20261216043000 +0000" stop="20261216123000 +0000" channel="Sky_Sports_Mix.virginmediatv">
     <title>Live: IPL - Player Auction 2027</title>
 </programme>
-<programme start="20261216031500 +0000" stop="20261216140000 +0000" channel="Sky_Sports_Mix.virginmediatv">
+<programme start="20261216043000 +0000" stop="20261216123000 +0000" channel="Sky_Sports_Mix.virginmediatv">
     <title>Live: IPL - Player Auction 2027</title>
+</programme>
+<programme start="20261216123000 +0000" stop="20261216133000 +0000" channel="Sky_Sports_Mix.virginmediatv">
+    <title>IPL - Final: Royal Challengers Bengaluru v Gujarat Titans</title>
+</programme>
+<programme start="20261216133000 +0000" stop="20261216140000 +0000" channel="Sky_Sports_Mix.virginmediatv">
+    <title>Chronicles of a Champion Golfer - Johnny Miller</title>
 </programme>
 <programme start="20261216140000 +0000" stop="20261216141500 +0000" channel="Sky_Sports_Mix.virginmediatv">
     <title>My Icon - Heather Fisher</title>
