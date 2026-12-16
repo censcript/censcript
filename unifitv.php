@@ -4912,17 +4912,17 @@
     <desc lang="en">Tamil Love Movie, Starring, Arjun, Cheran, Vimal, Muktha Bhanu, Surveen Chawla and Others</desc>
     <category lang="en">Romance</category>
   </programme>
-  <programme start="20261216043000 +0000" stop="20261216080000 +0000" channel="zeethirai.unifitv">
+  <programme start="20261216043000 +0000" stop="20261216075900 +0000" channel="zeethirai.unifitv">
     <title lang="en">Haridas</title>
     <desc lang="en">Sivadas, a valiant officer, neglects Haridas, his child who has autism, due to his profession. Guilty, he decides to make up for his mistakes and do something for his son.</desc>
     <category lang="en">Drama</category>
   </programme>
-  <programme start="20261216080000 +0000" stop="20261216103000 +0000" channel="zeethirai.unifitv">
+  <programme start="20261216075900 +0000" stop="20261216102900 +0000" channel="zeethirai.unifitv">
     <title lang="en">Thamilarasan</title>
     <desc lang="en">An honest police officer gets in to a conflict with Rana. Their enmity worsens when Tamilarasan refuses to obey Rana's order in a critical situation.</desc>
     <category lang="en">Action</category>
   </programme>
-  <programme start="20261216103000 +0000" stop="20261216133000 +0000" channel="zeethirai.unifitv">
+  <programme start="20261216102900 +0000" stop="20261216133000 +0000" channel="zeethirai.unifitv">
     <title lang="en">India Pakistan</title>
     <desc lang="en">Two aspiring lawyers, not knowing that both are of the same profession, share the same office. Things take a turn when they work on the same case.</desc>
     <category lang="en">Comedy</category>
@@ -15520,7 +15520,12 @@
     <desc lang="en">The world's top table tennis players compete in Hong Kong for the prestigious WTT Finals title, showcasing exceptional skill and battling for the season's ultimate honours.</desc>
     <category lang="en">Table Tennis</category>
   </programme>
-  <programme start="20261216120000 +0000" stop="20261216163000 +0000" channel="spotv2.unifitv">
+  <programme start="20261216120000 +0000" stop="20261216123000 +0000" channel="spotv2.unifitv">
+    <title lang="en">SailGP: Racing on the Edge S6 - Ep 7</title>
+    <desc lang="en">Expect sheer emotion, state-of-the-art technology and incredible drama as elite athletes fly cutting-edge wingsailed catamarans in thrilling close-to-shore races in iconic venues across the globe.</desc>
+    <category lang="en">Sailing</category>
+  </programme>
+  <programme start="20261216123000 +0000" stop="20261216163000 +0000" channel="spotv2.unifitv">
     <title lang="en">(L) 2026/27 Paddy Power World Darts Championship - Day 6 Session 1 Last 128</title>
     <desc lang="en">The world's top 128 darts players compete in a battle for the Sid Waddell Trophy at the prestigious PDC World Darts Championship, with the winner claiming the coveted world title.</desc>
     <category lang="en">Sports</category>
