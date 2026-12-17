@@ -1,17 +1,17 @@
 <programme start="20261216224500 +0000" stop="20261217020000 +0000" channel="RCTI.vision">
 <title>Preman Pensiun Deui</title>
 </programme>
-<programme start="20261217031500 +0000" stop="20261217034500 +0000" channel="RCTI.vision">
-<title>Go Spot Ekslusif (RCTI)</title>
-</programme>
 <programme start="20261217020000 +0000" stop="20261217031500 +0000" channel="RCTI.vision">
 <title>Terikat Janji Selamanya</title>
 </programme>
-<programme start="20261217050000 +0000" stop="20261217103000 +0000" channel="RCTI.vision">
-<title>Ikatan Cinta Aldebaran &amp; Andin</title>
+<programme start="20261217031500 +0000" stop="20261217034500 +0000" channel="RCTI.vision">
+<title>Go Spot Ekslusif (RCTI)</title>
 </programme>
-<programme start="20261217103000 +0000" stop="20261217111500 +0000" channel="RCTI.vision">
-<title>Tertulis Untuk Kita (RCTI)</title>
+<programme start="20261217034500 +0000" stop="20261217050000 +0000" channel="RCTI.vision">
+<title>Terikat Janji Selamanya</title>
+</programme>
+<programme start="20261217050000 +0000" stop="20261217111500 +0000" channel="RCTI.vision">
+<title>Ikatan Cinta Aldebaran &amp; Andin</title>
 </programme>
 <programme start="20261217111500 +0000" stop="20261217140000 +0000" channel="RCTI.vision">
 <title>RCTI</title>
@@ -40,10 +40,13 @@
 <programme start="20261217224500 +0000" stop="20261218020000 +0000" channel="RCTI.vision">
 <title>Preman Pensiun Deui</title>
 </programme>
+<programme start="20261218020000 +0000" stop="20261218031500 +0000" channel="RCTI.vision">
+<title>Terikat Janji Selamanya</title>
+</programme>
 <programme start="20261218031500 +0000" stop="20261218034500 +0000" channel="RCTI.vision">
 <title>Go Spot Ekslusif (RCTI)</title>
 </programme>
-<programme start="20261218020000 +0000" stop="20261218031500 +0000" channel="RCTI.vision">
+<programme start="20261218034500 +0000" stop="20261218050000 +0000" channel="RCTI.vision">
 <title>Terikat Janji Selamanya</title>
 </programme>
 <programme start="20261218050000 +0000" stop="20261218103000 +0000" channel="RCTI.vision">
@@ -167,15 +170,12 @@
 <title>Petualangan Fantasi</title>
 </programme>
 <programme start="20261217220000 +0000" stop="20261217223500 +0000" channel="GTV.vision">
-<title>Helping Friends</title>
+<title>CoComelon Dan Sahabat</title>
 </programme>
 <programme start="20261217223500 +0000" stop="20261217231500 +0000" channel="GTV.vision">
 <title>Buletin iNews Pagi</title>
 </programme>
-<programme start="20261217231500 +0000" stop="20261217233000 +0000" channel="GTV.vision">
-<title>Pada Zaman Dahulu</title>
-</programme>
-<programme start="20261217233000 +0000" stop="20261218004500 +0000" channel="GTV.vision">
+<programme start="20261217231500 +0000" stop="20261218004500 +0000" channel="GTV.vision">
 <title>Kiko (GTV)</title>
 </programme>
 <programme start="20261218004500 +0000" stop="20261218050000 +0000" channel="GTV.vision">
@@ -642,9 +642,6 @@
 </programme>
 <programme start="20261217083000 +0000" stop="20261217101500 +0000" channel="ANTV.vision">
 <title>Sayali</title>
-</programme>
-<programme start="20261217101500 +0000" stop="20261217121500 +0000" channel="ANTV.vision">
-<title>Tutur Tinular 3</title>
 </programme>
 <programme start="20261217121500 +0000" stop="20261217131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
@@ -1491,4 +1488,13 @@
 </programme>
 <programme start="20261217043000 +0000" stop="20261217050000 +0000" channel="TVRI.vision">
 <title>Langkah Nyata</title>
+</programme>
+<programme start="20261217050000 +0000" stop="20261217053000 +0000" channel="TVRI.vision">
+<title>Berita Siang</title>
+</programme>
+<programme start="20261217053000 +0000" stop="20261217055700 +0000" channel="TVRI.vision">
+<title>Berita Siang</title>
+</programme>
+<programme start="20261217055700 +0000" stop="20261217060000 +0000" channel="TVRI.vision">
+<title>Extra Time Cinta, Ep 4</title>
 </programme>

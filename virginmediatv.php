@@ -461,7 +461,7 @@
     <title>BBC News</title>
 </programme>
 <programme start="20261217121500 +0000" stop="20261217130000 +0000" channel="BBC_TWO_HD.virginmediatv">
-    <title>Politics Live - 17/12/2026</title>
+    <title>Politics Live - Andy Burnham&#039;s Blueprint for Britain</title>
 </programme>
 <programme start="20261217130000 +0000" stop="20261217134500 +0000" channel="BBC_TWO_HD.virginmediatv">
     <title>Impossible - Episode 29</title>

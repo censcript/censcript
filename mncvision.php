@@ -1600,11 +1600,11 @@
 <programme start="20261217143000 +0000" stop="20261217153000 +0000" channel="BTV.mncvision">
     <title>Berita Satu Malam</title>
 </programme>
-<programme start="20261217153000 +0000" stop="20261217160000 +0000" channel="BTV.mncvision">
+<programme start="20261217153000 +0000" stop="20261217163000 +0000" channel="BTV.mncvision">
     <title>Mitos Tengah Malam</title>
 </programme>
-<programme start="20261217160000 +0000" stop="20261217163000 +0000" channel="BTV.mncvision">
-    <title>UIPM 2026</title>
+<programme start="20261217163000 +0000" stop="20261216170000 +0000" channel="BTV.mncvision">
+    <title>Supercar Championship</title>
 </programme>
 <programme start="20261216180400 +0000" stop="20261216194900 +0000" channel="BUDDY STARS.mncvision">
     <title>Angels In The Snow</title>
@@ -9080,67 +9080,73 @@
     <title>Love Barista</title>
 </programme>
 <programme start="20261216180000 +0000" stop="20261216193000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+    <title>Apa Kabar Indonesia Malam</title>
 </programme>
-<programme start="20261216193000 +0000" stop="20261216201000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+<programme start="20261216193000 +0000" stop="20261216201500 +0000" channel="tvOne.mncvision">
+    <title>Kabar Utama 2</title>
 </programme>
-<programme start="20261216201000 +0000" stop="20261216204000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+<programme start="20261216201500 +0000" stop="20261216204500 +0000" channel="tvOne.mncvision">
+    <title>Kabar Merah Putih</title>
 </programme>
-<programme start="20261216204000 +0000" stop="20261216210000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+<programme start="20261216204500 +0000" stop="20261216211500 +0000" channel="tvOne.mncvision">
+    <title>Kabar Arena Pagi 2</title>
 </programme>
-<programme start="20261216210000 +0000" stop="20261216230000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+<programme start="20261216211500 +0000" stop="20261216230000 +0000" channel="tvOne.mncvision">
+    <title>Kabar Pagi</title>
 </programme>
 <programme start="20261216230000 +0000" stop="20261216233000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+    <title>Kabar Arena Pagi 2</title>
 </programme>
 <programme start="20261216233000 +0000" stop="20261217013000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+    <title>Apa Kabar Indonesia Pagi</title>
 </programme>
-<programme start="20261217013000 +0000" stop="20261217023000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+<programme start="20261217013000 +0000" stop="20261217020000 +0000" channel="tvOne.mncvision">
+    <title>Hidup Sehat</title>
+</programme>
+<programme start="20261217020000 +0000" stop="20261217023000 +0000" channel="tvOne.mncvision">
+    <title>Inspirasi Sehat</title>
 </programme>
 <programme start="20261217023000 +0000" stop="20261217030000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+    <title>Kabar Indonesia Pagi</title>
 </programme>
 <programme start="20261217030000 +0000" stop="20261217040000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+    <title>Apa Kabar Indonesia Pagi</title>
 </programme>
 <programme start="20261217040000 +0000" stop="20261217053000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+    <title>Kabar Siang</title>
 </programme>
 <programme start="20261217053000 +0000" stop="20261217070000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+    <title>Apa Kabar Indonesia Siang</title>
 </programme>
-<programme start="20261217070000 +0000" stop="20261217073000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
-</programme>
-<programme start="20261217073000 +0000" stop="20261217080000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+<programme start="20261217070000 +0000" stop="20261217080000 +0000" channel="tvOne.mncvision">
+    <title>Breaking News</title>
 </programme>
 <programme start="20261217080000 +0000" stop="20261217090000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+    <title>Kabar Merah Putih</title>
 </programme>
 <programme start="20261217090000 +0000" stop="20261217110000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+    <title>Kabar Petang</title>
 </programme>
 <programme start="20261217110000 +0000" stop="20261217130000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+    <title>Apa Kabar Indonesia Malam</title>
 </programme>
-<programme start="20261217130000 +0000" stop="20261217143000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+<programme start="20261217130000 +0000" stop="20261217140000 +0000" channel="tvOne.mncvision">
+    <title>Kabar Utama 2</title>
 </programme>
-<programme start="20261217143000 +0000" stop="20261217153000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+<programme start="20261217140000 +0000" stop="20261217150000 +0000" channel="tvOne.mncvision">
+    <title>Dua Sisi</title>
+</programme>
+<programme start="20261217150000 +0000" stop="20261217153000 +0000" channel="tvOne.mncvision">
+    <title>Indonesia Terkini</title>
 </programme>
 <programme start="20261217153000 +0000" stop="20261217160000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+    <title>Kabar Arena Malam</title>
 </programme>
 <programme start="20261217160000 +0000" stop="20261217163000 +0000" channel="tvOne.mncvision">
-    <title>tvOne</title>
+    <title>Kabar Utama 2</title>
+</programme>
+<programme start="20261217163000 +0000" stop="20261216170000 +0000" channel="tvOne.mncvision">
+    <title>Kabar Petang</title>
 </programme>
 <programme start="20261216170000 +0000" stop="20261216190000 +0000" channel="TVRI.mncvision">
     <title>Piala Dunia U-17: SRB Vs FRA</title>
