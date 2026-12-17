@@ -646,15 +646,6 @@
 <programme start="20261217121500 +0000" stop="20261217131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
 </programme>
-<programme start="20261217131500 +0000" stop="20261217143000 +0000" channel="ANTV.vision">
-<title>Malam Jumat Kliwon</title>
-</programme>
-<programme start="20261217143000 +0000" stop="20261217163000 +0000" channel="ANTV.vision">
-<title>Ghost Office</title>
-</programme>
-<programme start="20261217163000 +0000" stop="20261217180000 +0000" channel="ANTV.vision">
-<title>Hotline 666</title>
-</programme>
 <programme start="20261217180000 +0000" stop="20261217193000 +0000" channel="ANTV.vision">
 <title>Garis Tangan</title>
 </programme>
@@ -1497,4 +1488,13 @@
 </programme>
 <programme start="20261217055700 +0000" stop="20261217060000 +0000" channel="TVRI.vision">
 <title>Extra Time Cinta, Ep 4</title>
+</programme>
+<programme start="20261217070000 +0000" stop="20261217070300 +0000" channel="TVRI.vision">
+<title>Info Terkini</title>
+</programme>
+<programme start="20261217070300 +0000" stop="20261217075700 +0000" channel="TVRI.vision">
+<title>Losmen Reborn 3</title>
+</programme>
+<programme start="20261217075700 +0000" stop="20261217080000 +0000" channel="TVRI.vision">
+<title>Extra Time Cinta, Ep 5</title>
 </programme>

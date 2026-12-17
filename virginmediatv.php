@@ -3805,7 +3805,7 @@
 <programme start="20261217040000 +0000" stop="20261217050000 +0000" channel="Sky_Sports_Main_Event_HD.virginmediatv">
     <title>Sky Sports News</title>
 </programme>
-<programme start="20261217050000 +0000" stop="20261217070000 +0000" channel="Sky_Sports_Main_Event_HD.virginmediatv">
+<programme start="20261217050000 +0000" stop="20261217060000 +0000" channel="Sky_Sports_Main_Event_HD.virginmediatv">
     <title>Sky Sports News</title>
 </programme>
 <programme start="20261217070000 +0000" stop="20261217153000 +0000" channel="Sky_Sports_Main_Event_HD.virginmediatv">
@@ -4364,10 +4364,10 @@
     <title>Live: FIS World Cup Alpine Skiing - Val Gardena: Men&#039;s Downhill</title>
 </programme>
 <programme start="20261217130000 +0000" stop="20261217150000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
-    <title>Live: Scottish Open Snooker - Round 3</title>
+    <title>Live: Scottish Open Snooker - Round 3: Jiang Jun v Kyren Wilson</title>
 </programme>
 <programme start="20261217150000 +0000" stop="20261217170000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
-    <title>Live: Scottish Open Snooker - Round 3</title>
+    <title>Live: Scottish Open Snooker - Round 3: Neil Robertson v Mark Williams</title>
 </programme>
 <programme start="20261217170000 +0000" stop="20261217173000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
     <title>Serie A Full Impact - Episode 15</title>
@@ -4496,10 +4496,10 @@
     <title>Fishing: On the Bank - Episode 17</title>
 </programme>
 <programme start="20261217130000 +0000" stop="20261217150000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
-    <title>Live: Scottish Open Snooker - Round 3</title>
+    <title>Live: Scottish Open Snooker - Round 3: Jiang Jun v Kyren Wilson</title>
 </programme>
 <programme start="20261217150000 +0000" stop="20261217170000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
-    <title>Live: Scottish Open Snooker - Round 3</title>
+    <title>Live: Scottish Open Snooker - Round 3: Neil Robertson v Mark Williams</title>
 </programme>
 <programme start="20261217170000 +0000" stop="20261217180000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
     <title>Test Cricket - 2nd Test, Day 1: Australia v New Zealand</title>
@@ -4585,7 +4585,7 @@
 <programme start="20261217040000 +0000" stop="20261217050000 +0000" channel="Sky_Sports_Main_Event.virginmediatv">
     <title>Sky Sports News</title>
 </programme>
-<programme start="20261217050000 +0000" stop="20261217070000 +0000" channel="Sky_Sports_Main_Event.virginmediatv">
+<programme start="20261217050000 +0000" stop="20261217060000 +0000" channel="Sky_Sports_Main_Event.virginmediatv">
     <title>Sky Sports News</title>
 </programme>
 <programme start="20261217070000 +0000" stop="20261217153000 +0000" channel="Sky_Sports_Main_Event.virginmediatv">
