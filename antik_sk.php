@@ -3379,19 +3379,19 @@
   <programme start="20261219135000 +0000" stop="20261219135700 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Méďa a lumíci II</title>
   </programme>
-  <programme start="20261219135700 +0000" stop="20261219142100 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261219135700 +0000" stop="20261219142000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Gábinin kouzelný domek IV (6/8)</title>
   </programme>
-  <programme start="20261219142100 +0000" stop="20261219143300 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261219142000 +0000" stop="20261219143300 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Šéfkuchař Shane (31/52)</title>
   </programme>
   <programme start="20261219143300 +0000" stop="20261219144500 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Šéfkuchař Shane (32/52)</title>
   </programme>
-  <programme start="20261219144500 +0000" stop="20261219150700 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261219144500 +0000" stop="20261219150800 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Šmoulové</title>
   </programme>
-  <programme start="20261219150700 +0000" stop="20261219151600 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261219150800 +0000" stop="20261219151600 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Zvědavci</title>
   </programme>
   <programme start="20261219151600 +0000" stop="20261219153800 +0000" channel="ČT :D - ČT art.webtv.sk">

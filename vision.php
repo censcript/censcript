@@ -1,13 +1,10 @@
-<programme start="20261216224500 +0000" stop="20261217014500 +0000" channel="RCTI.vision">
+<programme start="20261216224500 +0000" stop="20261217020000 +0000" channel="RCTI.vision">
 <title>Preman Pensiun Deui</title>
-</programme>
-<programme start="20261217014500 +0000" stop="20261217031500 +0000" channel="RCTI.vision">
-<title>Terbaik Itu Kamu Serazi</title>
 </programme>
 <programme start="20261217031500 +0000" stop="20261217034500 +0000" channel="RCTI.vision">
 <title>Go Spot Ekslusif (RCTI)</title>
 </programme>
-<programme start="20261217034500 +0000" stop="20261217050000 +0000" channel="RCTI.vision">
+<programme start="20261217020000 +0000" stop="20261217031500 +0000" channel="RCTI.vision">
 <title>Terikat Janji Selamanya</title>
 </programme>
 <programme start="20261217050000 +0000" stop="20261217103000 +0000" channel="RCTI.vision">
@@ -40,16 +37,13 @@
 <programme start="20261217221500 +0000" stop="20261217224500 +0000" channel="RCTI.vision">
 <title>Seputar iNews</title>
 </programme>
-<programme start="20261217224500 +0000" stop="20261218014500 +0000" channel="RCTI.vision">
+<programme start="20261217224500 +0000" stop="20261218020000 +0000" channel="RCTI.vision">
 <title>Preman Pensiun Deui</title>
-</programme>
-<programme start="20261218014500 +0000" stop="20261218031500 +0000" channel="RCTI.vision">
-<title>Terbaik Itu Kamu Serazi</title>
 </programme>
 <programme start="20261218031500 +0000" stop="20261218034500 +0000" channel="RCTI.vision">
 <title>Go Spot Ekslusif (RCTI)</title>
 </programme>
-<programme start="20261218034500 +0000" stop="20261218050000 +0000" channel="RCTI.vision">
+<programme start="20261218020000 +0000" stop="20261218031500 +0000" channel="RCTI.vision">
 <title>Terikat Janji Selamanya</title>
 </programme>
 <programme start="20261218050000 +0000" stop="20261218103000 +0000" channel="RCTI.vision">
@@ -639,9 +633,6 @@
 </programme>
 <programme start="20261216230000 +0000" stop="20261217023000 +0000" channel="ANTV.vision">
 <title>Radha Mohan</title>
-</programme>
-<programme start="20261217023000 +0000" stop="20261217060000 +0000" channel="ANTV.vision">
-<title>Sultan</title>
 </programme>
 <programme start="20261217060000 +0000" stop="20261217070000 +0000" channel="ANTV.vision">
 <title>Mannat</title>
@@ -1372,9 +1363,6 @@
 <programme start="20261217030000 +0000" stop="20261217033000 +0000" channel="BTV.vision">
 <title>Jendela Nusantara</title>
 </programme>
-<programme start="20261217033000 +0000" stop="20261217040000 +0000" channel="BTV.vision">
-<title>Indonesia Update: Ototekno</title>
-</programme>
 <programme start="20261217040000 +0000" stop="20261217050000 +0000" channel="BTV.vision">
 <title>Jendela Dunia</title>
 </programme>
@@ -1483,9 +1471,6 @@
 <programme start="20261217023000 +0000" stop="20261217023300 +0000" channel="TVRI.vision">
 <title>Extra Time Cinta, Ep 2</title>
 </programme>
-<programme start="20261217023300 +0000" stop="20261217030000 +0000" channel="TVRI.vision">
-<title>Mimbar Agama Buddha</title>
-</programme>
 <programme start="20261217030000 +0000" stop="20261217030300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
 </programme>
@@ -1497,4 +1482,13 @@
 </programme>
 <programme start="20261217033000 +0000" stop="20261217040000 +0000" channel="TVRI.vision">
 <title>Inspirasi Indonesia</title>
+</programme>
+<programme start="20261217040000 +0000" stop="20261217040300 +0000" channel="TVRI.vision">
+<title>Info Terkini</title>
+</programme>
+<programme start="20261217040300 +0000" stop="20261217043000 +0000" channel="TVRI.vision">
+<title>Indonesia Dalam Berita</title>
+</programme>
+<programme start="20261217043000 +0000" stop="20261217050000 +0000" channel="TVRI.vision">
+<title>Langkah Nyata</title>
 </programme>

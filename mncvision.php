@@ -7360,11 +7360,11 @@
 <programme start="20261216221500 +0000" stop="20261216224500 +0000" channel="RCTI.mncvision">
     <title>Seputar iNews</title>
 </programme>
-<programme start="20261216224500 +0000" stop="20261217014500 +0000" channel="RCTI.mncvision">
+<programme start="20261216224500 +0000" stop="20261217020000 +0000" channel="RCTI.mncvision">
     <title>Preman Pensiun Deui</title>
 </programme>
-<programme start="20261217014500 +0000" stop="20261217031500 +0000" channel="RCTI.mncvision">
-    <title>Terbaik Itu Kamu Serazi</title>
+<programme start="20261217020000 +0000" stop="20261217031500 +0000" channel="RCTI.mncvision">
+    <title>Terikat Janji Selamanya</title>
 </programme>
 <programme start="20261217031500 +0000" stop="20261217034500 +0000" channel="RCTI.mncvision">
     <title>Go Spot Eksklusif</title>
@@ -7399,11 +7399,11 @@
 <programme start="20261216221500 +0000" stop="20261216224500 +0000" channel="RCTI HD.mncvision">
     <title>Seputar iNews</title>
 </programme>
-<programme start="20261216224500 +0000" stop="20261217014500 +0000" channel="RCTI HD.mncvision">
+<programme start="20261216224500 +0000" stop="20261217020000 +0000" channel="RCTI HD.mncvision">
     <title>Preman Pensiun Deui</title>
 </programme>
-<programme start="20261217014500 +0000" stop="20261217031500 +0000" channel="RCTI HD.mncvision">
-    <title>Terbaik Itu Kamu Serazi</title>
+<programme start="20261217020000 +0000" stop="20261217031500 +0000" channel="RCTI HD.mncvision">
+    <title>Terikat Janji Selamanya</title>
 </programme>
 <programme start="20261217031500 +0000" stop="20261217034500 +0000" channel="RCTI HD.mncvision">
     <title>Go Spot Eksklusif</title>
@@ -8369,7 +8369,7 @@
     <title>WTT Finals Hong Kong 2026</title>
 </programme>
 <programme start="20261217123000 +0000" stop="20261217163000 +0000" channel="SPOTV 2.mncvision">
-    <title>Paddy Power World Darts C&#039;Ship</title>
+    <title>Paddy Power World Darts (L)</title>
 </programme>
 <programme start="20261217163000 +0000" stop="20261216170000 +0000" channel="SPOTV 2.mncvision">
     <title>MotoGP Inside Ducati Lenovo</title>
@@ -8402,7 +8402,7 @@
     <title>WTT Finals Hong Kong 2026</title>
 </programme>
 <programme start="20261217123000 +0000" stop="20261217163000 +0000" channel="SPOTV 2 HD.mncvision">
-    <title>Paddy Power World Darts C&#039;Ship</title>
+    <title>Paddy Power World Darts (L)</title>
 </programme>
 <programme start="20261217163000 +0000" stop="20261216170000 +0000" channel="SPOTV 2 HD.mncvision">
     <title>MotoGP Inside Ducati Lenovo</title>
@@ -9419,7 +9419,7 @@
     <title>Montir Cantik</title>
 </programme>
 <programme start="20261217143000 +0000" stop="20261217150000 +0000" channel="Vision Prime.mncvision">
-    <title>Date Gone Wrong S1</title>
+    <title>Date Gone Wrong, S1</title>
 </programme>
 <programme start="20261217150000 +0000" stop="20261217153000 +0000" channel="Vision Prime.mncvision">
     <title>Short Circuit</title>
@@ -9476,7 +9476,7 @@
     <title>Montir Cantik</title>
 </programme>
 <programme start="20261217143000 +0000" stop="20261217150000 +0000" channel="Vision Prime HD.mncvision">
-    <title>Date Gone Wrong S1</title>
+    <title>Date Gone Wrong, S1</title>
 </programme>
 <programme start="20261217150000 +0000" stop="20261217153000 +0000" channel="Vision Prime HD.mncvision">
     <title>Short Circuit</title>

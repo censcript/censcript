@@ -814,10 +814,10 @@
     <programme start="20261216193000 +0000" stop="20261216213000 +0000" channel="Live 2.mewatch">
         <title>Carabao Cup 2026/27 Quarter-final: Crystal Palace vs Sunderland</title>
     </programme>
-    <programme start="20261216213000 +0000" stop="20261217120000 +0000" channel="Live 2.mewatch">
-        <title>No Programme available now. Next Broadcast on 17th December, Thursday 8.00pm. ASEAN Shopee Cup™ 2026/2027: PKR Svay Rieng FC vs Lion City Sailors</title>
+    <programme start="20261216213000 +0000" stop="20261217113300 +0000" channel="Live 2.mewatch">
+        <title>No Programme available now. Next Broadcast on 17th December, Thursday 7.33pm. ASEAN Shopee Cup™ 2026/2027: PKR Svay Rieng FC vs Lion City Sailors</title>
     </programme>
-    <programme start="20261217120000 +0000" stop="20261217143000 +0000" channel="Live 2.mewatch">
+    <programme start="20261217113300 +0000" stop="20261217143000 +0000" channel="Live 2.mewatch">
         <title>ASEAN Shopee Cup™ 2026/2027: PKR Svay Rieng FC vs Lion City Sailors</title>
     </programme>
     <programme start="20261217143000 +0000" stop="20261217160000 +0000" channel="Live 2.mewatch">

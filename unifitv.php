@@ -1929,22 +1929,22 @@
     <title lang="en">INOVASI PRESTASI</title>
     <desc lang="en">Pengisian berinformasi mengenai pembangunan dunia sukan moden melalui aplikasi teknologi dan inovasi dalam sukan.</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.18.</episode-num>
-    <episode-num system="onscreen">S1E19</episode-num>
+    <episode-num system="xmltv_ns">0.21.</episode-num>
+    <episode-num system="onscreen">S1E22</episode-num>
   </programme>
   <programme start="20261216223000 +0000" stop="20261216230000 +0000" channel="unknown.unifitv">
     <title lang="en">A-Z AKTIF</title>
     <desc lang="en">Majalah gaya hidup sihat yang membawakan pelbagai informasi, tip kecergasan, panduan pemakanan seimbang, dan aktiviti sukan santai dari A hingga Z.</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-    <episode-num system="onscreen">S1E5</episode-num>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <episode-num system="onscreen">S1E8</episode-num>
   </programme>
   <programme start="20261216230000 +0000" stop="20261216233000 +0000" channel="unknown.unifitv">
     <title lang="en">GET FIT GET FOCUS</title>
     <desc lang="en">Panduan gaya hidup sihat dan kecergasan yang memaparkan rutin senaman praktikal, tip penjagaan kesihatan fizikal, serta panduan pemakanan seimbang bersama jurulatih bertauliah.</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-    <episode-num system="onscreen">S1E8</episode-num>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <episode-num system="onscreen">S1E11</episode-num>
   </programme>
   <programme start="20261216233000 +0000" stop="20261216234000 +0000" channel="unknown.unifitv">
     <title lang="en">(L): STADIUM RTM</title>
@@ -1955,34 +1955,36 @@
     <title lang="en">FOOD FOR LIFE</title>
     <desc lang="en">Sebuah rancangan kesihatan mengenai sains pemakanan kesihatan berkaitan dengan penyakit bersama pakar kesihatan dan pakar pemakanan.</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.9.</episode-num>
-    <episode-num system="onscreen">S1E10</episode-num>
+    <episode-num system="xmltv_ns">0.12.</episode-num>
+    <episode-num system="onscreen">S1E13</episode-num>
   </programme>
   <programme start="20261217000000 +0000" stop="20261217003000 +0000" channel="unknown.unifitv">
     <title lang="en">FIFA STORIES FROM THE CITIES</title>
     <desc lang="en">Rancangan yang membawa penonton mengimbau kembali tentang Piala Dunia melalui cerita, budaya, dan jiwa setiap bandar serta menghubungkan manusia tanpa mengira sempadan.</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.2.</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
+    <episode-num system="xmltv_ns">0.5.</episode-num>
+    <episode-num system="onscreen">S1E6</episode-num>
   </programme>
   <programme start="20261217003000 +0000" stop="20261217010000 +0000" channel="unknown.unifitv">
     <title lang="en">FIFA WORLD CUP UNSEEN</title>
     <desc lang="en">Imbasan di sebalik tabir sepanjang kemeriahan kejohanan Piala Dunia FIFA 2026 yang telah berlangsung di tiga negara tuan rumah Amerika Syarikat, Kanada, dan Mexico.</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
+    <episode-num system="xmltv_ns">0.3.</episode-num>
+    <episode-num system="onscreen">S1E4</episode-num>
   </programme>
-  <programme start="20261217010000 +0000" stop="20261217024500 +0000" channel="unknown.unifitv">
-    <title lang="en">TNB MALAYSIAN HOCKEY LEAGUE(TNBMHL) 2025</title>
-    <desc lang="en">Saksikan ulangan kejohanan TNB Malaysia Hockey League (TNBMHL) 2025.</desc>
+  <programme start="20261217010000 +0000" stop="20261217020000 +0000" channel="unknown.unifitv">
+    <title lang="en">STL GP PREMIER LEAGUE 2026</title>
+    <desc lang="en">Ikuti STL GP Premier League peringkat Negeri Sembilan yang berlangsung di Karisma Arena, Seremban..</desc>
     <category lang="en">sports</category>
+    <episode-num system="xmltv_ns">0.100.</episode-num>
+    <episode-num system="onscreen">S1E101</episode-num>
   </programme>
-  <programme start="20261217024500 +0000" stop="20261217030000 +0000" channel="unknown.unifitv">
-    <title lang="en">SPORT SHOOT</title>
-    <desc lang="en">Di sebalik tabir dunia sukan tanah air melalui keindahan seni fotografi dan visual aksi sukan.</desc>
+  <programme start="20261217020000 +0000" stop="20261217030000 +0000" channel="unknown.unifitv">
+    <title lang="en">STL GP PREMIER LEAGUE 2026</title>
+    <desc lang="en">Ikuti STL GP Premier League peringkat Negeri Sembilan yang berlangsung di Karisma Arena, Seremban..</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.2.</episode-num>
-    <episode-num system="onscreen">S1E3</episode-num>
+    <episode-num system="xmltv_ns">0.101.</episode-num>
+    <episode-num system="onscreen">S1E102</episode-num>
   </programme>
   <programme start="20261217030000 +0000" stop="20261217033000 +0000" channel="unknown.unifitv">
     <title lang="en">FIFA WORLD CUP UNSEEN</title>
@@ -1992,56 +1994,37 @@
     <episode-num system="onscreen">S1E3</episode-num>
   </programme>
   <programme start="20261217033000 +0000" stop="20261217034500 +0000" channel="unknown.unifitv">
-    <title lang="en">(L): KONTI SUKAN</title>
-    <desc lang="en">Rancangan bual bicara yang bersiaran dari konti radio negeri-negeri yang akan membincangkan tentang pembangunan dan pencapaian sukan di negeri tersebut.</desc>
+    <title lang="en">FOOD FOR LIFE</title>
+    <desc lang="en">Sebuah rancangan kesihatan mengenai sains pemakanan kesihatan berkaitan dengan penyakit bersama pakar kesihatan dan pakar pemakanan.</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.333.</episode-num>
-    <episode-num system="onscreen">S1E334</episode-num>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
+    <episode-num system="onscreen">S1E12</episode-num>
   </programme>
   <programme start="20261217034500 +0000" stop="20261217040000 +0000" channel="unknown.unifitv">
     <title lang="en">KAPSUL RTM SPORTS</title>
     <desc lang="en">Himpunan kapsul,promo dan selingan.</desc>
     <category lang="en">sports</category>
   </programme>
-  <programme start="20261217040000 +0000" stop="20261217043000 +0000" channel="unknown.unifitv">
-    <title lang="en">HUB SUKAN</title>
-    <desc lang="en">Rancangan yang mengupas pelbagai informasi mengenai sukan kompetitif serta faktor utama dalam melahirkan atlet bergelar juara.</desc>
+  <programme start="20261217040000 +0000" stop="20261217054500 +0000" channel="unknown.unifitv">
+    <title lang="en">STL GP PREMIER LEAGUE 2026</title>
+    <desc lang="en">Ikuti STL GP Premier League peringkat Negeri Sembilan yang berlangsung di Karisma Arena, Seremban..</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-    <episode-num system="onscreen">S1E7</episode-num>
+    <episode-num system="xmltv_ns">0.102.</episode-num>
+    <episode-num system="onscreen">S1E103</episode-num>
   </programme>
-  <programme start="20261217043000 +0000" stop="20261217054500 +0000" channel="unknown.unifitv">
-    <title lang="en">KEJOHANAN BADMINTONALL ENGLAND 2026</title>
-    <desc lang="en">Saksikan ulangan Kejohanan Badminton All England 2026 .</desc>
+  <programme start="20261217054500 +0000" stop="20261217070000 +0000" channel="unknown.unifitv">
+    <title lang="en">STL GP PREMIER LEAGUE 2026</title>
+    <desc lang="en">Ikuti STL GP Premier League peringkat Negeri Sembilan yang berlangsung di Karisma Arena, Seremban..</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.60.</episode-num>
-    <episode-num system="onscreen">S1E61</episode-num>
-  </programme>
-  <programme start="20261217054500 +0000" stop="20261217060000 +0000" channel="unknown.unifitv">
-    <title lang="en">SPORT SHOOT</title>
-    <desc lang="en">Di sebalik tabir dunia sukan tanah air melalui keindahan seni fotografi dan visual aksi sukan.</desc>
-    <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
-  </programme>
-  <programme start="20261217060000 +0000" stop="20261217064500 +0000" channel="unknown.unifitv">
-    <title lang="en">KEJOHANAN BADMINTON ALL ENGLAND 2026</title>
-    <desc lang="en">Saksikan ulangan Kejohanan Badminton All England 2026 .</desc>
-    <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.61.</episode-num>
-    <episode-num system="onscreen">S1E62</episode-num>
-  </programme>
-  <programme start="20261217064500 +0000" stop="20261217070000 +0000" channel="unknown.unifitv">
-    <title lang="en">KAPSUL RTM SPORTS</title>
-    <desc lang="en">Himpunan kapsul,promo dan selingan.</desc>
-    <category lang="en">sports</category>
+    <episode-num system="xmltv_ns">0.103.</episode-num>
+    <episode-num system="onscreen">S1E104</episode-num>
   </programme>
   <programme start="20261217070000 +0000" stop="20261217081500 +0000" channel="unknown.unifitv">
     <title lang="en">SUKAN KOMANWEL GLASGOW 2026</title>
     <desc lang="en">Saksikan siaran ulangan Sukan Komanwel Glasgow 2026.</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.47.</episode-num>
-    <episode-num system="onscreen">S1E48</episode-num>
+    <episode-num system="xmltv_ns">0.58.</episode-num>
+    <episode-num system="onscreen">S1E59</episode-num>
   </programme>
   <programme start="20261217081500 +0000" stop="20261217083000 +0000" channel="unknown.unifitv">
     <title lang="en">KAPSUL RTM SPORTS</title>
@@ -2049,59 +2032,75 @@
     <category lang="en">sports</category>
   </programme>
   <programme start="20261217083000 +0000" stop="20261217090000 +0000" channel="unknown.unifitv">
-    <title lang="en">NEO ARENA : SUKAN ALAF BAHARU</title>
-    <desc lang="en">Rancangan ini memperkenalkan pelbagai cabang sukan moden, ekstrem, dan gaya hidup aktif yang semakin popular dalam kalangan generasi muda.</desc>
+    <title lang="en">ADRENALIN MALAYSIA</title>
+    <desc lang="en">Menerokai pelbagai sukan mencabar di Malaysia yang menguji ketahanan mental dan fizikal.</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <episode-num system="onscreen">S1E3</episode-num>
   </programme>
-  <programme start="20261217090000 +0000" stop="20261217100000 +0000" channel="unknown.unifitv">
-    <title lang="en">SKIPPER &amp; SWEEPER : DEMI LENCANA DI DADA</title>
-    <desc lang="en">Mengimbau kembali kisah perjuangan, rintangan dan pengorbanan atlet demi mengharumkan nama Malaysia.</desc>
+  <programme start="20261217090000 +0000" stop="20261217093000 +0000" channel="unknown.unifitv">
+    <title lang="en">SIUUKAN. JR</title>
+    <desc lang="en">Rancangan sukan yang mengetengahkan bakat muda, perkembangan latihan serta cabaran atlet remaja dalam pelbagai disiplin sukan tempatan.</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <episode-num system="onscreen">S1E1</episode-num>
   </programme>
-  <programme start="20261217100000 +0000" stop="20261217112500 +0000" channel="unknown.unifitv">
-    <title lang="en">KEJOHANAN HOKI A/BANGSAPIALA SULTAN JOHOR 2026 (SOJC)</title>
+  <programme start="20261217093000 +0000" stop="20261217100000 +0000" channel="unknown.unifitv">
+    <title lang="en">JOM DIVE</title>
+    <desc lang="en">Bersama pengacara Baki Zainal dan dan tetamu beliau meneroka keindahan dasar laut dan ekosistem marin di pelbagai destinasi pulau di Malaysia</desc>
+    <category lang="en">sports</category>
+    <episode-num system="xmltv_ns">0.11.</episode-num>
+    <episode-num system="onscreen">S1E12</episode-num>
+  </programme>
+  <programme start="20261217100000 +0000" stop="20261217113500 +0000" channel="unknown.unifitv">
+    <title lang="en">KEJOHANAN HOKI A/BANGSA PIALA SULTAN JOHOR 2026</title>
     <desc lang="en">Saksikan siaran ulangan kejohanan Hoki Piala Sultan Johor 2026 (SOJC).</desc>
     <category lang="en">sports</category>
   </programme>
-  <programme start="20261217112500 +0000" stop="20261217114000 +0000" channel="unknown.unifitv">
+  <programme start="20261217113500 +0000" stop="20261217115000 +0000" channel="unknown.unifitv">
     <title lang="en">SPORT SHOOT</title>
     <desc lang="en">Di sebalik tabir dunia sukan tanah air melalui keindahan seni fotografi dan visual aksi sukan.</desc>
     <category lang="en">sports</category>
     <episode-num system="xmltv_ns">0.4.</episode-num>
     <episode-num system="onscreen">S1E5</episode-num>
   </programme>
-  <programme start="20261217114000 +0000" stop="20261217120000 +0000" channel="unknown.unifitv">
+  <programme start="20261217115000 +0000" stop="20261217120000 +0000" channel="unknown.unifitv">
     <title lang="en">KAPSUL RTM SPORTS</title>
     <desc lang="en">Himpunan kapsul,promo dan selingan.</desc>
     <category lang="en">sports</category>
   </programme>
-  <programme start="20261217120000 +0000" stop="20261217145500 +0000" channel="unknown.unifitv">
+  <programme start="20261217120000 +0000" stop="20261217140000 +0000" channel="unknown.unifitv">
     <title lang="en">FIFA WORLD CUP 2026</title>
     <desc lang="en">Saksikan siaran ulangan Perlawanan Bola Sepak Piala Dunia FIFA 2026 .</desc>
     <category lang="en">sports</category>
   </programme>
-  <programme start="20261217145500 +0000" stop="20261217150000 +0000" channel="unknown.unifitv">
-    <title lang="en">KAPSUL RTM SPORTS</title>
-    <desc lang="en">Himpunan kapsul,promo dan selingan.</desc>
+  <programme start="20261217140000 +0000" stop="20261217143000 +0000" channel="unknown.unifitv">
+    <title lang="en">NEO ARENA : SUKAN ALAF BAHARU</title>
+    <desc lang="en">Rancangan ini memperkenalkan pelbagai cabang sukan moden, ekstrem, dan gaya hidup aktif yang semakin popular dalam kalangan generasi muda.</desc>
     <category lang="en">sports</category>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <episode-num system="onscreen">S1E3</episode-num>
+  </programme>
+  <programme start="20261217143000 +0000" stop="20261217150000 +0000" channel="unknown.unifitv">
+    <title lang="en">AKSI 2025</title>
+    <desc lang="en">Memaparkan rangkuman pelbagai acara sukan lasak, ekstrem, dan bukan teras tempatan yang mencabar.</desc>
+    <category lang="en">sports</category>
+    <episode-num system="xmltv_ns">0.4.</episode-num>
+    <episode-num system="onscreen">S1E5</episode-num>
   </programme>
   <programme start="20261217150000 +0000" stop="20261217153000 +0000" channel="unknown.unifitv">
-    <title lang="en">ADRENALIN MALAYSIA</title>
-    <desc lang="en">Menerokai pelbagai sukan mencabar di Malaysia yang menguji ketahanan mental dan fizikal.</desc>
+    <title lang="en">REVOLUSI AKSI</title>
+    <desc lang="en">Rancangan majalah yang menyorot perkembangan terkini, teknik latihan moden dan cabaran atlet dalam pelbagai disiplin sukan lasak serta aksi tempatan.</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261217153000 +0000" stop="20261217160000 +0000" channel="unknown.unifitv">
     <title lang="en">FIFA STORIES FROM THE CITIES</title>
     <desc lang="en">Rancangan yang membawa penonton mengimbau kembali tentang Piala Dunia melalui cerita, budaya, dan jiwa setiap bandar serta menghubungkan manusia tanpa mengira sempadan.</desc>
     <category lang="en">sports</category>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-    <episode-num system="onscreen">S1E5</episode-num>
+    <episode-num system="xmltv_ns">0.7.</episode-num>
+    <episode-num system="onscreen">S1E8</episode-num>
   </programme>
   <programme start="20261217160000 +0000" stop="20261217161500 +0000" channel="unknown.unifitv">
     <title lang="en">KAPSUL RTM SPORTS</title>
@@ -15214,9 +15213,14 @@
   <channel id="unifisports1.unifitv">
     <display-name>Unifi Sports 1</display-name>
   </channel>
-  <programme start="20261216133000 +0000" stop="20261216192500 +0000" channel="unifisports1.unifitv">
+  <programme start="20261216133000 +0000" stop="20261216183000 +0000" channel="unifisports1.unifitv">
     <title lang="en">UFC 335: Oliveira vs. Lopes - Main</title>
     <desc lang="en">UFC closes out its 2026 campaign with a number event at T-Mobile Arena in Las Vegas, as UFC 335 features a BMF title fight between current champion and beloved fan favorite Charles “Do Bronxs” Oliveira and allaction Brazilian Diego Lopes. A former lightweight champion and perennial contender, Oliveira claimed the symbolic title with a unanimous decision win over Max Holloway in March and holds the record for most finishes and most submission wins in UFC history. A two-time title challenger at featherweight, Lopes makes the move up a division and dives straight into the deep end in this clash with his compatriot Oliveira, looking to harness the electric skills that produced recent stoppage wins over Steve Garcia and Jean Silva.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261216183000 +0000" stop="20261216192500 +0000" channel="unifisports1.unifitv">
+    <title lang="en">UFC Main Event - UFC 284: Makhachev vs Volkanovski</title>
+    <desc lang="en">At UFC 284, featherweight king Alexander Volkanovski sought a new challenge and a second belt by challenging lightweight champion Islam Makhachev. See both athletes train and prepare ahead of their title bout on UFC Main Event.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216192500 +0000" stop="20261216193000 +0000" channel="unifisports1.unifitv">
@@ -15225,8 +15229,8 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216193000 +0000" stop="20261217015500 +0000" channel="unifisports1.unifitv">
-    <title lang="en">UFC Fight Night: Adesanya vs Magomedov - Main</title>
-    <desc lang="en">UFC makes its return to Riyadh, Saudi Arabia on Saturday, December 5 with an action-packed fight card at The Venue headlined by a critical middleweight clash between Israel “The Last Stylebender” Adesanya and Shara “Bullet” Magomedov. A two-time middleweight titleholder and UFC Hall of Fame inductee, Adesanya holds statement wins over Alex Pereira, Paulo Costa, and Robert Whittaker, and headlines in Riyadh for the second consecutive event. Across the Octagon, Magomedov enters off consecutive wins over Michel Pereira and Marc-Andre Barriault, holding a 6-1 record under the UFC banner and seeking the biggest win of his career.</desc>
+    <title lang="en">UFC Fight Night - Adesanya vs Kopylov - Main</title>
+    <desc lang="en">Due to a late change in the fight card, Israel Adesanya will now face Roman Kopylov following Shara Magomedov's withdrawal due to illness. The co-main event will feature Ian Machado Garry taking on former Bellator champion Yaroslav Amosov.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217015500 +0000" stop="20261217020000 +0000" channel="unifisports1.unifitv">
@@ -15235,7 +15239,7 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217020000 +0000" stop="20261217042500 +0000" channel="unifisports1.unifitv">
-    <title lang="en">TM ISTAF World Cup 2026 - SEMI-FINALS 1 - MALAYSIA vs INDONESIA - (TEAM)</title>
+    <title lang="en">TM ISTAF World Cup 2026 - Group - MYANMAR vs MALAYSIA - (TEAM)</title>
     <desc lang="en">The ISTAF Sepaktakraw World Cup 2026 marks the official return of the Sepaktakraw World Cup to Malaysia, reaffirming the nation's historic and enduring role in the global development of the sport. This prestigious championship will be held from 16 to 23 May 2026 in Kuala Lumpur, Malaysia.</desc>
     <category lang="en">Sports</category>
   </programme>
@@ -15245,7 +15249,7 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261217043000 +0000" stop="20261217055500 +0000" channel="unifisports1.unifitv">
-    <title lang="en">TM ISTAF World Cup 2026 - FINAL - INDIA vs MALAYSIA - (QUADRANT)</title>
+    <title lang="en">TM ISTAF World Cup 2026 - Group- KOREA vs MALAYSIA- (QUADRANT)</title>
     <desc lang="en">The ISTAF Sepaktakraw World Cup 2026 marks the official return of the Sepaktakraw World Cup to Malaysia, reaffirming the nation's historic and enduring role in the global development of the sport. This prestigious championship will be held from 16 to 23 May 2026 in Kuala Lumpur, Malaysia.</desc>
     <category lang="en">Sports</category>
   </programme>
@@ -15254,9 +15258,44 @@
     <desc lang="en">Some of the best goals from Miguel de las Cuevas during his time at Sporting Gijon.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261217060000 +0000" stop="20261217153000 +0000" channel="unifisports1.unifitv">
+  <programme start="20261217060000 +0000" stop="20261217083000 +0000" channel="unifisports1.unifitv">
     <title lang="en">UFC Reloaded - UFC 317: Topuria vs Oliveira</title>
     <desc lang="en">UFC International Fight Week 2025 concludes with a stacked card that features a highly anticipated bout between Brazilian superstar Charles Oliveira and undefeated former featherweight king Ilia Topuria for the vacant Lightweight crown. Plus Ajexandre Pantoja defends his flyweight belt against Kai Kara-France and much more on UFC Reloaded</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217083000 +0000" stop="20261217090000 +0000" channel="unifisports1.unifitv">
+    <title lang="en">Mencari Ramli Musim Ke - 3 - 7</title>
+    <desc lang="en">Mencari Ramli adalah program pencarian bakat bola sepak yang hebat. Program ini memberi peluang kepada bakat muda untuk merealisasikan impian mereka menjadi pemain bola sepak terbaik di peringkat kebangsaan dan antarabangsa. Program ini mencungkil bakat bola sepak anak-anak muda berusia bawah 14 tahun dan bawah 16 tahun.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217090000 +0000" stop="20261217093000 +0000" channel="unifisports1.unifitv">
+    <title lang="en">Sensasi Bola - 7</title>
+    <desc lang="en">Sensasi Bola merupakan satu program bual bicara berdurasi setengah jam bersama pemain bola sepak, selebriti, jurulatih dan peminat sebagai tetamu undangan setiap minggu. Antara topik menarik yang akan dikupas adalah isu mengenai bola sepak tempatan dan antarabangsa, temubual ekslusif bersama lagenda bola sepak, tips kesihatan serta isu semasa yang menjadi perbualan masa kini.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217093000 +0000" stop="20261217100000 +0000" channel="unifisports1.unifitv">
+    <title lang="en">UFC Fight Flashback - Usman vs. Covington 2</title>
+    <desc lang="en">UFC 268 was headlined by the heated rematch between welterweight king Kamaru “The Nigerian Nightmare” Usman and Colby “Chaos” Covington. Relive their incredible battle with enhanced replays and angles, new footage, and exclusive audio.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217100000 +0000" stop="20261217123000 +0000" channel="unifisports1.unifitv">
+    <title lang="en">UFC Reloaded - UFC 317: Topuria vs Oliveira</title>
+    <desc lang="en">UFC International Fight Week 2025 concludes with a stacked card that features a highly anticipated bout between Brazilian superstar Charles Oliveira and undefeated former featherweight king Ilia Topuria for the vacant Lightweight crown. Plus Ajexandre Pantoja defends his flyweight belt against Kai Kara-France and much more on UFC Reloaded</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217123000 +0000" stop="20261217132500 +0000" channel="unifisports1.unifitv">
+    <title lang="en">UFC Countdown - UFC 318: Holloway vs Poirier 3</title>
+    <desc lang="en">UFC 318 Countdown takes an inside look at the promotion's return to New Orleans, where lightweight Dustin “The Diamond” Poirier will enter the Octagon for the last time against the current BMF champion Max “Blessed” Holloway to end their trilogy</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217132500 +0000" stop="20261217133000 +0000" channel="unifisports1.unifitv">
+    <title lang="en">LALIGA TOP GOALS - MIGUEL DE LAS CUEVAS</title>
+    <desc lang="en">Some of the best goals from Miguel de las Cuevas during his time at Sporting Gijon.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261217133000 +0000" stop="20261217183000 +0000" channel="unifisports1.unifitv">
+    <title lang="en">UFC 335: Oliveira vs. Lopes - Main</title>
+    <desc lang="en">UFC closes out its 2026 campaign with a number event at T-Mobile Arena in Las Vegas, as UFC 335 features a BMF title fight between current champion and beloved fan favorite Charles “Do Bronxs” Oliveira and allaction Brazilian Diego Lopes. A former lightweight champion and perennial contender, Oliveira claimed the symbolic title with a unanimous decision win over Max Holloway in March and holds the record for most finishes and most submission wins in UFC history. A two-time title challenger at featherweight, Lopes makes the move up a division and dives straight into the deep end in this clash with his compatriot Oliveira, looking to harness the electric skills that produced recent stoppage wins over Steve Garcia and Jean Silva.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261216154200 +0000" stop="20261216165200 +0000" channel="unknown.unifitv">
