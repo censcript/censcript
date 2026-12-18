@@ -685,9 +685,6 @@
 <programme start="20261218003000 +0000" stop="20261218023000 +0000" channel="RTV.vision">
 <title>SpongeBob SquarePants</title>
 </programme>
-<programme start="20261218023000 +0000" stop="20261218030000 +0000" channel="RTV.vision">
-<title>Lego City No Limits Max</title>
-</programme>
 <programme start="20261218030000 +0000" stop="20261218040000 +0000" channel="RTV.vision">
 <title>Adit Sopo Jarwo</title>
 </programme>
@@ -1468,20 +1465,11 @@
 <programme start="20261218010000 +0000" stop="20261218013000 +0000" channel="TVRI.vision">
 <title>Langkah Nyata</title>
 </programme>
-<programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="TVRI.vision">
-<title>Jawara Tani</title>
-</programme>
 <programme start="20261218020000 +0000" stop="20261218020300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
 </programme>
-<programme start="20261218020300 +0000" stop="20261218023000 +0000" channel="TVRI.vision">
-<title>Jawara Tani</title>
-</programme>
 <programme start="20261218023000 +0000" stop="20261218023300 +0000" channel="TVRI.vision">
 <title>Extra Time Cinta, Ep 2</title>
-</programme>
-<programme start="20261218023300 +0000" stop="20261218030000 +0000" channel="TVRI.vision">
-<title>Mimbar Agama Khonghucu</title>
 </programme>
 <programme start="20261218030000 +0000" stop="20261218030300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
@@ -1497,4 +1485,16 @@
 </programme>
 <programme start="20261218040000 +0000" stop="20261218040300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
+</programme>
+<programme start="20261218040300 +0000" stop="20261218043000 +0000" channel="TVRI.vision">
+<title>Masjid Dunia</title>
+</programme>
+<programme start="20261218043000 +0000" stop="20261218050000 +0000" channel="TVRI.vision">
+<title>Langkah Nyata</title>
+</programme>
+<programme start="20261218050000 +0000" stop="20261218053000 +0000" channel="TVRI.vision">
+<title>Salat Jumat</title>
+</programme>
+<programme start="20261218053000 +0000" stop="20261218055700 +0000" channel="TVRI.vision">
+<title>Salat Jumat</title>
 </programme>

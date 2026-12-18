@@ -4711,22 +4711,19 @@
 <programme start="20261218130000 +0000" stop="20261218130500 +0000" channel="iNews.mncvision">
     <title>iNews Terkini (L)</title>
 </programme>
-<programme start="20261218130500 +0000" stop="20261218133000 +0000" channel="iNews.mncvision">
-    <title>iNews Room (L)</title>
-</programme>
-<programme start="20261218133000 +0000" stop="20261218140000 +0000" channel="iNews.mncvision">
+<programme start="20261218130500 +0000" stop="20261218140000 +0000" channel="iNews.mncvision">
     <title>iNews Prime (L)</title>
 </programme>
 <programme start="20261218140000 +0000" stop="20261218140500 +0000" channel="iNews.mncvision">
     <title>iNews Update (L)</title>
 </programme>
-<programme start="20261218140500 +0000" stop="20261218150000 +0000" channel="iNews.mncvision">
-    <title>iNews Prime (L)</title>
+<programme start="20261218140500 +0000" stop="20261218152000 +0000" channel="iNews.mncvision">
+    <title>The Prime Show</title>
 </programme>
-<programme start="20261218150000 +0000" stop="20261218151000 +0000" channel="iNews.mncvision">
+<programme start="20261218152000 +0000" stop="20261218153000 +0000" channel="iNews.mncvision">
     <title>Breaking Goals (L)</title>
 </programme>
-<programme start="20261218151000 +0000" stop="20261218160000 +0000" channel="iNews.mncvision">
+<programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="iNews.mncvision">
     <title>Breaking News (L)</title>
 </programme>
 <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="iNews.mncvision">
@@ -4807,22 +4804,19 @@
 <programme start="20261218130000 +0000" stop="20261218130500 +0000" channel="iNews HD.mncvision">
     <title>iNews Terkini (L)</title>
 </programme>
-<programme start="20261218130500 +0000" stop="20261218133000 +0000" channel="iNews HD.mncvision">
-    <title>iNews Room (L)</title>
-</programme>
-<programme start="20261218133000 +0000" stop="20261218140000 +0000" channel="iNews HD.mncvision">
+<programme start="20261218130500 +0000" stop="20261218140000 +0000" channel="iNews HD.mncvision">
     <title>iNews Prime (L)</title>
 </programme>
 <programme start="20261218140000 +0000" stop="20261218140500 +0000" channel="iNews HD.mncvision">
     <title>iNews Update (L)</title>
 </programme>
-<programme start="20261218140500 +0000" stop="20261218150000 +0000" channel="iNews HD.mncvision">
-    <title>iNews Prime (L)</title>
+<programme start="20261218140500 +0000" stop="20261218152000 +0000" channel="iNews HD.mncvision">
+    <title>The Prime Show</title>
 </programme>
-<programme start="20261218150000 +0000" stop="20261218151000 +0000" channel="iNews HD.mncvision">
+<programme start="20261218152000 +0000" stop="20261218153000 +0000" channel="iNews HD.mncvision">
     <title>Breaking Goals (L)</title>
 </programme>
-<programme start="20261218151000 +0000" stop="20261218160000 +0000" channel="iNews HD.mncvision">
+<programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="iNews HD.mncvision">
     <title>Breaking News (L)</title>
 </programme>
 <programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="iNews HD.mncvision">
