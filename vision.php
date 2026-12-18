@@ -104,7 +104,7 @@
 <title>Upin dan Ipin (MNCTV)</title>
 </programme>
 <programme start="20261219063000 +0000" stop="20261219080000 +0000" channel="MNCTV.vision">
-<title>Harimau Putih Terikat Cinta</title>
+<title>Harimau Putih...: Seta &amp; Aurel</title>
 </programme>
 <programme start="20261219080000 +0000" stop="20261219103000 +0000" channel="MNCTV.vision">
 <title>Upin dan Ipin (MNCTV)</title>
@@ -188,7 +188,7 @@
 <title>iNews Siang (L)</title>
 </programme>
 <programme start="20261218060000 +0000" stop="20261218064500 +0000" channel="iNews.vision">
-<title>Pertempuran 5 Hari Semarang</title>
+<title>Sang Pahlawan</title>
 </programme>
 <programme start="20261218064500 +0000" stop="20261218080000 +0000" channel="iNews.vision">
 <title>Breaking News (Inews)</title>
@@ -208,23 +208,20 @@
 <programme start="20261218130000 +0000" stop="20261218130500 +0000" channel="iNews.vision">
 <title>iNews Terkini (L)</title>
 </programme>
-<programme start="20261218130500 +0000" stop="20261218133000 +0000" channel="iNews.vision">
-<title>iNews Room (L)</title>
-</programme>
-<programme start="20261218133000 +0000" stop="20261218140000 +0000" channel="iNews.vision">
+<programme start="20261218130500 +0000" stop="20261218140000 +0000" channel="iNews.vision">
 <title>iNews Prime (L)</title>
 </programme>
 <programme start="20261218140000 +0000" stop="20261218140500 +0000" channel="iNews.vision">
 <title>iNews Update (L)</title>
 </programme>
-<programme start="20261218140500 +0000" stop="20261218150000 +0000" channel="iNews.vision">
-<title>iNews Prime (L)</title>
+<programme start="20261218140500 +0000" stop="20261218152000 +0000" channel="iNews.vision">
+<title>The Prime Show (iNews)</title>
 </programme>
-<programme start="20261218150000 +0000" stop="20261218151000 +0000" channel="iNews.vision">
+<programme start="20261218152000 +0000" stop="20261218153000 +0000" channel="iNews.vision">
 <title>Breaking Goals (L)</title>
 </programme>
-<programme start="20261218151000 +0000" stop="20261218160000 +0000" channel="iNews.vision">
-<title>Breaking News (Inews)</title>
+<programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="iNews.vision">
+<title>Breaking News (L)</title>
 </programme>
 <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="iNews.vision">
 <title>iNews Files</title>
@@ -277,10 +274,10 @@
 <programme start="20261219025000 +0000" stop="20261219055500 +0000" channel="iNews.vision">
 <title>iNews</title>
 </programme>
-<programme start="20261219055500 +0000" stop="20261219090000 +0000" channel="iNews.vision">
+<programme start="20261219055500 +0000" stop="20261219083000 +0000" channel="iNews.vision">
 <title>iNews</title>
 </programme>
-<programme start="20261219090000 +0000" stop="20261219094500 +0000" channel="iNews.vision">
+<programme start="20261219083000 +0000" stop="20261219094500 +0000" channel="iNews.vision">
 <title>Realita (L)</title>
 </programme>
 <programme start="20261219094500 +0000" stop="20261219120000 +0000" channel="iNews.vision">
@@ -619,9 +616,6 @@
 <programme start="20261217230000 +0000" stop="20261218023000 +0000" channel="ANTV.vision">
 <title>Radha Mohan</title>
 </programme>
-<programme start="20261218023000 +0000" stop="20261218060000 +0000" channel="ANTV.vision">
-<title>Main Hoon Na</title>
-</programme>
 <programme start="20261218060000 +0000" stop="20261218070000 +0000" channel="ANTV.vision">
 <title>Mannat</title>
 </programme>
@@ -788,103 +782,106 @@
 <title>SpongeBob SquarePants</title>
 </programme>
 <programme start="20261217233000 +0000" stop="20261218013000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Apa Kabar Indonesia Pagi</title>
 </programme>
-<programme start="20261218013000 +0000" stop="20261218023000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="TVOne.vision">
+<title>Hidup Sehat</title>
 </programme>
-<programme start="20261218023000 +0000" stop="20261218030000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<programme start="20261218020000 +0000" stop="20261218023000 +0000" channel="TVOne.vision">
+<title>Inspirasi Pagi</title>
 </programme>
-<programme start="20261218030000 +0000" stop="20261218040000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<programme start="20261218023000 +0000" stop="20261218040000 +0000" channel="TVOne.vision">
+<title>Apa Kabar Indonesia Pagi</title>
 </programme>
 <programme start="20261218040000 +0000" stop="20261218053000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Kabar Siang (L)</title>
 </programme>
 <programme start="20261218053000 +0000" stop="20261218070000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Apa Kabar Indonesia Siang</title>
 </programme>
-<programme start="20261218070000 +0000" stop="20261218073000 +0000" channel="TVOne.vision">
-<title>TV One</title>
-</programme>
-<programme start="20261218073000 +0000" stop="20261218080000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<programme start="20261218070000 +0000" stop="20261218080000 +0000" channel="TVOne.vision">
+<title>Breaking News</title>
 </programme>
 <programme start="20261218080000 +0000" stop="20261218090000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Kabar Merah Putih</title>
 </programme>
 <programme start="20261218090000 +0000" stop="20261218110000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Kabar Petang</title>
 </programme>
 <programme start="20261218110000 +0000" stop="20261218130000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Apa Kabar Indonesia Malam</title>
 </programme>
 <programme start="20261218130000 +0000" stop="20261218140000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Kabar Utama 2</title>
 </programme>
 <programme start="20261218140000 +0000" stop="20261218150000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>One On One</title>
 </programme>
 <programme start="20261218150000 +0000" stop="20261218153000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Kabar Arena Malam</title>
 </programme>
 <programme start="20261218153000 +0000" stop="20261218163000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Kabar Utama 2</title>
 </programme>
 <programme start="20261218163000 +0000" stop="20261218180000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Kabar Petang</title>
 </programme>
 <programme start="20261218180000 +0000" stop="20261218193000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Apa Kabar Indonesia Malam</title>
 </programme>
-<programme start="20261218193000 +0000" stop="20261218201000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<programme start="20261218193000 +0000" stop="20261218201500 +0000" channel="TVOne.vision">
+<title>Kabar Utama 2</title>
 </programme>
-<programme start="20261218201000 +0000" stop="20261218204000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<programme start="20261218201500 +0000" stop="20261218204500 +0000" channel="TVOne.vision">
+<title>Kabar Merah Putih</title>
 </programme>
-<programme start="20261218204000 +0000" stop="20261218210000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<programme start="20261218204500 +0000" stop="20261218211500 +0000" channel="TVOne.vision">
+<title>Kabar Arena Pagi 2</title>
 </programme>
-<programme start="20261218210000 +0000" stop="20261218230000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<programme start="20261218211500 +0000" stop="20261218230000 +0000" channel="TVOne.vision">
+<title>Kabar Pagi</title>
 </programme>
 <programme start="20261218230000 +0000" stop="20261218233000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Kabar Arena Pagi 2</title>
 </programme>
-<programme start="20261218233000 +0000" stop="20261219013000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<programme start="20261218233000 +0000" stop="20261219010000 +0000" channel="TVOne.vision">
+<title>Apa Kabar Indonesia Pagi</title>
 </programme>
-<programme start="20261219013000 +0000" stop="20261219023000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<programme start="20261219010000 +0000" stop="20261219013000 +0000" channel="TVOne.vision">
+<title>Inspirasi Pagi</title>
+</programme>
+<programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="TVOne.vision">
+<title>Inspirasi Pagi</title>
+</programme>
+<programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="TVOne.vision">
+<title>Kabar Utama 2</title>
 </programme>
 <programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Benang Merah 2</title>
 </programme>
-<programme start="20261219030000 +0000" stop="20261219040000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<programme start="20261219030000 +0000" stop="20261219033000 +0000" channel="TVOne.vision">
+<title>Pesona Nusantara</title>
+</programme>
+<programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="TVOne.vision">
+<title>Bukan Jalan-Jalan Biasa</title>
 </programme>
 <programme start="20261219040000 +0000" stop="20261219053000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Kabar Siang (L)</title>
 </programme>
 <programme start="20261219053000 +0000" stop="20261219070000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Damai Indonesiaku</title>
 </programme>
-<programme start="20261219070000 +0000" stop="20261219073000 +0000" channel="TVOne.vision">
-<title>TV One</title>
-</programme>
-<programme start="20261219073000 +0000" stop="20261219080000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="TVOne.vision">
+<title>Fakta</title>
 </programme>
 <programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Apa Kabar Indonesia Akhir Pekan</title>
 </programme>
 <programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Kabar Petang</title>
 </programme>
 <programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="TVOne.vision">
-<title>TV One</title>
+<title>Apa Kabar Indonesia Malam</title>
 </programme>
 <programme start="20261218000000 +0000" stop="20261218023000 +0000" channel="Kompas TV.vision">
 <title>Sapa Indonesia Pagi</title>
@@ -1497,4 +1494,7 @@
 </programme>
 <programme start="20261218053000 +0000" stop="20261218055700 +0000" channel="TVRI.vision">
 <title>Salat Jumat</title>
+</programme>
+<programme start="20261218055700 +0000" stop="20261218060000 +0000" channel="TVRI.vision">
+<title>Extra Time Cinta, Ep 4</title>
 </programme>

@@ -2285,7 +2285,7 @@
     <title>BBC News</title>
 </programme>
 <programme start="20261218013000 +0000" stop="20261218020000 +0000" channel="BBC_News_24.virginmediatv">
-    <title>The Interface</title>
+    <title>The Interface - Your Gadgets Are Listening. Now What?</title>
 </programme>
 <programme start="20261218020000 +0000" stop="20261218023000 +0000" channel="BBC_News_24.virginmediatv">
     <title>Newsday</title>
@@ -4337,7 +4337,7 @@
     <title>TNT Sports Cricket Reload - India v Sri Lanka: 2nd ODI</title>
 </programme>
 <programme start="20261218130000 +0000" stop="20261218163000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
-    <title>Live: Scottish Open Snooker - Quarter-Final</title>
+    <title>Live: Scottish Open Snooker - Quarter-Final: Zhou Yuelong v Kyren Wilson</title>
 </programme>
 <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
     <title>Premier League Stories - Hall of Fame</title>
@@ -4421,7 +4421,7 @@
     <title>The Breakdown</title>
 </programme>
 <programme start="20261218140000 +0000" stop="20261218181500 +0000" channel="TNT_Sports_3_HD.virginmediatv">
-    <title>Live: International League T20 - Qualifier 2: TBA v TBA</title>
+    <title>Live: International League T20 - Qualifier 2: Gulf Giants v Dubai Capitals</title>
 </programme>
 <programme start="20261217233000 +0000" stop="20261218003000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
     <title>Mass Participation - Cape to Cape</title>

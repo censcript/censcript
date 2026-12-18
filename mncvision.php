@@ -6086,7 +6086,7 @@
     <title>DMD Panggung Rezeki</title>
 </programme>
 <programme start="20261217213000 +0000" stop="20261217223000 +0000" channel="Music TV.mncvision">
-    <title>K-Hits Special BTS</title>
+    <title>K-Hits Spc. BTS</title>
 </programme>
 <programme start="20261217223000 +0000" stop="20261217233000 +0000" channel="Music TV.mncvision">
     <title>Juke Box</title>
@@ -6116,7 +6116,7 @@
     <title>Godain</title>
 </programme>
 <programme start="20261218110000 +0000" stop="20261218120000 +0000" channel="Music TV.mncvision">
-    <title>Made In India</title>
+    <title>After Office</title>
 </programme>
 <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="Music TV.mncvision">
     <title>Juke Box</title>
@@ -6137,7 +6137,7 @@
     <title>DMD Panggung Rezeki</title>
 </programme>
 <programme start="20261217213000 +0000" stop="20261217223000 +0000" channel="Music TV HD.mncvision">
-    <title>K-Hits Special BTS</title>
+    <title>K-Hits Spc. BTS</title>
 </programme>
 <programme start="20261217223000 +0000" stop="20261217233000 +0000" channel="Music TV HD.mncvision">
     <title>Juke Box</title>
@@ -6167,7 +6167,7 @@
     <title>Godain</title>
 </programme>
 <programme start="20261218110000 +0000" stop="20261218120000 +0000" channel="Music TV HD.mncvision">
-    <title>Made In India</title>
+    <title>After Office</title>
 </programme>
 <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="Music TV HD.mncvision">
     <title>Juke Box</title>
@@ -6377,7 +6377,7 @@
     <title>Direct Talk</title>
 </programme>
 <programme start="20261218114300 +0000" stop="20261218115500 +0000" channel="NHK World.mncvision">
-    <title>Impacts</title>
+    <title>Impacts: Climates Change...</title>
 </programme>
 <programme start="20261218115500 +0000" stop="20261218120000 +0000" channel="NHK World.mncvision">
     <title>Chatroom Japan</title>
