@@ -4186,7 +4186,7 @@
 <programme start="20261218163000 +0000" stop="20261218171500 +0000" channel="Racing_UK.virginmediatv">
     <title>The Friday Club</title>
 </programme>
-<programme start="20261218171500 +0000" stop="20261218201500 +0000" channel="Racing_UK.virginmediatv">
+<programme start="20261218171500 +0000" stop="20261218203000 +0000" channel="Racing_UK.virginmediatv">
     <title>The Friday Club</title>
 </programme>
 <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="Racing_TV_HD.virginmediatv">
@@ -4210,7 +4210,7 @@
 <programme start="20261218163000 +0000" stop="20261218171500 +0000" channel="Racing_TV_HD.virginmediatv">
     <title>The Friday Club</title>
 </programme>
-<programme start="20261218171500 +0000" stop="20261218201500 +0000" channel="Racing_TV_HD.virginmediatv">
+<programme start="20261218171500 +0000" stop="20261218203000 +0000" channel="Racing_TV_HD.virginmediatv">
     <title>The Friday Club</title>
 </programme>
 <programme start="20261217233000 +0000" stop="20261218010000 +0000" channel="MUTV.virginmediatv">

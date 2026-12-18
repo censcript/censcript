@@ -451,10 +451,9 @@
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/2DicXacjh5pfT-v7riq6wvGIrJw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5494063/6e9e56.png"/>
   </programme>
-  <programme channel="205" start="20261217193000 +0000" stop="20261217210000 +0000">
-    <title lang="id">Mega Film Asia: Fight Back To School Ii</title>
-    <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/pGKsKpnE6pG168ArB6OJpnl5QpU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5494064/93f671.png"/>
+  <programme channel="205" start="20261217193000 +0000" stop="20261217210400 +0000">
+    <title lang="id">Mega Series Action Asia : The First Sword of Wudang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
   <programme channel="205" start="20261217210400 +0000" stop="20261217212700 +0000">
     <title lang="id">Pintu Pintu Syurga</title>
@@ -526,25 +525,24 @@
     <desc lang="id">Bri Super League 2026/27</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261218162100 +0000" stop="20261218180000 +0000">
+  <programme channel="205" start="20261218162100 +0000" stop="20261218181900 +0000">
     <title lang="id">Mega Film Asia: Once Upon A Time In China V</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/Tcta3sYvAbXdIn5hr5iOYKa_V4Y=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5494070/15c419.png"/>
   </programme>
-  <programme channel="205" start="20261218162100 +0000" stop="20261218180000 +0000">
+  <programme channel="205" start="20261218162100 +0000" stop="20261218181900 +0000">
     <title lang="id">Mega Film Asia: Once Upon A Time In China V</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/Tcta3sYvAbXdIn5hr5iOYKa_V4Y=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5494070/15c419.png"/>
   </programme>
-  <programme channel="205" start="20261218180000 +0000" stop="20261218200000 +0000">
-    <title lang="id">Mega Film Asia: Cruel War</title>
+  <programme channel="205" start="20261218181900 +0000" stop="20261218200000 +0000">
+    <title lang="id">Mega Film Asia: God of Gamblers</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cAX-KK1Eu3Bn1RL8npgB4cYOg4E=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5494071/437093.png"/>
   </programme>
   <programme channel="205" start="20261218200000 +0000" stop="20261218213000 +0000">
-    <title lang="id">Mega Film Asia: God Of Gambler</title>
-    <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/kCHitGWxKWdJ9rhV6LcE61FygSs=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5494072/0fd11a.png"/>
+    <title lang="id">Mega Series Action Asia : The First Sword of Mudang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
   <programme channel="205" start="20261218213000 +0000" stop="20261218230000 +0000">
     <title lang="id">Fokus Pagi</title>
@@ -601,29 +599,28 @@
     <desc lang="id">Mega Series Terbaru Raden Rakha Dan Basmalah Gralind Di Indosiar Merangkai Kisah Indah Tayang Setiap Hari, Mulai Senin, 14 Juli 2025 Pukul 17:00 Wib. Kisah Derita Mutiara Yang Mencari Orangtua Kandungnya Karena Sewaktu Bayi Ditukar Oleh Ibu Angkatnya. Nasib Membawa Dirinya Bertemu Dengan Keluarga Yang Tanpa Dia Ketahui Adalah Orangtua Kandungnya Dan Juga Bertemu Kenzo. Apakah Kenzo Dan Mutiara Akan Berjodoh? Dibintangi Raden Rakha, Basmalah Gralind, Panji Saputra, Tsania Marwa, Gita Sinaga, Vayala Maulidina, Washifa, Haura Lathifa, Dan Emiliano Cortizo. Saksikan Mega Series Terbaru Indosiar : Merangkai Kisah Indah, Tayang Setiap Hari, Mulai Senin, 14 Juli 2025 Pukul 17:00 WIB Hanya Di Indosiar.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/WIl2jiaTLEzHnNAo61AGzfdEXh8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/389747/fc3ce1.jpg"/>
   </programme>
-  <programme channel="205" start="20261219120000 +0000" stop="20261219160000 +0000">
+  <programme channel="205" start="20261219120000 +0000" stop="20261219170000 +0000">
     <title lang="id">Bintang Pantura 2026: Mas Koplo</title>
     <desc lang="id">Ajang pencarian bakat penyanyi dangdut, koplo, campursari, hingga keroncong dari berbagai daerah di Indonesia.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/HTTXORuSk6vgRgX9q0rv0AS_IAY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501147/b3d639.jpg"/>
   </programme>
-  <programme channel="205" start="20261219160000 +0000" stop="20261219180000 +0000">
-    <title lang="id">Mega Film Asia: High Risk</title>
+  <programme channel="205" start="20261219120000 +0000" stop="20261219170000 +0000">
+    <title lang="id">Bintang Pantura 2026: Mas Koplo</title>
+    <desc lang="id">Ajang pencarian bakat penyanyi dangdut, koplo, campursari, hingga keroncong dari berbagai daerah di Indonesia.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/HTTXORuSk6vgRgX9q0rv0AS_IAY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501147/b3d639.jpg"/>
+  </programme>
+  <programme channel="205" start="20261219170000 +0000" stop="20261219183000 +0000">
+    <title lang="id">Mega Film Asia: The Comeback</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/qLDATmoNTrbSrx_MY-OrlFuSumU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5494081/47a717.png"/>
   </programme>
-  <programme channel="205" start="20261219160000 +0000" stop="20261219180000 +0000">
-    <title lang="id">Mega Film Asia: High Risk</title>
-    <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/qLDATmoNTrbSrx_MY-OrlFuSumU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5494081/47a717.png"/>
-  </programme>
-  <programme channel="205" start="20261219180000 +0000" stop="20261219193000 +0000">
-    <title lang="id">Mega Film Asia: Butterfly &amp; Sword</title>
+  <programme channel="205" start="20261219183000 +0000" stop="20261219200000 +0000">
+    <title lang="id">Mega Film Asia: To Live Through Death</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261219193000 +0000" stop="20261219213000 +0000">
-    <title lang="id">Mega Film Asia: God Of Gambler Iii</title>
-    <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
+  <programme channel="205" start="20261219200000 +0000" stop="20261219213000 +0000">
+    <title lang="id">Mega Series Action Asia : The First Sword of Wudang</title>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
   <programme channel="205" start="20261219213000 +0000" stop="20261219230000 +0000">
@@ -768,22 +765,22 @@
     <desc lang="id">Nonton streaming pertandingan seru Putra: Ben Mboy United VC vs Bimantara Muda Bali Jaya - Livoli Divisi 1. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/8qD6t5M-X4ZgROboRdhLoOu6Cig=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5497992/aafbf1.jpg"/>
   </programme>
-  <programme channel="206" start="20261218154600 +0000" stop="20261218170000 +0000">
+  <programme channel="206" start="20261218154600 +0000" stop="20261218171800 +0000">
     <title lang="id">Aluron CMC Warta Zawiercie vs Ziraat Bankkart : FIVB Club World Championship Men (Delay)</title>
     <desc lang="id">FIVB CLUB WORLD CHAMPIONSHIP MEN (DELAY)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261218154600 +0000" stop="20261218170000 +0000">
+  <programme channel="206" start="20261218154600 +0000" stop="20261218171800 +0000">
     <title lang="id">Aluron CMC Warta Zawiercie vs Ziraat Bankkart : FIVB Club World Championship Men (Delay)</title>
     <desc lang="id">FIVB CLUB WORLD CHAMPIONSHIP MEN (DELAY)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261218170000 +0000" stop="20261218190000 +0000">
+  <programme channel="206" start="20261218171800 +0000" stop="20261218185900 +0000">
     <title lang="id">Ziraat Bankkart vs Foolad Sirjan Iranian : FIVB Club World Championship Men (Delay)</title>
     <desc lang="id">FIVB CLUB WORLD CHAMPIONSHIP MEN (DELAY)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261218190000 +0000" stop="20261218203000 +0000">
+  <programme channel="206" start="20261218185900 +0000" stop="20261218203000 +0000">
     <title lang="id">Aluron CMC Warta Zawiercie vs Volei Renata : FIVB Club World Championship Men (Delay)</title>
     <desc lang="id">FIVB CLUB WORLD CHAMPIONSHIP MEN (DELAY)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
@@ -15359,12 +15356,17 @@
     <desc lang="id">A tightly packed look-ahead to the forthcoming match round with a mix of player interviews and special features.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
   </programme>
-  <programme channel="9353" start="20261219113000 +0000" stop="20261219200000 +0000">
+  <programme channel="9353" start="20261219113000 +0000" stop="20261219122500 +0000">
+    <title lang="id">Brentford V Newcastle United / Manchester City V Hull City (Goal Rush) / Liverpool V Tottenham Hotspur : Premier League Live Preview</title>
+    <desc lang="id">Premier League Live is our flagship programme, providing a fully wrapped studio show with debate, analysis and reaction from every Premier League matchday.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
+  </programme>
+  <programme channel="9353" start="20261219122500 +0000" stop="20261219200000 +0000">
     <title lang="id">Brentford V Newcastle United / Manchester City V Hull City (Goal Rush) / Liverpool V Tottenham Hotspur : Premier League LIVE</title>
     <desc lang="id">Premier League Live is our flagship programme, providing a fully wrapped studio show with debate, analysis and reaction from every Premier League matchday.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
   </programme>
-  <programme channel="9353" start="20261219113000 +0000" stop="20261219200000 +0000">
+  <programme channel="9353" start="20261219122500 +0000" stop="20261219200000 +0000">
     <title lang="id">Brentford V Newcastle United / Manchester City V Hull City (Goal Rush) / Liverpool V Tottenham Hotspur : Premier League LIVE</title>
     <desc lang="id">Premier League Live is our flagship programme, providing a fully wrapped studio show with debate, analysis and reaction from every Premier League matchday.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
