@@ -2665,8 +2665,11 @@
 <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="CNN_HD.virginmediatv">
     <title>Connect the World</title>
 </programme>
-<programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="CNN_HD.virginmediatv">
+<programme start="20261218160000 +0000" stop="20261218163000 +0000" channel="CNN_HD.virginmediatv">
     <title>One World With Zain Asher</title>
+</programme>
+<programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="CNN_HD.virginmediatv">
+    <title>CNN Creators</title>
 </programme>
 <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="CNN_HD.virginmediatv">
     <title>One World With Zain Asher</title>
@@ -4244,7 +4247,7 @@
     <title>The United Archives - 2014/15: Arsenal v Manchester United</title>
 </programme>
 <programme start="20261218123000 +0000" stop="20261218124500 +0000" channel="MUTV.virginmediatv">
-    <title>The United Archives - 2017/18: Arsenal v Manchester United</title>
+    <title>Manager&#039;s Press Conference - Uncut: Press Conference: Arsenal (A)</title>
 </programme>
 <programme start="20261218124500 +0000" stop="20261218130000 +0000" channel="MUTV.virginmediatv">
     <title>Top 20 Goals - Arsenal</title>
@@ -4253,37 +4256,43 @@
     <title>Premier League Highlights - Arsenal v Manchester United</title>
 </programme>
 <programme start="20261218133000 +0000" stop="20261218140000 +0000" channel="MUTV.virginmediatv">
-    <title>All the Goals - Robin van Persie</title>
+    <title>The Official United Podcast - Inside Carrington - Patrick Dorgu</title>
 </programme>
-<programme start="20261218140000 +0000" stop="20261218143000 +0000" channel="MUTV.virginmediatv">
-    <title>Premier League Highlights - Manchester United v Coventry City</title>
+<programme start="20261218140000 +0000" stop="20261218141500 +0000" channel="MUTV.virginmediatv">
+    <title>Manager&#039;s Press Conference - Uncut: Press Conference: Arsenal (A)</title>
 </programme>
-<programme start="20261218143000 +0000" stop="20261218150000 +0000" channel="MUTV.virginmediatv">
-    <title>Under 18 Premier League - Highlights: Manchester United U18 v Sunderland U18</title>
+<programme start="20261218141500 +0000" stop="20261218143000 +0000" channel="MUTV.virginmediatv">
+    <title>The United Archives - 2017/18: Arsenal v Manchester United</title>
 </programme>
-<programme start="20261218150000 +0000" stop="20261218151500 +0000" channel="MUTV.virginmediatv">
+<programme start="20261218143000 +0000" stop="20261218144500 +0000" channel="MUTV.virginmediatv">
     <title>Top 20 Goals - Arsenal</title>
 </programme>
-<programme start="20261218151500 +0000" stop="20261218153000 +0000" channel="MUTV.virginmediatv">
-    <title>Manager&#039;s Press Conference - Uncut: Press Conference: Arsenal (A)</title>
+<programme start="20261218144500 +0000" stop="20261218150000 +0000" channel="MUTV.virginmediatv">
+    <title>Player Spotlight - Terland: Being a fan</title>
+</programme>
+<programme start="20261218150000 +0000" stop="20261218153000 +0000" channel="MUTV.virginmediatv">
+    <title>Under 18 Premier League - Highlights: Manchester United U18 v Sunderland U18</title>
 </programme>
 <programme start="20261218153000 +0000" stop="20261218160000 +0000" channel="MUTV.virginmediatv">
-    <title>All the Goals - Premier League Free-Kicks</title>
+    <title>FA Women&#039;s League Cup - Highlights: Newcastle United v Manchester United</title>
 </programme>
 <programme start="20261218160000 +0000" stop="20261218161500 +0000" channel="MUTV.virginmediatv">
-    <title>The United Archives - 1984/85: Arsenal v Manchester United</title>
+    <title>Manager&#039;s Press Conference - Uncut: Press Conference: Arsenal (A)</title>
 </programme>
 <programme start="20261218161500 +0000" stop="20261218163000 +0000" channel="MUTV.virginmediatv">
-    <title>Manager&#039;s Press Conference - Uncut: Press Conference: Arsenal (A)</title>
+    <title>The United Archives - 1984/85: Arsenal v Manchester United</title>
 </programme>
 <programme start="20261218163000 +0000" stop="20261218170000 +0000" channel="MUTV.virginmediatv">
     <title>The United Archives - 1996/97: Arsenal v Manchester United</title>
 </programme>
 <programme start="20261218170000 +0000" stop="20261218173000 +0000" channel="MUTV.virginmediatv">
-    <title>The United Archives - Arsenal v Manchester United 09/10</title>
+    <title>The Official United Podcast - Inside Carrington - Patrick Dorgu</title>
 </programme>
-<programme start="20261218173000 +0000" stop="20261218180000 +0000" channel="MUTV.virginmediatv">
-    <title>The United Archives - 2011/12: Arsenal v Manchester United</title>
+<programme start="20261218173000 +0000" stop="20261218174500 +0000" channel="MUTV.virginmediatv">
+    <title>Manager&#039;s Press Conference - Uncut: Press Conference: Arsenal (A)</title>
+</programme>
+<programme start="20261218174500 +0000" stop="20261218180000 +0000" channel="MUTV.virginmediatv">
+    <title>Top 20 Goals - Arsenal</title>
 </programme>
 <programme start="20261218000000 +0000" stop="20261218003000 +0000" channel="Sky_Sports_F1_HD.virginmediatv">
     <title>30 Years of the PDC World Championships - Gary Anderson: Back2Back Championshop</title>

@@ -625,17 +625,8 @@
 <programme start="20261218083000 +0000" stop="20261218101500 +0000" channel="ANTV.vision">
 <title>Sayali</title>
 </programme>
-<programme start="20261218101500 +0000" stop="20261218121500 +0000" channel="ANTV.vision">
-<title>Tutur Tinular 4</title>
-</programme>
 <programme start="20261218121500 +0000" stop="20261218131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
-</programme>
-<programme start="20261218131500 +0000" stop="20261218143000 +0000" channel="ANTV.vision">
-<title>Titisan Dewi Ular</title>
-</programme>
-<programme start="20261218143000 +0000" stop="20261218163000 +0000" channel="ANTV.vision">
-<title>Jiang Hu: The Triad Zone</title>
 </programme>
 <programme start="20261218163000 +0000" stop="20261218180000 +0000" channel="ANTV.vision">
 <title>Tumbal 97</title>
@@ -1497,4 +1488,13 @@
 </programme>
 <programme start="20261218055700 +0000" stop="20261218060000 +0000" channel="TVRI.vision">
 <title>Extra Time Cinta, Ep 4</title>
+</programme>
+<programme start="20261218060000 +0000" stop="20261218070000 +0000" channel="TVRI.vision">
+<title>Berita Siang</title>
+</programme>
+<programme start="20261218070000 +0000" stop="20261218070300 +0000" channel="TVRI.vision">
+<title>Info Terkini</title>
+</programme>
+<programme start="20261218075700 +0000" stop="20261218080000 +0000" channel="TVRI.vision">
+<title>Extra Time Cinta, Ep 5</title>
 </programme>
