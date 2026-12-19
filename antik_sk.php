@@ -607,10 +607,10 @@
   <programme start="20261220203000 +0000" stop="20261220231500 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Ostreľovač</title>
   </programme>
-  <programme start="20261220231500 +0000" stop="20261221013500 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261220231500 +0000" stop="20261221014000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Pád Bieleho domu</title>
   </programme>
-  <programme start="20261221013500 +0000" stop="20261221034500 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261221014000 +0000" stop="20261221034500 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Ostreľovač</title>
   </programme>
   <programme start="20261221034500 +0000" stop="20261221050000 +0000" channel="Markíza +1.webtv.sk">
@@ -628,13 +628,13 @@
   <programme start="20261221084000 +0000" stop="20261221100500 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Utajený šéf III (1)</title>
   </programme>
-  <programme start="20261221100500 +0000" stop="20261221110000 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261221100500 +0000" stop="20261221110500 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Rodinné prípady (65)</title>
   </programme>
-  <programme start="20261221110000 +0000" stop="20261221115500 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261221110500 +0000" stop="20261221120000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Rodinné prípady (4)</title>
   </programme>
-  <programme start="20261221115500 +0000" stop="20261221125500 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261221120000 +0000" stop="20261221125500 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Kobra 11 XVIII (1)</title>
   </programme>
   <programme start="20261221125500 +0000" stop="20261221140000 +0000" channel="Markíza +1.webtv.sk">
@@ -7924,8 +7924,149 @@
   <programme start="20261221224000 +0000" stop="20261221233000 +0000" channel="Spektrum Home.webtv.sk">
     <title lang="id">Kuchyně, nebo zahrada? I (1)</title>
   </programme>
-  <programme start="20261220223000 +0000" stop="20261221013000 +0000" channel="Fishing&Hunting.webtv.sk">
-    <title lang="id">Vampire - Ulov budoucnost!</title>
+  <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Inovace, kapři, pohodlí</title>
+  </programme>
+  <programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Tamás Csörgő - Rybolov z obytné lodi na řece Tisza (1)</title>
+  </programme>
+  <programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Tamás Csörgő - Rybolov z obytné lodi na řece Tisza (2)</title>
+  </programme>
+  <programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Krisztián Jankovich - Selektivní lov velkých parem na Dunaji</title>
+  </programme>
+  <programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Spektiv 2025 (1)</title>
+  </programme>
+  <programme start="20261221013000 +0000" stop="20261221020000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Spektiv 2025 (2)</title>
+  </programme>
+  <programme start="20261221020000 +0000" stop="20261221023000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Spektiv 2025 (3)</title>
+  </programme>
+  <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Fishmine V 7 Traun (1)</title>
+  </programme>
+  <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Fishmine V 7 Traun (2)</title>
+  </programme>
+  <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Malin Musatescu - Umělé nástrahy v období sucha (3)</title>
+  </programme>
+  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Viktor Takács - Píseční srnci (1)</title>
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Myslivecká kuchyně - Švédské tradiční masové kuličky Köttbullar</title>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Péter Pál Halmi - Cena soužití</title>
+  </programme>
+  <programme start="20261221053000 +0000" stop="20261221060000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Malin Musetescu - Štika a čaj</title>
+  </programme>
+  <programme start="20261221060000 +0000" stop="20261221063000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Kuchyně milovníků ryb - Losos a tykev</title>
+  </programme>
+  <programme start="20261221063000 +0000" stop="20261221070000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Krisztián Jankovich -Velcí candáti nádrže Palotás</title>
+  </programme>
+  <programme start="20261221070000 +0000" stop="20261221073000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">HodulaFishing - Letní přívlač na candáta s woblery (2)</title>
+  </programme>
+  <programme start="20261221073000 +0000" stop="20261221080000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Akademie přívlače - Lov pstruhů z kajaku</title>
+  </programme>
+  <programme start="20261221080000 +0000" stop="20261221083000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Modrý svět IV (5)</title>
+  </programme>
+  <programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Kde je ryba - 3. díl - Norsko - na stopě obřího pstruha</title>
+  </programme>
+  <programme start="20261221090000 +0000" stop="20261221093000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Cralusso - Inovativní method řešení</title>
+  </programme>
+  <programme start="20261221093000 +0000" stop="20261221100000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Souboj výrobců boiliesu</title>
+  </programme>
+  <programme start="20261221100000 +0000" stop="20261221103000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">XXII. FISHING AND HUNTING–ENERGOFISH–BAJCSHAL–OPTIC WORLD–STIGA společenské a mediální rybářské závody</title>
+  </programme>
+  <programme start="20261221103000 +0000" stop="20261221110000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Když přijde fronta - Lov velkých kaprů v Rakousku</title>
+  </programme>
+  <programme start="20261221110000 +0000" stop="20261221113000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Krisztián Jankovich - S gumovými rybičkami na candáty</title>
+  </programme>
+  <programme start="20261221113000 +0000" stop="20261221120000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Tamás Csörgő - Rybolov z obytné lodi na řece Tisza (1)</title>
+  </programme>
+  <programme start="20261221120000 +0000" stop="20261221123000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Tamás Csörgő - Rybolov z obytné lodi na řece Tisza (2)</title>
+  </programme>
+  <programme start="20261221123000 +0000" stop="20261221130000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Krisztián Jankovich - Selektivní lov velkých parem na Dunaji</title>
+  </programme>
+  <programme start="20261221130000 +0000" stop="20261221133000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Spektiv 2025 (1)</title>
+  </programme>
+  <programme start="20261221133000 +0000" stop="20261221140000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Spektiv 2025 (2)</title>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221143000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Spektiv 2025 (3)</title>
+  </programme>
+  <programme start="20261221143000 +0000" stop="20261221150000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Modrý svět VI Episode 4</title>
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221153000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Carp &amp; Queen</title>
+  </programme>
+  <programme start="20261221153000 +0000" stop="20261221160000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Spin &amp; Feeder</title>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221163000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Fishmine V 1. Hechtsee (1)</title>
+  </programme>
+  <programme start="20261221163000 +0000" stop="20261221170000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Fishmine V 1. Hechtsee (2)</title>
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221173000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Jezero Diana - Amur černý</title>
+  </programme>
+  <programme start="20261221173000 +0000" stop="20261221180000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Péter Pál Halmi - Uprostřed jihu (1)</title>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221183000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Myslivecká kuchyně - Krkovice z divočáka na způsob americké BBQ s bramborovým pyré</title>
+  </programme>
+  <programme start="20261221183000 +0000" stop="20261221190000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Feedermánie - Method feedrový lov na jezeru Tribalj</title>
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221193000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Kde je ryba? Ryby malebného Malého Žitného ostrova (1)</title>
+  </programme>
+  <programme start="20261221193000 +0000" stop="20261221200000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Kde je ryba? Ryby malebného Malého Žitného ostrova (2)</title>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Rybolov pod lupou - Lov ve velké vzdálenosti s boiliesem big one</title>
+  </programme>
+  <programme start="20261221203000 +0000" stop="20261221210000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Světové setkání transylvánských honičů</title>
+  </programme>
+  <programme start="20261221210000 +0000" stop="20261221213000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Mistr zbrojíř - Sportovní střelba z pušky (1)</title>
+  </programme>
+  <programme start="20261221213000 +0000" stop="20261221220000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Mistr zbrojíř - Sportovní střelba z pušky (2)</title>
+  </programme>
+  <programme start="20261221220000 +0000" stop="20261221223000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Kapři z legendárního jezera Szűcsi (1)</title>
+  </programme>
+  <programme start="20261221223000 +0000" stop="20261221230000 +0000" channel="Fishing&Hunting.webtv.sk">
+    <title lang="id">Kapři z legendárního jezera Szűcsi (2)</title>
   </programme>
   <programme start="20261220223000 +0000" stop="20261221001500 +0000" channel="HBO.webtv.sk">
     <title lang="id">Maják</title>
@@ -14533,8 +14674,8 @@
   <programme start="20261221220000 +0000" stop="20261222041000 +0000" channel="Life TV.webtv.sk">
     <title lang="id">Program z Domu modlitieb a chvál v Kansas City</title>
   </programme>
-  <programme start="20261220223700 +0000" stop="20261221013700 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Dnes bez lopty - Tommy Pilling</title>
+  <programme start="20261220225800 +0000" stop="20261221015800 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">NA VÝCHODE - Sebastian Karp</title>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="TV Poprad.webtv.sk">
     <title lang="id">TV Poprad</title>
@@ -16693,7 +16834,7 @@
   <programme start="20261221223000 +0000" stop="20261221225000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">K-ARTS ARTISTS (23)</title>
   </programme>
-  <programme start="20261221225000 +0000" stop="20261222015000 +0000" channel="Arirang TV.webtv.sk">
+  <programme start="20261221225000 +0000" stop="20261221230000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">HERITAGE WALKS WITH LITTLE FRIEND (5)</title>
   </programme>
   <programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="TRT World.webtv.sk">

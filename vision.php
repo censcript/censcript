@@ -619,9 +619,6 @@
 <programme start="20261220114500 +0000" stop="20261220121500 +0000" channel="Trans 7.vision">
 <title>Trans7</title>
 </programme>
-<programme start="20261219000000 +0000" stop="20261219030000 +0000" channel="ANTV.vision">
-<title>Yuvvraaj</title>
-</programme>
 <programme start="20261219030000 +0000" stop="20261219060000 +0000" channel="ANTV.vision">
 <title>War</title>
 </programme>
@@ -693,9 +690,6 @@
 </programme>
 <programme start="20261219010000 +0000" stop="20261219013000 +0000" channel="RTV.vision">
 <title>Yaiba Samurai Legend</title>
-</programme>
-<programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="RTV.vision">
-<title>MTLB Goo!</title>
 </programme>
 <programme start="20261219020000 +0000" stop="20261219033000 +0000" channel="RTV.vision">
 <title>Adit Sopo Jarwo</title>
@@ -1483,9 +1477,6 @@
 <programme start="20261219005700 +0000" stop="20261219010000 +0000" channel="TVRI.vision">
 <title>Extra Time Cinta, Ep 1</title>
 </programme>
-<programme start="20261219010000 +0000" stop="20261219020000 +0000" channel="TVRI.vision">
-<title>Bikin Asik Aja</title>
-</programme>
 <programme start="20261219020000 +0000" stop="20261219020300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
 </programme>
@@ -1497,4 +1488,13 @@
 </programme>
 <programme start="20261219023300 +0000" stop="20261219030000 +0000" channel="TVRI.vision">
 <title>Mari Menggambar</title>
+</programme>
+<programme start="20261219030000 +0000" stop="20261219030300 +0000" channel="TVRI.vision">
+<title>Info Terkini</title>
+</programme>
+<programme start="20261219030300 +0000" stop="20261219032700 +0000" channel="TVRI.vision">
+<title>Pesona Indonesia</title>
+</programme>
+<programme start="20261219032700 +0000" stop="20261219033000 +0000" channel="TVRI.vision">
+<title>Extra Time Cinta, Ep 3</title>
 </programme>
