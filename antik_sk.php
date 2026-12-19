@@ -1075,25 +1075,25 @@
   <programme start="20261221221500 +0000" stop="20261222003500 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">Futbal - Konferenčná liga</title>
   </programme>
-  <programme start="20261220215000 +0000" stop="20261220234000 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261220213500 +0000" stop="20261220233000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">FIS Svetový pohár zjazd muži</title>
   </programme>
-  <programme start="20261220234000 +0000" stop="20261221021000 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261220233000 +0000" stop="20261221014000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Volejbal CEV Liga Majstrov ženy</title>
   </programme>
-  <programme start="20261221021000 +0000" stop="20261221044000 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261221014000 +0000" stop="20261221044000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Portugalský pohár</title>
   </programme>
-  <programme start="20261221044000 +0000" stop="20261221072500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261221044000 +0000" stop="20261221071500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">IIHF MS juniorov 2026</title>
   </programme>
-  <programme start="20261221072500 +0000" stop="20261221093000 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261221071500 +0000" stop="20261221091500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Spengler Cup</title>
   </programme>
-  <programme start="20261221093000 +0000" stop="20261221120500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261221091500 +0000" stop="20261221114500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Hokej - Tipsport liga</title>
   </programme>
-  <programme start="20261221120500 +0000" stop="20261221145000 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261221114500 +0000" stop="20261221145000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Hokej - Tipsport liga</title>
   </programme>
   <programme start="20261221145000 +0000" stop="20261221193000 +0000" channel="JOJ Šport 2.webtv.sk">
@@ -1102,10 +1102,10 @@
   <programme start="20261221193000 +0000" stop="20261221203000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Hokej - Zostrihy Tipsport ligy</title>
   </programme>
-  <programme start="20261221203000 +0000" stop="20261221214000 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261221203000 +0000" stop="20261221213500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">FIS Svetový pohár obrovský slalom muži</title>
   </programme>
-  <programme start="20261221214000 +0000" stop="20261221234500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261221213500 +0000" stop="20261221234000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">FIS Svetový pohár obrovský slalom muži</title>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221015500 +0000" channel="WAU.webtv.sk">
@@ -2893,16 +2893,16 @@
   <programme start="20261221225000 +0000" stop="20261221231500 +0000" channel="NOE.webtv.sk">
     <title lang="id">V souvislostech</title>
   </programme>
-  <programme start="20261220222500 +0000" stop="20261220232500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261220222600 +0000" stop="20261220232500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Bavíme se s imitátory</title>
   </programme>
   <programme start="20261220232500 +0000" stop="20261220235500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Hobby naší doby</title>
   </programme>
-  <programme start="20261220235500 +0000" stop="20261221003600 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261220235500 +0000" stop="20261221003700 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Bolkoviny</title>
   </programme>
-  <programme start="20261221003600 +0000" stop="20261221011500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261221003700 +0000" stop="20261221011500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Banánové rybičky</title>
   </programme>
   <programme start="20261221011500 +0000" stop="20261221014000 +0000" channel="ČT1.webtv.sk">
@@ -2914,13 +2914,13 @@
   <programme start="20261221020600 +0000" stop="20261221023500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Za minutu 12</title>
   </programme>
-  <programme start="20261221023500 +0000" stop="20261221025200 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261221023500 +0000" stop="20261221025300 +0000" channel="ČT1.webtv.sk">
     <title lang="id">V kondici</title>
   </programme>
-  <programme start="20261221025200 +0000" stop="20261221031500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261221025300 +0000" stop="20261221031600 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Přes nový práh</title>
   </programme>
-  <programme start="20261221031500 +0000" stop="20261221041000 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261221031600 +0000" stop="20261221041000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Cesta světla</title>
   </programme>
   <programme start="20261221041000 +0000" stop="20261221043000 +0000" channel="ČT1.webtv.sk">
@@ -2962,10 +2962,10 @@
   <programme start="20261221144100 +0000" stop="20261221151100 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Vánoční čas s Marií Rottrovou</title>
   </programme>
-  <programme start="20261221151100 +0000" stop="20261221155800 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261221151100 +0000" stop="20261221155700 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Na krok od nebe VIII (6)</title>
   </programme>
-  <programme start="20261221155800 +0000" stop="20261221163000 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261221155700 +0000" stop="20261221163000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Toulavá kamera</title>
   </programme>
   <programme start="20261221163000 +0000" stop="20261221170000 +0000" channel="ČT1.webtv.sk">
@@ -2989,13 +2989,13 @@
   <programme start="20261221191000 +0000" stop="20261221204600 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Dvanáct měsíčků</title>
   </programme>
-  <programme start="20261221204600 +0000" stop="20261221223400 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261221204600 +0000" stop="20261221223500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Poslední aristokratka</title>
   </programme>
-  <programme start="20261221223400 +0000" stop="20261221223500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261221223500 +0000" stop="20261221223900 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Výsledky losování Šťastných 10 a Extra Renty</title>
   </programme>
-  <programme start="20261221223500 +0000" stop="20261221232000 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261221223900 +0000" stop="20261221232200 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Na kus řeči</title>
   </programme>
   <programme start="20261220225300 +0000" stop="20261220234700 +0000" channel="ČT2.webtv.sk">
@@ -3265,19 +3265,19 @@
   <programme start="20261221004300 +0000" stop="20261221010100 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Bohové a hrdinové antických mýtů</title>
   </programme>
-  <programme start="20261221010100 +0000" stop="20261221012900 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261221010100 +0000" stop="20261221012800 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Divadlo žije!</title>
   </programme>
-  <programme start="20261221012900 +0000" stop="20261221022500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261221012800 +0000" stop="20261221022500 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Psaní Ježíškovi</title>
   </programme>
-  <programme start="20261221022500 +0000" stop="20261221025200 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261221022500 +0000" stop="20261221025300 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Terra musica</title>
   </programme>
-  <programme start="20261221025200 +0000" stop="20261221034500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261221025300 +0000" stop="20261221034600 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">ArtZóna</title>
   </programme>
-  <programme start="20261221034500 +0000" stop="20261221041000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261221034600 +0000" stop="20261221041000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Uchem jehly</title>
   </programme>
   <programme start="20261221041000 +0000" stop="20261221050000 +0000" channel="ČT :D - ČT art.webtv.sk">
@@ -3295,13 +3295,13 @@
   <programme start="20261221052600 +0000" stop="20261221053300 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Blue I</title>
   </programme>
-  <programme start="20261221053300 +0000" stop="20261221055700 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261221053300 +0000" stop="20261221055600 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Tlapková patrola XII</title>
   </programme>
-  <programme start="20261221055700 +0000" stop="20261221062100 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261221055600 +0000" stop="20261221062000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Šmoulové</title>
   </programme>
-  <programme start="20261221062100 +0000" stop="20261221062700 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261221062000 +0000" stop="20261221062700 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Prasátko Peppa VII</title>
   </programme>
   <programme start="20261221062700 +0000" stop="20261221063600 +0000" channel="ČT :D - ČT art.webtv.sk">
@@ -3382,10 +3382,10 @@
   <programme start="20261221112400 +0000" stop="20261221113000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Dobrodružství malého tučňáka</title>
   </programme>
-  <programme start="20261221113000 +0000" stop="20261221113500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261221113000 +0000" stop="20261221113600 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Kiri a Lou III</title>
   </programme>
-  <programme start="20261221113500 +0000" stop="20261221114300 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261221113600 +0000" stop="20261221114300 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Lu a Parta uličníků</title>
   </programme>
   <programme start="20261221114300 +0000" stop="20261221115000 +0000" channel="ČT :D - ČT art.webtv.sk">
@@ -3454,16 +3454,16 @@
   <programme start="20261221160300 +0000" stop="20261221161600 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Agent v kapse</title>
   </programme>
-  <programme start="20261221161600 +0000" stop="20261221162200 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261221161600 +0000" stop="20261221162100 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Atlas Kavčích hor</title>
   </programme>
-  <programme start="20261221162200 +0000" stop="20261221165100 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261221162100 +0000" stop="20261221165100 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Kouzelná školka</title>
   </programme>
-  <programme start="20261221165100 +0000" stop="20261221171700 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261221165100 +0000" stop="20261221171600 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Šmoulové</title>
   </programme>
-  <programme start="20261221171700 +0000" stop="20261221174000 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261221171600 +0000" stop="20261221174000 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Plamínek a čtyřkoláci VI</title>
   </programme>
   <programme start="20261221174000 +0000" stop="20261221174500 +0000" channel="ČT :D - ČT art.webtv.sk">
@@ -3517,16 +3517,19 @@
   <programme start="20261221011500 +0000" stop="20261221022000 +0000" channel="Nova International.webtv.sk">
     <title lang="id">Ordinace v růžové zahradě II (675)</title>
   </programme>
-  <programme start="20261221022000 +0000" stop="20261221030500 +0000" channel="Nova International.webtv.sk">
+  <programme start="20261221022000 +0000" stop="20261221024500 +0000" channel="Nova International.webtv.sk">
     <title lang="id">Mr.GS II (52)</title>
+  </programme>
+  <programme start="20261221024500 +0000" stop="20261221030500 +0000" channel="Nova International.webtv.sk">
+    <title lang="id">Česko s nadhledem (27)</title>
   </programme>
   <programme start="20261221030500 +0000" stop="20261221033500 +0000" channel="Nova International.webtv.sk">
     <title lang="id">Kolotoč (168)</title>
   </programme>
-  <programme start="20261221033500 +0000" stop="20261221042000 +0000" channel="Nova International.webtv.sk">
+  <programme start="20261221033500 +0000" stop="20261221041500 +0000" channel="Nova International.webtv.sk">
     <title lang="id">DO-RE-MI (57)</title>
   </programme>
-  <programme start="20261221042000 +0000" stop="20261221050000 +0000" channel="Nova International.webtv.sk">
+  <programme start="20261221041500 +0000" stop="20261221050000 +0000" channel="Nova International.webtv.sk">
     <title lang="id">Televizní noviny</title>
   </programme>
   <programme start="20261221050000 +0000" stop="20261221055500 +0000" channel="Nova International.webtv.sk">
@@ -3937,79 +3940,79 @@
   <programme start="20261221220500 +0000" stop="20261221231000 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">Velmi křehké vztahy III (29)</title>
   </programme>
-  <programme start="20261220225000 +0000" stop="20261220233000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261220224500 +0000" stop="20261220232500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy, které šokovaly XXVI (6)</title>
   </programme>
-  <programme start="20261220233000 +0000" stop="20261221001000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261220232500 +0000" stop="20261221000500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy, které šokovaly XXVI (7)</title>
   </programme>
-  <programme start="20261221001000 +0000" stop="20261221005500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221000500 +0000" stop="20261221005000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy, které šokovaly XXVI (4)</title>
   </programme>
-  <programme start="20261221005500 +0000" stop="20261221013500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221005000 +0000" stop="20261221013000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy, které šokovaly XXVI (5)</title>
   </programme>
-  <programme start="20261221013500 +0000" stop="20261221021500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221013000 +0000" stop="20261221021000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy, které šokovaly XXV (19)</title>
   </programme>
-  <programme start="20261221021500 +0000" stop="20261221025500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221021000 +0000" stop="20261221025000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy, které šokovaly XXV (20)</title>
   </programme>
-  <programme start="20261221025500 +0000" stop="20261221034000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221025000 +0000" stop="20261221033500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Policie v akci</title>
   </programme>
-  <programme start="20261221034000 +0000" stop="20261221042000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221033500 +0000" stop="20261221041500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Policie v akci</title>
   </programme>
-  <programme start="20261221042000 +0000" stop="20261221044500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221041500 +0000" stop="20261221044500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Noční Praha</title>
   </programme>
   <programme start="20261221044500 +0000" stop="20261221050000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vysielacia prestávka</title>
   </programme>
-  <programme start="20261221050000 +0000" stop="20261221051500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221050000 +0000" stop="20261221054000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Noční Praha</title>
   </programme>
-  <programme start="20261221051500 +0000" stop="20261221055500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221054000 +0000" stop="20261221070500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Policie v akci</title>
   </programme>
-  <programme start="20261221055500 +0000" stop="20261221075000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221070500 +0000" stop="20261221085500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Big Ben I (4)</title>
   </programme>
-  <programme start="20261221075000 +0000" stop="20261221094500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221085500 +0000" stop="20261221103500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Detektiv Endeavour Morse III (3)</title>
   </programme>
-  <programme start="20261221094500 +0000" stop="20261221114000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221103500 +0000" stop="20261221122500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Big Ben I (10)</title>
   </programme>
-  <programme start="20261221114000 +0000" stop="20261221123500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221122500 +0000" stop="20261221131500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy v Kitzbühelu IV (7)</title>
   </programme>
-  <programme start="20261221123500 +0000" stop="20261221133000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221131500 +0000" stop="20261221140500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy v Kitzbühelu IV (8)</title>
   </programme>
-  <programme start="20261221133000 +0000" stop="20261221152000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221140500 +0000" stop="20261221154500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy v Midsomeru XXIII (4)</title>
   </programme>
-  <programme start="20261221152000 +0000" stop="20261221172000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221154500 +0000" stop="20261221173000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Big Ben I (11)</title>
   </programme>
-  <programme start="20261221172000 +0000" stop="20261221181500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221173000 +0000" stop="20261221182500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy v Kitzbühelu IV (9)</title>
   </programme>
-  <programme start="20261221181500 +0000" stop="20261221191500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221182500 +0000" stop="20261221192000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy v Kitzbühelu IV (10)</title>
   </programme>
-  <programme start="20261221191500 +0000" stop="20261221210000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221192000 +0000" stop="20261221210000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Detektiv Endeavour Morse IV (4)</title>
   </programme>
-  <programme start="20261221210000 +0000" stop="20261221215500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221210000 +0000" stop="20261221215000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy v Kitzbühelu IV (5)</title>
   </programme>
-  <programme start="20261221215500 +0000" stop="20261221225000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221215000 +0000" stop="20261221224000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy v Kitzbühelu IV (6)</title>
   </programme>
-  <programme start="20261221225000 +0000" stop="20261221233500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261221224000 +0000" stop="20261221232000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy, které šokovaly XXVI (8)</title>
   </programme>
   <programme start="20261220225500 +0000" stop="20261221014000 +0000" channel="Seznam.cz TV.webtv.sk">
@@ -4474,98 +4477,137 @@
   <programme start="20261221224500 +0000" stop="20261221231500 +0000" channel="Arena Sport 1.webtv.sk">
     <title lang="id">Autožurnál</title>
   </programme>
-  <programme start="20261220230000 +0000" stop="20261221070000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">Nočné vysielanie</title>
+  <programme start="20261220224500 +0000" stop="20261220231500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Kriminálne prípady, ktoré vstúpili do dejín (4)</title>
   </programme>
-  <programme start="20261221070000 +0000" stop="20261221073000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">Naša Garáž</title>
+  <programme start="20261220231500 +0000" stop="20261220235500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">V tieni zločinu</title>
   </programme>
-  <programme start="20261221073000 +0000" stop="20261221080000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">Naša Garáž</title>
+  <programme start="20261220235500 +0000" stop="20261221004500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Skutočné zlo (4)</title>
   </programme>
-  <programme start="20261221080000 +0000" stop="20261221083000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">DominicCars</title>
+  <programme start="20261221004500 +0000" stop="20261221012500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Raz a navždy (4)</title>
   </programme>
-  <programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">MM Automotive</title>
+  <programme start="20261221012500 +0000" stop="20261221022000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Johnny Depp, divoké dieťa</title>
   </programme>
-  <programme start="20261221090000 +0000" stop="20261221100000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">Vytuningované jazdy Fínsko</title>
+  <programme start="20261221022000 +0000" stop="20261221025000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Kriminálne prípady, ktoré vstúpili do dejín (4)</title>
   </programme>
-  <programme start="20261221100000 +0000" stop="20261221103000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">Za rybami světových moří</title>
+  <programme start="20261221025000 +0000" stop="20261221034000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Skutočné zlo (4)</title>
   </programme>
-  <programme start="20261221103000 +0000" stop="20261221110000 +0000" channel="Arena Sport 2.webtv.sk">
+  <programme start="20261221034000 +0000" stop="20261221043000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Najlepšie prežili v prírode (4)</title>
+  </programme>
+  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Hodvábna cesta (4)</title>
+  </programme>
+  <programme start="20261221050000 +0000" stop="20261221054500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Objavovanie Británie (4)</title>
+  </programme>
+  <programme start="20261221054500 +0000" stop="20261221061500 +0000" channel="Arena Sport 2.webtv.sk">
     <title lang="id">Autožurnál</title>
   </programme>
-  <programme start="20261221110000 +0000" stop="20261221113000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">Motoring</title>
-  </programme>
-  <programme start="20261221113000 +0000" stop="20261221120000 +0000" channel="Arena Sport 2.webtv.sk">
+  <programme start="20261221061500 +0000" stop="20261221064500 +0000" channel="Arena Sport 2.webtv.sk">
     <title lang="id">DRIVE IT - Ondrej Macko</title>
   </programme>
-  <programme start="20261221120000 +0000" stop="20261221123000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">Výběrová auta</title>
-  </programme>
-  <programme start="20261221123000 +0000" stop="20261221131500 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">DominicCars</title>
-  </programme>
-  <programme start="20261221131500 +0000" stop="20261221134500 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">MM Automotive</title>
-  </programme>
-  <programme start="20261221134500 +0000" stop="20261221140000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">Švihák testuje</title>
-  </programme>
-  <programme start="20261221140000 +0000" stop="20261221143000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">DominicCars</title>
-  </programme>
-  <programme start="20261221143000 +0000" stop="20261221144500 +0000" channel="Arena Sport 2.webtv.sk">
+  <programme start="20261221064500 +0000" stop="20261221070000 +0000" channel="Arena Sport 2.webtv.sk">
     <title lang="id">Cargo Magazín</title>
   </programme>
-  <programme start="20261221144500 +0000" stop="20261221151500 +0000" channel="Arena Sport 2.webtv.sk">
+  <programme start="20261221070000 +0000" stop="20261221073000 +0000" channel="Arena Sport 2.webtv.sk">
     <title lang="id">Piok Cars</title>
   </programme>
-  <programme start="20261221151500 +0000" stop="20261221160000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">DRIVE IT - Ondrej Macko</title>
-  </programme>
-  <programme start="20261221160000 +0000" stop="20261221163000 +0000" channel="Arena Sport 2.webtv.sk">
+  <programme start="20261221073000 +0000" stop="20261221080000 +0000" channel="Arena Sport 2.webtv.sk">
     <title lang="id">Topspeed</title>
   </programme>
-  <programme start="20261221163000 +0000" stop="20261221170000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">MM Automotive</title>
+  <programme start="20261221080000 +0000" stop="20261221083000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Svet z vtáčej perspektívy (3)</title>
   </programme>
-  <programme start="20261221170000 +0000" stop="20261221173000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">Za rybami světových moří</title>
+  <programme start="20261221083000 +0000" stop="20261221084500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Švihák testuje</title>
   </programme>
-  <programme start="20261221173000 +0000" stop="20261221180000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">Martin z Martina</title>
+  <programme start="20261221084500 +0000" stop="20261221094000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Najlepšie prežili v prírode (5)</title>
   </programme>
-  <programme start="20261221180000 +0000" stop="20261221183000 +0000" channel="Arena Sport 2.webtv.sk">
+  <programme start="20261221094000 +0000" stop="20261221101000 +0000" channel="Arena Sport 2.webtv.sk">
     <title lang="id">Naša Garáž</title>
   </programme>
-  <programme start="20261221183000 +0000" stop="20261221190000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">Výběrová auta</title>
+  <programme start="20261221101000 +0000" stop="20261221103500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Hodvábna cesta (5)</title>
   </programme>
-  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">DominicCars</title>
+  <programme start="20261221103500 +0000" stop="20261221111500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Bielik Online</title>
   </programme>
-  <programme start="20261221200000 +0000" stop="20261221204500 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">Téma s Petrom Bielikom</title>
+  <programme start="20261221111500 +0000" stop="20261221120000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Objavovanie Británie (5)</title>
   </programme>
-  <programme start="20261221204500 +0000" stop="20261221210000 +0000" channel="Arena Sport 2.webtv.sk">
+  <programme start="20261221120000 +0000" stop="20261221121500 +0000" channel="Arena Sport 2.webtv.sk">
     <title lang="id">AutoGRATIS</title>
   </programme>
-  <programme start="20261221210000 +0000" stop="20261221213000 +0000" channel="Arena Sport 2.webtv.sk">
+  <programme start="20261221121500 +0000" stop="20261221130000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Doslova</title>
+  </programme>
+  <programme start="20261221130000 +0000" stop="20261221131500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Cargo Magazín</title>
+  </programme>
+  <programme start="20261221131500 +0000" stop="20261221140000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Na povrchu (5)</title>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221143000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Napriek všetkému (5)</title>
+  </programme>
+  <programme start="20261221143000 +0000" stop="20261221150000 +0000" channel="Arena Sport 2.webtv.sk">
     <title lang="id">MM Automotive</title>
   </programme>
-  <programme start="20261221213000 +0000" stop="20261221220000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">DRIVE IT - Ondrej Macko</title>
-  </programme>
-  <programme start="20261221220000 +0000" stop="20261221223000 +0000" channel="Arena Sport 2.webtv.sk">
+  <programme start="20261221150000 +0000" stop="20261221151500 +0000" channel="Arena Sport 2.webtv.sk">
     <title lang="id">AutoGRATIS</title>
   </programme>
-  <programme start="20261221223000 +0000" stop="20261221230000 +0000" channel="Arena Sport 2.webtv.sk">
-    <title lang="id">Motoring</title>
+  <programme start="20261221151500 +0000" stop="20261221154500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">DominicCars</title>
+  </programme>
+  <programme start="20261221154500 +0000" stop="20261221160000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">AutoGRATIS</title>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221164000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Raz a navždy (5)</title>
+  </programme>
+  <programme start="20261221164000 +0000" stop="20261221165500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Cargo Magazín</title>
+  </programme>
+  <programme start="20261221165500 +0000" stop="20261221174000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">V tieni zločinu</title>
+  </programme>
+  <programme start="20261221174000 +0000" stop="20261221181000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Martin z Martina</title>
+  </programme>
+  <programme start="20261221181000 +0000" stop="20261221184000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Výběrová auta</title>
+  </programme>
+  <programme start="20261221184000 +0000" stop="20261221185500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Švihák testuje</title>
+  </programme>
+  <programme start="20261221185500 +0000" stop="20261221195000 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Denzel Washington: Hovorca americkej jednoty</title>
+  </programme>
+  <programme start="20261221195000 +0000" stop="20261221200500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">AutoGRATIS</title>
+  </programme>
+  <programme start="20261221200500 +0000" stop="20261221204500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Téma s Petrom Bielikom</title>
+  </programme>
+  <programme start="20261221204500 +0000" stop="20261221211500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Kriminálne prípady, ktoré vstúpili do dejín (5)</title>
+  </programme>
+  <programme start="20261221211500 +0000" stop="20261221215500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">V tieni zločinu</title>
+  </programme>
+  <programme start="20261221215500 +0000" stop="20261221224500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Skutočné zlo (5)</title>
+  </programme>
+  <programme start="20261221224500 +0000" stop="20261221231500 +0000" channel="Arena Sport 2.webtv.sk">
+    <title lang="id">Krimi Online - Jaroslav Penc</title>
   </programme>
   <programme start="20261220203500 +0000" stop="20261220230500 +0000" channel="Nova Sport 1.webtv.sk">
     <title lang="id">Toronto Raptors - Houston Rockets</title>
@@ -5167,82 +5209,79 @@
   <programme start="20261221224000 +0000" stop="20261221232500 +0000" channel="National Geographic Channel.webtv.sk">
     <title lang="id">Katastrofy pod drobnohledem II (5)</title>
   </programme>
-  <programme start="20261220225300 +0000" stop="20261220233800 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261220225300 +0000" stop="20261220233900 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Tajemná krása Evropy I (1)</title>
   </programme>
-  <programme start="20261220233800 +0000" stop="20261221002300 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261220233900 +0000" stop="20261221002500 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Tajemná krása Evropy I (2)</title>
   </programme>
-  <programme start="20261221002300 +0000" stop="20261221010900 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221002500 +0000" stop="20261221011100 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Tajemná krása Evropy I (3)</title>
   </programme>
-  <programme start="20261221010900 +0000" stop="20261221015400 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221011100 +0000" stop="20261221015700 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Tajemná krása Evropy I (4)</title>
   </programme>
-  <programme start="20261221015400 +0000" stop="20261221023800 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221015700 +0000" stop="20261221024100 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Zimní škola</title>
   </programme>
-  <programme start="20261221023800 +0000" stop="20261221032300 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221024100 +0000" stop="20261221032600 +0000" channel="National Geographic Wild.webtv.sk">
+    <title lang="id">Tajemná krása Evropy I (3)</title>
+  </programme>
+  <programme start="20261221032600 +0000" stop="20261221041300 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Klenoty evropské divočiny I (6)</title>
   </programme>
-  <programme start="20261221032300 +0000" stop="20261221041000 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221041300 +0000" stop="20261221050000 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Tajemná krása Evropy I (3)</title>
   </programme>
-  <programme start="20261221041000 +0000" stop="20261221045500 +0000" channel="National Geographic Wild.webtv.sk">
-    <title lang="id">Tajemná krása Evropy I (3)</title>
-  </programme>
-  <programme start="20261221045500 +0000" stop="20261221050500 +0000" channel="National Geographic Wild.webtv.sk">
-    <title lang="id">Tajemná krása Evropy I (4)</title>
-  </programme>
-  <programme start="20261221050500 +0000" stop="20261221052800 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221050000 +0000" stop="20261221052300 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Americká divočina II (4)</title>
   </programme>
-  <programme start="20261221052800 +0000" stop="20261221055000 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221052300 +0000" stop="20261221054700 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Americká divočina II (5)</title>
   </programme>
-  <programme start="20261221055000 +0000" stop="20261221063600 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221054700 +0000" stop="20261221063400 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Katavi – zmírající africký ráj I (1)</title>
   </programme>
-  <programme start="20261221063600 +0000" stop="20261221072200 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221063400 +0000" stop="20261221071900 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Jed, nejdokonalejší přírodní zbraň</title>
   </programme>
-  <programme start="20261221072200 +0000" stop="20261221080500 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221071900 +0000" stop="20261221080500 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Příšerky v péči jižanských veterinářů III (1)</title>
   </programme>
-  <programme start="20261221080500 +0000" stop="20261221085100 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221080500 +0000" stop="20261221085000 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Katavi – zmírající africký ráj I (1)</title>
   </programme>
-  <programme start="20261221085100 +0000" stop="20261221093600 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221085000 +0000" stop="20261221093600 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Jed, nejdokonalejší přírodní zbraň</title>
   </programme>
-  <programme start="20261221093600 +0000" stop="20261221102000 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221093600 +0000" stop="20261221101900 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Příšerky v péči jižanských veterinářů III (1)</title>
   </programme>
-  <programme start="20261221102000 +0000" stop="20261221110300 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221101900 +0000" stop="20261221110300 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Příšerky v péči jižanských veterinářů III (2)</title>
   </programme>
-  <programme start="20261221110300 +0000" stop="20261221114700 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221110300 +0000" stop="20261221114600 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Příšerky v péči jižanských veterinářů III (3)</title>
   </programme>
-  <programme start="20261221114700 +0000" stop="20261221123200 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221114600 +0000" stop="20261221123200 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Katavi – zmírající africký ráj I (1)</title>
   </programme>
   <programme start="20261221123200 +0000" stop="20261221131700 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Katavi – zmírající africký ráj I (2)</title>
   </programme>
-  <programme start="20261221131700 +0000" stop="20261221140300 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221131700 +0000" stop="20261221140200 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Katavi – zmírající africký ráj I (3)</title>
   </programme>
-  <programme start="20261221140300 +0000" stop="20261221144800 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221140200 +0000" stop="20261221144800 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Gabon: Surfující hroši</title>
   </programme>
   <programme start="20261221144800 +0000" stop="20261221153300 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Jed, nejdokonalejší přírodní zbraň</title>
   </programme>
-  <programme start="20261221153300 +0000" stop="20261221161600 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221153300 +0000" stop="20261221161700 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Skvělý dr. Pol XIX (4)</title>
   </programme>
-  <programme start="20261221161600 +0000" stop="20261221170000 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221161700 +0000" stop="20261221170000 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Skvělý dr. Pol XIX (5)</title>
   </programme>
   <programme start="20261221170000 +0000" stop="20261221174300 +0000" channel="National Geographic Wild.webtv.sk">
@@ -5251,25 +5290,25 @@
   <programme start="20261221174300 +0000" stop="20261221182700 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Veterináři z Nebrasky V (11)</title>
   </programme>
-  <programme start="20261221182700 +0000" stop="20261221191200 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221182700 +0000" stop="20261221191300 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Jed, nejdokonalejší přírodní zbraň</title>
   </programme>
-  <programme start="20261221191200 +0000" stop="20261221195600 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221191300 +0000" stop="20261221195700 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Tajemství ZOO: Tampa - výběr VIII (1)</title>
   </programme>
-  <programme start="20261221195600 +0000" stop="20261221203900 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221195700 +0000" stop="20261221204200 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Skvělý dr. Pol XIX (4)</title>
   </programme>
-  <programme start="20261221203900 +0000" stop="20261221212200 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221204200 +0000" stop="20261221212600 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Skvělý dr. Pol XIX (5)</title>
   </programme>
-  <programme start="20261221212200 +0000" stop="20261221220700 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221212600 +0000" stop="20261221221200 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Katavi – zmírající africký ráj I (2)</title>
   </programme>
-  <programme start="20261221220700 +0000" stop="20261221225100 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221221200 +0000" stop="20261221225700 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Tajemství ZOO: Tampa - výběr VIII (1)</title>
   </programme>
-  <programme start="20261221225100 +0000" stop="20261221233600 +0000" channel="National Geographic Wild.webtv.sk">
+  <programme start="20261221225700 +0000" stop="20261221234300 +0000" channel="National Geographic Wild.webtv.sk">
     <title lang="id">Katavi – zmírající africký ráj I (1)</title>
   </programme>
   <programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="Discovery.webtv.sk">
@@ -10285,10 +10324,10 @@
   <programme start="20261221074500 +0000" stop="20261221075500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi X (5)</title>
   </programme>
-  <programme start="20261221075500 +0000" stop="20261221080500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221075500 +0000" stop="20261221081000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi X (8)</title>
   </programme>
-  <programme start="20261221080500 +0000" stop="20261221082000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221081000 +0000" stop="20261221082000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi X (8)</title>
   </programme>
   <programme start="20261221082000 +0000" stop="20261221083000 +0000" channel="Nicktoons.webtv.sk">
@@ -10309,16 +10348,16 @@
   <programme start="20261221095000 +0000" stop="20261221101000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Casagrandovi II (6)</title>
   </programme>
-  <programme start="20261221101000 +0000" stop="20261221103500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221101000 +0000" stop="20261221103000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Casagrandovi II (5)</title>
   </programme>
-  <programme start="20261221103500 +0000" stop="20261221105500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221103000 +0000" stop="20261221105500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi VIII (6)</title>
   </programme>
-  <programme start="20261221105500 +0000" stop="20261221112000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221105500 +0000" stop="20261221111500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi III (1)</title>
   </programme>
-  <programme start="20261221112000 +0000" stop="20261221113000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221111500 +0000" stop="20261221113000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi VI (23)</title>
   </programme>
   <programme start="20261221113000 +0000" stop="20261221115000 +0000" channel="Nicktoons.webtv.sk">
@@ -10327,88 +10366,88 @@
   <programme start="20261221115000 +0000" stop="20261221121500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VIII (154)</title>
   </programme>
-  <programme start="20261221121500 +0000" stop="20261221124000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221121500 +0000" stop="20261221123500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Patrikova hvězdná show I (20)</title>
   </programme>
-  <programme start="20261221124000 +0000" stop="20261221130000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221123500 +0000" stop="20261221130000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Tučňáci z Madagaskaru II (14)</title>
   </programme>
-  <programme start="20261221130000 +0000" stop="20261221131500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221130000 +0000" stop="20261221131000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Tučňáci z Madagaskaru II (22)</title>
   </programme>
-  <programme start="20261221131500 +0000" stop="20261221133500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221131000 +0000" stop="20261221133500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Tučňáci z Madagaskaru II (33)</title>
   </programme>
-  <programme start="20261221133500 +0000" stop="20261221140000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221133500 +0000" stop="20261221135500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Pinky Malinky I (20)</title>
   </programme>
-  <programme start="20261221140000 +0000" stop="20261221142000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221135500 +0000" stop="20261221142000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Patrikova hvězdná show III (13)</title>
   </programme>
-  <programme start="20261221142000 +0000" stop="20261221144500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221142000 +0000" stop="20261221144000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách XII (250)</title>
   </programme>
-  <programme start="20261221144500 +0000" stop="20261221150000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221144000 +0000" stop="20261221145500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách XII (246)</title>
   </programme>
-  <programme start="20261221150000 +0000" stop="20261221154000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221145500 +0000" stop="20261221153500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Lucky</title>
   </programme>
-  <programme start="20261221154000 +0000" stop="20261221155500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221153500 +0000" stop="20261221154500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi IX (2)</title>
   </programme>
-  <programme start="20261221155500 +0000" stop="20261221160500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221154500 +0000" stop="20261221160000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi X (12)</title>
   </programme>
-  <programme start="20261221160500 +0000" stop="20261221162000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221160000 +0000" stop="20261221161000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi IX (1)</title>
   </programme>
-  <programme start="20261221162000 +0000" stop="20261221163500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221161000 +0000" stop="20261221163500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Divoká smečka Wylde-Pakových II (6)</title>
   </programme>
-  <programme start="20261221163500 +0000" stop="20261221170000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221163500 +0000" stop="20261221165500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Show Patricka Hvězdice I (10)</title>
   </programme>
-  <programme start="20261221170000 +0000" stop="20261221172000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221165500 +0000" stop="20261221172000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VIII (165)</title>
   </programme>
-  <programme start="20261221172000 +0000" stop="20261221174500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221172000 +0000" stop="20261221174000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VIII (156)</title>
   </programme>
-  <programme start="20261221174500 +0000" stop="20261221180000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221174000 +0000" stop="20261221175500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VI (109)</title>
   </programme>
-  <programme start="20261221180000 +0000" stop="20261221182000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221175500 +0000" stop="20261221181500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Pinky Malinky I (3)</title>
   </programme>
-  <programme start="20261221182000 +0000" stop="20261221183000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221181500 +0000" stop="20261221183000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Pinky Malinky II (2)</title>
   </programme>
-  <programme start="20261221183000 +0000" stop="20261221185500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221183000 +0000" stop="20261221185000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi VII (17)</title>
   </programme>
-  <programme start="20261221185500 +0000" stop="20261221190500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221185000 +0000" stop="20261221190500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi III (12)</title>
   </programme>
   <programme start="20261221190500 +0000" stop="20261221192500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Hlasiťákovi V (1)</title>
   </programme>
-  <programme start="20261221192500 +0000" stop="20261221195000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221192500 +0000" stop="20261221194500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Divoká smečka Wylde-Pakových II (10)</title>
   </programme>
-  <programme start="20261221195000 +0000" stop="20261221201000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221194500 +0000" stop="20261221201000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Divoká smečka Wylde-Pakových II (11)</title>
   </programme>
-  <programme start="20261221201000 +0000" stop="20261221203500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221201000 +0000" stop="20261221203000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Pinky Malinky I (15)</title>
   </programme>
-  <programme start="20261221203500 +0000" stop="20261221205500 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221203000 +0000" stop="20261221205500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Pinky Malinky I (16)</title>
   </programme>
-  <programme start="20261221205500 +0000" stop="20261221212000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221205500 +0000" stop="20261221211500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Kung Fu Panda: Legendy o mazáctví II (13)</title>
   </programme>
-  <programme start="20261221212000 +0000" stop="20261221214000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221211500 +0000" stop="20261221214000 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Avatar: Legenda o Aangovi I (15)</title>
   </programme>
   <programme start="20261221214000 +0000" stop="20261221220500 +0000" channel="Nicktoons.webtv.sk">
@@ -10417,10 +10456,10 @@
   <programme start="20261221220500 +0000" stop="20261221222500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Spongebob v kalhotách VII (127)</title>
   </programme>
-  <programme start="20261221222500 +0000" stop="20261221225000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221222500 +0000" stop="20261221224500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Příběhy želv ninja II (12)</title>
   </programme>
-  <programme start="20261221225000 +0000" stop="20261221231000 +0000" channel="Nicktoons.webtv.sk">
+  <programme start="20261221224500 +0000" stop="20261221230500 +0000" channel="Nicktoons.webtv.sk">
     <title lang="id">Příběy Želv ninja I (1)</title>
   </programme>
   <programme start="20261220225500 +0000" stop="20261220231500 +0000" channel="Nick Jr.webtv.sk">
@@ -15949,16 +15988,16 @@
   <programme start="20261221013000 +0000" stop="20261221014500 +0000" channel="TVP Info.webtv.sk">
     <title lang="id">Wydarzy sie w pogodzie</title>
   </programme>
-  <programme start="20261221014500 +0000" stop="20261221020000 +0000" channel="TVP Info.webtv.sk">
+  <programme start="20261221014500 +0000" stop="20261221020300 +0000" channel="TVP Info.webtv.sk">
     <title lang="id">Panorama Dnia</title>
   </programme>
-  <programme start="20261221020000 +0000" stop="20261221024500 +0000" channel="TVP Info.webtv.sk">
+  <programme start="20261221020300 +0000" stop="20261221024800 +0000" channel="TVP Info.webtv.sk">
     <title lang="id">Polscy szpiedzy (20)</title>
   </programme>
-  <programme start="20261221024500 +0000" stop="20261221033500 +0000" channel="TVP Info.webtv.sk">
+  <programme start="20261221024800 +0000" stop="20261221033700 +0000" channel="TVP Info.webtv.sk">
     <title lang="id">Opowiesci obozowe (1)</title>
   </programme>
-  <programme start="20261221033500 +0000" stop="20261221041200 +0000" channel="TVP Info.webtv.sk">
+  <programme start="20261221033700 +0000" stop="20261221041200 +0000" channel="TVP Info.webtv.sk">
     <title lang="id">Szczynsc Boze, Polsko! (1)</title>
   </programme>
   <programme start="20261221041200 +0000" stop="20261221044500 +0000" channel="TVP Info.webtv.sk">

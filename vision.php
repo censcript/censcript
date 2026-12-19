@@ -631,14 +631,8 @@
 <programme start="20261219083000 +0000" stop="20261219101500 +0000" channel="ANTV.vision">
 <title>Sayali</title>
 </programme>
-<programme start="20261219101500 +0000" stop="20261219121500 +0000" channel="ANTV.vision">
-<title>Balada Cinta Anglingdarma</title>
-</programme>
 <programme start="20261219121500 +0000" stop="20261219131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
-</programme>
-<programme start="20261219131500 +0000" stop="20261219133000 +0000" channel="ANTV.vision">
-<title>Mr Bean</title>
 </programme>
 <programme start="20261219133000 +0000" stop="20261219160000 +0000" channel="ANTV.vision">
 <title>Serie A Liga Italia</title>
@@ -702,9 +696,6 @@
 </programme>
 <programme start="20261219053000 +0000" stop="20261219080000 +0000" channel="RTV.vision">
 <title>SpongeBob SquarePants</title>
-</programme>
-<programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="RTV.vision">
-<title>BoBoiBoy Galaxy</title>
 </programme>
 <programme start="20261219083000 +0000" stop="20261219103000 +0000" channel="RTV.vision">
 <title>Bread Barbershop</title>
@@ -1497,4 +1488,13 @@
 </programme>
 <programme start="20261219032700 +0000" stop="20261219033000 +0000" channel="TVRI.vision">
 <title>Extra Time Cinta, Ep 3</title>
+</programme>
+<programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="TVRI.vision">
+<title>Inspirasi Indonesia</title>
+</programme>
+<programme start="20261219040000 +0000" stop="20261219040300 +0000" channel="TVRI.vision">
+<title>Info Terkini</title>
+</programme>
+<programme start="20261219040300 +0000" stop="20261219043000 +0000" channel="TVRI.vision">
+<title>Anak Indonesia</title>
 </programme>

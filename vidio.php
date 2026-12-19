@@ -282,7 +282,7 @@
   <programme channel="204" start="20261220000100 +0000" stop="20261220005500 +0000">
     <title lang="id">Modal Tekad</title>
     <desc lang="id">program game show terbaru di saluran televisi Indonesia SCTV yang menantang peserta untuk menaklukkan berbagai rintangan seru dengan memadukan nyali, strategi, dan tekad demi memenangkan hadiah</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/tVdunPtVeP_Gv_lujcvMeMzbJdc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501764/c98cd9.jpg"/>
   </programme>
   <programme channel="204" start="20261220005500 +0000" stop="20261220025300 +0000">
     <title lang="id">Mermaid In Love</title>
@@ -559,18 +559,18 @@
     <desc lang="id">LIVOLI DIVISI 1 2027 RAYON JAWA BALI NUSA TENGGARA PUTRA (LIVE)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261219062500 +0000" stop="20261219090000 +0000">
+  <programme channel="206" start="20261219062500 +0000" stop="20261219082200 +0000">
     <title lang="id">Dragonesia vs MT-11 - Volldut 2026</title>
     <desc lang="id">Nonton streaming pertandingan seru Moji Voli Tarkam. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/lkM6ncdwJovIjydZO28VEj8ZKqQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5499414/40caa4.jpg"/>
   </programme>
-  <programme channel="206" start="20261219090000 +0000" stop="20261219110000 +0000">
+  <programme channel="206" start="20261219082200 +0000" stop="20261219104000 +0000">
     <title lang="id">ISC Segar vs Desas - Volldut 2026</title>
     <desc lang="id">Nonton streaming pertandingan seru Moji Voli Tarkam. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/0X13B0m5bIMyQvVNy4rOyDOWdMA=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5499415/bfd9e9.jpg"/>
   </programme>
-  <programme channel="206" start="20261219110000 +0000" stop="20261219140000 +0000">
-    <title lang="id">Livoli Divisi 1 2027 Rayon Jawa Bali Nusa Tenggara Putra (LIVE)</title>
+  <programme channel="206" start="20261219104000 +0000" stop="20261219140000 +0000">
+    <title lang="id">Livoli Divisi 1 2027 Rayon Jawa Bali Nusa Tenggara (LIVE)</title>
     <desc lang="id">LIVOLI DIVISI 1 2027 RAYON JAWA BALI NUSA TENGGARA PUTRA (LIVE)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
@@ -12928,17 +12928,12 @@
     <desc lang="id">15</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261219164500 +0000" stop="20261219170000 +0000">
-    <title lang="id">MILAN vs COMO : [LIVE] Serie A 2026/27</title>
-    <desc lang="id">MILAN vs COMO</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  <programme channel="6786" start="20261219164500 +0000" stop="20261219190000 +0000">
+    <title lang="id">Milan vs Como - Serie A</title>
+    <desc lang="id">Rossoneri incar poin penuh redam perlawanan tangguh Como!</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/W1nblTAdbxTrhz_ie7AfpCR1nJw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5497853/f2d9e6.jpg"/>
   </programme>
-  <programme channel="6786" start="20261219164500 +0000" stop="20261219170000 +0000">
-    <title lang="id">MILAN vs COMO : [LIVE] Serie A 2026/27</title>
-    <desc lang="id">MILAN vs COMO</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
-  </programme>
-  <programme channel="6786" start="20261219170000 +0000" stop="20261219190000 +0000">
+  <programme channel="6786" start="20261219164500 +0000" stop="20261219190000 +0000">
     <title lang="id">Milan vs Como - Serie A</title>
     <desc lang="id">Rossoneri incar poin penuh redam perlawanan tangguh Como!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/W1nblTAdbxTrhz_ie7AfpCR1nJw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5497853/f2d9e6.jpg"/>
@@ -15225,10 +15220,14 @@
     <desc lang="id">Be sure to catch the inspirational power of surfing through the 2026 WSL Championship Tour &amp; Challenger Series.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
   </programme>
-  <programme channel="17139" start="20261219084000 +0000" stop="20261219110000 +0000">
+  <programme channel="17139" start="20261219084000 +0000" stop="20261219103900 +0000">
     <title lang="id">Melbourne City vs Melbourne Victory - Isuzu UTE A-League Men</title>
     <desc lang="id">Nonton streaming pertandingan seru Melbourne City vs Melbourne Victory - Isuzu UTE A-League Men. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/GJUJP4-jmR_AjKE2S-w5Vg9rHwg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5499416/547196.jpg"/>
+  </programme>
+  <programme channel="17139" start="20261219103900 +0000" stop="20261219110000 +0000">
+    <title lang="id">Filler</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
   </programme>
   <programme channel="17139" start="20261219110000 +0000" stop="20261219130000 +0000">
     <title lang="id">MD 16 Al Ahli vs Al Ettifaq : Roshn Saudi League 26/27</title>
@@ -16196,7 +16195,7 @@
   </programme>
   <programme channel="6362" start="20261219080500 +0000" stop="20261219094500 +0000">
     <title lang="id">Fresh off the Sea 2</title>
-    <desc lang="id"> returns with Season 2! Lim Ji-yeon and Lee Jae-wook join the crew to hit Korea's coast and explore local delicacies unique to the area.</desc>
+    <desc lang="id">returns with Season 2! Lim Ji-yeon and Lee Jae-wook join the crew to hit Korea's coast and explore local delicacies unique to the area.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/PT0LQo0qQ7O_RDowPb8Uvz6Dtdg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6362/tvn-40a16d.jpg"/>
   </programme>
   <programme channel="6362" start="20261219094500 +0000" stop="20261219100500 +0000">
@@ -16922,7 +16921,7 @@
   <programme channel="8121" start="20261220125500 +0000" stop="20261220145500 +0000">
     <title lang="id">Jumanji: The Next Level</title>
     <desc lang="id">Returning to Jumanji to rescue a friend, the gang finds everything changed. To escape the world's most dangerous game, they must brave unexplored terrains, from arid deserts to snowy mountains.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/RcPS1mpkEg4r4u0PCcxnBNZ-nLI=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5468832/768791.jpg"/>
   </programme>
   <programme channel="8121" start="20261220145500 +0000" stop="20261220165500 +0000">
     <title lang="id">Jason Bourne</title>
