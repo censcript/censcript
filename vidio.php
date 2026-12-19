@@ -569,27 +569,25 @@
     <desc lang="id">Nonton streaming pertandingan seru Moji Voli Tarkam. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/0X13B0m5bIMyQvVNy4rOyDOWdMA=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5499415/bfd9e9.jpg"/>
   </programme>
-  <programme channel="206" start="20261219104000 +0000" stop="20261219140000 +0000">
+  <programme channel="206" start="20261219104000 +0000" stop="20261219153400 +0000">
     <title lang="id">Livoli Divisi 1 2027 Rayon Jawa Bali Nusa Tenggara (LIVE)</title>
     <desc lang="id">LIVOLI DIVISI 1 2027 RAYON JAWA BALI NUSA TENGGARA PUTRA (LIVE)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261219140000 +0000" stop="20261219160000 +0000">
-    <title lang="id">Fivb Club World Championship Men (LIVE)</title>
-    <desc lang="id">FIVB CLUB WORLD CHAMPIONSHIP MEN (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
-  </programme>
-  <programme channel="206" start="20261219160000 +0000" stop="20261219170000 +0000">
+  <programme channel="206" start="20261219153400 +0000" stop="20261219165600 +0000">
     <title lang="id">ONE Friday Fights</title>
     <desc lang="id">ONE FRIDAY FIGHTS</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261219160000 +0000" stop="20261219170000 +0000">
-    <title lang="id">ONE Friday Fights</title>
-    <desc lang="id">ONE FRIDAY FIGHTS</desc>
+  <programme channel="206" start="20261219165600 +0000" stop="20261219172500 +0000">
+    <title lang="id">Semifinals: Aluron CMC Warta Zawiercie vs Al Ahly SC - FIVB Men's Volleyball Club World Championship</title>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261219170000 +0000" stop="20261219193000 +0000">
+  <programme channel="206" start="20261219165600 +0000" stop="20261219172500 +0000">
+    <title lang="id">Semifinals: Aluron CMC Warta Zawiercie vs Al Ahly SC - FIVB Men's Volleyball Club World Championship</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
+  </programme>
+  <programme channel="206" start="20261219172500 +0000" stop="20261219193000 +0000">
     <title lang="id">Fivb Club World Championship Men (LIVE)</title>
     <desc lang="id">FIVB CLUB WORLD CHAMPIONSHIP MEN (LIVE)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
@@ -5739,6 +5737,86 @@
   </programme>
   <programme channel="6441" start="20261219163000 +0000" stop="20261219170000 +0000">
     <title lang="id">Berita Malam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261219170000 +0000" stop="20261219210000 +0000">
+    <title lang="id">TVRI Program</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261219210000 +0000" stop="20261219213000 +0000">
+    <title lang="id">Langkah Nyata</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261219213000 +0000" stop="20261219230000 +0000">
+    <title lang="id">Serambi Islami</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261219230000 +0000" stop="20261220000000 +0000">
+    <title lang="id">Berita Pagi</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220000000 +0000" stop="20261220010000 +0000">
+    <title lang="id">Jendela Negeri</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220010000 +0000" stop="20261220013000 +0000">
+    <title lang="id">Langkah Nyata</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220013000 +0000" stop="20261220030300 +0000">
+    <title lang="id">Misa Minggu</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220030300 +0000" stop="20261220033000 +0000">
+    <title lang="id">Jurnal World Cup U-17</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220033000 +0000" stop="20261220040300 +0000">
+    <title lang="id">Di Balik Karya</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220040300 +0000" stop="20261220043000 +0000">
+    <title lang="id">Anak Indonesia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220043000 +0000" stop="20261220050000 +0000">
+    <title lang="id">Langkah Nyata</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220050000 +0000" stop="20261220060000 +0000">
+    <title lang="id">Berita Siang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220060000 +0000" stop="20261220080300 +0000">
+    <title lang="id">TVRI Program</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220080300 +0000" stop="20261220090300 +0000">
+    <title lang="id">Kabayan Milenial</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220090300 +0000" stop="20261220093000 +0000">
+    <title lang="id">Spot Check</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220093000 +0000" stop="20261220100300 +0000">
+    <title lang="id">Cinta Selalu Pulang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220100300 +0000" stop="20261220103000 +0000">
+    <title lang="id">Inspirasi Indonesia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220103000 +0000" stop="20261220113000 +0000">
+    <title lang="id">Berita Petang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220113000 +0000" stop="20261220170000 +0000">
+    <title lang="id">TVRI Program</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261220113000 +0000" stop="20261220170000 +0000">
+    <title lang="id">TVRI Program</title>
     <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
   </programme>
   <programme channel="6165" start="20261218173000 +0000" stop="20261218180000 +0000">
@@ -11145,10 +11223,14 @@
     <desc lang="id">Matchday 17</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
   </programme>
-  <programme channel="6299" start="20261219125500 +0000" stop="20261219151000 +0000">
+  <programme channel="6299" start="20261219125500 +0000" stop="20261219150200 +0000">
     <title lang="id">Sevilla vs Racing Santander - LaLiga</title>
     <desc lang="id">Racing Santander siap merepotkan tuan rumah sepanjang 90 menit!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/mhZVC5Wtye-u1sO15kLGwzU7ST8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5497848/db5a26.jpg"/>
+  </programme>
+  <programme channel="6299" start="20261219150200 +0000" stop="20261219151000 +0000">
+    <title lang="id">Filler</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
   </programme>
   <programme channel="6299" start="20261219151000 +0000" stop="20261219172500 +0000">
     <title lang="id">Valencia vs Espanyol - LaLiga</title>
@@ -12913,12 +12995,12 @@
     <title lang="id">Filler</title>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261219134500 +0000" stop="20261219160000 +0000">
+  <programme channel="6786" start="20261219134500 +0000" stop="20261219155800 +0000">
     <title lang="id">Sassuolo vs Parma - Serie A</title>
     <desc lang="id">Uji disiplin rest-defense Sassuolo saat menghadapi counter-press cepat milik Parma!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/sD0kFcKI1PG-HqmCO8ZvYymyeI8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5497852/236157.jpg"/>
   </programme>
-  <programme channel="6786" start="20261219160000 +0000" stop="20261219163000 +0000">
+  <programme channel="6786" start="20261219155800 +0000" stop="20261219163000 +0000">
     <title lang="id">Full Impact - Round 15 : Serie A 2026/27 - Highlight</title>
     <desc lang="id">Full Impact - Round 15</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
@@ -12943,24 +13025,20 @@
     <desc lang="id">Story Senad Luic</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261219193000 +0000" stop="20261219220000 +0000">
+  <programme channel="6786" start="20261219193000 +0000" stop="20261219215000 +0000">
     <title lang="id">Roma vs Juventus - Serie A</title>
     <desc lang="id">Ambisi Roma redam dominasi Juventus dalam laga krusial!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/X-ItWJX7rZ8IGNPdcFug9-wU3PI=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5498246/0b1c82.jpg"/>
   </programme>
-  <programme channel="6786" start="20261219220000 +0000" stop="20261220010000 +0000">
-    <title lang="id">San Francisco 49ers @ Los Angeles Chargers : NFL 2026/27</title>
-    <desc lang="id">San Francisco 49ers @ Los Angeles Chargers</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  <programme channel="6786" start="20261219215000 +0000" stop="20261220012000 +0000">
+    <title lang="id">Seattle Seahawks vs Philadelphia Eagles - NFL</title>
+    <desc lang="id">Nonton streaming pertandingan seru Seattle Seahawks vs Philadelphia Eagles - NFL. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/e2m0EUoMftWAxxQXvLfeQWKkj2I=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501831/e8ff6c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261220010000 +0000" stop="20261220011000 +0000">
-    <title lang="id">Filler NFL</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
-  </programme>
-  <programme channel="6786" start="20261220011000 +0000" stop="20261220045000 +0000">
+  <programme channel="6786" start="20261220012000 +0000" stop="20261220045000 +0000">
     <title lang="id">Chicago Bears vs Buffalo Bills - NFL</title>
-    <desc lang="id">Mampukah Buffalo Bills hentikan rentetan kemenangan Chicago Bears?</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/kfcJG8lj-V5KvmOp2j3tINFw2zM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5498263/559009.jpg"/>
+    <desc lang="id">Nonton streaming pertandingan seru Chicago Bears vs Buffalo Bills - NFL. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/ygkJB8DHk4WWXgQgZqRQ7ppjqEE=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501832/8c5c0a.jpg"/>
   </programme>
   <programme channel="6786" start="20261220045000 +0000" stop="20261220063000 +0000">
     <title lang="id">Sassuolo vs Parma - Serie A</title>

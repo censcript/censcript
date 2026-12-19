@@ -637,9 +637,6 @@
 <programme start="20261219133000 +0000" stop="20261219160000 +0000" channel="ANTV.vision">
 <title>Serie A Liga Italia</title>
 </programme>
-<programme start="20261219160000 +0000" stop="20261219173000 +0000" channel="ANTV.vision">
-<title>Insidious: Chapter 3</title>
-</programme>
 <programme start="20261219173000 +0000" stop="20261219190000 +0000" channel="ANTV.vision">
 <title>Darah Perawan Bulan Madu</title>
 </programme>
@@ -813,9 +810,6 @@
 </programme>
 <programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="TVOne.vision">
 <title>Kabar Utama 2</title>
-</programme>
-<programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="TVOne.vision">
-<title>Khazanah Quran</title>
 </programme>
 <programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="TVOne.vision">
 <title>One Pride MMA: The Best</title>
@@ -1497,4 +1491,10 @@
 </programme>
 <programme start="20261219040300 +0000" stop="20261219043000 +0000" channel="TVRI.vision">
 <title>Anak Indonesia</title>
+</programme>
+<programme start="20261219043000 +0000" stop="20261219050000 +0000" channel="TVRI.vision">
+<title>Belajar Bersama</title>
+</programme>
+<programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="TVRI.vision">
+<title>Berita Siang</title>
 </programme>
