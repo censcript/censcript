@@ -625,9 +625,6 @@
 <programme start="20261220121500 +0000" stop="20261220131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
 </programme>
-<programme start="20261220170000 +0000" stop="20261220183000 +0000" channel="ANTV.vision">
-<title>Toilet 105</title>
-</programme>
 <programme start="20261220183000 +0000" stop="20261220193000 +0000" channel="ANTV.vision">
 <title>Garis Tangan</title>
 </programme>
@@ -1497,4 +1494,7 @@
 </programme>
 <programme start="20261220090300 +0000" stop="20261220093000 +0000" channel="TVRI.vision">
 <title>Spot Check</title>
+</programme>
+<programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="TVRI.vision">
+<title>Buah Hatiku Sayang</title>
 </programme>

@@ -268,33 +268,6 @@
     <programme start="20261221000000 +0000" stop="20261222235959 +0000" channel="986024.shahid">
         <title>TV guide is not available</title>
     </programme>
-    <programme start="20261221000000 +0000" stop="20261221000600 +0000" channel="49923122575716.shahid">
-        <title>Stiletto Season 1 Episode 82</title>
-    </programme>
-    <programme start="20261221000600 +0000" stop="20261221005700 +0000" channel="49923122575716.shahid">
-        <title>الحصان الأسود الموسم 1 Episode 6</title>
-    </programme>
-    <programme start="20261221005700 +0000" stop="20261221015600 +0000" channel="49923122575716.shahid">
-        <title>Noqta Soda Season 1 Episode 13</title>
-    </programme>
-    <programme start="20261221015600 +0000" stop="20261221025000 +0000" channel="49923122575716.shahid">
-        <title>Younis Weld Fada Season 1 Episode 6</title>
-    </programme>
-    <programme start="20261221025000 +0000" stop="20261221032800 +0000" channel="49923122575716.shahid">
-        <title>Esmi Farah Season 1 Episode 61</title>
-    </programme>
-    <programme start="20261221032800 +0000" stop="20261221040700 +0000" channel="49923122575716.shahid">
-        <title>El Le&#039;ba: El Le’b Ma&#039; El Kobar Season 3 Episode 22</title>
-    </programme>
-    <programme start="20261221040700 +0000" stop="20261221050600 +0000" channel="49923122575716.shahid">
-        <title>Stiletto Season 1 Episode 82</title>
-    </programme>
-    <programme start="20261221050600 +0000" stop="20261221055900 +0000" channel="49923122575716.shahid">
-        <title>الحصان الأسود الموسم 1 Episode 6</title>
-    </programme>
-    <programme start="20261221055900 +0000" stop="20261222235959 +0000" channel="49923122575716.shahid">
-        <title>TV guide is not available</title>
-    </programme>
     <programme start="20261221000000 +0000" stop="20261221000200 +0000" channel="976272.shahid">
         <title>El Kebeer Awi Season 7 Episode 14</title>
     </programme>
@@ -543,6 +516,33 @@
     </programme>
     <programme start="20261222234515 +0000" stop="20261222235959 +0000" channel="976272.shahid">
         <title>Al Kabeer Season 4 Episode 6</title>
+    </programme>
+    <programme start="20261221000000 +0000" stop="20261221000600 +0000" channel="49923122575716.shahid">
+        <title>Stiletto Season 1 Episode 82</title>
+    </programme>
+    <programme start="20261221000600 +0000" stop="20261221005700 +0000" channel="49923122575716.shahid">
+        <title>الحصان الأسود الموسم 1 Episode 6</title>
+    </programme>
+    <programme start="20261221005700 +0000" stop="20261221015600 +0000" channel="49923122575716.shahid">
+        <title>Noqta Soda Season 1 Episode 13</title>
+    </programme>
+    <programme start="20261221015600 +0000" stop="20261221025000 +0000" channel="49923122575716.shahid">
+        <title>Younis Weld Fada Season 1 Episode 6</title>
+    </programme>
+    <programme start="20261221025000 +0000" stop="20261221032800 +0000" channel="49923122575716.shahid">
+        <title>Esmi Farah Season 1 Episode 61</title>
+    </programme>
+    <programme start="20261221032800 +0000" stop="20261221040700 +0000" channel="49923122575716.shahid">
+        <title>El Le&#039;ba: El Le’b Ma&#039; El Kobar Season 3 Episode 22</title>
+    </programme>
+    <programme start="20261221040700 +0000" stop="20261221050600 +0000" channel="49923122575716.shahid">
+        <title>Stiletto Season 1 Episode 82</title>
+    </programme>
+    <programme start="20261221050600 +0000" stop="20261221055900 +0000" channel="49923122575716.shahid">
+        <title>الحصان الأسود الموسم 1 Episode 6</title>
+    </programme>
+    <programme start="20261221055900 +0000" stop="20261222235959 +0000" channel="49923122575716.shahid">
+        <title>TV guide is not available</title>
     </programme>
     <programme start="20261221000000 +0000" stop="20261221002425 +0000" channel="992538.shahid">
         <title>El Le&#039;ba: Dawri El Abtal Season 4 Episode 29</title>
@@ -3079,9 +3079,6 @@
     <programme start="20261221000000 +0000" stop="20261222235959 +0000" channel="986014.shahid">
         <title>TV guide is not available</title>
     </programme>
-    <programme start="20261221000000 +0000" stop="20261222235959 +0000" channel="49923088781412.shahid">
-        <title>TV guide is not available</title>
-    </programme>
     <programme start="20261221000000 +0000" stop="20261221003532 +0000" channel="963543.shahid">
         <title>Tash: Al Awda Season 19 Episode 20</title>
     </programme>
@@ -3414,6 +3411,9 @@
     </programme>
     <programme start="20261222234537 +0000" stop="20261222235959 +0000" channel="963543.shahid">
         <title>Tash Ma Tash Season 7 Episode 14</title>
+    </programme>
+    <programme start="20261221000000 +0000" stop="20261222235959 +0000" channel="49923088781412.shahid">
+        <title>TV guide is not available</title>
     </programme>
     <programme start="20261221000000 +0000" stop="20261222235959 +0000" channel="1005232.shahid">
         <title>TV guide is not available</title>

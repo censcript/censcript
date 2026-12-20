@@ -1403,17 +1403,17 @@
     <title lang="id">AVC Women Cup 2026</title>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261220165500 +0000" stop="20261220190000 +0000">
+  <programme channel="206" start="20261220165500 +0000" stop="20261220184700 +0000">
     <title lang="id">Fivb Club World Championship Men (LIVE)</title>
     <desc lang="id">FIVB CLUB WORLD CHAMPIONSHIP MEN (LIVE)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261220165500 +0000" stop="20261220190000 +0000">
+  <programme channel="206" start="20261220165500 +0000" stop="20261220184700 +0000">
     <title lang="id">Fivb Club World Championship Men (LIVE)</title>
     <desc lang="id">FIVB CLUB WORLD CHAMPIONSHIP MEN (LIVE)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261220190000 +0000" stop="20261220203000 +0000">
+  <programme channel="206" start="20261220184700 +0000" stop="20261220203000 +0000">
     <title lang="id">Livoli Divisi 1 2027 Rayon Jawa Bali Nusa Tenggara Putra (Delay)</title>
     <desc lang="id">LIVOLI DIVISI 1 2027 RAYON JAWA BALI NUSA TENGGARA PUTRA (DELAY)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
@@ -2713,7 +2713,15 @@
     <title lang="id">Bioskop Trans TV</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
-  <programme channel="733" start="20261221170000 +0000" stop="20261221170000 +0000">
+  <programme channel="733" start="20261221150000 +0000" stop="20261221170000 +0000">
+    <title lang="id">Bioskop Trans TV</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
+  </programme>
+  <programme channel="733" start="20261221150000 +0000" stop="20261221170000 +0000">
+    <title lang="id">Bioskop Trans TV</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
+  </programme>
+  <programme channel="733" start="20261221170000 +0000" stop="20261221220000 +0000">
     <title lang="id">CNN Indonesia Connected</title>
     <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
@@ -2753,23 +2761,27 @@
     <title lang="id">CNN Indonesia News Update</title>
     <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
-  <programme channel="733" start="20261222093000 +0000" stop="20261222103000 +0000">
+  <programme channel="733" start="20261222093000 +0000" stop="20261222114500 +0000">
     <title lang="id">Monitor Ketua</title>
     <icon src="https://thumbor.prod.vidiocdn.com/VfgJzcPGSjzhm5_W9J5h3gJsWeE=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/401852/bdb858.jpg"/>
   </programme>
-  <programme channel="733" start="20261222103000 +0000" stop="20261222120000 +0000">
-    <title lang="id">Bikin Laper</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/w3OIvSDWe1QFx_YzV0Azw_5zuJc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/537/282b15.png"/>
+  <programme channel="733" start="20261222114500 +0000" stop="20261222130000 +0000">
+    <title lang="id">Insert Story</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/FMbqn0c-lX-Ktghj3f14jhSCCHs=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/538/2d0442.png"/>
   </programme>
-  <programme channel="733" start="20261222120000 +0000" stop="20261222180000 +0000">
-    <title lang="id">HUT Transmedia 25 Bersinar</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
+  <programme channel="733" start="20261222130000 +0000" stop="20261222150000 +0000">
+    <title lang="id">Bioskop Trans TV</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
-  <programme channel="733" start="20261222120000 +0000" stop="20261222180000 +0000">
-    <title lang="id">HUT Transmedia 25 Bersinar</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
+  <programme channel="733" start="20261222150000 +0000" stop="20261222170000 +0000">
+    <title lang="id">Bioskop Trans TV</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
-  <programme channel="733" start="20261222180000 +0000" stop="20261222220000 +0000">
+  <programme channel="733" start="20261222150000 +0000" stop="20261222170000 +0000">
+    <title lang="id">Bioskop Trans TV</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
+  </programme>
+  <programme channel="733" start="20261222170000 +0000" stop="20261222220000 +0000">
     <title lang="id">CNN Indonesia Connected</title>
     <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
@@ -4784,15 +4796,15 @@
     <desc lang="id">Program berita penutup hari di Kompas TV yang menyajikan rangkuman peristiwa secara reflektif, tenang, namun tetap kritis. Program ini hadir untuk memberikan informasi penting yang terjadi sejak pagi hingga menjelang tengah malam</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/jj9luSHlZk2jbvjSgqs3OHK1LOc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/874/kompas-tv-98863c.jpg"/>
   </programme>
-  <programme channel="874" start="20261220150000 +0000" stop="20261220170000 +0000">
+  <programme channel="874" start="20261220150000 +0000" stop="20261220174400 +0000">
     <title lang="id">GO AHEAD EAGLES VS AFC AJAX</title>
     <icon src="https://thumbor.prod.vidiocdn.com/jj9luSHlZk2jbvjSgqs3OHK1LOc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/874/kompas-tv-98863c.jpg"/>
   </programme>
-  <programme channel="874" start="20261220150000 +0000" stop="20261220170000 +0000">
+  <programme channel="874" start="20261220150000 +0000" stop="20261220174400 +0000">
     <title lang="id">GO AHEAD EAGLES VS AFC AJAX</title>
     <icon src="https://thumbor.prod.vidiocdn.com/jj9luSHlZk2jbvjSgqs3OHK1LOc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/874/kompas-tv-98863c.jpg"/>
   </programme>
-  <programme channel="874" start="20261220174500 +0000" stop="20261220184500 +0000">
+  <programme channel="874" start="20261220174400 +0000" stop="20261220184500 +0000">
     <title lang="id">60 Menit Spesial Report</title>
     <desc lang="id">Program laporan khusus yang membahas tema tertentu</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/jj9luSHlZk2jbvjSgqs3OHK1LOc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/874/kompas-tv-98863c.jpg"/>
@@ -11557,7 +11569,7 @@
     <title lang="id">Filler</title>
     <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
   </programme>
-  <programme channel="6299" start="20261220151000 +0000" stop="20261220172500 +0000">
+  <programme channel="6299" start="20261220151000 +0000" stop="20261220171000 +0000">
     <title lang="id">Celta Vigo vs Atletico Madrid - LaLiga</title>
     <desc lang="id">Sanggupkah pasukan Diego Simeone membawa pulang tiga poin penuh dari sarang Os Celestes?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/ZJAHWSfdU40mYhsK84YAt8tU1mk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5498268/8a2ff6.jpg"/>
@@ -11566,6 +11578,10 @@
     <title lang="id">Celta Vigo vs Atletico Madrid - LaLiga</title>
     <desc lang="id">Sanggupkah pasukan Diego Simeone membawa pulang tiga poin penuh dari sarang Os Celestes?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/ZJAHWSfdU40mYhsK84YAt8tU1mk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5498268/8a2ff6.jpg"/>
+  </programme>
+  <programme channel="6299" start="20261220171000 +0000" stop="20261220172500 +0000">
+    <title lang="id">Filler</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/5yUHYfv_b1sZi7kdFElm8JqF2RY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6299/bein-1-4bd997.jpg"/>
   </programme>
   <programme channel="6299" start="20261220172500 +0000" stop="20261220194000 +0000">
     <title lang="id">Alaves vs Elche - LaLiga</title>
@@ -12275,17 +12291,17 @@
     <title lang="id">Filler</title>
     <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
   </programme>
-  <programme channel="6685" start="20261220154000 +0000" stop="20261220174500 +0000">
+  <programme channel="6685" start="20261220154000 +0000" stop="20261220174200 +0000">
     <title lang="id">Go Ahead Eagles vs Ajax - Eredivisie</title>
     <desc lang="id">Sorak De Adelaarshorst menggema, sanggupkah tuan rumah membendung Ajax?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/UR7DzDU0_ir0oS_FDV0jLPTcdGI=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5500143/a49dd9.jpg"/>
   </programme>
-  <programme channel="6685" start="20261220154000 +0000" stop="20261220174500 +0000">
+  <programme channel="6685" start="20261220154000 +0000" stop="20261220174200 +0000">
     <title lang="id">Go Ahead Eagles vs Ajax - Eredivisie</title>
     <desc lang="id">Sorak De Adelaarshorst menggema, sanggupkah tuan rumah membendung Ajax?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/UR7DzDU0_ir0oS_FDV0jLPTcdGI=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5500143/a49dd9.jpg"/>
   </programme>
-  <programme channel="6685" start="20261220174500 +0000" stop="20261220180000 +0000">
+  <programme channel="6685" start="20261220174200 +0000" stop="20261220180000 +0000">
     <title lang="id">Filler</title>
     <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
   </programme>
@@ -13609,17 +13625,17 @@
     <desc lang="id">Kasimpasa vs Fenerbahce</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/xiN-u5MIG7jgOVE2tB_TUIynz7k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6317/bein-3-616b1c.jpg"/>
   </programme>
-  <programme channel="6317" start="20261220160000 +0000" stop="20261220180000 +0000">
+  <programme channel="6317" start="20261220160000 +0000" stop="20261220175900 +0000">
     <title lang="id">Besiktas vs Rizespor - Trendyol Super Lig</title>
     <desc lang="id">Nonton streaming pertandingan seru Besiktas vs Rizespor - Trendyol Super Lig. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/fXhKtXblnk0XuV9Lgt8s4JbMv_8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5498266/b975d0.jpg"/>
   </programme>
-  <programme channel="6317" start="20261220160000 +0000" stop="20261220180000 +0000">
+  <programme channel="6317" start="20261220160000 +0000" stop="20261220175900 +0000">
     <title lang="id">Besiktas vs Rizespor - Trendyol Super Lig</title>
     <desc lang="id">Nonton streaming pertandingan seru Besiktas vs Rizespor - Trendyol Super Lig. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/fXhKtXblnk0XuV9Lgt8s4JbMv_8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5498266/b975d0.jpg"/>
   </programme>
-  <programme channel="6317" start="20261220180000 +0000" stop="20261220183000 +0000">
+  <programme channel="6317" start="20261220175900 +0000" stop="20261220183000 +0000">
     <title lang="id">Swiss Epic Recap : Epic Series - Race The World 2026</title>
     <desc lang="id">Swiss Epic Recap</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/xiN-u5MIG7jgOVE2tB_TUIynz7k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6317/bein-3-616b1c.jpg"/>
@@ -14282,15 +14298,19 @@
     <desc lang="id">16</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261220164500 +0000" stop="20261220190000 +0000">
+  <programme channel="6786" start="20261220164500 +0000" stop="20261220185900 +0000">
     <title lang="id">Genoa vs Udinese - Serie A</title>
     <desc lang="id">Nonton streaming pertandingan seru Genoa vs Udinese - Serie A. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/7WE-61HPNpFDTl6_UyrIZLeTqlQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501868/9d11c4.jpg"/>
   </programme>
-  <programme channel="6786" start="20261220164500 +0000" stop="20261220190000 +0000">
+  <programme channel="6786" start="20261220164500 +0000" stop="20261220185900 +0000">
     <title lang="id">Genoa vs Udinese - Serie A</title>
     <desc lang="id">Nonton streaming pertandingan seru Genoa vs Udinese - Serie A. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/7WE-61HPNpFDTl6_UyrIZLeTqlQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501868/9d11c4.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261220185900 +0000" stop="20261220190000 +0000">
+    <title lang="id">Filler</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
   <programme channel="6786" start="20261220190000 +0000" stop="20261220193000 +0000">
     <title lang="id">Made in Italy 10-11 : Serie A 2026/27</title>
@@ -16695,14 +16715,18 @@
     <desc lang="id">We explore Mikel Arteta's impact at Arsenal and the managerial approach behind his success, reflecting on how his upbringing and football education in the Basque region shaped his thinking. We examine his tactics, how he develops players and the standards he sets throughout the club. We look at the key decisions that have turned Arsenal into Premier League champions.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
   </programme>
-  <programme channel="9353" start="20261220130000 +0000" stop="20261220190000 +0000">
+  <programme channel="9353" start="20261220130000 +0000" stop="20261220183700 +0000">
     <title lang="id">Brighton &amp; Hove Albion V Ipswich Town (Goal Rush) / Arsenal V Manchester United : Premier League LIVE</title>
     <desc lang="id">Premier League Live is our flagship programme, providing a fully wrapped studio show with debate, analysis and reaction from every Premier League matchday.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
   </programme>
-  <programme channel="9353" start="20261220130000 +0000" stop="20261220190000 +0000">
+  <programme channel="9353" start="20261220130000 +0000" stop="20261220183700 +0000">
     <title lang="id">Brighton &amp; Hove Albion V Ipswich Town (Goal Rush) / Arsenal V Manchester United : Premier League LIVE</title>
     <desc lang="id">Premier League Live is our flagship programme, providing a fully wrapped studio show with debate, analysis and reaction from every Premier League matchday.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
+  </programme>
+  <programme channel="9353" start="20261220183700 +0000" stop="20261220190000 +0000">
+    <title lang="id">Brighton &amp; Hove Albion V Ipswich Town (Goal Rush) / Arsenal V Manchester United : Live Review</title>
     <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
   </programme>
   <programme channel="9353" start="20261220190000 +0000" stop="20261220200000 +0000">
@@ -17755,17 +17779,17 @@
     <desc lang="id">Saudi Arabia's top clubs compete for the Saudi Super Cup title, battling for domestic honours in a showcase of skill, determination and top-level football.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
   </programme>
-  <programme channel="17139" start="20261220155500 +0000" stop="20261220180000 +0000">
+  <programme channel="17139" start="20261220155500 +0000" stop="20261220175800 +0000">
     <title lang="id">Semifinal: Al-Nassr vs Al-Kholood - Saudi Super Cup</title>
     <desc lang="id">Akankah Ronaldo membawa Al Nassr melaju ke final Saudi Super Cup?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/PbJjVuzZVf3vMX_lFnfaxFsO0Go=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5499419/b9108f.jpg"/>
   </programme>
-  <programme channel="17139" start="20261220155500 +0000" stop="20261220180000 +0000">
+  <programme channel="17139" start="20261220155500 +0000" stop="20261220175800 +0000">
     <title lang="id">Semifinal: Al-Nassr vs Al-Kholood - Saudi Super Cup</title>
     <desc lang="id">Akankah Ronaldo membawa Al Nassr melaju ke final Saudi Super Cup?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/PbJjVuzZVf3vMX_lFnfaxFsO0Go=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5499419/b9108f.jpg"/>
   </programme>
-  <programme channel="17139" start="20261220180000 +0000" stop="20261220200000 +0000">
+  <programme channel="17139" start="20261220175800 +0000" stop="20261220200000 +0000">
     <title lang="id">Semifinal 1 : Women's Team Golf League S1</title>
     <desc lang="id">The world's top LPGA stars compete in WTGL, a new indoor team golf league combining virtual and physical play in a technology-driven format, where strategy and teamwork are key to victory.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
