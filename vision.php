@@ -613,9 +613,6 @@
 <programme start="20261221113000 +0000" stop="20261221121500 +0000" channel="Trans 7.vision">
 <title>Trans7</title>
 </programme>
-<programme start="20261220000000 +0000" stop="20261220030000 +0000" channel="ANTV.vision">
-<title>Kedarnath</title>
-</programme>
 <programme start="20261220030000 +0000" stop="20261220060000 +0000" channel="ANTV.vision">
 <title>Asoka</title>
 </programme>
@@ -678,9 +675,6 @@
 </programme>
 <programme start="20261220003000 +0000" stop="20261220013000 +0000" channel="RTV.vision">
 <title>Yaiba Samurai Legend</title>
-</programme>
-<programme start="20261220013000 +0000" stop="20261220020000 +0000" channel="RTV.vision">
-<title>Cerita Anak Indonesia Yoo Yoo</title>
 </programme>
 <programme start="20261220020000 +0000" stop="20261220033000 +0000" channel="RTV.vision">
 <title>Adit Sopo Jarwo</title>
@@ -1486,15 +1480,21 @@
 <programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="TVRI.vision">
 <title>Jendela Negeri</title>
 </programme>
-<programme start="20261220010000 +0000" stop="20261220013000 +0000" channel="TVRI.vision">
-<title>Feature LKBN Antara</title>
-</programme>
-<programme start="20261220013000 +0000" stop="20261220030000 +0000" channel="TVRI.vision">
-<title>Misa Minggu</title>
-</programme>
 <programme start="20261220030000 +0000" stop="20261220030300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
 </programme>
 <programme start="20261220030300 +0000" stop="20261220033000 +0000" channel="TVRI.vision">
 <title>Pesona Indonesia</title>
+</programme>
+<programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="TVRI.vision">
+<title>Inspirasi Indonesia</title>
+</programme>
+<programme start="20261220040000 +0000" stop="20261220040300 +0000" channel="TVRI.vision">
+<title>Info Terkini</title>
+</programme>
+<programme start="20261220040300 +0000" stop="20261220043000 +0000" channel="TVRI.vision">
+<title>Anak Indonesia</title>
+</programme>
+<programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="TVRI.vision">
+<title>Berita Siang</title>
 </programme>

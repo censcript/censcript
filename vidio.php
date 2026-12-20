@@ -383,12 +383,16 @@
     <desc lang="id">UNGKAP</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261220013000 +0000" stop="20261220033000 +0000">
+  <programme channel="206" start="20261220013000 +0000" stop="20261220030000 +0000">
     <title lang="id">Livoli Divisi 1 2027 Rayon Jawa Bali Nusa Tenggara Putri (LIVE)</title>
     <desc lang="id">LIVOLI DIVISI 1 2027 RAYON JAWA BALI NUSA TENGGARA PUTRI (LIVE)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261220033000 +0000" stop="20261220061500 +0000">
+  <programme channel="206" start="20261220030000 +0000" stop="20261220040000 +0000">
+    <title lang="id">Ungkap</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
+  </programme>
+  <programme channel="206" start="20261220040000 +0000" stop="20261220061500 +0000">
     <title lang="id">Livoli Divisi 1 2027 Rayon Jawa Bali Nusa Tenggara Putra (LIVE)</title>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
@@ -2533,7 +2537,7 @@
   <programme channel="782" start="20261221023000 +0000" stop="20261221060000 +0000">
     <title lang="id">Mega Bollywood : Dil To Pagal Hai</title>
     <desc lang="id">Mega Bollywood : Dil To Pagal Hai</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/dSHTiUgV8YQsGdEnmvZu-RoeWWc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5500174/7a9ae6.png"/>
   </programme>
   <programme channel="782" start="20261221060000 +0000" stop="20261221070000 +0000">
     <title lang="id">Mannat</title>
@@ -2543,12 +2547,12 @@
   <programme channel="782" start="20261221070000 +0000" stop="20261221083000 +0000">
     <title lang="id">Jhanak</title>
     <desc lang="id">Jhanak</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/V5X923WuyZdmUslktroOY_CdRew=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/397344/2cce4f.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/ussBnG6XBUc3xnpZ_hS9GF1MiLs=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5500182/3471dd.jpg"/>
   </programme>
   <programme channel="782" start="20261221083000 +0000" stop="20261221101500 +0000">
     <title lang="id">Sayali</title>
     <desc lang="id">Sayali</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/g4OQ6Mrd2S6GtYakVcir8s89IXc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/406491/87abb1.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/x7O9HWSblebBrGG3Ox4lssFlWoc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5500189/e4ad40.jpg"/>
   </programme>
   <programme channel="782" start="20261221101500 +0000" stop="20261221121500 +0000">
     <title lang="id">Sinema Laga Klasik : Saur Sepuh 1: : Satria Madangkara</title>
@@ -6373,11 +6377,7 @@
     <title lang="id">Gala Cinema Md: I Need You Baby</title>
     <icon src="https://thumbor.prod.vidiocdn.com/4Czw1-Pd6U37CKeatnuB7yB0wm8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/875/mdtv-ff5756.jpg"/>
   </programme>
-  <programme channel="875" start="20261220160500 +0000" stop="20261220170500 +0000">
-    <title lang="id">Customs Protection</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/4Czw1-Pd6U37CKeatnuB7yB0wm8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/875/mdtv-ff5756.jpg"/>
-  </programme>
-  <programme channel="875" start="20261220160500 +0000" stop="20261220170500 +0000">
+  <programme channel="875" start="20261220170000 +0000" stop="20261220170500 +0000">
     <title lang="id">Customs Protection</title>
     <icon src="https://thumbor.prod.vidiocdn.com/4Czw1-Pd6U37CKeatnuB7yB0wm8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/875/mdtv-ff5756.jpg"/>
   </programme>
@@ -11194,6 +11194,11 @@
     <desc lang="id">Sorak De Adelaarshorst menggema, sanggupkah tuan rumah membendung Ajax?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/UR7DzDU0_ir0oS_FDV0jLPTcdGI=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5500143/a49dd9.jpg"/>
   </programme>
+  <programme channel="6685" start="20261220185500 +0000" stop="20261220210000 +0000">
+    <title lang="id">PSV vs PEC Zwolle - Eredivisie</title>
+    <desc lang="id">Kombinasi umpan cepat memancing celah di pertahanan rapat tamu!</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/O_vF6j2tesmrCbly76O6d76V1kw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501872/3ae227.jpg"/>
+  </programme>
   <programme channel="9182" start="20261219144200 +0000" stop="20261219170000 +0000">
     <title lang="id">Man City vs Hull City - Premier League</title>
     <desc lang="id">Hanya sekali menang lima laga liga, mampukah Man City bangkit saat lawan Hull?</desc>
@@ -11999,17 +12004,21 @@
     <desc lang="id">Ambisi Roma redam dominasi Juventus dalam laga krusial!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/X-ItWJX7rZ8IGNPdcFug9-wU3PI=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5498246/0b1c82.jpg"/>
   </programme>
-  <programme channel="6786" start="20261219214300 +0000" stop="20261220012000 +0000">
+  <programme channel="6786" start="20261219214300 +0000" stop="20261220010500 +0000">
     <title lang="id">Seattle Seahawks vs Philadelphia Eagles - NFL</title>
     <desc lang="id">Nonton streaming pertandingan seru Seattle Seahawks vs Philadelphia Eagles - NFL. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/e2m0EUoMftWAxxQXvLfeQWKkj2I=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501831/e8ff6c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261220012000 +0000" stop="20261220045000 +0000">
+  <programme channel="6786" start="20261220010500 +0000" stop="20261220012000 +0000">
+    <title lang="id">Filler</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261220012000 +0000" stop="20261220044000 +0000">
     <title lang="id">Chicago Bears vs Buffalo Bills - NFL</title>
     <desc lang="id">Nonton streaming pertandingan seru Chicago Bears vs Buffalo Bills - NFL. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/ygkJB8DHk4WWXgQgZqRQ7ppjqEE=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501832/8c5c0a.jpg"/>
   </programme>
-  <programme channel="6786" start="20261220045000 +0000" stop="20261220063000 +0000">
+  <programme channel="6786" start="20261220044000 +0000" stop="20261220063000 +0000">
     <title lang="id">Sassuolo vs Parma - Serie A</title>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
@@ -12053,15 +12062,25 @@
     <desc lang="id">16</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261220164500 +0000" stop="20261220174500 +0000">
-    <title lang="id">GENOA vs UDINESE : [LIVE] Serie A 2026/27</title>
-    <desc lang="id">GENOA vs UDINESE</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  <programme channel="6786" start="20261220164500 +0000" stop="20261220190000 +0000">
+    <title lang="id">Genoa vs Udinese - Serie A</title>
+    <desc lang="id">Nonton streaming pertandingan seru Genoa vs Udinese - Serie A. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/7WE-61HPNpFDTl6_UyrIZLeTqlQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501868/9d11c4.jpg"/>
   </programme>
-  <programme channel="6786" start="20261220164500 +0000" stop="20261220174500 +0000">
-    <title lang="id">GENOA vs UDINESE : [LIVE] Serie A 2026/27</title>
-    <desc lang="id">GENOA vs UDINESE</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
+  <programme channel="6786" start="20261220164500 +0000" stop="20261220190000 +0000">
+    <title lang="id">Genoa vs Udinese - Serie A</title>
+    <desc lang="id">Nonton streaming pertandingan seru Genoa vs Udinese - Serie A. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/7WE-61HPNpFDTl6_UyrIZLeTqlQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501868/9d11c4.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261220193000 +0000" stop="20261220214500 +0000">
+    <title lang="id">Atalanta vs Napoli - Serie A</title>
+    <desc lang="id">Nonton streaming pertandingan seru Atalanta vs Napoli - Serie A. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/_LGFqkHIAW-FmAY2FXF3XBFBPgk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501870/861f38.jpg"/>
+  </programme>
+  <programme channel="6786" start="20261221011000 +0000" stop="20261221045000 +0000">
+    <title lang="id">Detroit Lions vs Minnesota Vikings - NFL</title>
+    <desc lang="id">Nonton streaming pertandingan seru Detroit Lions vs Minnesota Vikings - NFL. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/0vFP-fCLJu70ciqGiMiqWML8aos=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501871/251aa7.jpg"/>
   </programme>
   <programme channel="17875" start="20261219155500 +0000" stop="20261219180000 +0000">
     <title lang="id">Galatasaray vs Alanyaspor - Trendyol Super Lig</title>
@@ -12239,14 +12258,14 @@
     <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
   </programme>
   <programme channel="17875" start="20261221165500 +0000" stop="20261221190000 +0000">
-    <title lang="id">Trabzonspor vs Kocaelispor : Super Lig 2026/27</title>
-    <desc lang="id">Trabzonspor vs Kocaelispor</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
+    <title lang="id">Trabzonspor vs Kocaelispor - Trendyol Super Lig</title>
+    <desc lang="id">Nonton streaming pertandingan seru Trabzonspor vs Kocaelispor - Trendyol Super Lig. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/FwyqSf_7n3RHOBTx09gkEB9-y78=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501878/df9534.jpg"/>
   </programme>
   <programme channel="17875" start="20261221165500 +0000" stop="20261221190000 +0000">
-    <title lang="id">Trabzonspor vs Kocaelispor : Super Lig 2026/27</title>
-    <desc lang="id">Trabzonspor vs Kocaelispor</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
+    <title lang="id">Trabzonspor vs Kocaelispor - Trendyol Super Lig</title>
+    <desc lang="id">Nonton streaming pertandingan seru Trabzonspor vs Kocaelispor - Trendyol Super Lig. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/FwyqSf_7n3RHOBTx09gkEB9-y78=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501878/df9534.jpg"/>
   </programme>
   <programme channel="17875" start="20261221190000 +0000" stop="20261221203000 +0000">
     <title lang="id">Kuwait Major Day 2 Match 4 : Premier Padel 2026</title>
@@ -12806,6 +12825,16 @@
     <title lang="id">Highlight : Sail Grand Prix 2026</title>
     <desc lang="id">HIGHLIGHT</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261220175000 +0000" stop="20261220212500 +0000">
+    <title lang="id">Cincinnati Bengals vs Carolina Panthers - NFL</title>
+    <desc lang="id">Nonton streaming pertandingan seru Cincinnati Bengals vs Carolina Panthers - NFL. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/7ei8m2wfXn_0HuQ7KUYZZFQZAR4=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501873/3051a0.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261220212500 +0000" stop="20261221005500 +0000">
+    <title lang="id">Denver Broncos vs Las Vegas Raiders - NFL</title>
+    <desc lang="id">Nonton streaming pertandingan seru Denver Broncos vs Las Vegas Raiders - NFL. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/iK4GHSSO2K1EjUbbkOS4qvX5aqc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501875/6fee3b.jpg"/>
   </programme>
   <programme channel="9183" start="20261219143000 +0000" stop="20261219170000 +0000">
     <title lang="id">Leeds United vs Fulham - Premier League</title>
@@ -14193,14 +14222,14 @@
     <icon src="https://thumbor.prod.vidiocdn.com/gBudMZH3Z3wXfIi3Qs5u1f5Ehgc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5500292/a49c12.jpg"/>
   </programme>
   <programme channel="17139" start="20261221165500 +0000" stop="20261221190000 +0000">
-    <title lang="id">MD 9 Al Ittihad vs Al Shabab : Roshn Saudi League 26/27</title>
-    <desc lang="id">The Roshn Saudi League features Saudi Arabia's top clubs competing for the league title in an exciting season of elite football action.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
+    <title lang="id">Al-Ittihad vs Al-Shabab - ROSHN Saudi League</title>
+    <desc lang="id">Nonton streaming pertandingan seru Al-Ittihad vs Al-Shabab - ROSHN Saudi League. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/FSW5R6UijgEDBmqe6IbzQ_1qsJg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501877/941b2e.jpg"/>
   </programme>
   <programme channel="17139" start="20261221165500 +0000" stop="20261221190000 +0000">
-    <title lang="id">MD 9 Al Ittihad vs Al Shabab : Roshn Saudi League 26/27</title>
-    <desc lang="id">The Roshn Saudi League features Saudi Arabia's top clubs competing for the league title in an exciting season of elite football action.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
+    <title lang="id">Al-Ittihad vs Al-Shabab - ROSHN Saudi League</title>
+    <desc lang="id">Nonton streaming pertandingan seru Al-Ittihad vs Al-Shabab - ROSHN Saudi League. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/FSW5R6UijgEDBmqe6IbzQ_1qsJg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5501877/941b2e.jpg"/>
   </programme>
   <programme channel="17139" start="20261221190000 +0000" stop="20261221193000 +0000">
     <title lang="id">Adelaide United vs Macarthur FC : 2026/27 ALM Mini Match MW 8</title>

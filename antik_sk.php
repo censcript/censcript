@@ -592,16 +592,16 @@
   <programme start="20261222213000 +0000" stop="20261222234500 +0000" channel="JOJ.webtv.sk">
     <title lang="id">Ženská na vrchole</title>
   </programme>
-  <programme start="20261221224500 +0000" stop="20261222003000 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261221224000 +0000" stop="20261222003000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Vianočný Kameňák</title>
   </programme>
   <programme start="20261222003000 +0000" stop="20261222021000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Vianoce na štvrtú</title>
   </programme>
-  <programme start="20261222021000 +0000" stop="20261222033500 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261222021000 +0000" stop="20261222034000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Vianočný Kameňák</title>
   </programme>
-  <programme start="20261222033500 +0000" stop="20261222042000 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261222034000 +0000" stop="20261222042000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Susedské prípady (10)</title>
   </programme>
   <programme start="20261222042000 +0000" stop="20261222050000 +0000" channel="Markíza +1.webtv.sk">
@@ -658,11 +658,8 @@
   <programme start="20261222201500 +0000" stop="20261222203000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Športové noviny</title>
   </programme>
-  <programme start="20261222203000 +0000" stop="20261222225500 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20261222203000 +0000" stop="20261222230000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Želanie pre Ježiška</title>
-  </programme>
-  <programme start="20261222225500 +0000" stop="20261223013500 +0000" channel="Markíza +1.webtv.sk">
-    <title lang="id">Láska nebeská</title>
   </programme>
   <programme start="20261221220500 +0000" stop="20261221231000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Piliere Zeme I (1)</title>
@@ -16126,14 +16123,26 @@
   <programme start="20261222040000 +0000" stop="20261222041500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Flash</title>
   </programme>
-  <programme start="20261222041500 +0000" stop="20261222050000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Document</title>
+  <programme start="20261222041500 +0000" stop="20261222044000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Freshman</title>
+  </programme>
+  <programme start="20261222044000 +0000" stop="20261222044200 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
+  </programme>
+  <programme start="20261222044200 +0000" stop="20261222050000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Linia ognia (21)</title>
   </programme>
   <programme start="20261222050000 +0000" stop="20261222053000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News</title>
   </programme>
-  <programme start="20261222053000 +0000" stop="20261222060000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Document</title>
+  <programme start="20261222053000 +0000" stop="20261222055000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Polish Plate (3)</title>
+  </programme>
+  <programme start="20261222055000 +0000" stop="20261222055300 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
+  </programme>
+  <programme start="20261222055300 +0000" stop="20261222060000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">World News Online</title>
   </programme>
   <programme start="20261222060000 +0000" stop="20261222061000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Flash</title>
@@ -16279,8 +16288,14 @@
   <programme start="20261222151500 +0000" stop="20261222153000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World Talks (2021)</title>
   </programme>
-  <programme start="20261222153000 +0000" stop="20261222160000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Document</title>
+  <programme start="20261222153000 +0000" stop="20261222155000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Polish Plate (4)</title>
+  </programme>
+  <programme start="20261222155000 +0000" stop="20261222155300 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
+  </programme>
+  <programme start="20261222155300 +0000" stop="20261222160000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">World News Online</title>
   </programme>
   <programme start="20261222160000 +0000" stop="20261222161000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News</title>
@@ -17573,7 +17588,7 @@
     <title lang="id">HELLO, K-HERITAGE (7)</title>
   </programme>
   <programme start="20261222000000 +0000" stop="20261222003000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">DIPLOMAT&apos;S ARCHIVE: HIDDEN STORIES (39)</title>
+    <title lang="id">DIPLOMAT&apos;S ARCHIVE: HIDDEN STORIES (40)</title>
   </programme>
   <programme start="20261222003000 +0000" stop="20261222010000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">COUNTRYSIDE ESCAPE (7)</title>
@@ -17591,7 +17606,7 @@
     <title lang="id">ARIRANG NEWS 12:00</title>
   </programme>
   <programme start="20261222033000 +0000" stop="20261222040000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">DIPLOMAT&apos;S ARCHIVE: HIDDEN STORIES (39)</title>
+    <title lang="id">DIPLOMAT&apos;S ARCHIVE: HIDDEN STORIES (40)</title>
   </programme>
   <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">GUGAK THE MUSIC OF KOREA (153)</title>
@@ -17615,10 +17630,10 @@
     <title lang="id">ARIRANG SPECIAL (195)</title>
   </programme>
   <programme start="20261222072000 +0000" stop="20261222073000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">EXPLORING KOREAN LITERATURE B (18)</title>
+    <title lang="id">KOREANS ARE WEIRD!? (2)</title>
   </programme>
   <programme start="20261222073000 +0000" stop="20261222080000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">DIPLOMAT&apos;S ARCHIVE: HIDDEN STORIES (39)</title>
+    <title lang="id">DIPLOMAT&apos;S ARCHIVE: HIDDEN STORIES (40)</title>
   </programme>
   <programme start="20261222080000 +0000" stop="20261222083000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">THE DAILY REPORT</title>
@@ -17654,10 +17669,10 @@
     <title lang="id">ARIRANG SPECIAL (195)</title>
   </programme>
   <programme start="20261222132000 +0000" stop="20261222133000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">EXPLORING KOREAN LITERATURE B (18)</title>
+    <title lang="id">ARIRANG SPECIAL (15)</title>
   </programme>
   <programme start="20261222133000 +0000" stop="20261222140000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">DIPLOMAT&apos;S ARCHIVE: HIDDEN STORIES (39)</title>
+    <title lang="id">DIPLOMAT&apos;S ARCHIVE: HIDDEN STORIES (40)</title>
   </programme>
   <programme start="20261222140000 +0000" stop="20261222143000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">PRESS PERSPECTIVE [R] (2)</title>
@@ -17666,7 +17681,7 @@
     <title lang="id">THE GRAND HERITAGE K-ASMR(20) (20)</title>
   </programme>
   <programme start="20261222145000 +0000" stop="20261222150000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">HANOK SCENE (4)</title>
+    <title lang="id">KOREANS ARE WEIRD!? (2)</title>
   </programme>
   <programme start="20261222150000 +0000" stop="20261222153000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">NEWS GENERATION [R] (2)</title>
@@ -17690,7 +17705,7 @@
     <title lang="id">K-CULTURE DIVE [R] (2)</title>
   </programme>
   <programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">DIPLOMAT&apos;S ARCHIVE: HIDDEN STORIES (39)</title>
+    <title lang="id">DIPLOMAT&apos;S ARCHIVE: HIDDEN STORIES (40)</title>
   </programme>
   <programme start="20261222190000 +0000" stop="20261222193000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">WITHIN THE FRAME [R] (2)</title>
@@ -17708,7 +17723,7 @@
     <title lang="id">ARIRANG SPECIAL (206)</title>
   </programme>
   <programme start="20261222205000 +0000" stop="20261222210000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">THE GRAND HERITAGE FOUR SEASONS (2)</title>
+    <title lang="id">ARIRANG SPECIAL (16)</title>
   </programme>
   <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">GUGAK THE MUSIC OF KOREA (153)</title>
@@ -17719,7 +17734,7 @@
   <programme start="20261222223000 +0000" stop="20261222225000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">K-ARTS ARTISTS (24)</title>
   </programme>
-  <programme start="20261222225000 +0000" stop="20261223015000 +0000" channel="Arirang TV.webtv.sk">
+  <programme start="20261222225000 +0000" stop="20261222230000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">HERITAGE WALKS WITH LITTLE FRIEND (6)</title>
   </programme>
   <programme start="20261221230000 +0000" stop="20261221233000 +0000" channel="TRT World.webtv.sk">
@@ -17867,7 +17882,7 @@
     <title lang="id">Newshour</title>
   </programme>
   <programme start="20261222010000 +0000" stop="20261222020000 +0000" channel="Al Jazeera English.webtv.sk">
-    <title lang="id">A Very British Way of Torture</title>
+    <title lang="id">Al Jazeera Investigates</title>
   </programme>
   <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="Al Jazeera English.webtv.sk">
     <title lang="id">Newshour</title>
@@ -17954,7 +17969,7 @@
     <title lang="id">News Live</title>
   </programme>
   <programme start="20261222193000 +0000" stop="20261222200000 +0000" channel="Al Jazeera English.webtv.sk">
-    <title lang="id">Counting the Cost</title>
+    <title lang="id">Talk to Al Jazeera</title>
   </programme>
   <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="Al Jazeera English.webtv.sk">
     <title lang="id">Al Jazeera World</title>
