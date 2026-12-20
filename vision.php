@@ -622,17 +622,8 @@
 <programme start="20261220083000 +0000" stop="20261220101500 +0000" channel="ANTV.vision">
 <title>Sayali</title>
 </programme>
-<programme start="20261220101500 +0000" stop="20261220121500 +0000" channel="ANTV.vision">
-<title>Sesepuh Majapahit</title>
-</programme>
 <programme start="20261220121500 +0000" stop="20261220131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
-</programme>
-<programme start="20261220131500 +0000" stop="20261220150000 +0000" channel="ANTV.vision">
-<title>Tarot</title>
-</programme>
-<programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="ANTV.vision">
-<title>Insidious: The Last Key</title>
 </programme>
 <programme start="20261220170000 +0000" stop="20261220183000 +0000" channel="ANTV.vision">
 <title>Toilet 105</title>
@@ -1372,9 +1363,6 @@
 <programme start="20261220153000 +0000" stop="20261220163000 +0000" channel="BTV.vision">
 <title>Supercar Championship</title>
 </programme>
-<programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="BTV.vision">
-<title>The Outdoor Sports</title>
-</programme>
 <programme start="20261220170000 +0000" stop="20261220182700 +0000" channel="BTV.vision">
 <title>BTV</title>
 </programme>
@@ -1497,4 +1485,16 @@
 </programme>
 <programme start="20261220070300 +0000" stop="20261220073000 +0000" channel="TVRI.vision">
 <title>Sentuhan Kasih</title>
+</programme>
+<programme start="20261220080000 +0000" stop="20261220080300 +0000" channel="TVRI.vision">
+<title>Info Terkini</title>
+</programme>
+<programme start="20261220080300 +0000" stop="20261220090000 +0000" channel="TVRI.vision">
+<title>Kabayan Milenial</title>
+</programme>
+<programme start="20261220090000 +0000" stop="20261220090300 +0000" channel="TVRI.vision">
+<title>Info Terkini</title>
+</programme>
+<programme start="20261220090300 +0000" stop="20261220093000 +0000" channel="TVRI.vision">
+<title>Spot Check</title>
 </programme>

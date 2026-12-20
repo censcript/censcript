@@ -4247,7 +4247,7 @@
     <title>TNT Sports Reload - Episode 50</title>
 </programme>
 <programme start="20261220133000 +0000" stop="20261220140000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
-    <title>International League T20 - Qualifier 2</title>
+    <title>International League T20 - Qualifier 2: Gulf Giants vs Dubai Capitals</title>
 </programme>
 <programme start="20261220140000 +0000" stop="20261220183000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
     <title>Live: International League T20 - Final: Abu Dhabi Knight Riders v Gulf Giants</title>

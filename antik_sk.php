@@ -100,13 +100,13 @@
   <programme start="20261222225500 +0000" stop="20261222230000 +0000" channel="Jednotka.webtv.sk">
     <title lang="id">Hymna SR</title>
   </programme>
-  <programme start="20261221221500 +0000" stop="20261222000300 +0000" channel="Dvojka.webtv.sk">
+  <programme start="20261221222000 +0000" stop="20261222000500 +0000" channel="Dvojka.webtv.sk">
     <title lang="id">David Garrett v Amfiteátri vo Verone</title>
   </programme>
-  <programme start="20261222000300 +0000" stop="20261222000500 +0000" channel="Dvojka.webtv.sk">
+  <programme start="20261222000500 +0000" stop="20261222000700 +0000" channel="Dvojka.webtv.sk">
     <title lang="id">Hymna SR</title>
   </programme>
-  <programme start="20261222000500 +0000" stop="20261222005500 +0000" channel="Dvojka.webtv.sk">
+  <programme start="20261222000700 +0000" stop="20261222005500 +0000" channel="Dvojka.webtv.sk">
     <title lang="id">Správy</title>
   </programme>
   <programme start="20261222005500 +0000" stop="20261222045000 +0000" channel="Dvojka.webtv.sk">
@@ -454,16 +454,16 @@
   <programme start="20261222221000 +0000" stop="20261222231000 +0000" channel=":Šport.webtv.sk">
     <title lang="id">Futbal - Highlighty MS 2026</title>
   </programme>
-  <programme start="20261221214500 +0000" stop="20261221233000 +0000" channel="Markíza.webtv.sk">
+  <programme start="20261221214000 +0000" stop="20261221233000 +0000" channel="Markíza.webtv.sk">
     <title lang="id">Vianočný Kameňák</title>
   </programme>
   <programme start="20261221233000 +0000" stop="20261222011000 +0000" channel="Markíza.webtv.sk">
     <title lang="id">Vianoce na štvrtú</title>
   </programme>
-  <programme start="20261222011000 +0000" stop="20261222023500 +0000" channel="Markíza.webtv.sk">
+  <programme start="20261222011000 +0000" stop="20261222024000 +0000" channel="Markíza.webtv.sk">
     <title lang="id">Vianočný Kameňák</title>
   </programme>
-  <programme start="20261222023500 +0000" stop="20261222032000 +0000" channel="Markíza.webtv.sk">
+  <programme start="20261222024000 +0000" stop="20261222032000 +0000" channel="Markíza.webtv.sk">
     <title lang="id">Susedské prípady (10)</title>
   </programme>
   <programme start="20261222032000 +0000" stop="20261222040000 +0000" channel="Markíza.webtv.sk">
@@ -520,10 +520,10 @@
   <programme start="20261222191500 +0000" stop="20261222193000 +0000" channel="Markíza.webtv.sk">
     <title lang="id">Športové noviny</title>
   </programme>
-  <programme start="20261222193000 +0000" stop="20261222215500 +0000" channel="Markíza.webtv.sk">
+  <programme start="20261222193000 +0000" stop="20261222220000 +0000" channel="Markíza.webtv.sk">
     <title lang="id">Želanie pre Ježiška</title>
   </programme>
-  <programme start="20261222215500 +0000" stop="20261223003500 +0000" channel="Markíza.webtv.sk">
+  <programme start="20261222220000 +0000" stop="20261223003500 +0000" channel="Markíza.webtv.sk">
     <title lang="id">Láska nebeská</title>
   </programme>
   <programme start="20261221215000 +0000" stop="20261221235500 +0000" channel="JOJ.webtv.sk">
@@ -661,7 +661,7 @@
   <programme start="20261222203000 +0000" stop="20261222230000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Želanie pre Ježiška</title>
   </programme>
-  <programme start="20261221220500 +0000" stop="20261221231000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20261221220000 +0000" stop="20261221231000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Piliere Zeme I (1)</title>
   </programme>
   <programme start="20261221231000 +0000" stop="20261222000000 +0000" channel="Markíza Klasik.webtv.sk">
@@ -682,43 +682,43 @@
   <programme start="20261222035000 +0000" stop="20261222050000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Aj múdry schybí (14)</title>
   </programme>
-  <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20261222050000 +0000" stop="20261222060500 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Aj múdry schybí (15)</title>
   </programme>
-  <programme start="20261222060000 +0000" stop="20261222062000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20261222060500 +0000" stop="20261222062500 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Alf IV (8)</title>
   </programme>
-  <programme start="20261222062000 +0000" stop="20261222064500 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20261222062500 +0000" stop="20261222065000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Rodina Addamsovcov (18)</title>
   </programme>
-  <programme start="20261222064500 +0000" stop="20261222074000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20261222065000 +0000" stop="20261222074500 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Pobrežná hliadka XI (2)</title>
   </programme>
-  <programme start="20261222074000 +0000" stop="20261222083500 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20261222074500 +0000" stop="20261222084000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Pobrežná hliadka XI (3)</title>
   </programme>
-  <programme start="20261222083500 +0000" stop="20261222093500 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20261222084000 +0000" stop="20261222094000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Walker, texaský ranger II (24)</title>
   </programme>
-  <programme start="20261222093500 +0000" stop="20261222112500 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20261222094000 +0000" stop="20261222113000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Ružový panter opäť zasahuje</title>
   </programme>
-  <programme start="20261222112500 +0000" stop="20261222131000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20261222113000 +0000" stop="20261222131500 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Princezná Fantaghiró (2)</title>
   </programme>
-  <programme start="20261222131000 +0000" stop="20261222150000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20261222131500 +0000" stop="20261222150500 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Takí istí špióni ako my</title>
   </programme>
-  <programme start="20261222150000 +0000" stop="20261222155500 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20261222150500 +0000" stop="20261222160000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Pobrežná hliadka XI (3)</title>
   </programme>
-  <programme start="20261222155500 +0000" stop="20261222165000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20261222160000 +0000" stop="20261222165000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Pobrežná hliadka XI (4)</title>
   </programme>
-  <programme start="20261222165000 +0000" stop="20261222173500 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20261222165000 +0000" stop="20261222174000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Pobrežná hliadka XI (5)</title>
   </programme>
-  <programme start="20261222173500 +0000" stop="20261222183000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20261222174000 +0000" stop="20261222183000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Walker, texaský ranger II (25)</title>
   </programme>
   <programme start="20261222183000 +0000" stop="20261222192500 +0000" channel="Markíza Klasik.webtv.sk">
@@ -733,22 +733,22 @@
   <programme start="20261222220000 +0000" stop="20261222230500 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Piliere Zeme (3)</title>
   </programme>
-  <programme start="20261221215500 +0000" stop="20261221234500 +0000" channel="DajTo.webtv.sk">
+  <programme start="20261221220000 +0000" stop="20261221235000 +0000" channel="DajTo.webtv.sk">
     <title lang="id">96 hodín: Zúčtovanie</title>
   </programme>
-  <programme start="20261221234500 +0000" stop="20261222000500 +0000" channel="DajTo.webtv.sk">
+  <programme start="20261221235000 +0000" stop="20261222001500 +0000" channel="DajTo.webtv.sk">
     <title lang="id">Dajto v pokri z Card Casina (99)</title>
   </programme>
-  <programme start="20261222000500 +0000" stop="20261222002000 +0000" channel="DajTo.webtv.sk">
+  <programme start="20261222001500 +0000" stop="20261222002500 +0000" channel="DajTo.webtv.sk">
     <title lang="id">Športové noviny</title>
   </programme>
-  <programme start="20261222002000 +0000" stop="20261222010500 +0000" channel="DajTo.webtv.sk">
+  <programme start="20261222002500 +0000" stop="20261222011500 +0000" channel="DajTo.webtv.sk">
     <title lang="id">Horná Dolná X (12)</title>
   </programme>
-  <programme start="20261222010500 +0000" stop="20261222030500 +0000" channel="DajTo.webtv.sk">
+  <programme start="20261222011500 +0000" stop="20261222031500 +0000" channel="DajTo.webtv.sk">
     <title lang="id">Smiechoty (8)</title>
   </programme>
-  <programme start="20261222030500 +0000" stop="20261222050000 +0000" channel="DajTo.webtv.sk">
+  <programme start="20261222031500 +0000" stop="20261222050000 +0000" channel="DajTo.webtv.sk">
     <title lang="id">Zig a Sharko</title>
   </programme>
   <programme start="20261222050000 +0000" stop="20261222054500 +0000" channel="DajTo.webtv.sk">
@@ -805,19 +805,19 @@
   <programme start="20261222150500 +0000" stop="20261222153500 +0000" channel="DajTo.webtv.sk">
     <title lang="id">Priatelia V (24)</title>
   </programme>
-  <programme start="20261222153500 +0000" stop="20261222160500 +0000" channel="DajTo.webtv.sk">
+  <programme start="20261222153500 +0000" stop="20261222160000 +0000" channel="DajTo.webtv.sk">
     <title lang="id">Dva a pol chlapa XI (21)</title>
   </programme>
-  <programme start="20261222160500 +0000" stop="20261222163000 +0000" channel="DajTo.webtv.sk">
+  <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="DajTo.webtv.sk">
     <title lang="id">Dva a pol chlapa XI (22)</title>
   </programme>
   <programme start="20261222163000 +0000" stop="20261222170000 +0000" channel="DajTo.webtv.sk">
     <title lang="id">2 baby na mizine VI (12)</title>
   </programme>
-  <programme start="20261222170000 +0000" stop="20261222173000 +0000" channel="DajTo.webtv.sk">
+  <programme start="20261222170000 +0000" stop="20261222172500 +0000" channel="DajTo.webtv.sk">
     <title lang="id">2 baby na mizine VI (13)</title>
   </programme>
-  <programme start="20261222173000 +0000" stop="20261222183500 +0000" channel="DajTo.webtv.sk">
+  <programme start="20261222172500 +0000" stop="20261222183500 +0000" channel="DajTo.webtv.sk">
     <title lang="id">Horná Dolná XI (1)</title>
   </programme>
   <programme start="20261222183500 +0000" stop="20261222193000 +0000" channel="DajTo.webtv.sk">
@@ -826,7 +826,7 @@
   <programme start="20261222193000 +0000" stop="20261222220000 +0000" channel="DajTo.webtv.sk">
     <title lang="id">Pád Bieleho domu</title>
   </programme>
-  <programme start="20261222220000 +0000" stop="20261223000500 +0000" channel="DajTo.webtv.sk">
+  <programme start="20261222220000 +0000" stop="20261223001000 +0000" channel="DajTo.webtv.sk">
     <title lang="id">Dlhý bozk na dobrú noc</title>
   </programme>
   <programme start="20261221223500 +0000" stop="20261222001500 +0000" channel="Doma.webtv.sk">
@@ -1027,10 +1027,10 @@
   <programme start="20261222224000 +0000" stop="20261222234000 +0000" channel="JOJ Plus.webtv.sk">
     <title lang="id">Profesionáli I (17)</title>
   </programme>
-  <programme start="20261221221500 +0000" stop="20261222003500 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261221221500 +0000" stop="20261222003000 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">Futbal - Konferenčná liga</title>
   </programme>
-  <programme start="20261222003500 +0000" stop="20261222023500 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261222003000 +0000" stop="20261222023500 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">Spengler Cup</title>
   </programme>
   <programme start="20261222023500 +0000" stop="20261222044000 +0000" channel="JOJ Šport.webtv.sk">
@@ -1039,10 +1039,10 @@
   <programme start="20261222044000 +0000" stop="20261222064500 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">Atletika - Diamantová liga</title>
   </programme>
-  <programme start="20261222064500 +0000" stop="20261222083000 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261222064500 +0000" stop="20261222083500 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">Hádzaná - EHF Euro 2026 ženy</title>
   </programme>
-  <programme start="20261222083000 +0000" stop="20261222105500 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261222083500 +0000" stop="20261222105500 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">Hádzaná - EHF Euro 2026 ženy</title>
   </programme>
   <programme start="20261222105500 +0000" stop="20261222134000 +0000" channel="JOJ Šport.webtv.sk">
@@ -1060,52 +1060,52 @@
   <programme start="20261222191500 +0000" stop="20261222194000 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">FIS štúdio</title>
   </programme>
-  <programme start="20261222194000 +0000" stop="20261222212500 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261222194000 +0000" stop="20261222212000 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">FIS Svetový pohár slalom ženy</title>
   </programme>
-  <programme start="20261222212500 +0000" stop="20261222224000 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261222212000 +0000" stop="20261222224000 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">FIS Svetový pohár slalom muži</title>
   </programme>
   <programme start="20261222224000 +0000" stop="20261223003000 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">FIS Svetový pohár slalom muži</title>
   </programme>
-  <programme start="20261221213500 +0000" stop="20261221234000 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261221213000 +0000" stop="20261222000500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">FIS Svetový pohár obrovský slalom muži</title>
   </programme>
-  <programme start="20261221234000 +0000" stop="20261222020500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261222000500 +0000" stop="20261222020500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Hokej - Tipos SHL</title>
   </programme>
-  <programme start="20261222020500 +0000" stop="20261222045000 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261222020500 +0000" stop="20261222045500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Hokej Univerzitná liga</title>
   </programme>
-  <programme start="20261222045000 +0000" stop="20261222081000 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261222045500 +0000" stop="20261222080000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">IIHF MS juniorov 2026</title>
   </programme>
-  <programme start="20261222081000 +0000" stop="20261222111500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261222080000 +0000" stop="20261222105500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Spengler Cup</title>
   </programme>
-  <programme start="20261222111500 +0000" stop="20261222122500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261222105500 +0000" stop="20261222121000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Hokej - Zostrihy Tipsport ligy</title>
   </programme>
-  <programme start="20261222122500 +0000" stop="20261222152000 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261222121000 +0000" stop="20261222143500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Hokej - Tipsport liga</title>
   </programme>
-  <programme start="20261222152000 +0000" stop="20261222161500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261222143500 +0000" stop="20261222154500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Hokej je na JOJke - Extra Shift</title>
   </programme>
-  <programme start="20261222161500 +0000" stop="20261222173000 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261222154500 +0000" stop="20261222173000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Magazín UEFA</title>
   </programme>
   <programme start="20261222173000 +0000" stop="20261222175500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">JOJŠPORT štúdio</title>
   </programme>
-  <programme start="20261222175500 +0000" stop="20261222203500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261222175500 +0000" stop="20261222203000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">FIBA Europe Cup</title>
   </programme>
-  <programme start="20261222203500 +0000" stop="20261222214500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261222203000 +0000" stop="20261222213000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">PIVOT</title>
   </programme>
-  <programme start="20261222214500 +0000" stop="20261223000500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261222213000 +0000" stop="20261222235500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Volejbal - Niké Extraliga muži</title>
   </programme>
   <programme start="20261221220500 +0000" stop="20261221230500 +0000" channel="WAU.webtv.sk">
@@ -2597,7 +2597,7 @@
     <title lang="id">Šlágr mišmaš</title>
   </programme>
   <programme start="20261222050000 +0000" stop="20261222060000 +0000" channel="Šláger Originál.webtv.sk">
-    <title lang="id">Vstáváme s dechovkou</title>
+    <title lang="id">Ranní budíček</title>
   </programme>
   <programme start="20261222060000 +0000" stop="20261222080000 +0000" channel="Šláger Originál.webtv.sk">
     <title lang="id">Ráno s námi</title>
@@ -3475,10 +3475,10 @@
   <programme start="20261222085100 +0000" stop="20261222085800 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Myška Tilda 2</title>
   </programme>
-  <programme start="20261222085800 +0000" stop="20261222091500 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261222085800 +0000" stop="20261222091300 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Andy a mláďata celého světa</title>
   </programme>
-  <programme start="20261222091500 +0000" stop="20261222091900 +0000" channel="ČT :D - ČT art.webtv.sk">
+  <programme start="20261222091300 +0000" stop="20261222091900 +0000" channel="ČT :D - ČT art.webtv.sk">
     <title lang="id">Velká kniha o zvířátkách II</title>
   </programme>
   <programme start="20261222091900 +0000" stop="20261222092500 +0000" channel="ČT :D - ČT art.webtv.sk">
@@ -4831,7 +4831,13 @@
   <programme start="20261222190500 +0000" stop="20261222230000 +0000" channel="Nova Sport 2.webtv.sk">
     <title lang="id">World Darts Championship 2027</title>
   </programme>
-  <programme start="20261221230000 +0000" stop="20261222003000 +0000" channel="Eurosport 1.webtv.sk">
+  <programme start="20261221221500 +0000" stop="20261221231500 +0000" channel="Eurosport 1.webtv.sk">
+    <title lang="id">Jezdectví: Global Champions Tour</title>
+  </programme>
+  <programme start="20261221231500 +0000" stop="20261222000000 +0000" channel="Eurosport 1.webtv.sk">
+    <title lang="id">Alpské lyžování: SP v Alta Badii</title>
+  </programme>
+  <programme start="20261222000000 +0000" stop="20261222003000 +0000" channel="Eurosport 1.webtv.sk">
     <title lang="id">Alpské lyžování: SP v Alta Badii</title>
   </programme>
   <programme start="20261222003000 +0000" stop="20261222011500 +0000" channel="Eurosport 1.webtv.sk">
@@ -4877,7 +4883,7 @@
     <title lang="id">Cyklokros: X2O Trophy v Hofstade</title>
   </programme>
   <programme start="20261222151500 +0000" stop="20261222161500 +0000" channel="Eurosport 1.webtv.sk">
-    <title lang="id">Horská kola: SP</title>
+    <title lang="id">Horská kola: Diggers and Dreamers</title>
   </programme>
   <programme start="20261222161500 +0000" stop="20261222163000 +0000" channel="Eurosport 1.webtv.sk">
     <title lang="id">Power of Sport: Magazín</title>
@@ -4894,10 +4900,10 @@
   <programme start="20261222193000 +0000" stop="20261222210000 +0000" channel="Eurosport 1.webtv.sk">
     <title lang="id">Alpské lyžování: SP v Courchevelu</title>
   </programme>
-  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="Eurosport 1.webtv.sk">
-    <title lang="id">Rallye: W2RC ve Spojených arabských emirátech</title>
+  <programme start="20261222210000 +0000" stop="20261222213000 +0000" channel="Eurosport 1.webtv.sk">
+    <title lang="id">Aquabike: Mistrovství světa</title>
   </programme>
-  <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="Eurosport 1.webtv.sk">
+  <programme start="20261222213000 +0000" stop="20261222230000 +0000" channel="Eurosport 1.webtv.sk">
     <title lang="id">Snooker: Mistrovství světa</title>
   </programme>
   <programme start="20261221230000 +0000" stop="20261222010000 +0000" channel="Eurosport 2.webtv.sk">
@@ -4910,7 +4916,7 @@
     <title lang="id">Skoky na lyžích: SP v Engelbergu</title>
   </programme>
   <programme start="20261222030000 +0000" stop="20261222040000 +0000" channel="Eurosport 2.webtv.sk">
-    <title lang="id">Freestylové lyžování: SP v Arose</title>
+    <title lang="id">Snowboarding: SP v Carezze</title>
   </programme>
   <programme start="20261222040000 +0000" stop="20261222060000 +0000" channel="Eurosport 2.webtv.sk">
     <title lang="id">Snooker: Mistrovství světa</title>
@@ -4951,8 +4957,11 @@
   <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="Eurosport 2.webtv.sk">
     <title lang="id">Cyklokros: X2O Trophy v Hofstade</title>
   </programme>
-  <programme start="20261222200000 +0000" stop="20261222220000 +0000" channel="Eurosport 2.webtv.sk">
-    <title lang="id">Snooker: Mistrovství světa</title>
+  <programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="Eurosport 2.webtv.sk">
+    <title lang="id">Jezdectví: Global Champions League</title>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222220000 +0000" channel="Eurosport 2.webtv.sk">
+    <title lang="id">Jezdectví: Global Champions Tour</title>
   </programme>
   <programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="Eurosport 2.webtv.sk">
     <title lang="id">Alpské lyžování: SP v Alta Badii</title>
