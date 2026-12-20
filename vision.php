@@ -1,51 +1,3 @@
-<programme start="20261218224500 +0000" stop="20261219010000 +0000" channel="RCTI.vision">
-<title>Upin &amp; Ipin</title>
-</programme>
-<programme start="20261219010000 +0000" stop="20261219031500 +0000" channel="RCTI.vision">
-<title>Entong</title>
-</programme>
-<programme start="20261219031500 +0000" stop="20261219034500 +0000" channel="RCTI.vision">
-<title>Titus The Detective</title>
-</programme>
-<programme start="20261219034500 +0000" stop="20261219050000 +0000" channel="RCTI.vision">
-<title>Terikat Janji Selamanya</title>
-</programme>
-<programme start="20261219050000 +0000" stop="20261219103000 +0000" channel="RCTI.vision">
-<title>Ikatan Cinta Aldebaran &amp; Andin</title>
-</programme>
-<programme start="20261219103000 +0000" stop="20261219120000 +0000" channel="RCTI.vision">
-<title>Tertulis Untuk Kita (RCTI)</title>
-</programme>
-<programme start="20261219120000 +0000" stop="20261219133000 +0000" channel="RCTI.vision">
-<title>Terikat Janji (RCTI)</title>
-</programme>
-<programme start="20261219133000 +0000" stop="20261219150000 +0000" channel="RCTI.vision">
-<title>Terbaik Itu Kamu (RCTI)</title>
-</programme>
-<programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="RCTI.vision">
-<title>Akademi Pewaris</title>
-</programme>
-<programme start="20261219160000 +0000" stop="20261219171500 +0000" channel="RCTI.vision">
-<title>Tiger &amp; Crane</title>
-</programme>
-<programme start="20261219171500 +0000" stop="20261219190000 +0000" channel="RCTI.vision">
-<title>RCTI</title>
-</programme>
-<programme start="20261219190000 +0000" stop="20261219193000 +0000" channel="RCTI.vision">
-<title>RCTI</title>
-</programme>
-<programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="RCTI.vision">
-<title>Roman Picisan</title>
-</programme>
-<programme start="20261219200000 +0000" stop="20261219203000 +0000" channel="RCTI.vision">
-<title>Mujizat Itu Nyata</title>
-</programme>
-<programme start="20261219203000 +0000" stop="20261219210000 +0000" channel="RCTI.vision">
-<title>Roman Picisan</title>
-</programme>
-<programme start="20261219210000 +0000" stop="20261219224500 +0000" channel="RCTI.vision">
-<title>Roman Picisan</title>
-</programme>
 <programme start="20261219224500 +0000" stop="20261220010000 +0000" channel="RCTI.vision">
 <title>Upin &amp; Ipin</title>
 </programme>
@@ -64,50 +16,47 @@
 <programme start="20261220103000 +0000" stop="20261220120000 +0000" channel="RCTI.vision">
 <title>Tertulis Untuk Kita (RCTI)</title>
 </programme>
-<programme start="20261218230000 +0000" stop="20261219010000 +0000" channel="MNCTV.vision">
-<title>Kiko In The Deep Sea</title>
+<programme start="20261220120000 +0000" stop="20261220133000 +0000" channel="RCTI.vision">
+<title>Terikat Janji</title>
 </programme>
-<programme start="20261219010000 +0000" stop="20261219033000 +0000" channel="MNCTV.vision">
-<title>Upin dan Ipin (MNCTV)</title>
+<programme start="20261220133000 +0000" stop="20261220150000 +0000" channel="RCTI.vision">
+<title>Terbaik Itu Kamu (RCTI)</title>
 </programme>
-<programme start="20261219033000 +0000" stop="20261219063000 +0000" channel="MNCTV.vision">
-<title>Upin dan Ipin (MNCTV)</title>
+<programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="RCTI.vision">
+<title>Cincin Balas Dendam</title>
 </programme>
-<programme start="20261219063000 +0000" stop="20261219080000 +0000" channel="MNCTV.vision">
-<title>Harimau Putih...: Seta &amp; Aurel</title>
+<programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="RCTI.vision">
+<title>Terikat Takdir (Bhootu)</title>
 </programme>
-<programme start="20261219080000 +0000" stop="20261219103000 +0000" channel="MNCTV.vision">
-<title>Upin dan Ipin (MNCTV)</title>
+<programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="RCTI.vision">
+<title>Jangan Bercerai Bunda</title>
 </programme>
-<programme start="20261219103000 +0000" stop="20261219113000 +0000" channel="MNCTV.vision">
-<title>Entong</title>
+<programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="RCTI.vision">
+<title>Roman Picisan</title>
 </programme>
-<programme start="20261219113000 +0000" stop="20261219123000 +0000" channel="MNCTV.vision">
-<title>Upin &amp; Ipin</title>
+<programme start="20261220210000 +0000" stop="20261220221500 +0000" channel="RCTI.vision">
+<title>Roman Picisan</title>
 </programme>
-<programme start="20261219123000 +0000" stop="20261219140000 +0000" channel="MNCTV.vision">
-<title>Harimau Putih Terikat Cinta (MNCTV)</title>
+<programme start="20261220221500 +0000" stop="20261220224500 +0000" channel="RCTI.vision">
+<title>Seputar iNews</title>
 </programme>
-<programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="MNCTV.vision">
-<title>Liga DMD Panggung Rezeki 2 (MNCTV)</title>
+<programme start="20261220224500 +0000" stop="20261221020000 +0000" channel="RCTI.vision">
+<title>Preman Pensiun Deui</title>
 </programme>
-<programme start="20261219160000 +0000" stop="20261219190000 +0000" channel="MNCTV.vision">
-<title>Suparman Reborn</title>
+<programme start="20261221020000 +0000" stop="20261221031500 +0000" channel="RCTI.vision">
+<title>Terikat Janji Selamanya</title>
 </programme>
-<programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="MNCTV.vision">
-<title>Suparman Reborn</title>
+<programme start="20261221031500 +0000" stop="20261221034500 +0000" channel="RCTI.vision">
+<title>Go Spot Ekslusif (RCTI)</title>
 </programme>
-<programme start="20261219200000 +0000" stop="20261219203000 +0000" channel="MNCTV.vision">
-<title>Bimbingan Rohani Hindu</title>
+<programme start="20261221034500 +0000" stop="20261221050000 +0000" channel="RCTI.vision">
+<title>Terikat Janji Selamanya</title>
 </programme>
-<programme start="20261219203000 +0000" stop="20261219230000 +0000" channel="MNCTV.vision">
-<title>Suparman Reborn</title>
+<programme start="20261221050000 +0000" stop="20261221103000 +0000" channel="RCTI.vision">
+<title>Ikatan Cinta Aldebaran &amp; Andin</title>
 </programme>
-<programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="MNCTV.vision">
-<title>Bima S</title>
-</programme>
-<programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="MNCTV.vision">
-<title>Titus The Detective</title>
+<programme start="20261221103000 +0000" stop="20261221120000 +0000" channel="RCTI.vision">
+<title>Tertulis Untuk Kita (RCTI)</title>
 </programme>
 <programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="MNCTV.vision">
 <title>Kiko</title>
@@ -130,44 +79,53 @@
 <programme start="20261220113000 +0000" stop="20261220123000 +0000" channel="MNCTV.vision">
 <title>Upin &amp; Ipin</title>
 </programme>
-<programme start="20261218233000 +0000" stop="20261219003000 +0000" channel="GTV.vision">
-<title>Bernard Bear</title>
+<programme start="20261220123000 +0000" stop="20261220140000 +0000" channel="MNCTV.vision">
+<title>Harimau Putih Terikat Cinta (MNCTV)</title>
 </programme>
-<programme start="20261219003000 +0000" stop="20261219034500 +0000" channel="GTV.vision">
+<programme start="20261220140000 +0000" stop="20261220160000 +0000" channel="MNCTV.vision">
+<title>Liga DMD Panggung Rezeki 2 (MNCTV)</title>
+</programme>
+<programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="MNCTV.vision">
+<title>Kartu Keluarga</title>
+</programme>
+<programme start="20261220170000 +0000" stop="20261220190000 +0000" channel="MNCTV.vision">
+<title>Suparman Reborn</title>
+</programme>
+<programme start="20261220190000 +0000" stop="20261220230000 +0000" channel="MNCTV.vision">
+<title>Suparman Reborn</title>
+</programme>
+<programme start="20261220230000 +0000" stop="20261220231500 +0000" channel="MNCTV.vision">
+<title>CoComelon</title>
+</programme>
+<programme start="20261220231500 +0000" stop="20261220234500 +0000" channel="MNCTV.vision">
+<title>Upin &amp; Ipin</title>
+</programme>
+<programme start="20261220234500 +0000" stop="20261221004500 +0000" channel="MNCTV.vision">
 <title>Pada Zaman Dahulu</title>
 </programme>
-<programme start="20261219034500 +0000" stop="20261219090000 +0000" channel="GTV.vision">
-<title>Kiko (GTV)</title>
+<programme start="20261221004500 +0000" stop="20261221033000 +0000" channel="MNCTV.vision">
+<title>Upin dan Ipin (MNCTV)</title>
 </programme>
-<programme start="20261219090000 +0000" stop="20261219103000 +0000" channel="GTV.vision">
-<title>Film Keluarga</title>
+<programme start="20261221033000 +0000" stop="20261221051500 +0000" channel="MNCTV.vision">
+<title>Kiko</title>
 </programme>
-<programme start="20261219103000 +0000" stop="20261219113000 +0000" channel="GTV.vision">
-<title>Film Keluarga</title>
+<programme start="20261221051500 +0000" stop="20261221054500 +0000" channel="MNCTV.vision">
+<title>Lintas iNews Siang</title>
 </programme>
-<programme start="20261219113000 +0000" stop="20261219121500 +0000" channel="GTV.vision">
-<title>Film Keluarga</title>
+<programme start="20261221054500 +0000" stop="20261221061500 +0000" channel="MNCTV.vision">
+<title>Seleb On News</title>
 </programme>
-<programme start="20261219121500 +0000" stop="20261219133000 +0000" channel="GTV.vision">
-<title>Film Keluarga</title>
+<programme start="20261221061500 +0000" stop="20261221090000 +0000" channel="MNCTV.vision">
+<title>Upin dan Ipin (MNCTV)</title>
 </programme>
-<programme start="20261219133000 +0000" stop="20261219153000 +0000" channel="GTV.vision">
-<title>Shark Zone</title>
+<programme start="20261221090000 +0000" stop="20261221103000 +0000" channel="MNCTV.vision">
+<title>Upin dan Ipin (MNCTV)</title>
 </programme>
-<programme start="20261219153000 +0000" stop="20261219173000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261221103000 +0000" stop="20261221113000 +0000" channel="MNCTV.vision">
+<title>Entong</title>
 </programme>
-<programme start="20261219173000 +0000" stop="20261219190000 +0000" channel="GTV.vision">
-<title>GTV</title>
-</programme>
-<programme start="20261219190000 +0000" stop="20261219210000 +0000" channel="GTV.vision">
-<title>Ragam Cerita</title>
-</programme>
-<programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="GTV.vision">
-<title>Petualangan Fantasi</title>
-</programme>
-<programme start="20261219220000 +0000" stop="20261219233000 +0000" channel="GTV.vision">
-<title>CoComelon Dan Sahabat</title>
+<programme start="20261221113000 +0000" stop="20261221123000 +0000" channel="MNCTV.vision">
+<title>Upin dan Ipin (MNCTV)</title>
 </programme>
 <programme start="20261219233000 +0000" stop="20261220034500 +0000" channel="GTV.vision">
 <title>Pada Zaman Dahulu</title>
@@ -181,86 +139,50 @@
 <programme start="20261220113000 +0000" stop="20261220121500 +0000" channel="GTV.vision">
 <title>Film Keluarga</title>
 </programme>
-<programme start="20261219000000 +0000" stop="20261219003000 +0000" channel="iNews.vision">
-<title>iNews Update</title>
+<programme start="20261220121500 +0000" stop="20261220133000 +0000" channel="GTV.vision">
+<title>Film Keluarga</title>
 </programme>
-<programme start="20261219003000 +0000" stop="20261219010000 +0000" channel="iNews.vision">
-<title>Realita</title>
+<programme start="20261220133000 +0000" stop="20261220150000 +0000" channel="GTV.vision">
+<title>Crocodile</title>
 </programme>
-<programme start="20261219010000 +0000" stop="20261219020000 +0000" channel="iNews.vision">
-<title>iNews Files</title>
+<programme start="20261220150000 +0000" stop="20261220163000 +0000" channel="GTV.vision">
+<title>Between Two Worlds</title>
 </programme>
-<programme start="20261219020000 +0000" stop="20261219025000 +0000" channel="iNews.vision">
-<title>Breaking News (Inews)</title>
+<programme start="20261220163000 +0000" stop="20261220180000 +0000" channel="GTV.vision">
+<title>1001 Kisah</title>
 </programme>
-<programme start="20261219025000 +0000" stop="20261219055500 +0000" channel="iNews.vision">
-<title>iNews</title>
+<programme start="20261220180000 +0000" stop="20261220190000 +0000" channel="GTV.vision">
+<title>1001 Kisah</title>
 </programme>
-<programme start="20261219055500 +0000" stop="20261219083000 +0000" channel="iNews.vision">
-<title>iNews</title>
+<programme start="20261220190000 +0000" stop="20261220210000 +0000" channel="GTV.vision">
+<title>Ragam Cerita</title>
 </programme>
-<programme start="20261219083000 +0000" stop="20261219094500 +0000" channel="iNews.vision">
-<title>Realita (L)</title>
+<programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="GTV.vision">
+<title>Petualangan Fantasi</title>
 </programme>
-<programme start="20261219094500 +0000" stop="20261219120000 +0000" channel="iNews.vision">
-<title>Inews Sore (Live)</title>
+<programme start="20261220220000 +0000" stop="20261220223500 +0000" channel="GTV.vision">
+<title>CoComelon Dan Sahabat</title>
 </programme>
-<programme start="20261219120000 +0000" stop="20261219120500 +0000" channel="iNews.vision">
-<title>iNews Terkini (L)</title>
+<programme start="20261220223500 +0000" stop="20261220231500 +0000" channel="GTV.vision">
+<title>Buletin iNews Pagi</title>
 </programme>
-<programme start="20261219120500 +0000" stop="20261219133000 +0000" channel="iNews.vision">
-<title>iNews Room Weekend (L)</title>
+<programme start="20261220231500 +0000" stop="20261221004500 +0000" channel="GTV.vision">
+<title>Kiko (GTV)</title>
 </programme>
-<programme start="20261219133000 +0000" stop="20261219143000 +0000" channel="iNews.vision">
-<title>Breaking News (Inews)</title>
+<programme start="20261221004500 +0000" stop="20261221050000 +0000" channel="GTV.vision">
+<title>Pada Zaman Dahulu</title>
 </programme>
-<programme start="20261219143000 +0000" stop="20261219150000 +0000" channel="iNews.vision">
-<title>iNews Update: BPOM</title>
+<programme start="20261221050000 +0000" stop="20261221090000 +0000" channel="GTV.vision">
+<title>Kiko</title>
 </programme>
-<programme start="20261219150000 +0000" stop="20261219151000 +0000" channel="iNews.vision">
-<title>Breaking Goals (L)</title>
+<programme start="20261221090000 +0000" stop="20261221100000 +0000" channel="GTV.vision">
+<title>Film Keluarga</title>
 </programme>
-<programme start="20261219151000 +0000" stop="20261219160000 +0000" channel="iNews.vision">
-<title>Breaking News (L)</title>
+<programme start="20261221100000 +0000" stop="20261221113000 +0000" channel="GTV.vision">
+<title>Film Keluarga</title>
 </programme>
-<programme start="20261219160000 +0000" stop="20261219163000 +0000" channel="iNews.vision">
-<title>iNews Sport (L)</title>
-</programme>
-<programme start="20261219163000 +0000" stop="20261219170000 +0000" channel="iNews.vision">
-<title>Realita</title>
-</programme>
-<programme start="20261219170000 +0000" stop="20261219173000 +0000" channel="iNews.vision">
-<title>Breaking News</title>
-</programme>
-<programme start="20261219173000 +0000" stop="20261219181500 +0000" channel="iNews.vision">
-<title>iNews Sore</title>
-</programme>
-<programme start="20261219181500 +0000" stop="20261219190000 +0000" channel="iNews.vision">
-<title>iNews Room</title>
-</programme>
-<programme start="20261219190000 +0000" stop="20261219194500 +0000" channel="iNews.vision">
-<title>Special Report</title>
-</programme>
-<programme start="20261219194500 +0000" stop="20261219203000 +0000" channel="iNews.vision">
-<title>Breaking News</title>
-</programme>
-<programme start="20261219203000 +0000" stop="20261219210000 +0000" channel="iNews.vision">
-<title>Realita</title>
-</programme>
-<programme start="20261219210000 +0000" stop="20261219211500 +0000" channel="iNews.vision">
-<title>Realita</title>
-</programme>
-<programme start="20261219211500 +0000" stop="20261219230000 +0000" channel="iNews.vision">
-<title>Inews Pagi (Live)</title>
-</programme>
-<programme start="20261219230000 +0000" stop="20261219231000 +0000" channel="iNews.vision">
-<title>Indonesia Raya</title>
-</programme>
-<programme start="20261219231000 +0000" stop="20261219233000 +0000" channel="iNews.vision">
-<title>iNews Sport</title>
-</programme>
-<programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="iNews.vision">
-<title>Special Report</title>
+<programme start="20261221113000 +0000" stop="20261221121500 +0000" channel="GTV.vision">
+<title>Film Keluarga</title>
 </programme>
 <programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="iNews.vision">
 <title>Breaking News</title>
@@ -286,80 +208,74 @@
 <programme start="20261220094500 +0000" stop="20261220120000 +0000" channel="iNews.vision">
 <title>Inews Sore (Live)</title>
 </programme>
-<programme start="20261218233000 +0000" stop="20261219003000 +0000" channel="SindoNews.vision">
-<title>iNews Today</title>
+<programme start="20261220120000 +0000" stop="20261220120500 +0000" channel="iNews.vision">
+<title>iNews Terkini (L)</title>
 </programme>
-<programme start="20261219003000 +0000" stop="20261219020000 +0000" channel="SindoNews.vision">
-<title>SINDO Today</title>
+<programme start="20261220120500 +0000" stop="20261220133000 +0000" channel="iNews.vision">
+<title>iNews Room Weekend (L)</title>
 </programme>
-<programme start="20261219020000 +0000" stop="20261219030000 +0000" channel="SindoNews.vision">
-<title>Special Report</title>
+<programme start="20261220133000 +0000" stop="20261220143000 +0000" channel="iNews.vision">
+<title>Breaking News (Inews)</title>
 </programme>
-<programme start="20261219030000 +0000" stop="20261219033000 +0000" channel="SindoNews.vision">
-<title>iNews Sport</title>
-</programme>
-<programme start="20261219033000 +0000" stop="20261219050000 +0000" channel="SindoNews.vision">
-<title>SINDO Siang</title>
-</programme>
-<programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="SindoNews.vision">
-<title>Food Diary</title>
-</programme>
-<programme start="20261219053000 +0000" stop="20261219070000 +0000" channel="SindoNews.vision">
-<title>SINDO Today</title>
-</programme>
-<programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="SindoNews.vision">
-<title>SINDO Siang</title>
-</programme>
-<programme start="20261219080000 +0000" stop="20261219083000 +0000" channel="SindoNews.vision">
-<title>Militer</title>
-</programme>
-<programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="SindoNews.vision">
-<title>Special Report</title>
-</programme>
-<programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="SindoNews.vision">
-<title>SINDO Sore</title>
-</programme>
-<programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="SindoNews.vision">
-<title>One On One</title>
-</programme>
-<programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="SindoNews.vision">
-<title>SINDO Prime Weekend</title>
-</programme>
-<programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="SindoNews.vision">
-<title>Realita</title>
-</programme>
-<programme start="20261219140000 +0000" stop="20261219160000 +0000" channel="SindoNews.vision">
+<programme start="20261220143000 +0000" stop="20261220181500 +0000" channel="iNews.vision">
 <title>Rakyat Bersuara</title>
 </programme>
-<programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="SindoNews.vision">
-<title>iNews Room Weekend</title>
+<programme start="20261220181500 +0000" stop="20261220190000 +0000" channel="iNews.vision">
+<title>iNews Room</title>
 </programme>
-<programme start="20261219170000 +0000" stop="20261219173000 +0000" channel="SindoNews.vision">
-<title>OMG</title>
+<programme start="20261220190000 +0000" stop="20261220194500 +0000" channel="iNews.vision">
+<title>Special Report</title>
 </programme>
-<programme start="20261219173000 +0000" stop="20261219183000 +0000" channel="SindoNews.vision">
-<title>iNews Sore</title>
+<programme start="20261220194500 +0000" stop="20261220203000 +0000" channel="iNews.vision">
+<title>Breaking News</title>
 </programme>
-<programme start="20261219183000 +0000" stop="20261219190000 +0000" channel="SindoNews.vision">
-<title>iNews Sport</title>
-</programme>
-<programme start="20261219190000 +0000" stop="20261219193000 +0000" channel="SindoNews.vision">
-<title>SINDO Breaking News</title>
-</programme>
-<programme start="20261219193000 +0000" stop="20261219203000 +0000" channel="SindoNews.vision">
-<title>SINDO Prime Weekend</title>
-</programme>
-<programme start="20261219203000 +0000" stop="20261219210000 +0000" channel="SindoNews.vision">
-<title>iNews Malam</title>
-</programme>
-<programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="SindoNews.vision">
-<title>SINDO Sore</title>
-</programme>
-<programme start="20261219220000 +0000" stop="20261219223000 +0000" channel="SindoNews.vision">
-<title>Ayat-Ayat Langit</title>
-</programme>
-<programme start="20261219223000 +0000" stop="20261219233000 +0000" channel="SindoNews.vision">
+<programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="iNews.vision">
 <title>Realita</title>
+</programme>
+<programme start="20261220210000 +0000" stop="20261220211500 +0000" channel="iNews.vision">
+<title>Realita</title>
+</programme>
+<programme start="20261220211500 +0000" stop="20261220230000 +0000" channel="iNews.vision">
+<title>Inews Pagi (Live)</title>
+</programme>
+<programme start="20261220230000 +0000" stop="20261220231500 +0000" channel="iNews.vision">
+<title>iNews Sport Pagi (L)</title>
+</programme>
+<programme start="20261220231500 +0000" stop="20261220233000 +0000" channel="iNews.vision">
+<title>Special Report</title>
+</programme>
+<programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="iNews.vision">
+<title>iNews Update</title>
+</programme>
+<programme start="20261221000000 +0000" stop="20261221001500 +0000" channel="iNews.vision">
+<title>Special Report</title>
+</programme>
+<programme start="20261221001500 +0000" stop="20261221011500 +0000" channel="iNews.vision">
+<title>iNews Room Pagi (L)</title>
+</programme>
+<programme start="20261221011500 +0000" stop="20261221020000 +0000" channel="iNews.vision">
+<title>Lapor Polisi (L)</title>
+</programme>
+<programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="iNews.vision">
+<title>Breaking News (Inews)</title>
+</programme>
+<programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="iNews.vision">
+<title>iNews Today (L)</title>
+</programme>
+<programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="iNews.vision">
+<title>iNews Siang (L)</title>
+</programme>
+<programme start="20261221060000 +0000" stop="20261221063000 +0000" channel="iNews.vision">
+<title>Pemimpin Rakyat (L)</title>
+</programme>
+<programme start="20261221063000 +0000" stop="20261221074500 +0000" channel="iNews.vision">
+<title>Breaking News (Inews)</title>
+</programme>
+<programme start="20261221074500 +0000" stop="20261221091500 +0000" channel="iNews.vision">
+<title>Realita (L)</title>
+</programme>
+<programme start="20261221091500 +0000" stop="20261221120000 +0000" channel="iNews.vision">
+<title>Inews Sore (Live)</title>
 </programme>
 <programme start="20261219233000 +0000" stop="20261220003000 +0000" channel="SindoNews.vision">
 <title>iNews Files</title>
@@ -400,59 +316,83 @@
 <programme start="20261220110000 +0000" stop="20261220120000 +0000" channel="SindoNews.vision">
 <title>Arena Politik</title>
 </programme>
-<programme start="20261218233000 +0000" stop="20261219003000 +0000" channel="Trans TV.vision">
-<title>Insert Pagi (L)</title>
+<programme start="20261220120000 +0000" stop="20261220130000 +0000" channel="SindoNews.vision">
+<title>SINDO Prime Weekend</title>
 </programme>
-<programme start="20261219003000 +0000" stop="20261219020000 +0000" channel="Trans TV.vision">
-<title>Kajian Hati</title>
+<programme start="20261220130000 +0000" stop="20261220140000 +0000" channel="SindoNews.vision">
+<title>Realita</title>
 </programme>
-<programme start="20261219020000 +0000" stop="20261219030000 +0000" channel="Trans TV.vision">
-<title>Arjuna Mencari Cinta</title>
+<programme start="20261220140000 +0000" stop="20261220150000 +0000" channel="SindoNews.vision">
+<title>Interupsi</title>
 </programme>
-<programme start="20261219030000 +0000" stop="20261219043000 +0000" channel="Trans TV.vision">
-<title>Ambyar In Weekend</title>
+<programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="SindoNews.vision">
+<title>Pemimpin Rakyat</title>
 </programme>
-<programme start="20261219043000 +0000" stop="20261219053000 +0000" channel="Trans TV.vision">
-<title>Insert Siang</title>
+<programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="SindoNews.vision">
+<title>iNews Room Weekend</title>
 </programme>
-<programme start="20261219053000 +0000" stop="20261219063000 +0000" channel="Trans TV.vision">
-<title>The Little Talkchow</title>
+<programme start="20261220170000 +0000" stop="20261220173000 +0000" channel="SindoNews.vision">
+<title>OMG</title>
 </programme>
-<programme start="20261219063000 +0000" stop="20261219070000 +0000" channel="Trans TV.vision">
-<title>Masak Anti Ribet</title>
+<programme start="20261220173000 +0000" stop="20261220183000 +0000" channel="SindoNews.vision">
+<title>iNews Sore</title>
 </programme>
-<programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="Trans TV.vision">
-<title>Brownis On The Weekend</title>
+<programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="SindoNews.vision">
+<title>Special Report</title>
 </programme>
-<programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="Trans TV.vision">
-<title>Insert Investigasi</title>
+<programme start="20261220190000 +0000" stop="20261220193000 +0000" channel="SindoNews.vision">
+<title>SINDO Breaking News</title>
 </programme>
-<programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="Trans TV.vision">
-<title>Sehari Jadi Ratu</title>
+<programme start="20261220193000 +0000" stop="20261220203000 +0000" channel="SindoNews.vision">
+<title>SINDO Prime Weekend</title>
 </programme>
-<programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="Trans TV.vision">
-<title>Bikin Laper</title>
+<programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="SindoNews.vision">
+<title>iNews Malam</title>
 </programme>
-<programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="Trans TV.vision">
-<title>Insert Story</title>
+<programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="SindoNews.vision">
+<title>SINDO Sore</title>
 </programme>
-<programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="Trans TV.vision">
-<title>Kejora Show</title>
+<programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="SindoNews.vision">
+<title>Realita</title>
 </programme>
-<programme start="20261219130000 +0000" stop="20261219150000 +0000" channel="Trans TV.vision">
-<title>Bioskop Trans TV</title>
+<programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="SindoNews.vision">
+<title>SINDO Prime Weekend</title>
 </programme>
-<programme start="20261219150000 +0000" stop="20261219170000 +0000" channel="Trans TV.vision">
-<title>Bioskop Trans TV</title>
+<programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="SindoNews.vision">
+<title>iNews Files</title>
 </programme>
-<programme start="20261219170000 +0000" stop="20261219173000 +0000" channel="Trans TV.vision">
-<title>Lacak Kriminal</title>
+<programme start="20261221003000 +0000" stop="20261221020000 +0000" channel="SindoNews.vision">
+<title>SINDO Today</title>
 </programme>
-<programme start="20261219173000 +0000" stop="20261219220000 +0000" channel="Trans TV.vision">
-<title>Progam Dini Hari</title>
+<programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="SindoNews.vision">
+<title>Special Report</title>
 </programme>
-<programme start="20261219220000 +0000" stop="20261219233000 +0000" channel="Trans TV.vision">
-<title>Islam Itu Indah</title>
+<programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="SindoNews.vision">
+<title>iNews Sport Pagi</title>
+</programme>
+<programme start="20261221033000 +0000" stop="20261221050000 +0000" channel="SindoNews.vision">
+<title>SINDO Siang</title>
+</programme>
+<programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="SindoNews.vision">
+<title>SINDO Today</title>
+</programme>
+<programme start="20261221060000 +0000" stop="20261221063000 +0000" channel="SindoNews.vision">
+<title>Lintas iNews Siang</title>
+</programme>
+<programme start="20261221063000 +0000" stop="20261221070000 +0000" channel="SindoNews.vision">
+<title>SINDO Siang</title>
+</programme>
+<programme start="20261221070000 +0000" stop="20261221083000 +0000" channel="SindoNews.vision">
+<title>To The Point</title>
+</programme>
+<programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="SindoNews.vision">
+<title>Special Report</title>
+</programme>
+<programme start="20261221090000 +0000" stop="20261221110000 +0000" channel="SindoNews.vision">
+<title>SINDO Sore</title>
+</programme>
+<programme start="20261221110000 +0000" stop="20261221120000 +0000" channel="SindoNews.vision">
+<title>SINDO Files</title>
 </programme>
 <programme start="20261219233000 +0000" stop="20261220003000 +0000" channel="Trans TV.vision">
 <title>Insert Pagi (L)</title>
@@ -490,86 +430,53 @@
 <programme start="20261220110000 +0000" stop="20261220120000 +0000" channel="Trans TV.vision">
 <title>Insert Story</title>
 </programme>
-<programme start="20261218233000 +0000" stop="20261219003000 +0000" channel="Trans 7.vision">
-<title>Spotlite</title>
+<programme start="20261220120000 +0000" stop="20261220133000 +0000" channel="Trans TV.vision">
+<title>Kejora Show</title>
 </programme>
-<programme start="20261219003000 +0000" stop="20261219013000 +0000" channel="Trans 7.vision">
-<title>Selebrita Pagi On The Weekend</title>
+<programme start="20261220133000 +0000" stop="20261220153000 +0000" channel="Trans TV.vision">
+<title>Bioskop Trans TV</title>
 </programme>
-<programme start="20261219013000 +0000" stop="20261219021500 +0000" channel="Trans 7.vision">
-<title>Bikin Seneng</title>
+<programme start="20261220153000 +0000" stop="20261220183000 +0000" channel="Trans TV.vision">
+<title>Bioskop Trans TV</title>
 </programme>
-<programme start="20261219021500 +0000" stop="20261219031500 +0000" channel="Trans 7.vision">
-<title>Heits Abis</title>
+<programme start="20261220183000 +0000" stop="20261220220000 +0000" channel="Trans TV.vision">
+<title>Progam Dini Hari</title>
 </programme>
-<programme start="20261219031500 +0000" stop="20261219041500 +0000" channel="Trans 7.vision">
-<title>Obrolan Tiap Waktu</title>
+<programme start="20261220220000 +0000" stop="20261220233000 +0000" channel="Trans TV.vision">
+<title>Islam Itu Indah</title>
 </programme>
-<programme start="20261219041500 +0000" stop="20261219050000 +0000" channel="Trans 7.vision">
-<title>Enaknya Mantul</title>
+<programme start="20261220233000 +0000" stop="20261221003000 +0000" channel="Trans TV.vision">
+<title>Insert Pagi (L)</title>
 </programme>
-<programme start="20261219050000 +0000" stop="20261219054500 +0000" channel="Trans 7.vision">
-<title>Jejak Petualang</title>
+<programme start="20261221003000 +0000" stop="20261221013000 +0000" channel="Trans TV.vision">
+<title>CNN Indonesia Good Morning</title>
 </programme>
-<programme start="20261219054500 +0000" stop="20261219063000 +0000" channel="Trans 7.vision">
-<title>The Explorer</title>
+<programme start="20261221013000 +0000" stop="20261221033000 +0000" channel="Trans TV.vision">
+<title>Pagi-Pagi Ambyar</title>
 </programme>
-<programme start="20261219063000 +0000" stop="20261219071500 +0000" channel="Trans 7.vision">
-<title>Mancing Mania Strike Back</title>
+<programme start="20261221033000 +0000" stop="20261221053000 +0000" channel="Trans TV.vision">
+<title>Insert Siang</title>
 </programme>
-<programme start="20261219071500 +0000" stop="20261219081500 +0000" channel="Trans 7.vision">
-<title>Redaksi Akhir Pekan</title>
+<programme start="20261221053000 +0000" stop="20261221070000 +0000" channel="Trans TV.vision">
+<title>Brownis (Obrolan Manis)</title>
 </programme>
-<programme start="20261219081500 +0000" stop="20261219090000 +0000" channel="Trans 7.vision">
-<title>Cuan Bos</title>
+<programme start="20261221070000 +0000" stop="20261221080000 +0000" channel="Trans TV.vision">
+<title>Rumpi: No Secret</title>
 </programme>
-<programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="Trans 7.vision">
-<title>Makan Receh</title>
+<programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="Trans TV.vision">
+<title>Insert Today</title>
 </programme>
-<programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="Trans 7.vision">
-<title>Selebrita On The Weekend</title>
+<programme start="20261221090000 +0000" stop="20261221093000 +0000" channel="Trans TV.vision">
+<title>CNN Indonesia News Update</title>
 </programme>
-<programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="Trans 7.vision">
-<title>Legenda Bertuah</title>
+<programme start="20261221093000 +0000" stop="20261221103000 +0000" channel="Trans TV.vision">
+<title>Insert Story</title>
 </programme>
-<programme start="20261219113000 +0000" stop="20261219121500 +0000" channel="Trans 7.vision">
-<title>Secret Story</title>
+<programme start="20261221103000 +0000" stop="20261221114500 +0000" channel="Trans TV.vision">
+<title>Bikin Laper</title>
 </programme>
-<programme start="20261219121500 +0000" stop="20261219130000 +0000" channel="Trans 7.vision">
-<title>POV (Pasti Obrolan Viral)</title>
-</programme>
-<programme start="20261219130000 +0000" stop="20261219143000 +0000" channel="Trans 7.vision">
-<title>Arisan</title>
-</programme>
-<programme start="20261219143000 +0000" stop="20261219154500 +0000" channel="Trans 7.vision">
-<title>BTS</title>
-</programme>
-<programme start="20261219154500 +0000" stop="20261219163000 +0000" channel="Trans 7.vision">
-<title>The Police</title>
-</programme>
-<programme start="20261219163000 +0000" stop="20261219181500 +0000" channel="Trans 7.vision">
-<title>FTV</title>
-</programme>
-<programme start="20261219181500 +0000" stop="20261219190000 +0000" channel="Trans 7.vision">
-<title>Best Fishing</title>
-</programme>
-<programme start="20261219190000 +0000" stop="20261219193000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
-</programme>
-<programme start="20261219193000 +0000" stop="20261219201500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
-</programme>
-<programme start="20261219201500 +0000" stop="20261219210000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
-</programme>
-<programme start="20261219210000 +0000" stop="20261219214500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
-</programme>
-<programme start="20261219214500 +0000" stop="20261219223000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
-</programme>
-<programme start="20261219223000 +0000" stop="20261219233000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<programme start="20261221114500 +0000" stop="20261221124500 +0000" channel="Trans TV.vision">
+<title>Kuis Digoda (Digoyang Dangdut)</title>
 </programme>
 <programme start="20261219233000 +0000" stop="20261220003000 +0000" channel="Trans 7.vision">
 <title>Trans7</title>
@@ -619,41 +526,92 @@
 <programme start="20261220114500 +0000" stop="20261220121500 +0000" channel="Trans 7.vision">
 <title>Trans7</title>
 </programme>
-<programme start="20261219030000 +0000" stop="20261219060000 +0000" channel="ANTV.vision">
-<title>War</title>
+<programme start="20261220121500 +0000" stop="20261220130000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
 </programme>
-<programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="ANTV.vision">
-<title>Mannat</title>
+<programme start="20261220130000 +0000" stop="20261220143000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
 </programme>
-<programme start="20261219070000 +0000" stop="20261219083000 +0000" channel="ANTV.vision">
-<title>Jhanak</title>
+<programme start="20261220143000 +0000" stop="20261220154500 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
 </programme>
-<programme start="20261219083000 +0000" stop="20261219101500 +0000" channel="ANTV.vision">
-<title>Sayali</title>
+<programme start="20261220154500 +0000" stop="20261220163000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
 </programme>
-<programme start="20261219121500 +0000" stop="20261219131500 +0000" channel="ANTV.vision">
-<title>Pursuit Of Jade</title>
+<programme start="20261220163000 +0000" stop="20261220171500 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
 </programme>
-<programme start="20261219133000 +0000" stop="20261219160000 +0000" channel="ANTV.vision">
-<title>Serie A Liga Italia</title>
+<programme start="20261220171500 +0000" stop="20261220174500 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
 </programme>
-<programme start="20261219173000 +0000" stop="20261219190000 +0000" channel="ANTV.vision">
-<title>Darah Perawan Bulan Madu</title>
+<programme start="20261220174500 +0000" stop="20261220183000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
 </programme>
-<programme start="20261219190000 +0000" stop="20261219191500 +0000" channel="ANTV.vision">
-<title>Total Football: Highlight</title>
+<programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
 </programme>
-<programme start="20261219191500 +0000" stop="20261219214500 +0000" channel="ANTV.vision">
-<title>Serie A Liga Italia</title>
+<programme start="20261220190000 +0000" stop="20261220193000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
 </programme>
-<programme start="20261219214500 +0000" stop="20261219221500 +0000" channel="ANTV.vision">
-<title>Total Football: Inside</title>
+<programme start="20261220193000 +0000" stop="20261220201500 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
 </programme>
-<programme start="20261219221500 +0000" stop="20261219230000 +0000" channel="ANTV.vision">
-<title>Bikin Mewek</title>
+<programme start="20261220201500 +0000" stop="20261220210000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
 </programme>
-<programme start="20261219230000 +0000" stop="20261220000000 +0000" channel="ANTV.vision">
-<title>Radha Mohan</title>
+<programme start="20261220210000 +0000" stop="20261220214500 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261220214500 +0000" stop="20261220223000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261220223000 +0000" stop="20261220233000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261220233000 +0000" stop="20261221003000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261221003000 +0000" stop="20261221013000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261221013000 +0000" stop="20261221021500 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261221021500 +0000" stop="20261221031500 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261221031500 +0000" stop="20261221041500 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261221041500 +0000" stop="20261221050000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261221050000 +0000" stop="20261221054500 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261221054500 +0000" stop="20261221063000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261221063000 +0000" stop="20261221071500 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261221071500 +0000" stop="20261221081500 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261221081500 +0000" stop="20261221090000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261221090000 +0000" stop="20261221100000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261221100000 +0000" stop="20261221110000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261221110000 +0000" stop="20261221113000 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
+</programme>
+<programme start="20261221113000 +0000" stop="20261221121500 +0000" channel="Trans 7.vision">
+<title>Trans7</title>
 </programme>
 <programme start="20261220000000 +0000" stop="20261220030000 +0000" channel="ANTV.vision">
 <title>Kedarnath</title>
@@ -673,71 +631,47 @@
 <programme start="20261220101500 +0000" stop="20261220121500 +0000" channel="ANTV.vision">
 <title>Sesepuh Majapahit</title>
 </programme>
-<programme start="20261219000000 +0000" stop="20261219003000 +0000" channel="RTV.vision">
-<title>HUNTER X HUNTER</title>
+<programme start="20261220121500 +0000" stop="20261220131500 +0000" channel="ANTV.vision">
+<title>Pursuit Of Jade</title>
 </programme>
-<programme start="20261219003000 +0000" stop="20261219010000 +0000" channel="RTV.vision">
-<title>Ultraman Teo</title>
+<programme start="20261220131500 +0000" stop="20261220150000 +0000" channel="ANTV.vision">
+<title>Tarot</title>
 </programme>
-<programme start="20261219010000 +0000" stop="20261219013000 +0000" channel="RTV.vision">
-<title>Yaiba Samurai Legend</title>
+<programme start="20261220150000 +0000" stop="20261220170000 +0000" channel="ANTV.vision">
+<title>Insidious: The Last Key</title>
 </programme>
-<programme start="20261219020000 +0000" stop="20261219033000 +0000" channel="RTV.vision">
-<title>Adit Sopo Jarwo</title>
+<programme start="20261220170000 +0000" stop="20261220183000 +0000" channel="ANTV.vision">
+<title>Toilet 105</title>
 </programme>
-<programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="RTV.vision">
-<title>Abrakadabra</title>
+<programme start="20261220183000 +0000" stop="20261220193000 +0000" channel="ANTV.vision">
+<title>Garis Tangan</title>
 </programme>
-<programme start="20261219040000 +0000" stop="20261219053000 +0000" channel="RTV.vision">
-<title>Bread Barbershop</title>
+<programme start="20261220193000 +0000" stop="20261220203000 +0000" channel="ANTV.vision">
+<title>ANTV</title>
 </programme>
-<programme start="20261219053000 +0000" stop="20261219080000 +0000" channel="RTV.vision">
-<title>SpongeBob SquarePants</title>
+<programme start="20261220203000 +0000" stop="20261220213000 +0000" channel="ANTV.vision">
+<title>ANTV</title>
 </programme>
-<programme start="20261219083000 +0000" stop="20261219103000 +0000" channel="RTV.vision">
-<title>Bread Barbershop</title>
+<programme start="20261220213000 +0000" stop="20261220230000 +0000" channel="ANTV.vision">
+<title>ANTV</title>
 </programme>
-<programme start="20261219103000 +0000" stop="20261219113000 +0000" channel="RTV.vision">
-<title>Adit Sopo Jarwo</title>
+<programme start="20261220230000 +0000" stop="20261221023000 +0000" channel="ANTV.vision">
+<title>ANTV</title>
 </programme>
-<programme start="20261219113000 +0000" stop="20261219133000 +0000" channel="RTV.vision">
-<title>SpongeBob SquarePants</title>
+<programme start="20261221023000 +0000" stop="20261221060000 +0000" channel="ANTV.vision">
+<title>ANTV</title>
 </programme>
-<programme start="20261219133000 +0000" stop="20261219143000 +0000" channel="RTV.vision">
-<title>Shinbi&#039;s House</title>
+<programme start="20261221060000 +0000" stop="20261221073000 +0000" channel="ANTV.vision">
+<title>ANTV</title>
 </programme>
-<programme start="20261219143000 +0000" stop="20261219150000 +0000" channel="RTV.vision">
-<title>BOBA (Bombastis Banget)</title>
+<programme start="20261221073000 +0000" stop="20261221093000 +0000" channel="ANTV.vision">
+<title>ANTV</title>
 </programme>
-<programme start="20261219150000 +0000" stop="20261219153000 +0000" channel="RTV.vision">
-<title>Obral (Obrolan Viral)</title>
+<programme start="20261221093000 +0000" stop="20261221104500 +0000" channel="ANTV.vision">
+<title>ANTV</title>
 </programme>
-<programme start="20261219153000 +0000" stop="20261219160000 +0000" channel="RTV.vision">
-<title>Harapan Indah</title>
-</programme>
-<programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="RTV.vision">
-<title>Dunia Dalam Cerita</title>
-</programme>
-<programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="RTV.vision">
-<title>KOKOM (Kompilasi Komedi)</title>
-</programme>
-<programme start="20261219180000 +0000" stop="20261219183000 +0000" channel="RTV.vision">
-<title>TERANG KASIH</title>
-</programme>
-<programme start="20261219183000 +0000" stop="20261219200000 +0000" channel="RTV.vision">
-<title>Movinesia</title>
-</programme>
-<programme start="20261219200000 +0000" stop="20261219203000 +0000" channel="RTV.vision">
-<title>Ustadz On The Road</title>
-</programme>
-<programme start="20261219203000 +0000" stop="20261219213000 +0000" channel="RTV.vision">
-<title>SUPER WINGS</title>
-</programme>
-<programme start="20261219213000 +0000" stop="20261219220000 +0000" channel="RTV.vision">
-<title>SUPERBOOK</title>
-</programme>
-<programme start="20261219220000 +0000" stop="20261220000000 +0000" channel="RTV.vision">
-<title>Bread Barbershop</title>
+<programme start="20261221104500 +0000" stop="20261221131500 +0000" channel="ANTV.vision">
+<title>ANTV</title>
 </programme>
 <programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="RTV.vision">
 <title>HUNTER X HUNTER</title>
@@ -769,71 +703,77 @@
 <programme start="20261220113000 +0000" stop="20261220133000 +0000" channel="RTV.vision">
 <title>SpongeBob SquarePants</title>
 </programme>
-<programme start="20261218233000 +0000" stop="20261219010000 +0000" channel="TVOne.vision">
-<title>Apa Kabar Indonesia Pagi</title>
+<programme start="20261220133000 +0000" stop="20261220143000 +0000" channel="RTV.vision">
+<title>Shinbi&#039;s House</title>
 </programme>
-<programme start="20261219010000 +0000" stop="20261219013000 +0000" channel="TVOne.vision">
-<title>Inspirasi Pagi</title>
+<programme start="20261220143000 +0000" stop="20261220150000 +0000" channel="RTV.vision">
+<title>BOBA (Bombastis Banget)</title>
 </programme>
-<programme start="20261219013000 +0000" stop="20261219020000 +0000" channel="TVOne.vision">
-<title>Inspirasi Pagi</title>
+<programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="RTV.vision">
+<title>Obral (Obrolan Viral)</title>
 </programme>
-<programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="TVOne.vision">
-<title>Kabar Utama 2</title>
+<programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="RTV.vision">
+<title>Harapan Indah</title>
 </programme>
-<programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="TVOne.vision">
-<title>Benang Merah 2</title>
+<programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="RTV.vision">
+<title>Dunia Dalam Cerita</title>
 </programme>
-<programme start="20261219030000 +0000" stop="20261219033000 +0000" channel="TVOne.vision">
-<title>Pesona Nusantara</title>
+<programme start="20261220170000 +0000" stop="20261220173000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="TVOne.vision">
-<title>Bukan Jalan-Jalan Biasa</title>
+<programme start="20261220173000 +0000" stop="20261220180000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219040000 +0000" stop="20261219053000 +0000" channel="TVOne.vision">
-<title>Kabar Siang (L)</title>
+<programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219053000 +0000" stop="20261219070000 +0000" channel="TVOne.vision">
-<title>Damai Indonesiaku</title>
+<programme start="20261220183000 +0000" stop="20261220200000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="TVOne.vision">
-<title>Fakta</title>
+<programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="TVOne.vision">
-<title>Apa Kabar Indonesia Akhir Pekan</title>
+<programme start="20261220203000 +0000" stop="20261220220000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="TVOne.vision">
-<title>Kabar Petang</title>
+<programme start="20261220220000 +0000" stop="20261220233000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219110000 +0000" stop="20261219130000 +0000" channel="TVOne.vision">
-<title>Apa Kabar Indonesia Malam</title>
+<programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="TVOne.vision">
-<title>Kabar Utama 2</title>
+<programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="TVOne.vision">
-<title>One Pride MMA: The Best</title>
+<programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="TVOne.vision">
-<title>Kabar Utama 2</title>
+<programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219170000 +0000" stop="20261219183000 +0000" channel="TVOne.vision">
-<title>Kabar Petang</title>
+<programme start="20261221013000 +0000" stop="20261221020000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219183000 +0000" stop="20261219200000 +0000" channel="TVOne.vision">
-<title>Apa Kabar Indonesia Malam</title>
+<programme start="20261221020000 +0000" stop="20261221033000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219200000 +0000" stop="20261219204500 +0000" channel="TVOne.vision">
-<title>Kabar Utama 2</title>
+<programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219204500 +0000" stop="20261219210000 +0000" channel="TVOne.vision">
-<title>Kabar Arena Pagi 2</title>
+<programme start="20261221040000 +0000" stop="20261221053000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219210000 +0000" stop="20261219230000 +0000" channel="TVOne.vision">
-<title>Kabar Pagi</title>
+<programme start="20261221053000 +0000" stop="20261221073000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
-<programme start="20261219230000 +0000" stop="20261219233000 +0000" channel="TVOne.vision">
-<title>Kabar Arena Pagi 2</title>
+<programme start="20261221073000 +0000" stop="20261221090000 +0000" channel="RTV.vision">
+<title>RTV</title>
+</programme>
+<programme start="20261221090000 +0000" stop="20261221100000 +0000" channel="RTV.vision">
+<title>RTV</title>
+</programme>
+<programme start="20261221100000 +0000" stop="20261221120000 +0000" channel="RTV.vision">
+<title>RTV</title>
 </programme>
 <programme start="20261219233000 +0000" stop="20261220010000 +0000" channel="TVOne.vision">
 <title>Apa Kabar Indonesia Pagi</title>
@@ -871,83 +811,71 @@
 <programme start="20261220110000 +0000" stop="20261220130000 +0000" channel="TVOne.vision">
 <title>Apa Kabar Indonesia Malam</title>
 </programme>
-<programme start="20261219000000 +0000" stop="20261219020000 +0000" channel="Kompas TV.vision">
-<title>Sapa Indonesia Pagi</title>
+<programme start="20261220130000 +0000" stop="20261220140000 +0000" channel="TVOne.vision">
+<title>Kabar Utama 2</title>
 </programme>
-<programme start="20261219020000 +0000" stop="20261219023000 +0000" channel="Kompas TV.vision">
-<title>Sustenesia</title>
+<programme start="20261220140000 +0000" stop="20261220150000 +0000" channel="TVOne.vision">
+<title>Renungan Jiwa</title>
 </programme>
-<programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="Kompas TV.vision">
-<title>Kompas Sport</title>
+<programme start="20261220150000 +0000" stop="20261220160000 +0000" channel="TVOne.vision">
+<title>One Pride MMA: The Best</title>
 </programme>
-<programme start="20261219030000 +0000" stop="20261219033000 +0000" channel="Kompas TV.vision">
-<title>Berkas Kompas</title>
+<programme start="20261220160000 +0000" stop="20261220170000 +0000" channel="TVOne.vision">
+<title>Kabar Utama 2</title>
 </programme>
-<programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="Kompas TV.vision">
-<title>Laporan Khusus</title>
+<programme start="20261220170000 +0000" stop="20261220183000 +0000" channel="TVOne.vision">
+<title>Kabar Petang</title>
 </programme>
-<programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="Kompas TV.vision">
-<title>Kompas Siang</title>
+<programme start="20261220183000 +0000" stop="20261220200000 +0000" channel="TVOne.vision">
+<title>Apa Kabar Indonesia Malam</title>
 </programme>
-<programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="Kompas TV.vision">
-<title>Borgol</title>
+<programme start="20261220200000 +0000" stop="20261220204500 +0000" channel="TVOne.vision">
+<title>Kabar Utama 2</title>
 </programme>
-<programme start="20261219053000 +0000" stop="20261219060000 +0000" channel="Kompas TV.vision">
-<title>Jurnal Nusantara</title>
+<programme start="20261220204500 +0000" stop="20261220210000 +0000" channel="TVOne.vision">
+<title>Kabar Arena Pagi 2</title>
 </programme>
-<programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="Kompas TV.vision">
-<title>Dipo Investigasi</title>
+<programme start="20261220210000 +0000" stop="20261220230000 +0000" channel="TVOne.vision">
+<title>Kabar Pagi</title>
 </programme>
-<programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="Kompas TV.vision">
-<title>Berita Utama</title>
+<programme start="20261220230000 +0000" stop="20261220233000 +0000" channel="TVOne.vision">
+<title>Kabar Arena Pagi 2</title>
 </programme>
-<programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="Kompas TV.vision">
-<title>Cerita Militer</title>
+<programme start="20261220233000 +0000" stop="20261221010000 +0000" channel="TVOne.vision">
+<title>Apa Kabar Indonesia Pagi</title>
 </programme>
-<programme start="20261219090000 +0000" stop="20261219110000 +0000" channel="Kompas TV.vision">
-<title>Kompas Petang</title>
+<programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="TVOne.vision">
+<title>Inspirasi Pagi</title>
 </programme>
-<programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="Kompas TV.vision">
-<title>Laporan Khusus</title>
+<programme start="20261221013000 +0000" stop="20261221020000 +0000" channel="TVOne.vision">
+<title>Inspirasi Pagi</title>
 </programme>
-<programme start="20261219113000 +0000" stop="20261219120000 +0000" channel="Kompas TV.vision">
-<title>Borgol</title>
+<programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="TVOne.vision">
+<title>Apa Kabar Indonesia Pagi</title>
 </programme>
-<programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="Kompas TV.vision">
-<title>Sapa Indonesia Malam</title>
+<programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="TVOne.vision">
+<title>Indonesia Plus</title>
 </programme>
-<programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="Kompas TV.vision">
-<title>Berita Utama (Live)</title>
+<programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="TVOne.vision">
+<title>Dunia Dalam Kamera</title>
 </programme>
-<programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="Kompas TV.vision">
-<title>Kompas Malam</title>
+<programme start="20261221040000 +0000" stop="20261221053000 +0000" channel="TVOne.vision">
+<title>Kabar Siang (L)</title>
 </programme>
-<programme start="20261219150000 +0000" stop="20261219151500 +0000" channel="Kompas TV.vision">
-<title>Berkas Kompas</title>
+<programme start="20261221053000 +0000" stop="20261221070000 +0000" channel="TVOne.vision">
+<title>Damai Indonesiaku</title>
 </programme>
-<programme start="20261219151500 +0000" stop="20261219173000 +0000" channel="Kompas TV.vision">
-<title>Eredivisie 2026/27</title>
+<programme start="20261221070000 +0000" stop="20261221080000 +0000" channel="TVOne.vision">
+<title>Benang Merah</title>
 </programme>
-<programme start="20261219173000 +0000" stop="20261219183000 +0000" channel="Kompas TV.vision">
-<title>Rosi</title>
+<programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="TVOne.vision">
+<title>Apa Kabar Indonesia Akhir Pekan</title>
 </programme>
-<programme start="20261219183000 +0000" stop="20261219190000 +0000" channel="Kompas TV.vision">
-<title>Borgol</title>
+<programme start="20261221090000 +0000" stop="20261221110000 +0000" channel="TVOne.vision">
+<title>Kabar Petang</title>
 </programme>
-<programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="Kompas TV.vision">
-<title>Berita Utama</title>
-</programme>
-<programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="Kompas TV.vision">
-<title>Kompas Malam</title>
-</programme>
-<programme start="20261219210000 +0000" stop="20261219213000 +0000" channel="Kompas TV.vision">
-<title>Borgol</title>
-</programme>
-<programme start="20261219213000 +0000" stop="20261219233000 +0000" channel="Kompas TV.vision">
-<title>Kompas Pagi Akhir Pekan</title>
-</programme>
-<programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="Kompas TV.vision">
-<title>Jurnal Nusantara</title>
+<programme start="20261221110000 +0000" stop="20261221130000 +0000" channel="TVOne.vision">
+<title>Apa Kabar Indonesia Malam</title>
 </programme>
 <programme start="20261220000000 +0000" stop="20261220023000 +0000" channel="Kompas TV.vision">
 <title>Sapa Indonesia Pagi</title>
@@ -988,233 +916,68 @@
 <programme start="20261220110000 +0000" stop="20261220120000 +0000" channel="Kompas TV.vision">
 <title>60 Menit Spesial Report</title>
 </programme>
-<programme start="20261219000000 +0000" stop="20261219000500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261220120000 +0000" stop="20261220130000 +0000" channel="Kompas TV.vision">
+<title>Sapa Indonesia Malam</title>
 </programme>
-<programme start="20261219000500 +0000" stop="20261219003000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261220130000 +0000" stop="20261220140000 +0000" channel="Kompas TV.vision">
+<title>Berita Utama (Live)</title>
 </programme>
-<programme start="20261219003000 +0000" stop="20261219010000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261220140000 +0000" stop="20261220150000 +0000" channel="Kompas TV.vision">
+<title>Kompas Malam</title>
 </programme>
-<programme start="20261219010000 +0000" stop="20261219010500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261220150000 +0000" stop="20261220153000 +0000" channel="Kompas TV.vision">
+<title>Borgol</title>
 </programme>
-<programme start="20261219010500 +0000" stop="20261219013000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261220153000 +0000" stop="20261220174500 +0000" channel="Kompas TV.vision">
+<title>Eredivisie 2026/27</title>
 </programme>
-<programme start="20261219013000 +0000" stop="20261219015500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261220174500 +0000" stop="20261220184500 +0000" channel="Kompas TV.vision">
+<title>60 Menit Spesial Report</title>
 </programme>
-<programme start="20261219015500 +0000" stop="20261219020000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261220184500 +0000" stop="20261220210000 +0000" channel="Kompas TV.vision">
+<title>Anugerah Srikandi Indonesia &#039;26</title>
 </programme>
-<programme start="20261219020000 +0000" stop="20261219020500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="Kompas TV.vision">
+<title>Borgol</title>
 </programme>
-<programme start="20261219020500 +0000" stop="20261219023000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261220213000 +0000" stop="20261220233000 +0000" channel="Kompas TV.vision">
+<title>Kompas Pagi</title>
 </programme>
-<programme start="20261219023000 +0000" stop="20261219030000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="Kompas TV.vision">
+<title>Jurnal Nusantara</title>
 </programme>
-<programme start="20261219030000 +0000" stop="20261219030500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261221000000 +0000" stop="20261221023000 +0000" channel="Kompas TV.vision">
+<title>Sapa Indonesia Pagi</title>
 </programme>
-<programme start="20261219030500 +0000" stop="20261219033000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261221023000 +0000" stop="20261221033000 +0000" channel="Kompas TV.vision">
+<title>Berita Utama</title>
 </programme>
-<programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="Kompas TV.vision">
+<title>Borgol</title>
 </programme>
-<programme start="20261219040000 +0000" stop="20261219040500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="Kompas TV.vision">
+<title>Kompas Siang</title>
 </programme>
-<programme start="20261219040500 +0000" stop="20261219043000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="Kompas TV.vision">
+<title>Sapa Indonesia Siang</title>
 </programme>
-<programme start="20261219043000 +0000" stop="20261219050000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261221070000 +0000" stop="20261221073000 +0000" channel="Kompas TV.vision">
+<title>Zona Inspirasi</title>
 </programme>
-<programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261221073000 +0000" stop="20261221080000 +0000" channel="Kompas TV.vision">
+<title>Jurnal Nusantara</title>
 </programme>
-<programme start="20261219053000 +0000" stop="20261219055500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261221080000 +0000" stop="20261221083000 +0000" channel="Kompas TV.vision">
+<title>Jurnal Merah Putih</title>
 </programme>
-<programme start="20261219055500 +0000" stop="20261219060000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="Kompas TV.vision">
+<title>Borgol</title>
 </programme>
-<programme start="20261219060000 +0000" stop="20261219062500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261221090000 +0000" stop="20261221103000 +0000" channel="Kompas TV.vision">
+<title>Kompas Petang</title>
 </programme>
-<programme start="20261219062500 +0000" stop="20261219063000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219063000 +0000" stop="20261219065500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219065500 +0000" stop="20261219070000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219070000 +0000" stop="20261219070500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219070500 +0000" stop="20261219072500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219072500 +0000" stop="20261219073000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219073000 +0000" stop="20261219075500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219075500 +0000" stop="20261219080000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219080000 +0000" stop="20261219080500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219080500 +0000" stop="20261219082500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219082500 +0000" stop="20261219083000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219083000 +0000" stop="20261219090000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219090000 +0000" stop="20261219090500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219090500 +0000" stop="20261219093000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219093000 +0000" stop="20261219100000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219100000 +0000" stop="20261219103000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219103000 +0000" stop="20261219110000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219110000 +0000" stop="20261219113000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219113000 +0000" stop="20261219120000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219120000 +0000" stop="20261219120500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219120500 +0000" stop="20261219123000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219123000 +0000" stop="20261219124500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219124500 +0000" stop="20261219130000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219130000 +0000" stop="20261219130500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219130500 +0000" stop="20261219133000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219133000 +0000" stop="20261219140000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219140000 +0000" stop="20261219140500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219140500 +0000" stop="20261219150000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219150000 +0000" stop="20261219150500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219150500 +0000" stop="20261219153000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219153000 +0000" stop="20261219160000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219160000 +0000" stop="20261219160500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219160500 +0000" stop="20261219163000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219163000 +0000" stop="20261219170000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219170000 +0000" stop="20261219170500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219170500 +0000" stop="20261219173000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219173000 +0000" stop="20261219180000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219180000 +0000" stop="20261219180500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219180500 +0000" stop="20261219183000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219183000 +0000" stop="20261219184500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219184500 +0000" stop="20261219190000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219190000 +0000" stop="20261219190500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219190500 +0000" stop="20261219193000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219193000 +0000" stop="20261219200000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219200000 +0000" stop="20261219200500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219200500 +0000" stop="20261219203000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219203000 +0000" stop="20261219210000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219210000 +0000" stop="20261219210500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219210500 +0000" stop="20261219213000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219213000 +0000" stop="20261219220000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219220000 +0000" stop="20261219220500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219220500 +0000" stop="20261219223000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219223000 +0000" stop="20261219230000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219230000 +0000" stop="20261219230500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219230500 +0000" stop="20261219233000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261219233000 +0000" stop="20261220000000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
+<programme start="20261221103000 +0000" stop="20261221123000 +0000" channel="Kompas TV.vision">
+<title>Sapa Indonesia Malam</title>
 </programme>
 <programme start="20261220000000 +0000" stop="20261220000500 +0000" channel="Metro TV.vision">
 <title>Metro TV</title>
@@ -1333,83 +1096,236 @@
 <programme start="20261220113000 +0000" stop="20261220120000 +0000" channel="Metro TV.vision">
 <title>Metro TV</title>
 </programme>
-<programme start="20261218230300 +0000" stop="20261219003000 +0000" channel="BTV.vision">
-<title>Jalan Dakwah</title>
+<programme start="20261220120000 +0000" stop="20261220120500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219003000 +0000" stop="20261219011500 +0000" channel="BTV.vision">
-<title>Pecah Telur</title>
+<programme start="20261220120500 +0000" stop="20261220123000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219011500 +0000" stop="20261219014500 +0000" channel="BTV.vision">
-<title>Kuyliner</title>
+<programme start="20261220123000 +0000" stop="20261220124500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219014500 +0000" stop="20261219023000 +0000" channel="BTV.vision">
-<title>Masak Ala Devina Hermawan</title>
+<programme start="20261220124500 +0000" stop="20261220130000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219023000 +0000" stop="20261219033000 +0000" channel="BTV.vision">
-<title>Galeri Rasa</title>
+<programme start="20261220130000 +0000" stop="20261220130500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219033000 +0000" stop="20261219043000 +0000" channel="BTV.vision">
-<title>Cuan Iki</title>
+<programme start="20261220130500 +0000" stop="20261220133000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219043000 +0000" stop="20261219050000 +0000" channel="BTV.vision">
-<title>Jendela Dunia</title>
+<programme start="20261220133000 +0000" stop="20261220140000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219050000 +0000" stop="20261219070000 +0000" channel="BTV.vision">
-<title>Berita Satu Siang (L)</title>
+<programme start="20261220140000 +0000" stop="20261220140500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="BTV.vision">
-<title>Jalan Dakwah</title>
+<programme start="20261220140500 +0000" stop="20261220143000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="BTV.vision">
-<title>Ruang Tengah</title>
+<programme start="20261220143000 +0000" stop="20261220150000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219090000 +0000" stop="20261219093000 +0000" channel="BTV.vision">
-<title>Indonesia Update: Ekspos</title>
+<programme start="20261220150000 +0000" stop="20261220150500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219093000 +0000" stop="20261219100000 +0000" channel="BTV.vision">
-<title>Indonesia Update Dari Nol</title>
+<programme start="20261220150500 +0000" stop="20261220153000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219100000 +0000" stop="20261219103000 +0000" channel="BTV.vision">
-<title>Persona</title>
+<programme start="20261220153000 +0000" stop="20261220160000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219103000 +0000" stop="20261219110000 +0000" channel="BTV.vision">
-<title>Meja Redaksi</title>
+<programme start="20261220160000 +0000" stop="20261220160500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="BTV.vision">
-<title>Berita Satu Malam</title>
+<programme start="20261220160500 +0000" stop="20261220163000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="BTV.vision">
-<title>Jendela Dunia</title>
+<programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219130000 +0000" stop="20261219143000 +0000" channel="BTV.vision">
-<title>Spot On</title>
+<programme start="20261220170000 +0000" stop="20261220170500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219143000 +0000" stop="20261219153000 +0000" channel="BTV.vision">
-<title>Berita Satu Malam</title>
+<programme start="20261220170500 +0000" stop="20261220173000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219153000 +0000" stop="20261219163000 +0000" channel="BTV.vision">
-<title>Supercar Championship</title>
+<programme start="20261220173000 +0000" stop="20261220180000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219163000 +0000" stop="20261219170000 +0000" channel="BTV.vision">
-<title>Africa Eco Race 2026</title>
+<programme start="20261220180000 +0000" stop="20261220180500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219170000 +0000" stop="20261219170300 +0000" channel="BTV.vision">
-<title>Tanah Airku</title>
+<programme start="20261220180500 +0000" stop="20261220183000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219170300 +0000" stop="20261219210000 +0000" channel="BTV.vision">
-<title>Sign Off</title>
+<programme start="20261220183000 +0000" stop="20261220184500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="BTV.vision">
-<title>Spot On</title>
+<programme start="20261220184500 +0000" stop="20261220190000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="BTV.vision">
-<title>Berita Satu Pagi</title>
+<programme start="20261220190000 +0000" stop="20261220190500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219230000 +0000" stop="20261219230300 +0000" channel="BTV.vision">
-<title>Indonesia Raya</title>
+<programme start="20261220190500 +0000" stop="20261220193000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
-<programme start="20261219230300 +0000" stop="20261220000000 +0000" channel="BTV.vision">
-<title>Saat Teduh Bersama GMS</title>
+<programme start="20261220193000 +0000" stop="20261220200000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261220200000 +0000" stop="20261220200500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261220200500 +0000" stop="20261220203000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261220210000 +0000" stop="20261220210500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261220210500 +0000" stop="20261220213000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261220220000 +0000" stop="20261220220500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261220220500 +0000" stop="20261220223000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261220230000 +0000" stop="20261220230500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261220230500 +0000" stop="20261220233000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261220233000 +0000" stop="20261221000000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221000000 +0000" stop="20261221000500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221000500 +0000" stop="20261221003000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221010000 +0000" stop="20261221010500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221010500 +0000" stop="20261221013000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221013000 +0000" stop="20261221015500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221015500 +0000" stop="20261221020000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221020000 +0000" stop="20261221020500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221020500 +0000" stop="20261221023000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221030000 +0000" stop="20261221030500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221030500 +0000" stop="20261221033000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221040000 +0000" stop="20261221040500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221040500 +0000" stop="20261221043000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221053000 +0000" stop="20261221055500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221055500 +0000" stop="20261221060000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221060000 +0000" stop="20261221062500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221062500 +0000" stop="20261221063000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221063000 +0000" stop="20261221065500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221065500 +0000" stop="20261221070000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221070000 +0000" stop="20261221070500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221070500 +0000" stop="20261221072500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221072500 +0000" stop="20261221073000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221073000 +0000" stop="20261221075500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221075500 +0000" stop="20261221080000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221080000 +0000" stop="20261221080500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221080500 +0000" stop="20261221082500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221082500 +0000" stop="20261221083000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221090000 +0000" stop="20261221090500 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221090500 +0000" stop="20261221093000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221093000 +0000" stop="20261221100000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221100000 +0000" stop="20261221103000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221103000 +0000" stop="20261221110000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221110000 +0000" stop="20261221113000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
+</programme>
+<programme start="20261221113000 +0000" stop="20261221120000 +0000" channel="Metro TV.vision">
+<title>Metro TV</title>
 </programme>
 <programme start="20261220000000 +0000" stop="20261220003000 +0000" channel="BTV.vision">
 <title>Jalan Dakwah</title>
@@ -1456,45 +1372,129 @@
 <programme start="20261220110000 +0000" stop="20261220120000 +0000" channel="BTV.vision">
 <title>Berita Satu Malam</title>
 </programme>
-<programme start="20261219000000 +0000" stop="20261219005700 +0000" channel="TVRI.vision">
+<programme start="20261220120000 +0000" stop="20261220130000 +0000" channel="BTV.vision">
+<title>Jendela Dunia</title>
+</programme>
+<programme start="20261220130000 +0000" stop="20261220143000 +0000" channel="BTV.vision">
+<title>Spot On</title>
+</programme>
+<programme start="20261220143000 +0000" stop="20261220153000 +0000" channel="BTV.vision">
+<title>Berita Satu Malam</title>
+</programme>
+<programme start="20261220153000 +0000" stop="20261220163000 +0000" channel="BTV.vision">
+<title>Supercar Championship</title>
+</programme>
+<programme start="20261220163000 +0000" stop="20261220170000 +0000" channel="BTV.vision">
+<title>The Outdoor Sports</title>
+</programme>
+<programme start="20261220170000 +0000" stop="20261220182700 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261220182700 +0000" stop="20261220183000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261220190000 +0000" stop="20261220193000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261220193000 +0000" stop="20261220200000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261220230000 +0000" stop="20261220230300 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261220230300 +0000" stop="20261221003000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221010000 +0000" stop="20261221010500 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221010500 +0000" stop="20261221011500 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221011500 +0000" stop="20261221014500 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221014500 +0000" stop="20261221020000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221020000 +0000" stop="20261221020500 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221020500 +0000" stop="20261221023000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221050000 +0000" stop="20261221050500 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221050500 +0000" stop="20261221053000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221053000 +0000" stop="20261221063000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221063000 +0000" stop="20261221073000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221073000 +0000" stop="20261221080000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221080000 +0000" stop="20261221083000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221090000 +0000" stop="20261221090500 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221090500 +0000" stop="20261221100000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221100000 +0000" stop="20261221103000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261221103000 +0000" stop="20261221120000 +0000" channel="BTV.vision">
+<title>BTV</title>
+</programme>
+<programme start="20261220000000 +0000" stop="20261220010000 +0000" channel="TVRI.vision">
 <title>Jendela Negeri</title>
 </programme>
-<programme start="20261219005700 +0000" stop="20261219010000 +0000" channel="TVRI.vision">
-<title>Extra Time Cinta, Ep 1</title>
+<programme start="20261220010000 +0000" stop="20261220013000 +0000" channel="TVRI.vision">
+<title>Feature LKBN Antara</title>
 </programme>
-<programme start="20261219020000 +0000" stop="20261219020300 +0000" channel="TVRI.vision">
+<programme start="20261220013000 +0000" stop="20261220030000 +0000" channel="TVRI.vision">
+<title>Misa Minggu</title>
+</programme>
+<programme start="20261220030000 +0000" stop="20261220030300 +0000" channel="TVRI.vision">
 <title>Info Terkini</title>
 </programme>
-<programme start="20261219020300 +0000" stop="20261219023000 +0000" channel="TVRI.vision">
-<title>Bermain Matematika</title>
-</programme>
-<programme start="20261219023000 +0000" stop="20261219023300 +0000" channel="TVRI.vision">
-<title>Extra Time Cinta, Ep 2</title>
-</programme>
-<programme start="20261219023300 +0000" stop="20261219030000 +0000" channel="TVRI.vision">
-<title>Mari Menggambar</title>
-</programme>
-<programme start="20261219030000 +0000" stop="20261219030300 +0000" channel="TVRI.vision">
-<title>Info Terkini</title>
-</programme>
-<programme start="20261219030300 +0000" stop="20261219032700 +0000" channel="TVRI.vision">
+<programme start="20261220030300 +0000" stop="20261220033000 +0000" channel="TVRI.vision">
 <title>Pesona Indonesia</title>
-</programme>
-<programme start="20261219032700 +0000" stop="20261219033000 +0000" channel="TVRI.vision">
-<title>Extra Time Cinta, Ep 3</title>
-</programme>
-<programme start="20261219033000 +0000" stop="20261219040000 +0000" channel="TVRI.vision">
-<title>Inspirasi Indonesia</title>
-</programme>
-<programme start="20261219040000 +0000" stop="20261219040300 +0000" channel="TVRI.vision">
-<title>Info Terkini</title>
-</programme>
-<programme start="20261219040300 +0000" stop="20261219043000 +0000" channel="TVRI.vision">
-<title>Anak Indonesia</title>
-</programme>
-<programme start="20261219043000 +0000" stop="20261219050000 +0000" channel="TVRI.vision">
-<title>Belajar Bersama</title>
-</programme>
-<programme start="20261219050000 +0000" stop="20261219053000 +0000" channel="TVRI.vision">
-<title>Berita Siang</title>
 </programme>
