@@ -1,15 +1,3 @@
-<programme start="20261220130000 +0700" stop="20261220150000 +0700" channel="COSMOTE Sport 1 HD">
-    <title>Football: FK Kauno Zalgiris - SC Freiburg</title>
-    <desc>Live: Tidak</desc>
-</programme>
-<programme start="20261220150000 +0700" stop="20261220170000 +0700" channel="COSMOTE Sport 1 HD">
-    <title>Football: Pafos FC - Heart of Midlothian</title>
-    <desc>Live: Tidak</desc>
-</programme>
-<programme start="20261220170000 +0700" stop="20261220173000 +0700" channel="COSMOTE Sport 1 HD">
-    <title>Game R1 S7 E17</title>
-    <desc>Live: Tidak</desc>
-</programme>
 <programme start="20261220173000 +0700" stop="20261220183000 +0700" channel="COSMOTE Sport 1 HD">
     <title>UEL &amp; UECL Magazine 2026-27</title>
     <desc>Live: Tidak</desc>
@@ -66,16 +54,16 @@
     <title>Football: Besiktas JK - Olympique de Marseille</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220120000 +0700" stop="20261220140000 +0700" channel="COSMOTE Sport 2 HD">
-    <title>Football: Gil Vicente - Sporting CP</title>
+<programme start="20261221150000 +0700" stop="20261221160000 +0700" channel="COSMOTE Sport 1 HD">
+    <title>UEL &amp; UECL Magazine 2026-27</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220140000 +0700" stop="20261220143000 +0700" channel="COSMOTE Sport 2 HD">
-    <title>Sports Classics: Ultimate Rush S5 E2</title>
+<programme start="20261221160000 +0700" stop="20261221170000 +0700" channel="COSMOTE Sport 1 HD">
+    <title>UEFA Champions League Highlights 2026-27</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220143000 +0700" stop="20261220163000 +0700" channel="COSMOTE Sport 2 HD">
-    <title>Football: AC Milan - Como</title>
+<programme start="20261221170000 +0700" stop="20261221190000 +0700" channel="COSMOTE Sport 1 HD">
+    <title>Football: FC Copenhagen - SC Braga</title>
     <desc>Live: Tidak</desc>
 </programme>
 <programme start="20261220163000 +0700" stop="20261220183000 +0700" channel="COSMOTE Sport 2 HD">
@@ -142,12 +130,20 @@
     <title>Football: Santa Clara - Vitoria Guimaraes</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220130000 +0700" stop="20261220150000 +0700" channel="COSMOTE Sport 3 HD">
-    <title>Football: Birmingham City - West Ham United FC</title>
+<programme start="20261221140000 +0700" stop="20261221160000 +0700" channel="COSMOTE Sport 2 HD">
+    <title>Football: Torino - Cagliari</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220150000 +0700" stop="20261220170000 +0700" channel="COSMOTE Sport 3 HD">
-    <title>Football: Southampton - Blackburn Rovers</title>
+<programme start="20261221160000 +0700" stop="20261221180000 +0700" channel="COSMOTE Sport 2 HD">
+    <title>Football: Venezia - Monza</title>
+    <desc>Live: Tidak</desc>
+</programme>
+<programme start="20261221180000 +0700" stop="20261221183500 +0700" channel="COSMOTE Sport 2 HD">
+    <title>Sports Classics: Ultimate Rush S5 E1</title>
+    <desc>Live: Tidak</desc>
+</programme>
+<programme start="20261221183500 +0700" stop="20261221203500 +0700" channel="COSMOTE Sport 2 HD">
+    <title>Football: Santa Clara - Vitoria Guimaraes</title>
     <desc>Live: Tidak</desc>
 </programme>
 <programme start="20261220170000 +0700" stop="20261220190000 +0700" channel="COSMOTE Sport 3 HD">
@@ -210,12 +206,16 @@
     <title>American Football: Los Angeles Chargers - San Francisco 49ers</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220130000 +0700" stop="20261220150000 +0700" channel="COSMOTE Sport 4 HD">
-    <title>Basketball: Salon Vilpas - AEK</title>
+<programme start="20261221151500 +0700" stop="20261221154500 +0700" channel="COSMOTE Sport 3 HD">
+    <title>Sports Classics: Ultimate Rush S6 E3</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220150000 +0700" stop="20261220153500 +0700" channel="COSMOTE Sport 4 HD">
-    <title>NBA On Fire 2026-27 E8</title>
+<programme start="20261221154500 +0700" stop="20261221174500 +0700" channel="COSMOTE Sport 3 HD">
+    <title>Football: Southampton - Blackburn Rovers</title>
+    <desc>Live: Tidak</desc>
+</programme>
+<programme start="20261221174500 +0700" stop="20261221194500 +0700" channel="COSMOTE Sport 3 HD">
+    <title>Football: Anorthosis Famagusta - Apollon Limassol</title>
     <desc>Live: Tidak</desc>
 </programme>
 <programme start="20261220153500 +0700" stop="20261220180500 +0700" channel="COSMOTE Sport 4 HD">
@@ -274,28 +274,12 @@
     <title>Basketball: Valencia Basket Club - Tenerife</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220124500 +0700" stop="20261220142500 +0700" channel="COSMOTE Sport 5 HD">
-    <title>DTM 2026</title>
+<programme start="20261221150000 +0700" stop="20261221170000 +0700" channel="COSMOTE Sport 4 HD">
+    <title>Basketball: Salon Vilpas - AEK</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220142500 +0700" stop="20261220144000 +0700" channel="COSMOTE Sport 5 HD">
-    <title>Sports Highlights</title>
-    <desc>Live: Tidak</desc>
-</programme>
-<programme start="20261220144000 +0700" stop="20261220153000 +0700" channel="COSMOTE Sport 5 HD">
-    <title>ERC 2026</title>
-    <desc>Live: Tidak</desc>
-</programme>
-<programme start="20261220153000 +0700" stop="20261220163500 +0700" channel="COSMOTE Sport 5 HD">
-    <title>ERC 2026</title>
-    <desc>Live: Tidak</desc>
-</programme>
-<programme start="20261220163500 +0700" stop="20261220172000 +0700" channel="COSMOTE Sport 5 HD">
-    <title>ERC 2026</title>
-    <desc>Live: Tidak</desc>
-</programme>
-<programme start="20261220172000 +0700" stop="20261220175500 +0700" channel="COSMOTE Sport 5 HD">
-    <title>ERC 2026</title>
+<programme start="20261221170000 +0700" stop="20261221193000 +0700" channel="COSMOTE Sport 4 HD">
+    <title>Basketball: Toronto Raptors - Houston Rockets</title>
     <desc>Live: Tidak</desc>
 </programme>
 <programme start="20261220175500 +0700" stop="20261220190000 +0700" channel="COSMOTE Sport 5 HD">
@@ -386,12 +370,24 @@
     <title>ERC 2026</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220110000 +0700" stop="20261220144000 +0700" channel="COSMOTE Sport 6 HD">
-    <title>Fight Sports: Oktagon 2026</title>
+<programme start="20261221143500 +0700" stop="20261221153000 +0700" channel="COSMOTE Sport 5 HD">
+    <title>ERC 2026</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220144000 +0700" stop="20261220173500 +0700" channel="COSMOTE Sport 6 HD">
-    <title>43rd Athens Marathon, The Authentic</title>
+<programme start="20261221153000 +0700" stop="20261221163500 +0700" channel="COSMOTE Sport 5 HD">
+    <title>ERC 2026 (L)</title>
+    <desc>Live: Ya</desc>
+</programme>
+<programme start="20261221163500 +0700" stop="20261221170500 +0700" channel="COSMOTE Sport 5 HD">
+    <title>ERC 2026</title>
+    <desc>Live: Tidak</desc>
+</programme>
+<programme start="20261221170500 +0700" stop="20261221183000 +0700" channel="COSMOTE Sport 5 HD">
+    <title>DTM 2026</title>
+    <desc>Live: Tidak</desc>
+</programme>
+<programme start="20261221183000 +0700" stop="20261221195500 +0700" channel="COSMOTE Sport 5 HD">
+    <title>DTM 2026</title>
     <desc>Live: Tidak</desc>
 </programme>
 <programme start="20261220173500 +0700" stop="20261220180500 +0700" channel="COSMOTE Sport 6 HD">
@@ -454,12 +450,16 @@
     <title>Gymnastics: FIG Apparatus World Cup 2026</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220130000 +0700" stop="20261220150000 +0700" channel="COSMOTE Sport 7 HD">
-    <title>Magenta Sport 7</title>
+<programme start="20261221142500 +0700" stop="20261221164000 +0700" channel="COSMOTE Sport 6 HD">
+    <title>Athletics: World Athletics Continental Tour Gold 2026</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220150000 +0700" stop="20261220170000 +0700" channel="COSMOTE Sport 7 HD">
-    <title>Magenta Sport 7</title>
+<programme start="20261221164000 +0700" stop="20261221184000 +0700" channel="COSMOTE Sport 6 HD">
+    <title>2026 Premier Padel Tour Finals</title>
+    <desc>Live: Tidak</desc>
+</programme>
+<programme start="20261221184000 +0700" stop="20261221191000 +0700" channel="COSMOTE Sport 6 HD">
+    <title>Premier Padel Tour 2025 - Highlights</title>
     <desc>Live: Tidak</desc>
 </programme>
 <programme start="20261220170000 +0700" stop="20261220190000 +0700" channel="COSMOTE Sport 7 HD">
@@ -506,12 +506,12 @@
     <title>Magenta Sport 7</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220130000 +0700" stop="20261220150000 +0700" channel="COSMOTE Sport 8 HD">
-    <title>Magenta Sport 8</title>
+<programme start="20261221150000 +0700" stop="20261221170000 +0700" channel="COSMOTE Sport 7 HD">
+    <title>Magenta Sport 7</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220150000 +0700" stop="20261220170000 +0700" channel="COSMOTE Sport 8 HD">
-    <title>Magenta Sport 8</title>
+<programme start="20261221170000 +0700" stop="20261221190000 +0700" channel="COSMOTE Sport 7 HD">
+    <title>Magenta Sport 7</title>
     <desc>Live: Tidak</desc>
 </programme>
 <programme start="20261220170000 +0700" stop="20261220190000 +0700" channel="COSMOTE Sport 8 HD">
@@ -558,12 +558,12 @@
     <title>Magenta Sport 8</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220130000 +0700" stop="20261220150000 +0700" channel="COSMOTE Sport 9 HD">
-    <title>Magenta Sport 9</title>
+<programme start="20261221150000 +0700" stop="20261221170000 +0700" channel="COSMOTE Sport 8 HD">
+    <title>Magenta Sport 8</title>
     <desc>Live: Tidak</desc>
 </programme>
-<programme start="20261220150000 +0700" stop="20261220170000 +0700" channel="COSMOTE Sport 9 HD">
-    <title>Magenta Sport 9</title>
+<programme start="20261221170000 +0700" stop="20261221190000 +0700" channel="COSMOTE Sport 8 HD">
+    <title>Magenta Sport 8</title>
     <desc>Live: Tidak</desc>
 </programme>
 <programme start="20261220170000 +0700" stop="20261220190000 +0700" channel="COSMOTE Sport 9 HD">
@@ -611,6 +611,14 @@
     <desc>Live: Tidak</desc>
 </programme>
 <programme start="20261221130000 +0700" stop="20261221150000 +0700" channel="COSMOTE Sport 9 HD">
+    <title>Magenta Sport 9</title>
+    <desc>Live: Tidak</desc>
+</programme>
+<programme start="20261221150000 +0700" stop="20261221170000 +0700" channel="COSMOTE Sport 9 HD">
+    <title>Magenta Sport 9</title>
+    <desc>Live: Tidak</desc>
+</programme>
+<programme start="20261221170000 +0700" stop="20261221190000 +0700" channel="COSMOTE Sport 9 HD">
     <title>Magenta Sport 9</title>
     <desc>Live: Tidak</desc>
 </programme>

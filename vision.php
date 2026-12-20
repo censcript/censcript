@@ -613,9 +613,6 @@
 <programme start="20261221113000 +0000" stop="20261221121500 +0000" channel="Trans 7.vision">
 <title>Trans7</title>
 </programme>
-<programme start="20261220030000 +0000" stop="20261220060000 +0000" channel="ANTV.vision">
-<title>Asoka</title>
-</programme>
 <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="ANTV.vision">
 <title>Mannat</title>
 </programme>
@@ -1351,9 +1348,6 @@
 <programme start="20261220080000 +0000" stop="20261220090000 +0000" channel="BTV.vision">
 <title>Ruang Tengah</title>
 </programme>
-<programme start="20261220090000 +0000" stop="20261220093000 +0000" channel="BTV.vision">
-<title>Indonesia Update: Ekspos</title>
-</programme>
 <programme start="20261220093000 +0000" stop="20261220100000 +0000" channel="BTV.vision">
 <title>Indonesia Update Dari Nol</title>
 </programme>
@@ -1497,4 +1491,10 @@
 </programme>
 <programme start="20261220050000 +0000" stop="20261220060000 +0000" channel="TVRI.vision">
 <title>Berita Siang</title>
+</programme>
+<programme start="20261220070000 +0000" stop="20261220070300 +0000" channel="TVRI.vision">
+<title>Info Terkini</title>
+</programme>
+<programme start="20261220070300 +0000" stop="20261220073000 +0000" channel="TVRI.vision">
+<title>Sentuhan Kasih</title>
 </programme>
