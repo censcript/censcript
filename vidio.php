@@ -222,11 +222,11 @@
     <desc lang="id">Nadya (ANGGIKA BOLSTERLI), seorang dosen sukses, telah menikah dengan Pram (OMAR DANIEL). Setelah Pram kehilangan pekerjaan dan berkali-kali gagal membangun bisnis karena insiden kecelakaan di masa lalu, Nadya menjadi tulang punggung keluarga. Merasa rendah diri, Pram berubah menjadi suami toxic yang suka merendahkan, mengontrol, dan selalu cemburu dengan istrinya, apalagi ada Aris (RIONALDO STOCKHORST) mantan pacar Nadya yang juga menjadi dosen di kampus, semakin membuat Pram menjadi insecure sebagai suami Nadya. Namun semua berubah ketika Nadya membawa Citra (KEYSHA ANGELICA), mahasiswinya yang sedang mengalami kesulitan hidup untuk tinggal di kostan milik Pram dan Nadya. Pram yang merasa minder dengan istrinya ternyata menemukan kenyamanan yang ia dambakan ketika bersama Citra??? Saksikan keseruan ceritanya dalam SINETRON TERBARU KESETIAAN</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/KVTJ-RPVh_sMukzpFnuK0Rk8JEo=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/416099/f74fe5.jpg"/>
   </programme>
-  <programme channel="204" start="20261221160000 +0000" stop="20261221173200 +0000">
+  <programme channel="204" start="20261221155000 +0000" stop="20261221173200 +0000">
     <title lang="id">Vidio Original Series: The Sexy Doctor Is Mine</title>
     <icon src="https://thumbor.prod.vidiocdn.com/d2Ka_xM1ir-kZvOPlk-V9Qo2zrY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5502066/9f95f2.jpg"/>
   </programme>
-  <programme channel="204" start="20261221160000 +0000" stop="20261221173200 +0000">
+  <programme channel="204" start="20261221155000 +0000" stop="20261221173200 +0000">
     <title lang="id">Vidio Original Series: The Sexy Doctor Is Mine</title>
     <icon src="https://thumbor.prod.vidiocdn.com/d2Ka_xM1ir-kZvOPlk-V9Qo2zrY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5502066/9f95f2.jpg"/>
   </programme>
@@ -239,81 +239,81 @@
     <title lang="id">Solusi</title>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
-  <programme channel="204" start="20261221192000 +0000" stop="20261221220000 +0000">
+  <programme channel="204" start="20261221192000 +0000" stop="20261221215500 +0000">
     <title lang="id">Chelsea Vs Aston Villa - Premier League - Live</title>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
-  <programme channel="204" start="20261221220000 +0000" stop="20261221230000 +0000">
+  <programme channel="204" start="20261221215500 +0000" stop="20261221230000 +0000">
     <title lang="id">Liputan 6 Pagi</title>
     <icon src="https://thumbor.prod.vidiocdn.com/TU0JVjSw8srrF_L7wqEtyaKj63A=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/382358/3bec7e.jpg"/>
   </programme>
-  <programme channel="204" start="20261221230000 +0000" stop="20261222001500 +0000">
+  <programme channel="204" start="20261221230000 +0000" stop="20261222000500 +0000">
     <title lang="id">Hot Shot</title>
     <icon src="https://thumbor.prod.vidiocdn.com/GYmeH7x3PXYQQVxHKcqc4u2C_4k=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/382433/e64ad9.jpg"/>
   </programme>
-  <programme channel="204" start="20261222001500 +0000" stop="20261222011500 +0000">
+  <programme channel="204" start="20261222000500 +0000" stop="20261222010900 +0000">
     <title lang="id">Pop Up!</title>
     <desc lang="id">Merangkum berbagai peristiwa mengejutkan, kejadian unik, dan momen viral di masyarakat dengan gaya dan sudut pandang netizen Indonesia. Tayang setiap hari, hanya di SCTV.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/K6vvvAuP7aU1Rp_hjjKW26aU0Kk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417428/5980a7.jpg"/>
   </programme>
-  <programme channel="204" start="20261222011500 +0000" stop="20261222030000 +0000">
+  <programme channel="204" start="20261222010900 +0000" stop="20261222025400 +0000">
     <title lang="id">Mermaid In Love</title>
     <desc lang="id">Ariel (Amanda Manopo), putri duyung yang penasaran dengan kehidupan manusia di darat dan selalu membawa ponsel dengan casing anti air. Ariel menggunakan cincin milik Madam Mermaid untuk berubah menjadi manusia dan pergi ke darat, lalu bertemu serta menjalin kedekatan dengan Erick (Angga Aldi Yunanda) dan Troy (Esa Sigit)....Bagaimanakah keseruan dan kisah selengkapnya?, saksikan hanya di SCTV. Tayang setiap hari.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/6d8nf0AtMC-iqdWqcWCj3MvMAnU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/72938/fd1802.jpg"/>
   </programme>
-  <programme channel="204" start="20261222030000 +0000" stop="20261222050000 +0000">
+  <programme channel="204" start="20261222025400 +0000" stop="20261222044400 +0000">
     <title lang="id">FTV Pagi: Gak Nolak Ditagih Matel Cute Kayak Gini</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/vZb3GlRfnNorr4zfMQTy5tucIXA=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5502073/710c9a.jpg"/>
   </programme>
-  <programme channel="204" start="20261222050000 +0000" stop="20261222053000 +0000">
+  <programme channel="204" start="20261222044400 +0000" stop="20261222052100 +0000">
     <title lang="id">Liputan 6 Siang</title>
     <icon src="https://thumbor.prod.vidiocdn.com/IGI8qDFSLfdIxthSscvzj-ea41s=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/382359/6232e3.jpg"/>
   </programme>
-  <programme channel="204" start="20261222053000 +0000" stop="20261222100000 +0000">
+  <programme channel="204" start="20261222052100 +0000" stop="20261222100000 +0000">
     <title lang="id">Samudra Cinta</title>
     <desc lang="id">Kisah bermula di dalam rumah sederhana Rusdi dan Bi Lila melakukan kesalahan dalam hubungan yang terlarang kemudian melahirkan bayi mungil bernama Cinta. meskipun terlahir dari seorang wanita penghibur Cinta beruntung bertemu dengan Samudra yang tulus sayang kepadanya. Dibintangi oleh Rangga Azof, Mischa Chandrawinta, Dylan Car, Cut Syifa, Angela Gilsha, Ben Kasyafani, Haico Van der Veken, dan lain lainnya</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/XKFyCBnH5ewEkng--PQSQrEqW5o=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5502026/207083.jpg"/>
   </programme>
-  <programme channel="204" start="20261222100000 +0000" stop="20261222111500 +0000">
+  <programme channel="204" start="20261222100000 +0000" stop="20261222112600 +0000">
     <title lang="id">Cinta Seluas Samudra</title>
     <desc lang="id">Sinetron Cinta Seluas Samudra bercerita tentang pernikahan palsu yang terpaksa dijalani Andrian dengan asisten rumah tangganya, Maya, demi menyelamatkan nama baik keluarga pasca-kaburnya sang pengantin asli, perlahan menumbuhkan cinta tulus yang diuji oleh intrik balas dendam. Saksikan setiap hari pukul 18.25 WIB.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nBaxpy4tDhEiaJcX2Xkh5UliRJ0=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/413911/4472ed.jpg"/>
   </programme>
-  <programme channel="204" start="20261222111500 +0000" stop="20261222130000 +0000">
+  <programme channel="204" start="20261222112600 +0000" stop="20261222125900 +0000">
     <title lang="id">Cahaya Bidadari</title>
     <desc lang="id">Cahaya, seorang dokter muda yang berdedikasi, harus menghadapi rumitnya cinta segitiga antara Aidan, sosok dari masa lalunya, dan Daffa, seseorang yang menawarkan harapan baru. Di tengah dendam keluarga dan perbedaan prinsip, mampukah Cahaya memperjuangkan cintanya sekaligus mewujudkan impiannya untuk menolong sebuah komunitas di daerah terpencil? Dibintangi oleh Alisa Rinita,Haris Vriza, Rio Dewanto, Meriam Bellina, Adjie Pangestu.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/ppQWJztgBIVerdWfGO2pLxJfUfQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/418824/a45737.png"/>
   </programme>
-  <programme channel="204" start="20261222130000 +0000" stop="20261222143000 +0000">
+  <programme channel="204" start="20261222125900 +0000" stop="20261222143000 +0000">
     <title lang="id">Wajah Cinta Yang Lain</title>
     <desc lang="id">Rasa sakit dan cinta di ingatakanku akan terus kekal. Dan Sekarang, cinta itu kembali dengan wajah yang lain..? Wajah Cinta Yang lain dibintangi oleh Dinda Kirana, Ibrahim Risyad, Oka Antara, Aulia Sarah, Andi Anissa, dan Andri Mashadi.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/62MNXKMdQpqbQQ2C05LyzIJuJsM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/410050/14e87b.jpg"/>
   </programme>
-  <programme channel="204" start="20261222143000 +0000" stop="20261222160000 +0000">
+  <programme channel="204" start="20261222143000 +0000" stop="20261222155200 +0000">
     <title lang="id">Kesetiaan</title>
     <desc lang="id">Nadya (ANGGIKA BOLSTERLI), seorang dosen sukses, telah menikah dengan Pram (OMAR DANIEL). Setelah Pram kehilangan pekerjaan dan berkali-kali gagal membangun bisnis karena insiden kecelakaan di masa lalu, Nadya menjadi tulang punggung keluarga. Merasa rendah diri, Pram berubah menjadi suami toxic yang suka merendahkan, mengontrol, dan selalu cemburu dengan istrinya, apalagi ada Aris (RIONALDO STOCKHORST) mantan pacar Nadya yang juga menjadi dosen di kampus, semakin membuat Pram menjadi insecure sebagai suami Nadya. Namun semua berubah ketika Nadya membawa Citra (KEYSHA ANGELICA), mahasiswinya yang sedang mengalami kesulitan hidup untuk tinggal di kostan milik Pram dan Nadya. Pram yang merasa minder dengan istrinya ternyata menemukan kenyamanan yang ia dambakan ketika bersama Citra??? Saksikan keseruan ceritanya dalam SINETRON TERBARU KESETIAAN</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/KVTJ-RPVh_sMukzpFnuK0Rk8JEo=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/416099/f74fe5.jpg"/>
   </programme>
-  <programme channel="204" start="20261222160000 +0000" stop="20261222173000 +0000">
+  <programme channel="204" start="20261222155200 +0000" stop="20261222173000 +0000">
     <title lang="id">Vidio Original Series: The Sexy Doctor Is Mine</title>
     <icon src="https://thumbor.prod.vidiocdn.com/jHem5FLlFPGnRTd5k3MKgD5I5cM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5502067/0ffa3a.jpg"/>
   </programme>
-  <programme channel="204" start="20261222160000 +0000" stop="20261222173000 +0000">
+  <programme channel="204" start="20261222155200 +0000" stop="20261222173000 +0000">
     <title lang="id">Vidio Original Series: The Sexy Doctor Is Mine</title>
     <icon src="https://thumbor.prod.vidiocdn.com/jHem5FLlFPGnRTd5k3MKgD5I5cM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5502067/0ffa3a.jpg"/>
   </programme>
-  <programme channel="204" start="20261222173000 +0000" stop="20261222184500 +0000">
+  <programme channel="204" start="20261222173000 +0000" stop="20261222184400 +0000">
     <title lang="id">FTV Utama: Cinta Selengket Dodol</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
-  <programme channel="204" start="20261222184500 +0000" stop="20261222200000 +0000">
+  <programme channel="204" start="20261222184400 +0000" stop="20261222195400 +0000">
     <title lang="id">Sinema Malam: Buat Apa Harus Cemburu</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
-  <programme channel="204" start="20261222200000 +0000" stop="20261222210000 +0000">
+  <programme channel="204" start="20261222195400 +0000" stop="20261222210000 +0000">
     <title lang="id">Sinema Dini Hari: Bukan Pacar Biasa</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
@@ -341,9 +341,9 @@
     <icon src="https://thumbor.prod.vidiocdn.com/K6vvvAuP7aU1Rp_hjjKW26aU0Kk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417428/5980a7.jpg"/>
   </programme>
   <programme channel="204" start="20261223011500 +0000" stop="20261223030000 +0000">
-    <title lang="id">Mermaid In Love</title>
-    <desc lang="id">Ariel (Amanda Manopo), putri duyung yang penasaran dengan kehidupan manusia di darat dan selalu membawa ponsel dengan casing anti air. Ariel menggunakan cincin milik Madam Mermaid untuk berubah menjadi manusia dan pergi ke darat, lalu bertemu serta menjalin kedekatan dengan Erick (Angga Aldi Yunanda) dan Troy (Esa Sigit)....Bagaimanakah keseruan dan kisah selengkapnya?, saksikan hanya di SCTV. Tayang setiap hari.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/6d8nf0AtMC-iqdWqcWCj3MvMAnU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/72938/fd1802.jpg"/>
+    <title lang="id">FTV Pagi Spesial: Bidadara Ketembak Panah Asmara</title>
+    <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
   <programme channel="204" start="20261223030000 +0000" stop="20261223050000 +0000">
     <title lang="id">FTV Pagi: Peri Gokil Gamungkin, Gak Pernah</title>
@@ -425,9 +425,9 @@
     <icon src="https://thumbor.prod.vidiocdn.com/K6vvvAuP7aU1Rp_hjjKW26aU0Kk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417428/5980a7.jpg"/>
   </programme>
   <programme channel="204" start="20261224011500 +0000" stop="20261224030000 +0000">
-    <title lang="id">Mermaid In Love</title>
-    <desc lang="id">Ariel (Amanda Manopo), putri duyung yang penasaran dengan kehidupan manusia di darat dan selalu membawa ponsel dengan casing anti air. Ariel menggunakan cincin milik Madam Mermaid untuk berubah menjadi manusia dan pergi ke darat, lalu bertemu serta menjalin kedekatan dengan Erick (Angga Aldi Yunanda) dan Troy (Esa Sigit)....Bagaimanakah keseruan dan kisah selengkapnya?, saksikan hanya di SCTV. Tayang setiap hari.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/6d8nf0AtMC-iqdWqcWCj3MvMAnU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/72938/fd1802.jpg"/>
+    <title lang="id">FTV Pagi Spesial: Panen Cinta Putri Raja</title>
+    <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
   <programme channel="204" start="20261224030000 +0000" stop="20261224050000 +0000">
     <title lang="id">FTV Pagi: Lengah Dikit Langsung Diangkut Cintamu</title>
@@ -509,9 +509,9 @@
     <icon src="https://thumbor.prod.vidiocdn.com/K6vvvAuP7aU1Rp_hjjKW26aU0Kk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417428/5980a7.jpg"/>
   </programme>
   <programme channel="204" start="20261225011500 +0000" stop="20261225030000 +0000">
-    <title lang="id">Mermaid In Love</title>
-    <desc lang="id">Ariel (Amanda Manopo), putri duyung yang penasaran dengan kehidupan manusia di darat dan selalu membawa ponsel dengan casing anti air. Ariel menggunakan cincin milik Madam Mermaid untuk berubah menjadi manusia dan pergi ke darat, lalu bertemu serta menjalin kedekatan dengan Erick (Angga Aldi Yunanda) dan Troy (Esa Sigit)....Bagaimanakah keseruan dan kisah selengkapnya?, saksikan hanya di SCTV. Tayang setiap hari.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/6d8nf0AtMC-iqdWqcWCj3MvMAnU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/72938/fd1802.jpg"/>
+    <title lang="id">FTV Pagi Spesial: Inilah Sosok Asli 36 Raja Naga</title>
+    <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
   <programme channel="204" start="20261225030000 +0000" stop="20261225050000 +0000">
     <title lang="id">FTV Pagi</title>
@@ -533,6 +533,7 @@
   </programme>
   <programme channel="204" start="20261225080000 +0000" stop="20261225100000 +0000">
     <title lang="id">Film Layar Lebar Spesial Natal: 2Nd Miracle In Cell No.7</title>
+    <desc lang="id">Dua tahun setelah kepergian Dodo, Kartika tinggal bersama Hendro dan Linda. Semua orang sepakat merahasiakan kematian Dodo agar Kartika tetap kuat, sementara konflik memuncak ketika rencana adopsi Kartika dihadang pihak Dinas Sosial dan memicu perjuangan bersama para penghuni sel nomor 7. Dibintangi oleh Vino G Bastian, Graciella Abigail, Marsha Timothy , Denny Sumargo , Indro Warkop, dan lain lain.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
   <programme channel="204" start="20261225100000 +0000" stop="20261225111500 +0000">
@@ -596,14 +597,14 @@
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
   <programme channel="204" start="20261226001500 +0000" stop="20261226011500 +0000">
-    <title lang="id">Modal Tekad</title>
-    <desc lang="id">program game show terbaru di saluran televisi Indonesia SCTV yang menantang peserta untuk menaklukkan berbagai rintangan seru dengan memadukan nyali, strategi, dan tekad demi memenangkan hadiah</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/0v3wbVL1TJLmfb5i2lSYaQUmL9w=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/418498/d03c22.jpg"/>
+    <title lang="id">Pop Up!</title>
+    <desc lang="id">Merangkum berbagai peristiwa mengejutkan, kejadian unik, dan momen viral di masyarakat dengan gaya dan sudut pandang netizen Indonesia. Tayang setiap hari, hanya di SCTV.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/K6vvvAuP7aU1Rp_hjjKW26aU0Kk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417428/5980a7.jpg"/>
   </programme>
   <programme channel="204" start="20261226011500 +0000" stop="20261226030000 +0000">
-    <title lang="id">Mermaid In Love</title>
-    <desc lang="id">Ariel (Amanda Manopo), putri duyung yang penasaran dengan kehidupan manusia di darat dan selalu membawa ponsel dengan casing anti air. Ariel menggunakan cincin milik Madam Mermaid untuk berubah menjadi manusia dan pergi ke darat, lalu bertemu serta menjalin kedekatan dengan Erick (Angga Aldi Yunanda) dan Troy (Esa Sigit)....Bagaimanakah keseruan dan kisah selengkapnya?, saksikan hanya di SCTV. Tayang setiap hari.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/6d8nf0AtMC-iqdWqcWCj3MvMAnU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/72938/fd1802.jpg"/>
+    <title lang="id">FTV Pagi Spesial: Sok Petantang Petenteng Eh Malah Cut Off Sampai Akhir</title>
+    <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
   <programme channel="204" start="20261226030000 +0000" stop="20261226050000 +0000">
     <title lang="id">FTV Pagi</title>
@@ -676,14 +677,14 @@
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
   <programme channel="204" start="20261227001500 +0000" stop="20261227011500 +0000">
-    <title lang="id">Modal Tekad</title>
-    <desc lang="id">program game show terbaru di saluran televisi Indonesia SCTV yang menantang peserta untuk menaklukkan berbagai rintangan seru dengan memadukan nyali, strategi, dan tekad demi memenangkan hadiah</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/0v3wbVL1TJLmfb5i2lSYaQUmL9w=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/418498/d03c22.jpg"/>
+    <title lang="id">Pop Up!</title>
+    <desc lang="id">Merangkum berbagai peristiwa mengejutkan, kejadian unik, dan momen viral di masyarakat dengan gaya dan sudut pandang netizen Indonesia. Tayang setiap hari, hanya di SCTV.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/K6vvvAuP7aU1Rp_hjjKW26aU0Kk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417428/5980a7.jpg"/>
   </programme>
   <programme channel="204" start="20261227011500 +0000" stop="20261227030000 +0000">
-    <title lang="id">Mermaid In Love</title>
-    <desc lang="id">Ariel (Amanda Manopo), putri duyung yang penasaran dengan kehidupan manusia di darat dan selalu membawa ponsel dengan casing anti air. Ariel menggunakan cincin milik Madam Mermaid untuk berubah menjadi manusia dan pergi ke darat, lalu bertemu serta menjalin kedekatan dengan Erick (Angga Aldi Yunanda) dan Troy (Esa Sigit)....Bagaimanakah keseruan dan kisah selengkapnya?, saksikan hanya di SCTV. Tayang setiap hari.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/6d8nf0AtMC-iqdWqcWCj3MvMAnU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/72938/fd1802.jpg"/>
+    <title lang="id">FTV Pagi Spesial: Agak Lain Cewek Samson Satu Ini</title>
+    <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
   <programme channel="204" start="20261227030000 +0000" stop="20261227050000 +0000">
     <title lang="id">FTV Pagi</title>
@@ -783,27 +784,27 @@
     <desc lang="id">FTV Yang Diambil Dari Kisah Kehidupan Sehari-Hari Pemirsa Yang Penuh Intrik, Konflik Dan Pengkhianatan Untuk Memberikan Berbagai Pelajaran Hidup.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261221080300 +0000" stop="20261221103500 +0000">
+  <programme channel="205" start="20261221080300 +0000" stop="20261221103400 +0000">
     <title lang="id">Isenmulang Kalteng FC vs PSM Makassar - BRI Super League</title>
     <desc lang="id">Pertemuan perdana kedua tim, mampukah Juku Eja mencuri poin dari tuan rumah?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/7Ugm6OykOwWLc4xJUWp13I0xguM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5502884/5c5159.jpg"/>
   </programme>
-  <programme channel="205" start="20261221103500 +0000" stop="20261221120000 +0000">
+  <programme channel="205" start="20261221103400 +0000" stop="20261221120000 +0000">
     <title lang="id">Merangkai Kisah Indah</title>
     <desc lang="id">Mega Series Terbaru Raden Rakha Dan Basmalah Gralind Di Indosiar Merangkai Kisah Indah Tayang Setiap Hari, Mulai Senin, 14 Juli 2025 Pukul 17:00 Wib. Kisah Derita Mutiara Yang Mencari Orangtua Kandungnya Karena Sewaktu Bayi Ditukar Oleh Ibu Angkatnya. Nasib Membawa Dirinya Bertemu Dengan Keluarga Yang Tanpa Dia Ketahui Adalah Orangtua Kandungnya Dan Juga Bertemu Kenzo. Apakah Kenzo Dan Mutiara Akan Berjodoh? Dibintangi Raden Rakha, Basmalah Gralind, Panji Saputra, Tsania Marwa, Gita Sinaga, Vayala Maulidina, Washifa, Haura Lathifa, Dan Emiliano Cortizo. Saksikan Mega Series Terbaru Indosiar : Merangkai Kisah Indah, Tayang Setiap Hari, Mulai Senin, 14 Juli 2025 Pukul 17:00 WIB Hanya Di Indosiar.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/WIl2jiaTLEzHnNAo61AGzfdEXh8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/389747/fc3ce1.jpg"/>
   </programme>
-  <programme channel="205" start="20261221120000 +0000" stop="20261221160000 +0000">
+  <programme channel="205" start="20261221120000 +0000" stop="20261221164800 +0000">
     <title lang="id">D'Academy 8 Top 6 Show Malam Kedua</title>
     <desc lang="id">D'Academy 8</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/RqaOw10fvwwe7qzMLltXEglzLBA=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5502830/a6f894.jpg"/>
   </programme>
-  <programme channel="205" start="20261221160000 +0000" stop="20261221190000 +0000">
+  <programme channel="205" start="20261221164800 +0000" stop="20261221190000 +0000">
     <title lang="id">Blockbuster Special Liburan: New Police Story</title>
     <desc lang="id">Blockbuster Special Liburan</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
   </programme>
-  <programme channel="205" start="20261221160000 +0000" stop="20261221190000 +0000">
+  <programme channel="205" start="20261221164800 +0000" stop="20261221190000 +0000">
     <title lang="id">Blockbuster Special Liburan: New Police Story</title>
     <desc lang="id">Blockbuster Special Liburan</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
@@ -1337,22 +1338,22 @@
     <title lang="id">Livoli Divisi 1 2027 Rayon Jawa Bali Nusa Tenggara</title>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261221062800 +0000" stop="20261221092000 +0000">
+  <programme channel="206" start="20261221062800 +0000" stop="20261221085000 +0000">
     <title lang="id">Semifinal Putra: Squad 180 vs Bintang Mahameru Bekasi - Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara</title>
     <desc lang="id">Nonton streaming pertandingan seru Semifinal Putra: Squad 180 vs Bintang Mahameru Bekasi - Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/FAiAC5THOg75JSox3lTRmdLHTvE=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5502896/2c421a.jpg"/>
   </programme>
-  <programme channel="206" start="20261221092000 +0000" stop="20261221115000 +0000">
+  <programme channel="206" start="20261221085000 +0000" stop="20261221122000 +0000">
     <title lang="id">Semifinal Putri: Bivota Inges Lombok vs Yogamaya - Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara</title>
     <desc lang="id">Nonton streaming pertandingan seru Semifinal Putri: Bivota Inges Lombok vs Yogamaya - Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/YSHXv5FNpkWKOj2WpOb8Jg7wHnM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5502897/f2cd70.jpg"/>
   </programme>
-  <programme channel="206" start="20261221115000 +0000" stop="20261221140000 +0000">
+  <programme channel="206" start="20261221122000 +0000" stop="20261221145500 +0000">
     <title lang="id">Semifinal Putra: Yuso Sleman vs Bandung Tectona - Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara</title>
     <desc lang="id">Nonton streaming pertandingan seru Semifinal Putra: Yuso Sleman vs Bandung Tectona - Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/FQRK1g0-yjlTiis6BcwNZuJPfbs=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5502898/e63b0f.jpg"/>
   </programme>
-  <programme channel="206" start="20261221140000 +0000" stop="20261221160700 +0000">
+  <programme channel="206" start="20261221145500 +0000" stop="20261221160700 +0000">
     <title lang="id">Livoli Divisi 1 2027 Rayon Jawa Bali Nusa Tenggara Putra (Delay)</title>
     <desc lang="id">LIVOLI DIVISI 1 2027 RAYON JAWA BALI NUSA TENGGARA PUTRA (DELAY)</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
@@ -1402,25 +1403,25 @@
     <desc lang="id">UNGKAP</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20261222040000 +0000" stop="20261222063000 +0000">
-    <title lang="id">Livoli Divisi 1 2027 Rayon Jawa Bali Nusa Tenggara Putri (LIVE)</title>
-    <desc lang="id">LIVOLI DIVISI 1 2027 RAYON JAWA BALI NUSA TENGGARA PUTRI (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
+  <programme channel="206" start="20261222040000 +0000" stop="20261222070000 +0000">
+    <title lang="id">Third Place Putra: Squad 180 vs Yuso Sleman - Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara</title>
+    <desc lang="id">Nonton streaming pertandingan seru Third Place Putra: Squad 180 vs Yuso Sleman - Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/Ipg1ifU1szW9Ug_OFr4DPJOhCHg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504383/cb1111.jpg"/>
   </programme>
-  <programme channel="206" start="20261222063000 +0000" stop="20261222090000 +0000">
-    <title lang="id">Livoli Divisi 1 2027 Rayon Jawa Bali Nusa Tenggara Putra (LIVE)</title>
-    <desc lang="id">LIVOLI DIVISI 1 2027 RAYON JAWA BALI NUSA TENGGARA PUTRA (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
+  <programme channel="206" start="20261222070000 +0000" stop="20261222090000 +0000">
+    <title lang="id">Third Place Putri: Merpati Jaya vs Yogamaya - Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara</title>
+    <desc lang="id">Nonton streaming pertandingan seru Third Place Putri: Merpati Jaya vs Yogamaya - Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/IdyMvH9lzmOUqXyzeFV1-QJqzYk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504384/b10705.jpg"/>
   </programme>
   <programme channel="206" start="20261222090000 +0000" stop="20261222113000 +0000">
-    <title lang="id">Livoli Divisi 1 2027 Rayon Jawa Bali Nusa Tenggara Putri (LIVE)</title>
-    <desc lang="id">LIVOLI DIVISI 1 2027 RAYON JAWA BALI NUSA TENGGARA PUTRI (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
+    <title lang="id">Final Putra: Bintang Mahameru Bekasi vs Bandung Tectona - Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara</title>
+    <desc lang="id">Nonton streaming pertandingan seru FInal Putra: Bintang Mahameru Bekasi vs Bandung Tectona - Livoli Divisi 1. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/b-lmQuSgVJAHxa5RR0dP0Ax-RQc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504385/a8955e.jpg"/>
   </programme>
   <programme channel="206" start="20261222113000 +0000" stop="20261222140000 +0000">
-    <title lang="id">Livoli Divisi 1 2027 Rayon Jawa Bali Nusa Tenggara Putra (LIVE)</title>
-    <desc lang="id">LIVOLI DIVISI 1 2027 RAYON JAWA BALI NUSA TENGGARA PUTRA (LIVE)</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
+    <title lang="id">Final Putri: Popsivo Polwan vs Bivota Inges Lombok - Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara</title>
+    <desc lang="id">Nonton streaming pertandingan seru Putri: Popsivo Polwan vs Bivota Inges Lombok - Livoli Divisi 1 Rayon Jawa, Bali &amp; Nusa Tenggara. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/L1ZNM9ZeA7kVgTLiyK636V7479U=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504386/686272.jpg"/>
   </programme>
   <programme channel="206" start="20261222140000 +0000" stop="20261222155600 +0000">
     <title lang="id">Fivb Club World Championship Men</title>
@@ -3225,12 +3226,12 @@
     <desc lang="id">Jhanak</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/ussBnG6XBUc3xnpZ_hS9GF1MiLs=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5500182/3471dd.jpg"/>
   </programme>
-  <programme channel="782" start="20261221082700 +0000" stop="20261221101500 +0000">
+  <programme channel="782" start="20261221082700 +0000" stop="20261221102400 +0000">
     <title lang="id">Sayali</title>
     <desc lang="id">Sayali</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/x7O9HWSblebBrGG3Ox4lssFlWoc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5500189/e4ad40.jpg"/>
   </programme>
-  <programme channel="782" start="20261221101500 +0000" stop="20261221121500 +0000">
+  <programme channel="782" start="20261221102400 +0000" stop="20261221121500 +0000">
     <title lang="id">Sinema Laga Klasik : Saur Sepuh 1: : Satria Madangkara</title>
     <desc lang="id">Sinema Laga Klasik : Saur Sepuh 1: : Satria Madangkara</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
@@ -3321,18 +3322,18 @@
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261222143000 +0000" stop="20261222163000 +0000">
-    <title lang="id">Mega Hollywood : Men In Black</title>
-    <desc lang="id">Mega Hollywood : Men In Black</desc>
+    <title lang="id">Mega Hollywood Spesial Liburan Natal : Men In Black</title>
+    <desc lang="id">Mega Hollywood Spesial Liburan Natal : Men In Black</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261222163000 +0000" stop="20261222180000 +0000">
-    <title lang="id">Sinema Spesial Horor : Panggil Namaku 3 Kali</title>
-    <desc lang="id">Sinema Spesial Horor : Panggil Namaku 3 Kali</desc>
+    <title lang="id">Bioskop Asia : I Love Maria Aka Robo Force</title>
+    <desc lang="id">Bioskop Asia : I Love Maria Aka Robo Force</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261222163000 +0000" stop="20261222180000 +0000">
-    <title lang="id">Sinema Spesial Horor : Panggil Namaku 3 Kali</title>
-    <desc lang="id">Sinema Spesial Horor : Panggil Namaku 3 Kali</desc>
+    <title lang="id">Bioskop Asia : I Love Maria Aka Robo Force</title>
+    <desc lang="id">Bioskop Asia : I Love Maria Aka Robo Force</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261222180000 +0000" stop="20261222193000 +0000">
@@ -3396,18 +3397,18 @@
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261223143000 +0000" stop="20261223163000 +0000">
-    <title lang="id">Mega Hollywood : Man In Black Ii</title>
-    <desc lang="id">Mega Hollywood : Man In Black Ii</desc>
+    <title lang="id">Mega Hollywood Spesial Liburan Natal : Man In Black Ii</title>
+    <desc lang="id">Mega Hollywood Spesial Liburan Natal : Man In Black Ii</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261223163000 +0000" stop="20261223180000 +0000">
-    <title lang="id">Sinema Spesial Horor : Malam Jumat Kliwon</title>
-    <desc lang="id">Sinema Spesial Horor : Malam Jumat Kliwon</desc>
+    <title lang="id">Bioskop Asia : Looking For Mister</title>
+    <desc lang="id">Bioskop Asia : Looking For Mister</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261223163000 +0000" stop="20261223180000 +0000">
-    <title lang="id">Sinema Spesial Horor : Malam Jumat Kliwon</title>
-    <desc lang="id">Sinema Spesial Horor : Malam Jumat Kliwon</desc>
+    <title lang="id">Bioskop Asia : Looking For Mister</title>
+    <desc lang="id">Bioskop Asia : Looking For Mister</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261223180000 +0000" stop="20261223193000 +0000">
@@ -3471,18 +3472,18 @@
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261224143000 +0000" stop="20261224163000 +0000">
-    <title lang="id">Mega Hollywood : Men In Black 3</title>
-    <desc lang="id">Mega Hollywood : Men In Black 3</desc>
+    <title lang="id">Mega Hollywood Spesial Liburan Natal : Men In Black 3</title>
+    <desc lang="id">Mega Hollywood Spesial Liburan Natal : Men In Black 3</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261224163000 +0000" stop="20261224180000 +0000">
-    <title lang="id">Sinema Spesial Horor : Ambulance Misteri Aka Hantu Ambulance</title>
-    <desc lang="id">Sinema Spesial Horor : Ambulance Misteri Aka Hantu Ambulance</desc>
+    <title lang="id">Bioskop Asia : Wheres Officer Tuba</title>
+    <desc lang="id">Bioskop Asia : Wheres Officer Tuba</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261224163000 +0000" stop="20261224180000 +0000">
-    <title lang="id">Sinema Spesial Horor : Ambulance Misteri Aka Hantu Ambulance</title>
-    <desc lang="id">Sinema Spesial Horor : Ambulance Misteri Aka Hantu Ambulance</desc>
+    <title lang="id">Bioskop Asia : Wheres Officer Tuba</title>
+    <desc lang="id">Bioskop Asia : Wheres Officer Tuba</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261224180000 +0000" stop="20261224193000 +0000">
@@ -3505,34 +3506,29 @@
     <desc lang="id">Hati Ke Hati Bersama Mamah Dedeh</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261224230000 +0000" stop="20261225023000 +0000">
+  <programme channel="782" start="20261224230000 +0000" stop="20261225003000 +0000">
     <title lang="id">Radha Mohan</title>
     <desc lang="id">Radha Mohan</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/drsWhF9ueNK3aVHnzWZYhxDwvOs=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/388099/2eb962.jpg"/>
   </programme>
-  <programme channel="782" start="20261225023000 +0000" stop="20261225060000 +0000">
+  <programme channel="782" start="20261225003000 +0000" stop="20261225030000 +0000">
+    <title lang="id">Mega Bollywood : Milenge Milenge</title>
+    <desc lang="id">Mega Bollywood : Milenge Milenge</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
+  </programme>
+  <programme channel="782" start="20261225030000 +0000" stop="20261225070000 +0000">
     <title lang="id">Mega Bollywood : Dilwale</title>
     <desc lang="id">Mega Bollywood : Dilwale</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261225060000 +0000" stop="20261225070000 +0000">
-    <title lang="id">Mannat</title>
-    <desc lang="id">Mannat</desc>
+  <programme channel="782" start="20261225070000 +0000" stop="20261225090000 +0000">
+    <title lang="id">Mega Hollywood Spesial Liburan Natal : The Legend Of Zorro</title>
+    <desc lang="id">Mega Hollywood Spesial Liburan Natal : The Legend Of Zorro</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261225070000 +0000" stop="20261225083000 +0000">
-    <title lang="id">Jhanak</title>
-    <desc lang="id">Jhanak</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/V5X923WuyZdmUslktroOY_CdRew=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/397344/2cce4f.jpg"/>
-  </programme>
-  <programme channel="782" start="20261225083000 +0000" stop="20261225101500 +0000">
-    <title lang="id">Sayali</title>
-    <desc lang="id">Sayali</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/g4OQ6Mrd2S6GtYakVcir8s89IXc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/406491/87abb1.jpg"/>
-  </programme>
-  <programme channel="782" start="20261225101500 +0000" stop="20261225121500 +0000">
-    <title lang="id">Sinema Laga Klasik : Saur Sepuh V: : Istana Atap Langit</title>
-    <desc lang="id">Sinema Laga Klasik : Saur Sepuh V: : Istana Atap Langit</desc>
+  <programme channel="782" start="20261225090000 +0000" stop="20261225121500 +0000">
+    <title lang="id">Mega Bollywood : Kaho Naa Pyaar Hai</title>
+    <desc lang="id">Mega Bollywood : Kaho Naa Pyaar Hai</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261225121500 +0000" stop="20261225131500 +0000">
@@ -3546,18 +3542,18 @@
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261225143000 +0000" stop="20261225163000 +0000">
-    <title lang="id">Mega Hollywood : Jumanji</title>
-    <desc lang="id">Mega Hollywood : Jumanji</desc>
+    <title lang="id">Mega Hollywood Spesial Liburan Natal : Jumanji</title>
+    <desc lang="id">Mega Hollywood Spesial Liburan Natal : Jumanji</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261225163000 +0000" stop="20261225180000 +0000">
-    <title lang="id">Sinema Spesial Horor : Hantu Jamu Gendong</title>
-    <desc lang="id">Sinema Spesial Horor : Hantu Jamu Gendong</desc>
+    <title lang="id">Bioskop Asia : Ever Victorious</title>
+    <desc lang="id">Bioskop Asia : Ever Victorious</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261225163000 +0000" stop="20261225180000 +0000">
-    <title lang="id">Sinema Spesial Horor : Hantu Jamu Gendong</title>
-    <desc lang="id">Sinema Spesial Horor : Hantu Jamu Gendong</desc>
+    <title lang="id">Bioskop Asia : Ever Victorious</title>
+    <desc lang="id">Bioskop Asia : Ever Victorious</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261225180000 +0000" stop="20261225193000 +0000">
@@ -3580,39 +3576,29 @@
     <desc lang="id">Bikin Mewek</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261225230000 +0000" stop="20261226000000 +0000">
+  <programme channel="782" start="20261225230000 +0000" stop="20261226003000 +0000">
     <title lang="id">Radha Mohan</title>
     <desc lang="id">Radha Mohan</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/drsWhF9ueNK3aVHnzWZYhxDwvOs=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/388099/2eb962.jpg"/>
   </programme>
-  <programme channel="782" start="20261226000000 +0000" stop="20261226030000 +0000">
-    <title lang="id">Mega Bollywood : Milenge Milenge</title>
-    <desc lang="id">Mega Bollywood : Milenge Milenge</desc>
+  <programme channel="782" start="20261226003000 +0000" stop="20261226030000 +0000">
+    <title lang="id">Mega Bollywood : Yuvvraaj</title>
+    <desc lang="id">Mega Bollywood : Yuvvraaj</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261226030000 +0000" stop="20261226060000 +0000">
+  <programme channel="782" start="20261226030000 +0000" stop="20261226070000 +0000">
     <title lang="id">Mega Bollywood : Dunki</title>
     <desc lang="id">Mega Bollywood : Dunki</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261226060000 +0000" stop="20261226070000 +0000">
-    <title lang="id">Mannat</title>
-    <desc lang="id">Mannat</desc>
+  <programme channel="782" start="20261226070000 +0000" stop="20261226090000 +0000">
+    <title lang="id">Mega Hollywood Spesial Liburan Natal : The Mask Of Zorro</title>
+    <desc lang="id">Mega Hollywood Spesial Liburan Natal : The Mask Of Zorro</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261226070000 +0000" stop="20261226083000 +0000">
-    <title lang="id">Jhanak</title>
-    <desc lang="id">Jhanak</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/V5X923WuyZdmUslktroOY_CdRew=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/397344/2cce4f.jpg"/>
-  </programme>
-  <programme channel="782" start="20261226083000 +0000" stop="20261226101500 +0000">
-    <title lang="id">Sayali</title>
-    <desc lang="id">Sayali</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/g4OQ6Mrd2S6GtYakVcir8s89IXc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/406491/87abb1.jpg"/>
-  </programme>
-  <programme channel="782" start="20261226101500 +0000" stop="20261226121500 +0000">
-    <title lang="id">Sinema Laga Klasik : Malin Kundang</title>
-    <desc lang="id">Sinema Laga Klasik : Malin Kundang</desc>
+  <programme channel="782" start="20261226090000 +0000" stop="20261226121500 +0000">
+    <title lang="id">Mega Bollywood : Mujhse Dosti Karoge</title>
+    <desc lang="id">Mega Bollywood : Mujhse Dosti Karoge</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261226121500 +0000" stop="20261226131500 +0000">
@@ -3626,18 +3612,18 @@
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261226143000 +0000" stop="20261226163000 +0000">
-    <title lang="id">Mega Hollywood : Three Musketeers</title>
-    <desc lang="id">Mega Hollywood : Three Musketeers</desc>
+    <title lang="id">Mega Hollywood Spesial Liburan Natal : Three Musketeers</title>
+    <desc lang="id">Mega Hollywood Spesial Liburan Natal : Three Musketeers</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261226163000 +0000" stop="20261226180000 +0000">
-    <title lang="id">Sinema Spesial Horor : Nenek Siam</title>
-    <desc lang="id">Sinema Spesial Horor : Nenek Siam</desc>
+    <title lang="id">Bioskop Asia : Lop Nor Tomb</title>
+    <desc lang="id">Bioskop Asia : Lop Nor Tomb</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261226163000 +0000" stop="20261226180000 +0000">
-    <title lang="id">Sinema Spesial Horor : Nenek Siam</title>
-    <desc lang="id">Sinema Spesial Horor : Nenek Siam</desc>
+    <title lang="id">Bioskop Asia : Lop Nor Tomb</title>
+    <desc lang="id">Bioskop Asia : Lop Nor Tomb</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261226180000 +0000" stop="20261226193000 +0000">
@@ -3660,39 +3646,29 @@
     <desc lang="id">Bikin Mewek</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261226230000 +0000" stop="20261227000000 +0000">
+  <programme channel="782" start="20261226230000 +0000" stop="20261227003000 +0000">
     <title lang="id">Radha Mohan</title>
     <desc lang="id">Radha Mohan</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/drsWhF9ueNK3aVHnzWZYhxDwvOs=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/388099/2eb962.jpg"/>
   </programme>
-  <programme channel="782" start="20261227000000 +0000" stop="20261227030000 +0000">
-    <title lang="id">Mega Bollywood : Chak De India</title>
-    <desc lang="id">Mega Bollywood : Chak De India</desc>
+  <programme channel="782" start="20261227003000 +0000" stop="20261227030000 +0000">
+    <title lang="id">Mega Bollywood : Chaand Kaa Tukdaa</title>
+    <desc lang="id">Mega Bollywood : Chaand Kaa Tukdaa</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261227030000 +0000" stop="20261227060000 +0000">
+  <programme channel="782" start="20261227030000 +0000" stop="20261227070000 +0000">
     <title lang="id">Mega Bollywood : Pathan</title>
     <desc lang="id">Mega Bollywood : Pathan</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261227060000 +0000" stop="20261227070000 +0000">
-    <title lang="id">Mannat</title>
-    <desc lang="id">Mannat</desc>
+  <programme channel="782" start="20261227070000 +0000" stop="20261227090000 +0000">
+    <title lang="id">Mega Hollywood Spesial Liburan Natal : Jumanji</title>
+    <desc lang="id">Mega Hollywood Spesial Liburan Natal : Jumanji</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261227070000 +0000" stop="20261227083000 +0000">
-    <title lang="id">Jhanak</title>
-    <desc lang="id">Jhanak</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/V5X923WuyZdmUslktroOY_CdRew=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/397344/2cce4f.jpg"/>
-  </programme>
-  <programme channel="782" start="20261227083000 +0000" stop="20261227101500 +0000">
-    <title lang="id">Sayali</title>
-    <desc lang="id">Sayali</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/g4OQ6Mrd2S6GtYakVcir8s89IXc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/406491/87abb1.jpg"/>
-  </programme>
-  <programme channel="782" start="20261227101500 +0000" stop="20261227121500 +0000">
-    <title lang="id">Sinema Laga Klasik : Pendekar Jagad Kelana</title>
-    <desc lang="id">Sinema Laga Klasik : Pendekar Jagad Kelana</desc>
+  <programme channel="782" start="20261227090000 +0000" stop="20261227121500 +0000">
+    <title lang="id">Mega Bollywood : Dil Se</title>
+    <desc lang="id">Mega Bollywood : Dil Se</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261227121500 +0000" stop="20261227131500 +0000">
@@ -3706,13 +3682,13 @@
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261227143000 +0000" stop="20261227163000 +0000">
-    <title lang="id">Mega Hollywood : Robin Hood Prince Of Thieves</title>
-    <desc lang="id">Mega Hollywood : Robin Hood Prince Of Thieves</desc>
+    <title lang="id">Mega Hollywood Spesial Liburan Natal : Robin Hood Prince Of Thieves</title>
+    <desc lang="id">Mega Hollywood Spesial Liburan Natal : Robin Hood Prince Of Thieves</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20261227163000 +0000" stop="20261227180000 +0000">
-    <title lang="id">Sinema Spesial Horor : Diambang Kematian</title>
-    <desc lang="id">Sinema Spesial Horor : Diambang Kematian</desc>
+    <title lang="id">Bioskop Asia : Mojin Return To South China Sea</title>
+    <desc lang="id">Bioskop Asia : Mojin Return To South China Sea</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="777" start="20261220160500 +0000" stop="20261220170500 +0000">
@@ -5990,6 +5966,130 @@
     <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
   </programme>
   <programme channel="6441" start="20261221163000 +0000" stop="20261221170000 +0000">
+    <title lang="id">Berita Malam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261221170000 +0000" stop="20261221190000 +0000">
+    <title lang="id">TVRI Program</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261221190000 +0000" stop="20261221210000 +0000">
+    <title lang="id">TVRI Program</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261221210000 +0000" stop="20261221213000 +0000">
+    <title lang="id">Jejak Islam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261221213000 +0000" stop="20261221230000 +0000">
+    <title lang="id">Serambi Islami</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261221230000 +0000" stop="20261222000000 +0000">
+    <title lang="id">Berita Pagi</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222000000 +0000" stop="20261222010000 +0000">
+    <title lang="id">Jendela Negeri</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222010000 +0000" stop="20261222013000 +0000">
+    <title lang="id">Feature LKBN Antara</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222013000 +0000" stop="20261222030300 +0000">
+    <title lang="id">Misa Minggu</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222030300 +0000" stop="20261222033000 +0000">
+    <title lang="id">Pesona Indonesia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222033000 +0000" stop="20261222040300 +0000">
+    <title lang="id">Inspirasi Indonesia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222040300 +0000" stop="20261222043000 +0000">
+    <title lang="id">Anak Indonesia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222043000 +0000" stop="20261222050000 +0000">
+    <title lang="id">Belajar Bersama</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222050000 +0000" stop="20261222060000 +0000">
+    <title lang="id">Berita Siang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222060000 +0000" stop="20261222070300 +0000">
+    <title lang="id">Paten</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222070300 +0000" stop="20261222073000 +0000">
+    <title lang="id">Sentuhan Kasih</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222073000 +0000" stop="20261222080300 +0000">
+    <title lang="id">Awas Sleding Tekel</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222080300 +0000" stop="20261222090300 +0000">
+    <title lang="id">Kabayan Milenial</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222090300 +0000" stop="20261222093000 +0000">
+    <title lang="id">Spot Check</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222093000 +0000" stop="20261222100300 +0000">
+    <title lang="id">Buah Hatiku Sayang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222100300 +0000" stop="20261222103000 +0000">
+    <title lang="id">Buah Hatiku Sayang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222103000 +0000" stop="20261222110000 +0000">
+    <title lang="id">Desaku Yang Ku Cinta</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222110000 +0000" stop="20261222120000 +0000">
+    <title lang="id">Berita Petang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222120000 +0000" stop="20261222123000 +0000">
+    <title lang="id">Sobat Milenial</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222123000 +0000" stop="20261222130000 +0000">
+    <title lang="id">Mimpi Yang Terbuang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222130000 +0000" stop="20261222140000 +0000">
+    <title lang="id">TVRI Klasik: Pondokan</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222140000 +0000" stop="20261222143000 +0000">
+    <title lang="id">Dunia Dalam Berita</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222143000 +0000" stop="20261222150000 +0000">
+    <title lang="id">Film Pendek</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222150000 +0000" stop="20261222153000 +0000">
+    <title lang="id">Monitor Olahraga</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222153000 +0000" stop="20261222163000 +0000">
+    <title lang="id">Taman Buaya Music Corner</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222163000 +0000" stop="20261222173000 +0000">
+    <title lang="id">Berita Malam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261222163000 +0000" stop="20261222173000 +0000">
     <title lang="id">Berita Malam</title>
     <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
   </programme>
@@ -18835,10 +18935,14 @@
     <desc lang="id">Malaysia's top sepak takraw teams compete in the CelcomDigi STL Grand Prix Negeri Sembilan, battling for victory with powerful serves, spectacular spikes and outstanding athletic skill.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
   </programme>
-  <programme channel="17139" start="20261221144000 +0000" stop="20261221165500 +0000">
+  <programme channel="17139" start="20261221144000 +0000" stop="20261221164500 +0000">
     <title lang="id">Al-Riyadh vs Al-Hilal - ROSHN Saudi League</title>
     <desc lang="id">Mampukah Al Hilal mencuri 3 poin di kandang Al Riyadh pada partai tunda pekan ke-9?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/gBudMZH3Z3wXfIi3Qs5u1f5Ehgc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5500292/a49c12.jpg"/>
+  </programme>
+  <programme channel="17139" start="20261221164500 +0000" stop="20261221165500 +0000">
+    <title lang="id">Filler</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/YBK8XRc1cWJx0JfM3CWo6PnTfFY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17139/spotv-c18c69.jpg"/>
   </programme>
   <programme channel="17139" start="20261221165500 +0000" stop="20261221190000 +0000">
     <title lang="id">Al-Ittihad vs Al-Shabab - ROSHN Saudi League</title>
@@ -19973,7 +20077,7 @@
   <programme channel="6362" start="20261222143000 +0000" stop="20261222162000 +0000">
     <title lang="id">Just Human Friends</title>
     <desc lang="id">A travel reality show following long-time celebrity friends on a relaxing getaway. Without strict itineraries, they showcase their authentic chemistry, revealing their genuine, enduring friendships.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/PT0LQo0qQ7O_RDowPb8Uvz6Dtdg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6362/tvn-40a16d.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/ZqR2_x3HpVZzpCawjV24xhoK_a0=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5464242/4d3474.jpg"/>
   </programme>
   <programme channel="6362" start="20261222162000 +0000" stop="20261222181000 +0000">
     <title lang="id">Europe Outside Your Tent: Romantic Italy</title>
@@ -20068,7 +20172,7 @@
   <programme channel="6362" start="20261223143000 +0000" stop="20261223160000 +0000">
     <title lang="id">The Village Barber 2</title>
     <desc lang="id">The hit barbershop is back for Season 2! Licensed barber Park Bo-gum, nail artist Lee Sang-yi, and special guests bring fresh style, bigger laughs, and warmer hearts to the coastal town of Tongyeong!</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/PT0LQo0qQ7O_RDowPb8Uvz6Dtdg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6362/tvn-40a16d.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/vwxaGUrPSvqA-qi1sLNXUmZ7cYM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5481785/5fb5af.jpg"/>
   </programme>
   <programme channel="6362" start="20261223160000 +0000" stop="20261223172000 +0000">
     <title lang="id">The Practical Guide to Love Ep9</title>
@@ -20583,7 +20687,7 @@
   <programme channel="8121" start="20261222095000 +0000" stop="20261222112000 +0000">
     <title lang="id">Hansel &amp; Gretel: Witch Hunters</title>
     <desc lang="id">Catching up with Hansel and Gretel 15 years after their incident involving a gingerbread house, the siblings have evolved into bounty hunters who hunt witches.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/YhNi29xpJch7Cz4dxoY-gE86zxw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5468864/9fa763.jpg"/>
   </programme>
   <programme channel="8121" start="20261222112000 +0000" stop="20261222125500 +0000">
     <title lang="id">The Dark Tower</title>

@@ -662,19 +662,10 @@
 <title>Sayali</title>
 </programme>
 <programme start="20261221101500 +0000" stop="20261221121500 +0000" channel="ANTV.vision">
-<title>Saur Sepuh 1: Satria Madangkara</title>
+<title>Saur Sepuh: Satria Madangkara</title>
 </programme>
 <programme start="20261221121500 +0000" stop="20261221131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
-</programme>
-<programme start="20261221131500 +0000" stop="20261221143000 +0000" channel="ANTV.vision">
-<title>Ratu Sakti Calon Arang</title>
-</programme>
-<programme start="20261221143000 +0000" stop="20261221163000 +0000" channel="ANTV.vision">
-<title>Insidious: Chapter 2</title>
-</programme>
-<programme start="20261221163000 +0000" stop="20261221180000 +0000" channel="ANTV.vision">
-<title>Tumbal Jangkung</title>
 </programme>
 <programme start="20261221180000 +0000" stop="20261221193000 +0000" channel="ANTV.vision">
 <title>Garis Tangan</title>
@@ -846,9 +837,6 @@
 </programme>
 <programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="TVOne.vision">
 <title>Kabar Utama 2</title>
-</programme>
-<programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="TVOne.vision">
-<title>Renungan Jiwa</title>
 </programme>
 <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="TVOne.vision">
 <title>One Pride MMA: The Best</title>
@@ -1496,5 +1484,17 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261221110000 +0000" stop="20261221130000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261221130000 +0000" stop="20261221150000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261221150000 +0000" stop="20261221180000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261221180000 +0000" stop="20261221210000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261221210000 +0000" stop="20261221213000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>

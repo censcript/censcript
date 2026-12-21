@@ -18787,19 +18787,16 @@
   <programme start="20261222224500 +0000" stop="20261222234000 +0000" channel="Rai Uno.webtv.sk">
     <title lang="id">The Journey - Andrea Bocelli</title>
   </programme>
-  <programme start="20261222234000 +0000" stop="20261223003500 +0000" channel="Rai Uno.webtv.sk">
-    <title lang="id">La Pennicanza</title>
-  </programme>
-  <programme start="20261223003500 +0000" stop="20261223004000 +0000" channel="Rai Uno.webtv.sk">
+  <programme start="20261222234000 +0000" stop="20261222234500 +0000" channel="Rai Uno.webtv.sk">
     <title lang="id">Che tempo fa</title>
   </programme>
-  <programme start="20261223004000 +0000" stop="20261223021000 +0000" channel="Rai Uno.webtv.sk">
+  <programme start="20261222234500 +0000" stop="20261223011500 +0000" channel="Rai Uno.webtv.sk">
     <title lang="id">Sottovoce</title>
   </programme>
-  <programme start="20261223021000 +0000" stop="20261223025500 +0000" channel="Rai Uno.webtv.sk">
+  <programme start="20261223011500 +0000" stop="20261223020000 +0000" channel="Rai Uno.webtv.sk">
     <title lang="id">Doc Martin V (3)</title>
   </programme>
-  <programme start="20261223025500 +0000" stop="20261223045500 +0000" channel="Rai Uno.webtv.sk">
+  <programme start="20261223020000 +0000" stop="20261223045500 +0000" channel="Rai Uno.webtv.sk">
     <title lang="id">RaiNews</title>
   </programme>
   <programme start="20261223045500 +0000" stop="20261223052800 +0000" channel="Rai Uno.webtv.sk">
