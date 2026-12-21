@@ -1,9 +1,6 @@
     <programme start="20261220143000 +0000" stop="20261220161500 +0000" channel="Channel 5.mewatch">
         <title>The 12 Days of Christmas Eve</title>
     </programme>
-    <programme start="20261220143000 +0000" stop="20261220161500 +0000" channel="Channel 5.mewatch">
-        <title>The 12 Days of Christmas Eve</title>
-    </programme>
     <programme start="20261220161500 +0000" stop="20261220163000 +0000" channel="Channel 5.mewatch">
         <title>Just For Laughs S25 - EP 1</title>
     </programme>
@@ -529,17 +526,8 @@
     <programme start="20261220160000 +0000" stop="20261220160300 +0000" channel="CNA.mewatch">
         <title>Headline News</title>
     </programme>
-    <programme start="20261220160000 +0000" stop="20261220160300 +0000" channel="CNA.mewatch">
-        <title>Headline News</title>
-    </programme>
     <programme start="20261220160300 +0000" stop="20261220170000 +0000" channel="CNA.mewatch">
         <title>Undercover Asia S12 - EP 1</title>
-    </programme>
-    <programme start="20261220160300 +0000" stop="20261220170000 +0000" channel="CNA.mewatch">
-        <title>Undercover Asia S12 - EP 1</title>
-    </programme>
-    <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="CNA.mewatch">
-        <title>Insight - EP 29</title>
     </programme>
     <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="CNA.mewatch">
         <title>Insight - EP 29</title>
@@ -547,17 +535,8 @@
     <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="CNA.mewatch">
         <title>Singapore Tonight</title>
     </programme>
-    <programme start="20261220180000 +0000" stop="20261220183000 +0000" channel="CNA.mewatch">
-        <title>Singapore Tonight</title>
-    </programme>
     <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="CNA.mewatch">
         <title>Talking Point - EP 30</title>
-    </programme>
-    <programme start="20261220183000 +0000" stop="20261220190000 +0000" channel="CNA.mewatch">
-        <title>Talking Point - EP 30</title>
-    </programme>
-    <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="CNA.mewatch">
-        <title>Japan’s Bear Conquest</title>
     </programme>
     <programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="CNA.mewatch">
         <title>Japan’s Bear Conquest</title>
@@ -565,17 +544,8 @@
     <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="CNA.mewatch">
         <title>Asia Tonight</title>
     </programme>
-    <programme start="20261220200000 +0000" stop="20261220203000 +0000" channel="CNA.mewatch">
-        <title>Asia Tonight</title>
-    </programme>
     <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="CNA.mewatch">
         <title>The New Locals S2 - EP 4</title>
-    </programme>
-    <programme start="20261220203000 +0000" stop="20261220210000 +0000" channel="CNA.mewatch">
-        <title>The New Locals S2 - EP 4</title>
-    </programme>
-    <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="CNA.mewatch">
-        <title>Inside Out Asia: Village Super League - EP 2</title>
     </programme>
     <programme start="20261220210000 +0000" stop="20261220220000 +0000" channel="CNA.mewatch">
         <title>Inside Out Asia: Village Super League - EP 2</title>
@@ -583,17 +553,8 @@
     <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="CNA.mewatch">
         <title>Singapore Tonight</title>
     </programme>
-    <programme start="20261220220000 +0000" stop="20261220223000 +0000" channel="CNA.mewatch">
-        <title>Singapore Tonight</title>
-    </programme>
     <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="CNA.mewatch">
         <title>Talking Point - EP 30</title>
-    </programme>
-    <programme start="20261220223000 +0000" stop="20261220230000 +0000" channel="CNA.mewatch">
-        <title>Talking Point - EP 30</title>
-    </programme>
-    <programme start="20261220230000 +0000" stop="20261221020000 +0000" channel="CNA.mewatch">
-        <title>(Live) Asia First</title>
     </programme>
     <programme start="20261220230000 +0000" stop="20261221020000 +0000" channel="CNA.mewatch">
         <title>(Live) Asia First</title>
@@ -601,17 +562,8 @@
     <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="CNA.mewatch">
         <title>Inside Out Asia: Village Super League - EP 2</title>
     </programme>
-    <programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="CNA.mewatch">
-        <title>Inside Out Asia: Village Super League - EP 2</title>
-    </programme>
     <programme start="20261221030000 +0000" stop="20261221050000 +0000" channel="CNA.mewatch">
         <title>(Live) Asia Now</title>
-    </programme>
-    <programme start="20261221030000 +0000" stop="20261221050000 +0000" channel="CNA.mewatch">
-        <title>(Live) Asia Now</title>
-    </programme>
-    <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="CNA.mewatch">
-        <title>Sea Change: The Future of Fishing</title>
     </programme>
     <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="CNA.mewatch">
         <title>Sea Change: The Future of Fishing</title>
@@ -619,17 +571,8 @@
     <programme start="20261221060000 +0000" stop="20261221080000 +0000" channel="CNA.mewatch">
         <title>(Live) Asia Now</title>
     </programme>
-    <programme start="20261221060000 +0000" stop="20261221080000 +0000" channel="CNA.mewatch">
-        <title>(Live) Asia Now</title>
-    </programme>
     <programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="CNA.mewatch">
         <title>Inside The Great ATM Heist - EP 1</title>
-    </programme>
-    <programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="CNA.mewatch">
-        <title>Inside The Great ATM Heist - EP 1</title>
-    </programme>
-    <programme start="20261221090000 +0000" stop="20261221090200 +0000" channel="CNA.mewatch">
-        <title>(Live) Headline News</title>
     </programme>
     <programme start="20261221090000 +0000" stop="20261221090200 +0000" channel="CNA.mewatch">
         <title>(Live) Headline News</title>
@@ -637,17 +580,8 @@
     <programme start="20261221090200 +0000" stop="20261221100000 +0000" channel="CNA.mewatch">
         <title>Insight - EP 29</title>
     </programme>
-    <programme start="20261221090200 +0000" stop="20261221100000 +0000" channel="CNA.mewatch">
-        <title>Insight - EP 29</title>
-    </programme>
     <programme start="20261221100000 +0000" stop="20261221110000 +0000" channel="CNA.mewatch">
         <title>(Live) East Asia Tonight</title>
-    </programme>
-    <programme start="20261221100000 +0000" stop="20261221110000 +0000" channel="CNA.mewatch">
-        <title>(Live) East Asia Tonight</title>
-    </programme>
-    <programme start="20261221110000 +0000" stop="20261221120000 +0000" channel="CNA.mewatch">
-        <title>Japan’s Bear Conquest</title>
     </programme>
     <programme start="20261221110000 +0000" stop="20261221120000 +0000" channel="CNA.mewatch">
         <title>Japan’s Bear Conquest</title>
@@ -655,23 +589,11 @@
     <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="CNA.mewatch">
         <title>(Live) Asia Tonight</title>
     </programme>
-    <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="CNA.mewatch">
-        <title>(Live) Asia Tonight</title>
-    </programme>
-    <programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="CNA.mewatch">
-        <title>Limitless S2 - EP 3</title>
-    </programme>
     <programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="CNA.mewatch">
         <title>Limitless S2 - EP 3</title>
     </programme>
     <programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="CNA.mewatch">
         <title>(Live) Singapore Tonight</title>
-    </programme>
-    <programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="CNA.mewatch">
-        <title>(Live) Singapore Tonight</title>
-    </programme>
-    <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="CNA.mewatch">
-        <title>Inside Out Asia: Village Super League - EP 2</title>
     </programme>
     <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="CNA.mewatch">
         <title>Inside Out Asia: Village Super League - EP 2</title>

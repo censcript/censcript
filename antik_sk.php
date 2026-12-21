@@ -2521,8 +2521,11 @@
   <programme start="20261223200000 +0000" stop="20261223214500 +0000" channel="PREMIUM.webtv.sk">
     <title lang="id">VIP klub</title>
   </programme>
-  <programme start="20261223214500 +0000" stop="20261223230000 +0000" channel="PREMIUM.webtv.sk">
+  <programme start="20261223214500 +0000" stop="20261223220000 +0000" channel="PREMIUM.webtv.sk">
     <title lang="id">Teleshopping</title>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="PREMIUM.webtv.sk">
+    <title lang="id">Premium večerka</title>
   </programme>
   <programme start="20261222230000 +0000" stop="20261223050000 +0000" channel="Šláger Originál.webtv.sk">
     <title lang="id">Šlágr mišmaš</title>
@@ -3881,7 +3884,7 @@
     <title lang="id">Karolína, domácí kuchařka</title>
   </programme>
   <programme start="20261223054000 +0000" stop="20261223073000 +0000" channel="Prima Love SK.webtv.sk">
-    <title lang="id">Inga Lindström</title>
+    <title lang="id">Inga Lindström XXI (4)</title>
   </programme>
   <programme start="20261223073000 +0000" stop="20261223083000 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">Ano, šéfe!</title>
@@ -3899,7 +3902,7 @@
     <title lang="id">Velmi křehké vztahy III (34)</title>
   </programme>
   <programme start="20261223123500 +0000" stop="20261223142500 +0000" channel="Prima Love SK.webtv.sk">
-    <title lang="id">Inga Lindström</title>
+    <title lang="id">Inga Lindström XXI (1)</title>
   </programme>
   <programme start="20261223142500 +0000" stop="20261223152000 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">V hre je láska I (125)</title>
@@ -3917,7 +3920,7 @@
     <title lang="id">Záchranáři z hor VII (2)</title>
   </programme>
   <programme start="20261223191500 +0000" stop="20261223210500 +0000" channel="Prima Love SK.webtv.sk">
-    <title lang="id">Inga Lindström</title>
+    <title lang="id">Inga Lindström XXI (2)</title>
   </programme>
   <programme start="20261223210500 +0000" stop="20261223220500 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">Ano, šéfe!</title>
@@ -14707,34 +14710,37 @@
   <programme start="20261223220000 +0000" stop="20261224041000 +0000" channel="Life TV.webtv.sk">
     <title lang="id">Program z Domu modlitieb a chvál v Kansas City</title>
   </programme>
-  <programme start="20261222221700 +0000" stop="20261222230400 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261222222600 +0000" stop="20261222231300 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Zemplínska šírava - Príbeh vody IV</title>
   </programme>
-  <programme start="20261222230400 +0000" stop="20261222231800 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261222231300 +0000" stop="20261222232700 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Hutorime i bisidujeme - Poruba pod Vihorlatom</title>
   </programme>
-  <programme start="20261222231800 +0000" stop="20261222233900 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261222232700 +0000" stop="20261222234800 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Hutorime i bisidujeme - Lekárovce</title>
   </programme>
-  <programme start="20261222233900 +0000" stop="20261223015700 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261222234800 +0000" stop="20261223020600 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Záznam zo zastupiteľstva KSK - 1.12.2026</title>
   </programme>
-  <programme start="20261223015700 +0000" stop="20261223040000 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223020600 +0000" stop="20261223040000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Záznam zo zastupiteľstva PSK - 14.12.2026</title>
   </programme>
   <programme start="20261223040000 +0000" stop="20261223040500 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Otcovia púšte</title>
   </programme>
-  <programme start="20261223040500 +0000" stop="20261223043400 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">NA VÝCHODE - Sebastian Karp</title>
+  <programme start="20261223040500 +0000" stop="20261223043500 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">FOLKLÓR NA VÝCHODE - FS Fiomáčik</title>
   </programme>
-  <programme start="20261223043400 +0000" stop="20261223045900 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223043500 +0000" stop="20261223045500 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Evanjelium na dnes</title>
   </programme>
-  <programme start="20261223045900 +0000" stop="20261223051900 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Sobranský magazín - 598</title>
+  <programme start="20261223045500 +0000" stop="20261223051100 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Sobranský magazín - 599</title>
   </programme>
-  <programme start="20261223051900 +0000" stop="20261223053000 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223051100 +0000" stop="20261223052000 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Charakterové minútky - Tímovosť vs. Individualizmus</title>
+  </programme>
+  <programme start="20261223052000 +0000" stop="20261223053000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Gréckokatolícky magazín - 336</title>
   </programme>
   <programme start="20261223053000 +0000" stop="20261223063000 +0000" channel="TV Zemplín.webtv.sk">
@@ -14743,134 +14749,134 @@
   <programme start="20261223063000 +0000" stop="20261223073000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Živý prenos - Katedrála Košice - Utiereň</title>
   </programme>
-  <programme start="20261223073000 +0000" stop="20261223073400 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223073000 +0000" stop="20261223074100 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Evanjelium na dnes</title>
   </programme>
-  <programme start="20261223073400 +0000" stop="20261223074400 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223074100 +0000" stop="20261223075000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Litmanovská Vizionárka Iveta: Slovami sa nedá vyjadriť, aká je Panna Mária</title>
   </programme>
-  <programme start="20261223074400 +0000" stop="20261223083500 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223075000 +0000" stop="20261223083900 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Téma na Zemplíne - Ako sa na Vianoce pripravovali naši predkovia?</title>
   </programme>
-  <programme start="20261223083500 +0000" stop="20261223085400 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Sobranský magazín - 598</title>
+  <programme start="20261223083900 +0000" stop="20261223084000 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Charakterové minútky - Ochota vs. Neochota</title>
+  </programme>
+  <programme start="20261223084000 +0000" stop="20261223085400 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Sobranský magazín - 599</title>
   </programme>
   <programme start="20261223085400 +0000" stop="20261223090000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Litmanovská Vizionárka Iveta: Slovami sa nedá vyjadriť, aká je Panna Mária</title>
   </programme>
-  <programme start="20261223090000 +0000" stop="20261223091200 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Živý prenos - Litmanová - Sv. Liturgia</title>
+  <programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Živý prenos - Litmanová - Modlitba sv. ruženca</title>
   </programme>
-  <programme start="20261223091200 +0000" stop="20261223093300 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Gréckokatolícky magazín - 336</title>
+  <programme start="20261223093000 +0000" stop="20261223110500 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Živý prenos - Litmanová - Sv. liturgia</title>
   </programme>
-  <programme start="20261223093300 +0000" stop="20261223094600 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Sobranský magazín - 598</title>
-  </programme>
-  <programme start="20261223094600 +0000" stop="20261223101900 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">FOLKLÓR NA VÝCHODE - FS Fiomáčik</title>
-  </programme>
-  <programme start="20261223101900 +0000" stop="20261223102400 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223110500 +0000" stop="20261223111600 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Evanjelium na dnes</title>
   </programme>
-  <programme start="20261223102400 +0000" stop="20261223102900 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Litmanovská vizionárka Iveta: Človek vie viac o rozpínavosti vesmíru, než o svojej duši</title>
+  <programme start="20261223111600 +0000" stop="20261223112000 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Litmanovská vizionárka Iveta: Zápas, o ktorom hovorila Panna Mária, neberieme vážne</title>
   </programme>
-  <programme start="20261223102900 +0000" stop="20261223103900 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223112000 +0000" stop="20261223112900 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Gréckokatolícky magazín - 336</title>
   </programme>
-  <programme start="20261223103900 +0000" stop="20261223104400 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223112900 +0000" stop="20261223113500 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Litmanovská Vizionárka Iveta: O čom je štastie</title>
   </programme>
-  <programme start="20261223104400 +0000" stop="20261223113400 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223113500 +0000" stop="20261223113900 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Otcovia púšte</title>
   </programme>
-  <programme start="20261223113400 +0000" stop="20261223122500 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Dnes bez lopty - Tommy Pilling</title>
+  <programme start="20261223113900 +0000" stop="20261223121500 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Zvyky od Martina do Vianoc - Štedrý deň</title>
   </programme>
-  <programme start="20261223122500 +0000" stop="20261223123000 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223121500 +0000" stop="20261223123100 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Sobranský magazín - 599</title>
+  </programme>
+  <programme start="20261223123100 +0000" stop="20261223123500 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Litmanovská Vizionárka Iveta: Slovami sa nedá vyjadriť, aká je Panna Mária</title>
   </programme>
-  <programme start="20261223123000 +0000" stop="20261223125000 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Živý prenos - Kňazský seminár Prešov - Putovanie do Betlehema</title>
+  <programme start="20261223123500 +0000" stop="20261223124400 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Gréckokatolícky magazín - 336</title>
+  </programme>
+  <programme start="20261223124400 +0000" stop="20261223125000 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Litmanovská vizionárka Iveta: Varovanie Slovensku: Ľudia nechcú byť, chcú mať</title>
   </programme>
   <programme start="20261223125000 +0000" stop="20261223125500 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Litmanovská vizionárka Iveta: Človek vie viac o rozpínavosti vesmíru, než o svojej duši</title>
-  </programme>
-  <programme start="20261223125500 +0000" stop="20261223130000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Otcovia púšte</title>
   </programme>
-  <programme start="20261223130000 +0000" stop="20261223135300 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223125500 +0000" stop="20261223135200 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Bežovčanky</title>
   </programme>
-  <programme start="20261223135300 +0000" stop="20261223140500 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">NA VÝCHODE - Elite park</title>
+  <programme start="20261223135200 +0000" stop="20261223140000 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Litmanovská Vizionárka Iveta: O čom je štastie</title>
   </programme>
-  <programme start="20261223140500 +0000" stop="20261223141000 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Litmanovská Vizionárka Iveta: Slovami sa nedá vyjadriť, aká je Panna Mária</title>
-  </programme>
-  <programme start="20261223141000 +0000" stop="20261223143200 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223140000 +0000" stop="20261223142300 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Živý prenos - Litmanová - Korunka k Božiemu milosrdenstvu</title>
   </programme>
-  <programme start="20261223143200 +0000" stop="20261223143400 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223142300 +0000" stop="20261223142500 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Litmanovská Vizionárka Iveta: Slovami sa nedá vyjadriť, aká je Panna Mária</title>
   </programme>
-  <programme start="20261223143400 +0000" stop="20261223151900 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223142500 +0000" stop="20261223143400 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Gréckokatolícky magazín - 336</title>
   </programme>
-  <programme start="20261223151900 +0000" stop="20261223154700 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Sobranský magazín - 598</title>
+  <programme start="20261223143400 +0000" stop="20261223152000 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Zvyky od Martina do Vianoc - Štedrý deň</title>
   </programme>
-  <programme start="20261223154700 +0000" stop="20261223155500 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Charakterové minútky - Dobroprajnosť vs. Závisť</title>
+  <programme start="20261223152000 +0000" stop="20261223154000 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Sobranský magazín - 599</title>
   </programme>
-  <programme start="20261223155500 +0000" stop="20261223155900 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223154000 +0000" stop="20261223154500 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Otcovia púšte</title>
   </programme>
-  <programme start="20261223155900 +0000" stop="20261223160400 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223154500 +0000" stop="20261223155600 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Evanjelium na dnes</title>
   </programme>
-  <programme start="20261223160400 +0000" stop="20261223160900 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Litmanovská vizionárka Iveta: Človek vie viac o rozpínavosti vesmíru, než o svojej duši</title>
-  </programme>
-  <programme start="20261223160900 +0000" stop="20261223172300 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Živý prenos - Katedrála Bratislava - Sv. liturgia</title>
-  </programme>
-  <programme start="20261223172300 +0000" stop="20261223172500 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223155600 +0000" stop="20261223160000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Litmanovská Vizionárka Iveta: Slovami sa nedá vyjadriť, aká je Panna Mária</title>
   </programme>
-  <programme start="20261223172500 +0000" stop="20261223173500 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223160000 +0000" stop="20261223171300 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Živý prenos - Katedrála Bratislava - Sv. liturgia</title>
+  </programme>
+  <programme start="20261223171300 +0000" stop="20261223171500 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Litmanovská Vizionárka Iveta: Slovami sa nedá vyjadriť, aká je Panna Mária</title>
+  </programme>
+  <programme start="20261223171500 +0000" stop="20261223172500 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Gréckokatolícky magazín - 336</title>
   </programme>
-  <programme start="20261223173500 +0000" stop="20261223181000 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223172500 +0000" stop="20261223180000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">NA VÝCHODE - Elite park</title>
   </programme>
-  <programme start="20261223181000 +0000" stop="20261223182500 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Sobranský magazín - 598</title>
+  <programme start="20261223180000 +0000" stop="20261223181500 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Sobranský magazín - 599</title>
   </programme>
-  <programme start="20261223182500 +0000" stop="20261223191300 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223181500 +0000" stop="20261223191000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Binatinski chlopci</title>
   </programme>
-  <programme start="20261223191300 +0000" stop="20261223195000 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">FOLKLÓR NA VÝCHODE - FS Fiomáčik</title>
-  </programme>
-  <programme start="20261223195000 +0000" stop="20261223204500 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223191000 +0000" stop="20261223200400 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Téma na Zemplíne - Ako sa na Vianoce pripravovali naši predkovia?</title>
   </programme>
-  <programme start="20261223204500 +0000" stop="20261223211100 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">Dnes bez lopty - Tommy Pilling</title>
+  <programme start="20261223200400 +0000" stop="20261223203900 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">FOLKLÓR NA VÝCHODE - FS Fiomáčik</title>
   </programme>
-  <programme start="20261223211100 +0000" stop="20261223215200 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223203900 +0000" stop="20261223212000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">NA VÝCHODE - Sebastian Karp</title>
   </programme>
-  <programme start="20261223215200 +0000" stop="20261223223800 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223212000 +0000" stop="20261223220600 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Zemplínska šírava - Príbeh vody IV</title>
   </programme>
-  <programme start="20261223223800 +0000" stop="20261223225200 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223220600 +0000" stop="20261223222000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Hutorime i bisidujeme - Poruba pod Vihorlatom</title>
   </programme>
-  <programme start="20261223225200 +0000" stop="20261223231300 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261223222000 +0000" stop="20261223224100 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Hutorime i bisidujeme - Lekárovce</title>
+  </programme>
+  <programme start="20261223224100 +0000" stop="20261223225500 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Hutorime i bisidujeme - Jenkovce</title>
+  </programme>
+  <programme start="20261223225500 +0000" stop="20261223231200 +0000" channel="TV Zemplín.webtv.sk">
+    <title lang="id">Hutorime i bisidujeme - Pinkovce</title>
   </programme>
   <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="TV Poprad.webtv.sk">
     <title lang="id">TV Poprad</title>

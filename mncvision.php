@@ -97,11 +97,8 @@
 <programme start="20261220180000 +0000" stop="20261220190000 +0000" channel="Al Jazeera English.mncvision">
     <title>NewsHour</title>
 </programme>
-<programme start="20261220190000 +0000" stop="20261220193000 +0000" channel="Al Jazeera English.mncvision">
+<programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="Al Jazeera English.mncvision">
     <title>News (L)</title>
-</programme>
-<programme start="20261220193000 +0000" stop="20261220200000 +0000" channel="Al Jazeera English.mncvision">
-    <title>Talk To Al Jazeera</title>
 </programme>
 <programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="Al Jazeera English.mncvision">
     <title>Al Jazeera Investigates</title>
@@ -407,7 +404,7 @@
     <title>Sayali</title>
 </programme>
 <programme start="20261221101500 +0000" stop="20261221121500 +0000" channel="ANTV.mncvision">
-    <title>Saur Sepuh 1: Satria Madangkara</title>
+    <title>Saur Sepuh: Satria Madangkara</title>
 </programme>
 <programme start="20261221121500 +0000" stop="20261221131500 +0000" channel="ANTV.mncvision">
     <title>Pursuit Of Jade</title>
@@ -419,7 +416,7 @@
     <title>Insidious: Chapter 2</title>
 </programme>
 <programme start="20261221163000 +0000" stop="20261220170000 +0000" channel="ANTV.mncvision">
-    <title>Tumbal Jangkung</title>
+    <title>Longling Mystery Grotto</title>
 </programme>
 <programme start="20261220170000 +0000" stop="20261220180000 +0000" channel="Arirang.mncvision">
     <title>K-Popcon</title>
@@ -1297,8 +1294,11 @@
 <programme start="20261221070000 +0000" stop="20261221100000 +0000" channel="beIN Sports 3.mncvision">
     <title>Tour de France 2026: Stage 4</title>
 </programme>
-<programme start="20261221100000 +0000" stop="20261221110000 +0000" channel="beIN Sports 3.mncvision">
+<programme start="20261221100000 +0000" stop="20261221104000 +0000" channel="beIN Sports 3.mncvision">
     <title>UWCL Review 2026/27</title>
+</programme>
+<programme start="20261221104000 +0000" stop="20261221110000 +0000" channel="beIN Sports 3.mncvision">
+    <title>MUTV All The Goals: Casemiro</title>
 </programme>
 <programme start="20261221110000 +0000" stop="20261221113000 +0000" channel="beIN Sports 3.mncvision">
     <title>MUTV HL 2026/27: MUN Vs COV</title>
@@ -1357,8 +1357,11 @@
 <programme start="20261221070000 +0000" stop="20261221100000 +0000" channel="beIN Sports 3 HD.mncvision">
     <title>Tour de France 2026: Stage 4</title>
 </programme>
-<programme start="20261221100000 +0000" stop="20261221110000 +0000" channel="beIN Sports 3 HD.mncvision">
+<programme start="20261221100000 +0000" stop="20261221104000 +0000" channel="beIN Sports 3 HD.mncvision">
     <title>UWCL Review 2026/27</title>
+</programme>
+<programme start="20261221104000 +0000" stop="20261221110000 +0000" channel="beIN Sports 3 HD.mncvision">
+    <title>MUTV All The Goals: Casemiro</title>
 </programme>
 <programme start="20261221110000 +0000" stop="20261221113000 +0000" channel="beIN Sports 3 HD.mncvision">
     <title>MUTV HL 2026/27: MUN Vs COV</title>
@@ -4534,44 +4537,41 @@
 <programme start="20261220193000 +0000" stop="20261220213000 +0000" channel="Indosiar.mncvision">
     <title>Casino Raiders</title>
 </programme>
-<programme start="20261220213000 +0000" stop="20261220230000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+<programme start="20261220213000 +0000" stop="20261220223000 +0000" channel="Indosiar.mncvision">
+    <title>Fokus Pagi</title>
 </programme>
-<programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+<programme start="20261220223000 +0000" stop="20261221010000 +0000" channel="Indosiar.mncvision">
+    <title>Merangkai Kisah Indah</title>
 </programme>
-<programme start="20261221000000 +0000" stop="20261221013000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
-</programme>
-<programme start="20261221013000 +0000" stop="20261221030000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+<programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="Indosiar.mncvision">
+    <title>Masa Laluku Menghantuiku</title>
 </programme>
 <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>Kiss Pagi</title>
 </programme>
 <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>Patroli Siang</title>
 </programme>
 <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>Fokus Siang</title>
 </programme>
 <programme start="20261221050000 +0000" stop="20261221063000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>Aku Imbas Rahasia Masa Lalu</title>
 </programme>
 <programme start="20261221063000 +0000" stop="20261221080000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>Yang Tersembunyi Diantara Kita</title>
 </programme>
 <programme start="20261221080000 +0000" stop="20261221103000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+    <title>BRI Super League 2026/27</title>
 </programme>
-<programme start="20261221103000 +0000" stop="20261221113000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+<programme start="20261221103000 +0000" stop="20261221120000 +0000" channel="Indosiar.mncvision">
+    <title>Merangkai Kisah Indah</title>
 </programme>
-<programme start="20261221113000 +0000" stop="20261221140000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+<programme start="20261221120000 +0000" stop="20261221160000 +0000" channel="Indosiar.mncvision">
+    <title>D&#039;Academy S8</title>
 </programme>
-<programme start="20261221140000 +0000" stop="20261221143000 +0000" channel="Indosiar.mncvision">
-    <title>Indosiar</title>
+<programme start="20261221160000 +0000" stop="20261221163000 +0000" channel="Indosiar.mncvision">
+    <title>New Police Story</title>
 </programme>
 <programme start="20261220170000 +0000" stop="20261220193000 +0000" channel="Indosiar HD.mncvision">
     <title>Dr. Wai In The Scripture</title>
@@ -4579,44 +4579,41 @@
 <programme start="20261220193000 +0000" stop="20261220213000 +0000" channel="Indosiar HD.mncvision">
     <title>Casino Raiders</title>
 </programme>
-<programme start="20261220213000 +0000" stop="20261220230000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+<programme start="20261220213000 +0000" stop="20261220223000 +0000" channel="Indosiar HD.mncvision">
+    <title>Fokus Pagi</title>
 </programme>
-<programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+<programme start="20261220223000 +0000" stop="20261221010000 +0000" channel="Indosiar HD.mncvision">
+    <title>Merangkai Kisah Indah</title>
 </programme>
-<programme start="20261221000000 +0000" stop="20261221013000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
-</programme>
-<programme start="20261221013000 +0000" stop="20261221030000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+<programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="Indosiar HD.mncvision">
+    <title>Masa Laluku Menghantuiku</title>
 </programme>
 <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>Kiss Pagi</title>
 </programme>
 <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>Patroli Siang</title>
 </programme>
 <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>Fokus Siang</title>
 </programme>
 <programme start="20261221050000 +0000" stop="20261221063000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>Aku Imbas Rahasia Masa Lalu</title>
 </programme>
 <programme start="20261221063000 +0000" stop="20261221080000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>Yang Tersembunyi Diantara Kita</title>
 </programme>
 <programme start="20261221080000 +0000" stop="20261221103000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+    <title>BRI Super League 2026/27</title>
 </programme>
-<programme start="20261221103000 +0000" stop="20261221113000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+<programme start="20261221103000 +0000" stop="20261221120000 +0000" channel="Indosiar HD.mncvision">
+    <title>Merangkai Kisah Indah</title>
 </programme>
-<programme start="20261221113000 +0000" stop="20261221140000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+<programme start="20261221120000 +0000" stop="20261221160000 +0000" channel="Indosiar HD.mncvision">
+    <title>D&#039;Academy S8</title>
 </programme>
-<programme start="20261221140000 +0000" stop="20261221143000 +0000" channel="Indosiar HD.mncvision">
-    <title>Indosiar</title>
+<programme start="20261221160000 +0000" stop="20261221163000 +0000" channel="Indosiar HD.mncvision">
+    <title>New Police Story</title>
 </programme>
 <programme start="20261220181500 +0000" stop="20261220190000 +0000" channel="iNews.mncvision">
     <title>iNews Room</title>
@@ -5572,68 +5569,65 @@
 <programme start="20261221163500 +0000" stop="20261220170500 +0000" channel="Love Nature HD.mncvision">
     <title>Guardians Of The Wild S2, Ep 1</title>
 </programme>
-<programme start="20261220170500 +0000" stop="20261220175500 +0000" channel="MDTV.mncvision">
+<programme start="20261220170500 +0000" stop="20261220181500 +0000" channel="MDTV.mncvision">
     <title>86</title>
 </programme>
-<programme start="20261220175500 +0000" stop="20261220190000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261220181500 +0000" stop="20261220190000 +0000" channel="MDTV.mncvision">
+    <title>Inilah Kisahnya</title>
 </programme>
-<programme start="20261220190000 +0000" stop="20261220194500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261220190000 +0000" stop="20261220200000 +0000" channel="MDTV.mncvision">
+    <title>Di Balik Mitos</title>
 </programme>
-<programme start="20261220194500 +0000" stop="20261220205000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261220200000 +0000" stop="20261220221000 +0000" channel="MDTV.mncvision">
+    <title>Top Spot</title>
 </programme>
-<programme start="20261220205000 +0000" stop="20261220231500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261220221000 +0000" stop="20261220230000 +0000" channel="MDTV.mncvision">
+    <title>Resep Chef Devina</title>
 </programme>
-<programme start="20261220231500 +0000" stop="20261221000500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261220230000 +0000" stop="20261220235000 +0000" channel="MDTV.mncvision">
+    <title>Menjemput Berkah</title>
 </programme>
-<programme start="20261221000500 +0000" stop="20261221010500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261220235000 +0000" stop="20261221010500 +0000" channel="MDTV.mncvision">
+    <title>Keajaiban Dunia</title>
 </programme>
-<programme start="20261221010500 +0000" stop="20261221020000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261221010500 +0000" stop="20261221015500 +0000" channel="MDTV.mncvision">
+    <title>Fakta +62</title>
 </programme>
-<programme start="20261221020000 +0000" stop="20261221025500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261221015500 +0000" stop="20261221025000 +0000" channel="MDTV.mncvision">
+    <title>SensasiHot</title>
 </programme>
-<programme start="20261221025500 +0000" stop="20261221040000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261221025000 +0000" stop="20261221042000 +0000" channel="MDTV.mncvision">
+    <title>Kuliner Viral</title>
 </programme>
-<programme start="20261221040000 +0000" stop="20261221050500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261221042000 +0000" stop="20261221062500 +0000" channel="MDTV.mncvision">
+    <title>Makan Enak</title>
 </programme>
-<programme start="20261221050500 +0000" stop="20261221060000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261221062500 +0000" stop="20261221075500 +0000" channel="MDTV.mncvision">
+    <title>Laper Mata</title>
 </programme>
-<programme start="20261221060000 +0000" stop="20261221070500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261221075500 +0000" stop="20261221085500 +0000" channel="MDTV.mncvision">
+    <title>Masak Gesss!!!</title>
 </programme>
-<programme start="20261221070500 +0000" stop="20261221083000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261221085500 +0000" stop="20261221100500 +0000" channel="MDTV.mncvision">
+    <title>Main Drama Casting</title>
 </programme>
-<programme start="20261221083000 +0000" stop="20261221100500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
-</programme>
-<programme start="20261221100500 +0000" stop="20261221105500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
-</programme>
-<programme start="20261221105500 +0000" stop="20261221120000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261221100500 +0000" stop="20261221120000 +0000" channel="MDTV.mncvision">
+    <title>Cinta Paulina</title>
 </programme>
 <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+    <title>Dendam Terindah</title>
 </programme>
-<programme start="20261221130000 +0000" stop="20261221140000 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261221130000 +0000" stop="20261221135500 +0000" channel="MDTV.mncvision">
+    <title>La Tahzan The Series</title>
 </programme>
-<programme start="20261221140000 +0000" stop="20261221152500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261221135500 +0000" stop="20261221150500 +0000" channel="MDTV.mncvision">
+    <title>AADD: Ada Apa Dengan Dunia</title>
 </programme>
-<programme start="20261221152500 +0000" stop="20261221155500 +0000" channel="MDTV.mncvision">
-    <title>MDTV</title>
+<programme start="20261221150500 +0000" stop="20261221161000 +0000" channel="MDTV.mncvision">
+    <title>Jatanras</title>
+</programme>
+<programme start="20261221161000 +0000" stop="20261221164000 +0000" channel="MDTV.mncvision">
+    <title>Customs Protection</title>
 </programme>
 <programme start="20261220170000 +0000" stop="20261220170500 +0000" channel="Metro TV.mncvision">
     <title>Metro TV</title>
@@ -7564,98 +7558,104 @@
 <programme start="20261220183000 +0000" stop="20261220200000 +0000" channel="SCTV.mncvision">
     <title>Aku, Kau Dan Galon Air</title>
 </programme>
-<programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="SCTV.mncvision">
+<programme start="20261220200000 +0000" stop="20261220210600 +0000" channel="SCTV.mncvision">
     <title>Sinema Dini Hari</title>
 </programme>
-<programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="SCTV.mncvision">
-    <title>SCTV</title>
+<programme start="20261220210600 +0000" stop="20261220213000 +0000" channel="SCTV.mncvision">
+    <title>Indahnya Kebersamaan</title>
 </programme>
 <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="SCTV.mncvision">
-    <title>SCTV</title>
+    <title>Buser</title>
 </programme>
 <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="SCTV.mncvision">
-    <title>SCTV</title>
+    <title>Liputan 6 Pagi (L)</title>
 </programme>
-<programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="SCTV.mncvision">
-    <title>SCTV</title>
+<programme start="20261220230000 +0000" stop="20261221001500 +0000" channel="SCTV.mncvision">
+    <title>Hot Shot</title>
 </programme>
-<programme start="20261221000000 +0000" stop="20261221013000 +0000" channel="SCTV.mncvision">
-    <title>SCTV</title>
+<programme start="20261221001500 +0000" stop="20261221011500 +0000" channel="SCTV.mncvision">
+    <title>Pop Up!</title>
 </programme>
-<programme start="20261221013000 +0000" stop="20261221030000 +0000" channel="SCTV.mncvision">
-    <title>SCTV</title>
+<programme start="20261221011500 +0000" stop="20261221030000 +0000" channel="SCTV.mncvision">
+    <title>Mermaid In Love</title>
 </programme>
 <programme start="20261221030000 +0000" stop="20261221050000 +0000" channel="SCTV.mncvision">
-    <title>SCTV</title>
+    <title>Duyung Magang Siap Jatuh Cinta</title>
 </programme>
 <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="SCTV.mncvision">
-    <title>SCTV</title>
+    <title>Liputan 6 Siang (L)</title>
 </programme>
-<programme start="20261221053000 +0000" stop="20261221100000 +0000" channel="SCTV.mncvision">
-    <title>SCTV</title>
+<programme start="20261221053000 +0000" stop="20261221083000 +0000" channel="SCTV.mncvision">
+    <title>Samudra Cinta</title>
+</programme>
+<programme start="20261221083000 +0000" stop="20261221100000 +0000" channel="SCTV.mncvision">
+    <title>Orang Ketiga</title>
 </programme>
 <programme start="20261221100000 +0000" stop="20261221111500 +0000" channel="SCTV.mncvision">
-    <title>SCTV</title>
+    <title>Cinta Seluas Samudra</title>
 </programme>
 <programme start="20261221111500 +0000" stop="20261221130000 +0000" channel="SCTV.mncvision">
-    <title>SCTV</title>
+    <title>Cahaya Bidadari</title>
 </programme>
 <programme start="20261221130000 +0000" stop="20261221143000 +0000" channel="SCTV.mncvision">
-    <title>SCTV</title>
+    <title>Wajah Cinta Yang Lain</title>
 </programme>
 <programme start="20261221143000 +0000" stop="20261221160000 +0000" channel="SCTV.mncvision">
-    <title>SCTV</title>
+    <title>Kesetiaan</title>
 </programme>
 <programme start="20261221160000 +0000" stop="20261221163000 +0000" channel="SCTV.mncvision">
-    <title>SCTV</title>
+    <title>The Sexy Doctor Is Mine</title>
 </programme>
 <programme start="20261220183000 +0000" stop="20261220200000 +0000" channel="SCTV HD.mncvision">
     <title>Aku, Kau Dan Galon Air</title>
 </programme>
-<programme start="20261220200000 +0000" stop="20261220210000 +0000" channel="SCTV HD.mncvision">
+<programme start="20261220200000 +0000" stop="20261220210600 +0000" channel="SCTV HD.mncvision">
     <title>Sinema Dini Hari</title>
 </programme>
-<programme start="20261220210000 +0000" stop="20261220213000 +0000" channel="SCTV HD.mncvision">
-    <title>SCTV</title>
+<programme start="20261220210600 +0000" stop="20261220213000 +0000" channel="SCTV HD.mncvision">
+    <title>Indahnya Kebersamaan</title>
 </programme>
 <programme start="20261220213000 +0000" stop="20261220220000 +0000" channel="SCTV HD.mncvision">
-    <title>SCTV</title>
+    <title>Buser</title>
 </programme>
 <programme start="20261220220000 +0000" stop="20261220230000 +0000" channel="SCTV HD.mncvision">
-    <title>SCTV</title>
+    <title>Liputan 6 Pagi (L)</title>
 </programme>
-<programme start="20261220230000 +0000" stop="20261221000000 +0000" channel="SCTV HD.mncvision">
-    <title>SCTV</title>
+<programme start="20261220230000 +0000" stop="20261221001500 +0000" channel="SCTV HD.mncvision">
+    <title>Hot Shot</title>
 </programme>
-<programme start="20261221000000 +0000" stop="20261221013000 +0000" channel="SCTV HD.mncvision">
-    <title>SCTV</title>
+<programme start="20261221001500 +0000" stop="20261221011500 +0000" channel="SCTV HD.mncvision">
+    <title>Pop Up!</title>
 </programme>
-<programme start="20261221013000 +0000" stop="20261221030000 +0000" channel="SCTV HD.mncvision">
-    <title>SCTV</title>
+<programme start="20261221011500 +0000" stop="20261221030000 +0000" channel="SCTV HD.mncvision">
+    <title>Mermaid In Love</title>
 </programme>
 <programme start="20261221030000 +0000" stop="20261221050000 +0000" channel="SCTV HD.mncvision">
-    <title>SCTV</title>
+    <title>Duyung Magang Siap Jatuh Cinta</title>
 </programme>
 <programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="SCTV HD.mncvision">
-    <title>SCTV</title>
+    <title>Liputan 6 Siang (L)</title>
 </programme>
-<programme start="20261221053000 +0000" stop="20261221100000 +0000" channel="SCTV HD.mncvision">
-    <title>SCTV</title>
+<programme start="20261221053000 +0000" stop="20261221083000 +0000" channel="SCTV HD.mncvision">
+    <title>Samudra Cinta</title>
+</programme>
+<programme start="20261221083000 +0000" stop="20261221100000 +0000" channel="SCTV HD.mncvision">
+    <title>Orang Ketiga</title>
 </programme>
 <programme start="20261221100000 +0000" stop="20261221111500 +0000" channel="SCTV HD.mncvision">
-    <title>SCTV</title>
+    <title>Cinta Seluas Samudra</title>
 </programme>
 <programme start="20261221111500 +0000" stop="20261221130000 +0000" channel="SCTV HD.mncvision">
-    <title>SCTV</title>
+    <title>Cahaya Bidadari</title>
 </programme>
 <programme start="20261221130000 +0000" stop="20261221143000 +0000" channel="SCTV HD.mncvision">
-    <title>SCTV</title>
+    <title>Wajah Cinta Yang Lain</title>
 </programme>
 <programme start="20261221143000 +0000" stop="20261221160000 +0000" channel="SCTV HD.mncvision">
-    <title>SCTV</title>
+    <title>Kesetiaan</title>
 </programme>
 <programme start="20261221160000 +0000" stop="20261221163000 +0000" channel="SCTV HD.mncvision">
-    <title>SCTV</title>
+    <title>The Sexy Doctor Is Mine</title>
 </programme>
 <programme start="20261220170000 +0000" stop="20261220173000 +0000" channel="Sindo News TV.mncvision">
     <title>OMG</title>

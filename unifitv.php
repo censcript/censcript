@@ -12673,7 +12673,7 @@
     <category lang="en">News</category>
   </programme>
   <programme start="20261220170300 +0000" stop="20261220173300 +0000" channel="aljazeera.unifitv">
-    <title lang="en">NEWS 30min: Lives in</title>
+    <title lang="en">NEWS 30min: Lives in Focus</title>
     <desc lang="en">A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.</desc>
     <category lang="en">News</category>
   </programme>
@@ -12689,21 +12689,14 @@
     <desc lang="en">Latest news and in-depth analysis from around the world.</desc>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261220190300 +0000" stop="20261220193300 +0000" channel="aljazeera.unifitv">
+  <programme start="20261220190300 +0000" stop="20261220200300 +0000" channel="aljazeera.unifitv">
     <title lang="en">News Live</title>
     <desc lang="en">Up-to-date news and analysis from around the world.</desc>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261220193300 +0000" stop="20261220200300 +0000" channel="aljazeera.unifitv">
-    <title lang="en">Talk to Al Jazeera</title>
-    <desc lang="en">One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.</desc>
-    <category lang="en">News</category>
-    <episode-num system="xmltv_ns">0.510.</episode-num>
-    <episode-num system="onscreen">S1E511</episode-num>
-  </programme>
   <programme start="20261220200300 +0000" stop="20261220210300 +0000" channel="aljazeera.unifitv">
-    <title lang="en">A Very British Way of Torture</title>
-    <desc lang="en">The shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s.</desc>
+    <title lang="en">Al Jazeera Investigation</title>
+    <desc lang="en">Al Jazeera exposes atrocities committed against the Rohingya ethnic minority group during Myanmar's civil war.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261220210300 +0000" stop="20261220220300 +0000" channel="aljazeera.unifitv">
@@ -12755,7 +12748,7 @@
   </programme>
   <programme start="20261221033300 +0000" stop="20261221040300 +0000" channel="aljazeera.unifitv">
     <title lang="en">The Bottom Line</title>
-    <desc lang="en">Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.</desc>
+    <desc lang="en">Political scientist Vali Nasr argues that U.S. President Trump's policy of downplaying the conflict with Iran is not working.</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.50.</episode-num>
     <episode-num system="onscreen">S1E51</episode-num>
@@ -12767,7 +12760,7 @@
   </programme>
   <programme start="20261221043300 +0000" stop="20261221050300 +0000" channel="aljazeera.unifitv">
     <title lang="en">The Listening Post</title>
-    <desc lang="en">What is being reported by world media and how? Richard Gizbert guides you through the global news maze.</desc>
+    <desc lang="en">Israel's new government tries to rehabilitate its image as violence against Palestinians continues. Plus, dismantling South Africa's "white genocide" narrative.</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.46.</episode-num>
     <episode-num system="onscreen">S1E47</episode-num>
@@ -12791,7 +12784,7 @@
   </programme>
   <programme start="20261221063300 +0000" stop="20261221070300 +0000" channel="aljazeera.unifitv">
     <title lang="en">101 East</title>
-    <desc lang="en">101 East reports on the people and events shaping the Asia Pacific region. .</desc>
+    <desc lang="en">Every day, more than one billion Indians eat food that could be making them sick. 101 East investigates India's food safety crisis.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261221070300 +0000" stop="20261221080300 +0000" channel="aljazeera.unifitv">
@@ -12806,10 +12799,8 @@
   </programme>
   <programme start="20261221083300 +0000" stop="20261221090300 +0000" channel="aljazeera.unifitv">
     <title lang="en">Talk to Al Jazeera</title>
-    <desc lang="en">One-on-one conversations with global leaders, icons, influencers and alternative voices shaping our times.</desc>
+    <desc lang="en">NATO's Military chief says the alliance is investing in filling gaps as the U.S. scales down its commitments.</desc>
     <category lang="en">News</category>
-    <episode-num system="xmltv_ns">0.511.</episode-num>
-    <episode-num system="onscreen">S1E512</episode-num>
   </programme>
   <programme start="20261221090300 +0000" stop="20261221093300 +0000" channel="aljazeera.unifitv">
     <title lang="en">News Live</title>
@@ -12839,8 +12830,8 @@
     <episode-num system="onscreen">S1E1534</episode-num>
   </programme>
   <programme start="20261221120300 +0000" stop="20261221130300 +0000" channel="aljazeera.unifitv">
-    <title lang="en">A Very British Way of Torture</title>
-    <desc lang="en">The shocking story of how Britain secretly used torture in its war against the Kenyan anti-colonialist Mau Mau movement in the 1950s.</desc>
+    <title lang="en">Al Jazeera Investigation</title>
+    <desc lang="en">Al Jazeera exposes atrocities committed against the Rohingya ethnic minority group during Myanmar's civil war.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261221130300 +0000" stop="20261221140300 +0000" channel="aljazeera.unifitv">
@@ -12855,7 +12846,7 @@
   </programme>
   <programme start="20261221143300 +0000" stop="20261221150300 +0000" channel="aljazeera.unifitv">
     <title lang="en">Counting the Cost</title>
-    <desc lang="en">Counting the Cost provides background to the economics stories that shape our world and impact the lives of ordinary people.</desc>
+    <desc lang="en">Are economic sanctions losing their power?</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.67.</episode-num>
     <episode-num system="onscreen">S1E68</episode-num>
@@ -15953,13 +15944,18 @@
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261221063000 +0000" stop="20261221070000 +0000" channel="beinsports3.unifitv">
-    <title lang="en">Epic Series - Wines2Whales Season Recap &amp; Season 2026 Preview</title>
+    <title lang="en">Epic Series - Swiss Epic Recap</title>
     <desc lang="en">The Epic Series is more than just racing - it's a battle against the elements, the competition, and more so - yourself. A global test of endurance, skill, and sheer willpower. Now, for the first time ever, Race the World takes you behind the scenes of the world's most iconic mountain bike stage races.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261221070000 +0000" stop="20261221080000 +0000" channel="beinsports3.unifitv">
+  <programme start="20261221070000 +0000" stop="20261221074000 +0000" channel="beinsports3.unifitv">
     <title lang="en">UEFA Women's Champions League Review - League Phase Review</title>
     <desc lang="en">Match highlights, interviews and key moments from the League Phase of the UEFA Women's Champions League.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261221074000 +0000" stop="20261221080000 +0000" channel="beinsports3.unifitv">
+    <title lang="en">MUTV All The Goals - Casemiro</title>
+    <desc lang="en">In this MUTV special, enjoy every goal from this United legend, from 1 yard tap-ins to 30 yard screamers and everything in between.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261221080000 +0000" stop="20261221081000 +0000" channel="beinsports3.unifitv">

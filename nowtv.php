@@ -1,24 +1,3 @@
-<programme start="20261221010000 +0000" stop="20261221020000 +0000" channel="Now Sports 4K 1.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221020000 +0000" stop="20261221030000 +0000" channel="Now Sports 4K 1.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="Now Sports 4K 1.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="Now Sports 4K 1.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="Now Sports 4K 1.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="Now Sports 4K 1.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221070000 +0000" stop="20261221080000 +0000" channel="Now Sports 4K 1.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
 <programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="Now Sports 4K 1.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
@@ -46,18 +25,6 @@
 <programme start="20261221160000 +0000" stop="20261221170000 +0000" channel="Now Sports 4K 1.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
-<programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="Now Sports 4K 2.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221020000 +0000" stop="20261221040000 +0000" channel="Now Sports 4K 2.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="Now Sports 4K 2.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221060000 +0000" stop="20261221080000 +0000" channel="Now Sports 4K 2.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
 <programme start="20261221080000 +0000" stop="20261221100000 +0000" channel="Now Sports 4K 2.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
@@ -71,18 +38,6 @@
     <title>Stay tuned for the next broadcast</title>
 </programme>
 <programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="Now Sports 4K 2.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221000000 +0000" stop="20261221020000 +0000" channel="Now Sports 4K 3.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221020000 +0000" stop="20261221040000 +0000" channel="Now Sports 4K 3.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221040000 +0000" stop="20261221060000 +0000" channel="Now Sports 4K 3.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221060000 +0000" stop="20261221080000 +0000" channel="Now Sports 4K 3.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
 <programme start="20261221080000 +0000" stop="20261221100000 +0000" channel="Now Sports 4K 3.nowtv">
@@ -99,45 +54,6 @@
 </programme>
 <programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="Now Sports 4K 3.nowtv">
     <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221010000 +0000" stop="20261221011500 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Online 26/27 E48</title>
-</programme>
-<programme start="20261221011500 +0000" stop="20261221013000 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Online 26/27 E48</title>
-</programme>
-<programme start="20261221013000 +0000" stop="20261221014500 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Online 26/27 E48</title>
-</programme>
-<programme start="20261221014500 +0000" stop="20261221020000 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Online 26/27 E48</title>
-</programme>
-<programme start="20261221020000 +0000" stop="20261221021500 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Online 26/27 E48</title>
-</programme>
-<programme start="20261221021500 +0000" stop="20261221023000 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Online 26/27 E48</title>
-</programme>
-<programme start="20261221023000 +0000" stop="20261221024500 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Online 26/27 E48</title>
-</programme>
-<programme start="20261221024500 +0000" stop="20261221030000 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Online 26/27 E48</title>
-</programme>
-<programme start="20261221030000 +0000" stop="20261221050000 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>Premier League 26/27 -Arsenal vs Manchester United</title>
-</programme>
-<programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Stories 26/27 -PREMIER LEAGUE HALL OF FAME</title>
-</programme>
-<programme start="20261221053000 +0000" stop="20261221054500 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Goals 26/27 -Week 14</title>
-</programme>
-<programme start="20261221054500 +0000" stop="20261221060000 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Goals 26/27 -Week 15</title>
-</programme>
-<programme start="20261221060000 +0000" stop="20261221080000 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>Premier League 26/27 -Nottingham Forest vs Everton</title>
 </programme>
 <programme start="20261221080000 +0000" stop="20261221100000 +0000" channel="Now Sports Premier League 1.nowtv">
     <title>Premier League 26/27 -Sunderland vs Crystal Palace</title>
@@ -166,12 +82,6 @@
 <programme start="20261221160000 +0000" stop="20261221180000 +0000" channel="Now Sports Premier League 1.nowtv">
     <title>Premier League 26/27 -Bournemouth vs Coventry City</title>
 </programme>
-<programme start="20261221000000 +0000" stop="20261221040000 +0000" channel="Now Sports Premier League 2.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221040000 +0000" stop="20261221080000 +0000" channel="Now Sports Premier League 2.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
 <programme start="20261221080000 +0000" stop="20261221120000 +0000" channel="Now Sports Premier League 2.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
@@ -181,12 +91,6 @@
 <programme start="20261221160000 +0000" stop="20261221200000 +0000" channel="Now Sports Premier League 2.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
-<programme start="20261221000000 +0000" stop="20261221040000 +0000" channel="Now Sports Premier League 3.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221040000 +0000" stop="20261221080000 +0000" channel="Now Sports Premier League 3.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
 <programme start="20261221080000 +0000" stop="20261221120000 +0000" channel="Now Sports Premier League 3.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
@@ -194,12 +98,6 @@
     <title>Stay tuned for the next broadcast</title>
 </programme>
 <programme start="20261221160000 +0000" stop="20261221200000 +0000" channel="Now Sports Premier League 3.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221000000 +0000" stop="20261221040000 +0000" channel="Now Sports Premier League 4.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261221040000 +0000" stop="20261221080000 +0000" channel="Now Sports Premier League 4.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
 <programme start="20261221080000 +0000" stop="20261221120000 +0000" channel="Now Sports Premier League 4.nowtv">

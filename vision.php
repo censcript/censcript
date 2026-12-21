@@ -509,301 +509,304 @@
 <title>Kuis Digoda (Digoyang Dangdut)</title>
 </programme>
 <programme start="20261220233000 +0000" stop="20261221003000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Spotlite</title>
 </programme>
 <programme start="20261221003000 +0000" stop="20261221013000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Selebrita Pagi</title>
 </programme>
-<programme start="20261221013000 +0000" stop="20261221021500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<programme start="20261221013000 +0000" stop="20261221023000 +0000" channel="Trans 7.vision">
+<title>FYP (For Your Pagi)</title>
 </programme>
-<programme start="20261221021500 +0000" stop="20261221031500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<programme start="20261221023000 +0000" stop="20261221031500 +0000" channel="Trans 7.vision">
+<title>Selebrita Heits</title>
 </programme>
 <programme start="20261221031500 +0000" stop="20261221041500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Big-Bang!</title>
 </programme>
 <programme start="20261221041500 +0000" stop="20261221050000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Enah Bikin Enak</title>
 </programme>
 <programme start="20261221050000 +0000" stop="20261221054500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Jejak Si Gundul</title>
 </programme>
 <programme start="20261221054500 +0000" stop="20261221063000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Bocah Petualang</title>
 </programme>
 <programme start="20261221063000 +0000" stop="20261221071500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Indonesiaku</title>
 </programme>
-<programme start="20261221071500 +0000" stop="20261221081500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<programme start="20261221071500 +0000" stop="20261221074500 +0000" channel="Trans 7.vision">
+<title>Redaksi</title>
+</programme>
+<programme start="20261221074500 +0000" stop="20261221081500 +0000" channel="Trans 7.vision">
+<title>Spotlite Anti Kudet</title>
 </programme>
 <programme start="20261221081500 +0000" stop="20261221090000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Rejeki Keliling</title>
 </programme>
 <programme start="20261221090000 +0000" stop="20261221100000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Makan Receh</title>
 </programme>
 <programme start="20261221100000 +0000" stop="20261221110000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Selebrita Update</title>
 </programme>
-<programme start="20261221110000 +0000" stop="20261221113000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<programme start="20261221110000 +0000" stop="20261221114500 +0000" channel="Trans 7.vision">
+<title>On The Spot</title>
 </programme>
-<programme start="20261221113000 +0000" stop="20261221121500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<programme start="20261221114500 +0000" stop="20261221121500 +0000" channel="Trans 7.vision">
+<title>Secret Story</title>
 </programme>
 <programme start="20261221121500 +0000" stop="20261221130000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>POV (Pasti Obrolan Viral)</title>
 </programme>
 <programme start="20261221130000 +0000" stop="20261221143000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Arisan</title>
 </programme>
 <programme start="20261221143000 +0000" stop="20261221154500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Lapor Pak!</title>
 </programme>
 <programme start="20261221154500 +0000" stop="20261221163000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>The Police</title>
 </programme>
-<programme start="20261221163000 +0000" stop="20261221183000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<programme start="20261221163000 +0000" stop="20261221171500 +0000" channel="Trans 7.vision">
+<title>Misteri Dunia</title>
+</programme>
+<programme start="20261221171500 +0000" stop="20261221174500 +0000" channel="Trans 7.vision">
+<title>Redaksi Malam</title>
+</programme>
+<programme start="20261221174500 +0000" stop="20261221183000 +0000" channel="Trans 7.vision">
+<title>Sport7</title>
 </programme>
 <programme start="20261221183000 +0000" stop="20261221190000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Best Fishing</title>
 </programme>
-<programme start="20261221190000 +0000" stop="20261221191500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<programme start="20261221190000 +0000" stop="20261221193000 +0000" channel="Trans 7.vision">
+<title>Best Fishing</title>
 </programme>
-<programme start="20261221191500 +0000" stop="20261221194500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
-</programme>
-<programme start="20261221194500 +0000" stop="20261221201500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<programme start="20261221193000 +0000" stop="20261221201500 +0000" channel="Trans 7.vision">
+<title>Super Tawa</title>
 </programme>
 <programme start="20261221201500 +0000" stop="20261221210000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>LOL ComediHa!</title>
 </programme>
 <programme start="20261221210000 +0000" stop="20261221214500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>LOL</title>
 </programme>
 <programme start="20261221214500 +0000" stop="20261221223000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Big-Bang!</title>
 </programme>
 <programme start="20261221223000 +0000" stop="20261221233000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Redaksi Pagi</title>
 </programme>
 <programme start="20261221233000 +0000" stop="20261222003000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Spotlite</title>
 </programme>
 <programme start="20261222003000 +0000" stop="20261222013000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Selebrita Pagi</title>
 </programme>
-<programme start="20261222013000 +0000" stop="20261222021500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<programme start="20261222013000 +0000" stop="20261222023000 +0000" channel="Trans 7.vision">
+<title>FYP (For Your Pagi)</title>
 </programme>
-<programme start="20261222021500 +0000" stop="20261222031500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<programme start="20261222023000 +0000" stop="20261222031500 +0000" channel="Trans 7.vision">
+<title>Selebrita Heits</title>
 </programme>
 <programme start="20261222031500 +0000" stop="20261222041500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Big-Bang!</title>
 </programme>
 <programme start="20261222041500 +0000" stop="20261222050000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Enah Bikin Enak</title>
 </programme>
 <programme start="20261222050000 +0000" stop="20261222054500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Jejak Si Gundul</title>
 </programme>
 <programme start="20261222054500 +0000" stop="20261222063000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Bocah Petualang</title>
 </programme>
 <programme start="20261222063000 +0000" stop="20261222071500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Indonesiaku</title>
 </programme>
-<programme start="20261222071500 +0000" stop="20261222081500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<programme start="20261222071500 +0000" stop="20261222074500 +0000" channel="Trans 7.vision">
+<title>Redaksi</title>
+</programme>
+<programme start="20261222074500 +0000" stop="20261222081500 +0000" channel="Trans 7.vision">
+<title>Spotlite Anti Kudet</title>
 </programme>
 <programme start="20261222081500 +0000" stop="20261222090000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Rejeki Keliling</title>
 </programme>
 <programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Makan Receh</title>
 </programme>
 <programme start="20261222100000 +0000" stop="20261222110000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<title>Selebrita Update</title>
 </programme>
-<programme start="20261222110000 +0000" stop="20261222113000 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<programme start="20261222110000 +0000" stop="20261222114500 +0000" channel="Trans 7.vision">
+<title>On The Spot</title>
 </programme>
-<programme start="20261222113000 +0000" stop="20261222121500 +0000" channel="Trans 7.vision">
-<title>Trans7</title>
+<programme start="20261222114500 +0000" stop="20261222121500 +0000" channel="Trans 7.vision">
+<title>Secret Story</title>
 </programme>
 <programme start="20261220230000 +0000" stop="20261221023000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<title>Radha Mohan</title>
 </programme>
 <programme start="20261221023000 +0000" stop="20261221060000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<title>Dil To Pagal Hai</title>
 </programme>
-<programme start="20261221060000 +0000" stop="20261221073000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="ANTV.vision">
+<title>Mannat</title>
 </programme>
-<programme start="20261221073000 +0000" stop="20261221093000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261221070000 +0000" stop="20261221083000 +0000" channel="ANTV.vision">
+<title>Jhanak</title>
 </programme>
-<programme start="20261221093000 +0000" stop="20261221104500 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261221083000 +0000" stop="20261221101500 +0000" channel="ANTV.vision">
+<title>Sayali</title>
 </programme>
-<programme start="20261221104500 +0000" stop="20261221131500 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261221101500 +0000" stop="20261221121500 +0000" channel="ANTV.vision">
+<title>Saur Sepuh 1: Satria Madangkara</title>
 </programme>
-<programme start="20261221131500 +0000" stop="20261221150000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261221121500 +0000" stop="20261221131500 +0000" channel="ANTV.vision">
+<title>Pursuit Of Jade</title>
 </programme>
-<programme start="20261221150000 +0000" stop="20261221170000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261221131500 +0000" stop="20261221143000 +0000" channel="ANTV.vision">
+<title>Ratu Sakti Calon Arang</title>
 </programme>
-<programme start="20261221170000 +0000" stop="20261221183000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261221143000 +0000" stop="20261221163000 +0000" channel="ANTV.vision">
+<title>Insidious: Chapter 2</title>
 </programme>
-<programme start="20261221183000 +0000" stop="20261221193000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261221163000 +0000" stop="20261221180000 +0000" channel="ANTV.vision">
+<title>Tumbal Jangkung</title>
 </programme>
-<programme start="20261221193000 +0000" stop="20261221210000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261221180000 +0000" stop="20261221193000 +0000" channel="ANTV.vision">
+<title>Garis Tangan</title>
 </programme>
-<programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261221193000 +0000" stop="20261221203000 +0000" channel="ANTV.vision">
+<title>Karma</title>
 </programme>
-<programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261221203000 +0000" stop="20261221213000 +0000" channel="ANTV.vision">
+<title>Bikin Mewek</title>
 </programme>
-<programme start="20261221230000 +0000" stop="20261222003000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261221213000 +0000" stop="20261221230000 +0000" channel="ANTV.vision">
+<title>Hati Ke Hati Bersama Mamah...</title>
 </programme>
-<programme start="20261222003000 +0000" stop="20261222030000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261221230000 +0000" stop="20261222023000 +0000" channel="ANTV.vision">
+<title>Radha Mohan</title>
 </programme>
-<programme start="20261222030000 +0000" stop="20261222060000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261222023000 +0000" stop="20261222060000 +0000" channel="ANTV.vision">
+<title>Jab Harry Met Sejal</title>
 </programme>
-<programme start="20261222060000 +0000" stop="20261222073000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="ANTV.vision">
+<title>Mannat</title>
 </programme>
-<programme start="20261222073000 +0000" stop="20261222093000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261222070000 +0000" stop="20261222083000 +0000" channel="ANTV.vision">
+<title>Jhanak</title>
 </programme>
-<programme start="20261222093000 +0000" stop="20261222104500 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261222083000 +0000" stop="20261222101500 +0000" channel="ANTV.vision">
+<title>Sayali</title>
 </programme>
-<programme start="20261222104500 +0000" stop="20261222131500 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261222101500 +0000" stop="20261222121500 +0000" channel="ANTV.vision">
+<title>Saur Sepuh 2</title>
 </programme>
-<programme start="20261221000000 +0000" stop="20261221003000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261220233000 +0000" stop="20261221020000 +0000" channel="RTV.vision">
+<title>SpongeBob SquarePants</title>
 </programme>
-<programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261221020000 +0000" stop="20261221023000 +0000" channel="RTV.vision">
+<title>Lego City No Limits Max</title>
 </programme>
-<programme start="20261221010000 +0000" stop="20261221013000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261221023000 +0000" stop="20261221040000 +0000" channel="RTV.vision">
+<title>Special Lego The Movie</title>
 </programme>
-<programme start="20261221013000 +0000" stop="20261221020000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="RTV.vision">
+<title>Blox Buster</title>
 </programme>
-<programme start="20261221020000 +0000" stop="20261221033000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261221050000 +0000" stop="20261221053000 +0000" channel="RTV.vision">
+<title>Tawa Satwa</title>
 </programme>
-<programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261221053000 +0000" stop="20261221083000 +0000" channel="RTV.vision">
+<title>SpongeBob SquarePants</title>
 </programme>
-<programme start="20261221040000 +0000" stop="20261221053000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="RTV.vision">
+<title>BoBoiBoy Galaxy</title>
 </programme>
-<programme start="20261221053000 +0000" stop="20261221073000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261221090000 +0000" stop="20261221093000 +0000" channel="RTV.vision">
+<title>Go Go Dino Guardians</title>
 </programme>
-<programme start="20261221073000 +0000" stop="20261221090000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261221093000 +0000" stop="20261221103000 +0000" channel="RTV.vision">
+<title>Bread Barbershop</title>
 </programme>
-<programme start="20261221090000 +0000" stop="20261221100000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261221103000 +0000" stop="20261221113000 +0000" channel="RTV.vision">
+<title>Adit Sopo Jarwo</title>
 </programme>
-<programme start="20261221100000 +0000" stop="20261221120000 +0000" channel="RTV.vision">
-<title>RTV</title>
-</programme>
-<programme start="20261221120000 +0000" stop="20261221133000 +0000" channel="RTV.vision">
-<title>RTV</title>
-</programme>
-<programme start="20261221133000 +0000" stop="20261221143000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261221113000 +0000" stop="20261221143000 +0000" channel="RTV.vision">
+<title>SpongeBob SquarePants</title>
 </programme>
 <programme start="20261221143000 +0000" stop="20261221150000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<title>BOBA (Bombastis Banget)</title>
 </programme>
 <programme start="20261221150000 +0000" stop="20261221153000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<title>Blox Buster Action</title>
 </programme>
 <programme start="20261221153000 +0000" stop="20261221160000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<title>Lensa Indonesia Malam</title>
 </programme>
-<programme start="20261221160000 +0000" stop="20261221170000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261221160000 +0000" stop="20261221163000 +0000" channel="RTV.vision">
+<title>Ijin, Ndan!</title>
 </programme>
-<programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261221163000 +0000" stop="20261221170000 +0000" channel="RTV.vision">
+<title>BOBA (Bombastis Banget)</title>
+</programme>
+<programme start="20261221170000 +0000" stop="20261221173000 +0000" channel="RTV.vision">
+<title>BOBA (Bombastis Banget)</title>
+</programme>
+<programme start="20261221173000 +0000" stop="20261221180000 +0000" channel="RTV.vision">
+<title>KOKOM (Kompilasi Komedi)</title>
 </programme>
 <programme start="20261221180000 +0000" stop="20261221183000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<title>Cahaya Bagi Negeri</title>
 </programme>
 <programme start="20261221183000 +0000" stop="20261221200000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<title>Movinesia</title>
 </programme>
 <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<title>Ustadz On The Road</title>
 </programme>
 <programme start="20261221203000 +0000" stop="20261221213000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<title>Robocar Poli</title>
 </programme>
-<programme start="20261221213000 +0000" stop="20261221220000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261221213000 +0000" stop="20261221233000 +0000" channel="RTV.vision">
+<title>Bread Barbershop</title>
 </programme>
-<programme start="20261221220000 +0000" stop="20261221233000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261221233000 +0000" stop="20261222020000 +0000" channel="RTV.vision">
+<title>SpongeBob SquarePants</title>
 </programme>
-<programme start="20261221233000 +0000" stop="20261222000000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261222020000 +0000" stop="20261222023000 +0000" channel="RTV.vision">
+<title>Lego City No Limits</title>
 </programme>
-<programme start="20261222000000 +0000" stop="20261222003000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261222023000 +0000" stop="20261222040000 +0000" channel="RTV.vision">
+<title>Lego Jurassic World The Movie</title>
 </programme>
-<programme start="20261222003000 +0000" stop="20261222010000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="RTV.vision">
+<title>Blox Buster</title>
 </programme>
-<programme start="20261222010000 +0000" stop="20261222013000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261222050000 +0000" stop="20261222053000 +0000" channel="RTV.vision">
+<title>Tawa Satwa</title>
 </programme>
-<programme start="20261222013000 +0000" stop="20261222020000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261222053000 +0000" stop="20261222083000 +0000" channel="RTV.vision">
+<title>SpongeBob SquarePants</title>
 </programme>
-<programme start="20261222020000 +0000" stop="20261222033000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261222083000 +0000" stop="20261222090000 +0000" channel="RTV.vision">
+<title>BoBoiBoy Galaxy</title>
 </programme>
-<programme start="20261222033000 +0000" stop="20261222040000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261222090000 +0000" stop="20261222093000 +0000" channel="RTV.vision">
+<title>Go Go Dino Guardians</title>
 </programme>
-<programme start="20261222040000 +0000" stop="20261222053000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261222093000 +0000" stop="20261222103000 +0000" channel="RTV.vision">
+<title>Bread Barbershop</title>
 </programme>
-<programme start="20261222053000 +0000" stop="20261222073000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261222103000 +0000" stop="20261222113000 +0000" channel="RTV.vision">
+<title>Adit Sopo Jarwo</title>
 </programme>
-<programme start="20261222073000 +0000" stop="20261222090000 +0000" channel="RTV.vision">
-<title>RTV</title>
-</programme>
-<programme start="20261222090000 +0000" stop="20261222100000 +0000" channel="RTV.vision">
-<title>RTV</title>
-</programme>
-<programme start="20261222100000 +0000" stop="20261222120000 +0000" channel="RTV.vision">
-<title>RTV</title>
+<programme start="20261222113000 +0000" stop="20261222143000 +0000" channel="RTV.vision">
+<title>SpongeBob SquarePants</title>
 </programme>
 <programme start="20261220233000 +0000" stop="20261221010000 +0000" channel="TVOne.vision">
 <title>Apa Kabar Indonesia Pagi</title>
@@ -918,9 +921,6 @@
 </programme>
 <programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="Kompas TV.vision">
 <title>Sapa Indonesia Siang</title>
-</programme>
-<programme start="20261221070000 +0000" stop="20261221073000 +0000" channel="Kompas TV.vision">
-<title>Zona Inspirasi</title>
 </programme>
 <programme start="20261221073000 +0000" stop="20261221080000 +0000" channel="Kompas TV.vision">
 <title>Jurnal Nusantara</title>
@@ -1358,143 +1358,143 @@
 <title>Metro TV</title>
 </programme>
 <programme start="20261220230300 +0000" stop="20261221003000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<title>Jalan Dakwah</title>
 </programme>
-<programme start="20261221003000 +0000" stop="20261221010000 +0000" channel="BTV.vision">
-<title>BTV</title>
-</programme>
-<programme start="20261221010000 +0000" stop="20261221010500 +0000" channel="BTV.vision">
-<title>BTV</title>
-</programme>
-<programme start="20261221010500 +0000" stop="20261221011500 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221003000 +0000" stop="20261221011500 +0000" channel="BTV.vision">
+<title>Pecah Telur</title>
 </programme>
 <programme start="20261221011500 +0000" stop="20261221014500 +0000" channel="BTV.vision">
-<title>BTV</title>
+<title>Kuyliner</title>
 </programme>
-<programme start="20261221014500 +0000" stop="20261221020000 +0000" channel="BTV.vision">
-<title>BTV</title>
-</programme>
-<programme start="20261221020000 +0000" stop="20261221020500 +0000" channel="BTV.vision">
-<title>BTV</title>
-</programme>
-<programme start="20261221020500 +0000" stop="20261221023000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221014500 +0000" stop="20261221023000 +0000" channel="BTV.vision">
+<title>Masak Ala Devina Hermawan</title>
 </programme>
 <programme start="20261221023000 +0000" stop="20261221030000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<title>Ketulusan Hati</title>
 </programme>
 <programme start="20261221030000 +0000" stop="20261221033000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<title>Jendela Nusantara</title>
 </programme>
 <programme start="20261221033000 +0000" stop="20261221040000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<title>Indonesia Update Cerita Jakarta</title>
 </programme>
 <programme start="20261221040000 +0000" stop="20261221050000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<title>Jendela Dunia</title>
 </programme>
-<programme start="20261221050000 +0000" stop="20261221050500 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221050000 +0000" stop="20261221070000 +0000" channel="BTV.vision">
+<title>Berita Satu Siang (L)</title>
 </programme>
-<programme start="20261221050500 +0000" stop="20261221053000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221070000 +0000" stop="20261221080000 +0000" channel="BTV.vision">
+<title>Jalan Dakwah</title>
 </programme>
-<programme start="20261221053000 +0000" stop="20261221063000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="BTV.vision">
+<title>Ruang Tengah</title>
 </programme>
-<programme start="20261221063000 +0000" stop="20261221073000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221090000 +0000" stop="20261221110000 +0000" channel="BTV.vision">
+<title>Berita Satu Utama</title>
 </programme>
-<programme start="20261221073000 +0000" stop="20261221080000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221110000 +0000" stop="20261221120000 +0000" channel="BTV.vision">
+<title>Berita Satu Malam</title>
 </programme>
-<programme start="20261221080000 +0000" stop="20261221083000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221120000 +0000" stop="20261221140000 +0000" channel="BTV.vision">
+<title>Energi Mineral Forum</title>
 </programme>
-<programme start="20261221083000 +0000" stop="20261221090000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221140000 +0000" stop="20261221144500 +0000" channel="BTV.vision">
+<title>Berita Satu Utama</title>
 </programme>
-<programme start="20261221090000 +0000" stop="20261221090500 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221144500 +0000" stop="20261221153000 +0000" channel="BTV.vision">
+<title>Berita Satu Malam</title>
 </programme>
-<programme start="20261221090500 +0000" stop="20261221100000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221153000 +0000" stop="20261221163000 +0000" channel="BTV.vision">
+<title>Mitos Tengah Malam</title>
 </programme>
-<programme start="20261221100000 +0000" stop="20261221103000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221163000 +0000" stop="20261221173000 +0000" channel="BTV.vision">
+<title>Supercar Championship</title>
 </programme>
-<programme start="20261221103000 +0000" stop="20261221120000 +0000" channel="BTV.vision">
-<title>BTV</title>
-</programme>
-<programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="BTV.vision">
-<title>BTV</title>
-</programme>
-<programme start="20261221130000 +0000" stop="20261221143000 +0000" channel="BTV.vision">
-<title>BTV</title>
-</programme>
-<programme start="20261221143000 +0000" stop="20261221150000 +0000" channel="BTV.vision">
-<title>BTV</title>
-</programme>
-<programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="BTV.vision">
-<title>BTV</title>
-</programme>
-<programme start="20261221160000 +0000" stop="20261221170000 +0000" channel="BTV.vision">
-<title>BTV</title>
-</programme>
-<programme start="20261221170000 +0000" stop="20261221182700 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221173000 +0000" stop="20261221182700 +0000" channel="BTV.vision">
+<title>TCR World Tour</title>
 </programme>
 <programme start="20261221182700 +0000" stop="20261221183000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<title>Tanah Airku</title>
 </programme>
 <programme start="20261221183000 +0000" stop="20261221190000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<title>Jendela Dunia</title>
 </programme>
 <programme start="20261221190000 +0000" stop="20261221193000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<title>Saksi Mata</title>
 </programme>
 <programme start="20261221193000 +0000" stop="20261221200000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<title>Indonesia Update: Ekspos</title>
 </programme>
-<programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="BTV.vision">
+<title>Berita Satu Malam</title>
 </programme>
-<programme start="20261221203000 +0000" stop="20261221210000 +0000" channel="BTV.vision">
-<title>BTV</title>
-</programme>
-<programme start="20261221210000 +0000" stop="20261221213000 +0000" channel="BTV.vision">
-<title>BTV</title>
-</programme>
-<programme start="20261221213000 +0000" stop="20261221220000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="BTV.vision">
+<title>Berita Satu Utama</title>
 </programme>
 <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<title>Berita Satu Pagi</title>
 </programme>
 <programme start="20261221230000 +0000" stop="20261221230300 +0000" channel="BTV.vision">
-<title>BTV</title>
+<title>Indonesia Raya</title>
 </programme>
 <programme start="20261221230300 +0000" stop="20261222003000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<title>Jalan Dakwah</title>
 </programme>
-<programme start="20261222003000 +0000" stop="20261222010000 +0000" channel="BTV.vision">
-<title>BTV</title>
-</programme>
-<programme start="20261222010000 +0000" stop="20261222010500 +0000" channel="BTV.vision">
-<title>BTV</title>
-</programme>
-<programme start="20261222010500 +0000" stop="20261222011500 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261222003000 +0000" stop="20261222011500 +0000" channel="BTV.vision">
+<title>Pecah Telur</title>
 </programme>
 <programme start="20261222011500 +0000" stop="20261222014500 +0000" channel="BTV.vision">
-<title>BTV</title>
+<title>Kuyliner</title>
 </programme>
-<programme start="20261222014500 +0000" stop="20261222020000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261222014500 +0000" stop="20261222023000 +0000" channel="BTV.vision">
+<title>Masak Ala Devina Hermawan</title>
 </programme>
-<programme start="20261222020000 +0000" stop="20261222020500 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261222023000 +0000" stop="20261222030000 +0000" channel="BTV.vision">
+<title>Ketulusan Hati</title>
 </programme>
-<programme start="20261222020500 +0000" stop="20261222023000 +0000" channel="BTV.vision">
-<title>BTV</title>
+<programme start="20261222030000 +0000" stop="20261222033000 +0000" channel="BTV.vision">
+<title>Jendela Nusantara</title>
+</programme>
+<programme start="20261222033000 +0000" stop="20261222040000 +0000" channel="BTV.vision">
+<title>Indonesia Update Cerita IDN</title>
+</programme>
+<programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="BTV.vision">
+<title>Jendela Dunia</title>
+</programme>
+<programme start="20261222050000 +0000" stop="20261222070000 +0000" channel="BTV.vision">
+<title>Berita Satu Siang (L)</title>
+</programme>
+<programme start="20261222070000 +0000" stop="20261222080000 +0000" channel="BTV.vision">
+<title>Jalan Dakwah</title>
+</programme>
+<programme start="20261222080000 +0000" stop="20261222090000 +0000" channel="BTV.vision">
+<title>Ruang Tengah</title>
+</programme>
+<programme start="20261222090000 +0000" stop="20261222110000 +0000" channel="BTV.vision">
+<title>Berita Satu Utama</title>
+</programme>
+<programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="BTV.vision">
+<title>Berita Satu Malam</title>
+</programme>
+<programme start="20261220230000 +0000" stop="20261221010000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261221010000 +0000" stop="20261221030000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261221030000 +0000" stop="20261221050000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261221050000 +0000" stop="20261221070000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261221070000 +0000" stop="20261221090000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261221090000 +0000" stop="20261221110000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261221110000 +0000" stop="20261221130000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
 </programme>
