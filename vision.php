@@ -628,9 +628,6 @@
 <programme start="20261222121500 +0000" stop="20261222131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
 </programme>
-<programme start="20261222163000 +0000" stop="20261222180000 +0000" channel="ANTV.vision">
-<title>I Love Maria</title>
-</programme>
 <programme start="20261222180000 +0000" stop="20261222193000 +0000" channel="ANTV.vision">
 <title>Garis Tangan</title>
 </programme>
@@ -1496,5 +1493,8 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261222130000 +0000" stop="20261222133000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>
