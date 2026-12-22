@@ -4165,8 +4165,14 @@
 <programme start="20261222133000 +0000" stop="20261222140000 +0000" channel="MUTV.virginmediatv">
     <title>The Official United Podcast - Inside Carrington - Patrick Dorgu</title>
 </programme>
-<programme start="20261222140000 +0000" stop="20261222160000 +0000" channel="MUTV.virginmediatv">
-    <title>Premier League - Arsenal v Manchester United</title>
+<programme start="20261222140000 +0000" stop="20261222143000 +0000" channel="MUTV.virginmediatv">
+    <title>Premier League Highlights - Arsenal v Manchester United</title>
+</programme>
+<programme start="20261222143000 +0000" stop="20261222150000 +0000" channel="MUTV.virginmediatv">
+    <title>FA Women&#039;s League Cup - Highlights: Newcastle United v Manchester United</title>
+</programme>
+<programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="MUTV.virginmediatv">
+    <title>All the Goals - Andy Cole</title>
 </programme>
 <programme start="20261222160000 +0000" stop="20261222180500 +0000" channel="MUTV.virginmediatv">
     <title>Under 18 Premier League - Manchester United U18 v Leicester City U18</title>

@@ -3475,7 +3475,14 @@
     <episode-num system="xmltv_ns">3.6.</episode-num>
     <episode-num system="onscreen">S4E7</episode-num>
   </programme>
-  <programme start="20261222021500 +0000" stop="20261222040500 +0000" channel="tvnhd.unifitv">
+  <programme start="20261222021500 +0000" stop="20261222022500 +0000" channel="tvnhd.unifitv">
+    <title lang="en">You Can Cook With Sam Kim</title>
+    <desc lang="en">Star chef Sam Kim will teach you how to make all kinds of delicious dishes - from Italian pasta, Spanish food to desserts! Follow his easy recipes and enjoy cooking!</desc>
+    <category lang="en">Variety</category>
+    <episode-num system="xmltv_ns">0.2.</episode-num>
+    <episode-num system="onscreen">S1E3</episode-num>
+  </programme>
+  <programme start="20261222022500 +0000" stop="20261222040500 +0000" channel="tvnhd.unifitv">
     <title lang="en">Just Human Friends</title>
     <desc lang="en">A travel reality show following long-time celebrity friends on a relaxing getaway. Without strict itineraries, they showcase their authentic chemistry, revealing their genuine, enduring friendships.</desc>
     <category lang="en">Variety</category>
@@ -3538,7 +3545,7 @@
     <episode-num system="xmltv_ns">0.8.</episode-num>
     <episode-num system="onscreen">S1E9</episode-num>
   </programme>
-  <programme start="20261222143500 +0000" stop="20261222162500 +0000" channel="tvnhd.unifitv">
+  <programme start="20261222143500 +0000" stop="20261222161500 +0000" channel="tvnhd.unifitv">
     <title lang="en">Just Human Friends</title>
     <desc lang="en">A travel reality show following long-time celebrity friends on a relaxing getaway. Without strict itineraries, they showcase their authentic chemistry, revealing their genuine, enduring friendships.</desc>
     <category lang="en">Variety</category>
@@ -3562,7 +3569,7 @@
   </programme>
   <programme start="20261221163500 +0000" stop="20261221173500 +0000" channel="tvbjade.unifitv">
     <title lang="en">Remnants of Gold</title>
-    <desc lang="en">Adapted from Gu Long's wuxia novel Da Di Fei Ying, this historical adventure drama follows the sudden appearance of 300,000 taels of gold in the unforgiving Northwest desert during the early Ming Dynasty. Rumors claim anyone who seeks the treasure becomes a vengeful ghost, yet fortune hunters, an imperial guard investigator (Yin Fang), a conflicted deputy commissioner (Chen Kun), and a poison-immune woman seeking revenge for her slaughtered family (Xin Zhilei) all converge on the shifting sands—walking straight into a deadly conspiracy.</desc>
+    <desc lang="en">Adapted from Gu Long's wuxia novel Da Di Fei Ying, this historical adventure drama follows the sudden appearance of 300,000 taels of gold in the unforgiving Northwest desert during the early Ming Dynasty. Rumors claim anyone who seeks the treasure becomes a vengeful ghost, yet fortune hunters, an imperial guard investigator (Yin Fang), a conflicted deputy commissioner (Chen Kun), and a poison</desc>
     <category lang="en">Drama Series</category>
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <episode-num system="onscreen">S1E2</episode-num>
@@ -3714,7 +3721,7 @@
   </programme>
   <programme start="20261222063500 +0000" stop="20261222073500 +0000" channel="tvbjade.unifitv">
     <title lang="en">Remnants of Gold &amp; What's On Today</title>
-    <desc lang="en">Adapted from Gu Long's wuxia novel Da Di Fei Ying, this historical adventure drama follows the sudden appearance of 300,000 taels of gold in the unforgiving Northwest desert during the early Ming Dynasty. Rumors claim anyone who seeks the treasure becomes a vengeful ghost, yet fortune hunters, an imperial guard investigator (Yin Fang), a conflicted deputy commissioner (Chen Kun), and a poison-immune woman seeking revenge for her slaughtered family (Xin Zhilei) all converge on the shifting sands—walking straight into a deadly conspiracy.</desc>
+    <desc lang="en">Adapted from Gu Long's wuxia novel Da Di Fei Ying, this historical adventure drama follows the sudden appearance of 300,000 taels of gold in the unforgiving Northwest desert during the early Ming Dynasty. Rumors claim anyone who seeks the treasure becomes a vengeful ghost, yet fortune hunters, an imperial guard investigator (Yin Fang), a conflicted deputy commissioner (Chen Kun), and a poison</desc>
     <category lang="en">Drama Series</category>
     <episode-num system="xmltv_ns">0.1.</episode-num>
     <episode-num system="onscreen">S1E2</episode-num>
@@ -3782,7 +3789,7 @@
   </programme>
   <programme start="20261222133500 +0000" stop="20261222143500 +0000" channel="tvbjade.unifitv">
     <title lang="en">Remnants of Gold</title>
-    <desc lang="en">Adapted from Gu Long's wuxia novel Da Di Fei Ying, this historical adventure drama follows the sudden appearance of 300,000 taels of gold in the unforgiving Northwest desert during the early Ming Dynasty. Rumors claim anyone who seeks the treasure becomes a vengeful ghost, yet fortune hunters, an imperial guard investigator (Yin Fang), a conflicted deputy commissioner (Chen Kun), and a poison-immune woman seeking revenge for her slaughtered family (Xin Zhilei) all converge on the shifting sands—walking straight into a deadly conspiracy.</desc>
+    <desc lang="en">Adapted from Gu Long's wuxia novel Da Di Fei Ying, this historical adventure drama follows the sudden appearance of 300,000 taels of gold in the unforgiving Northwest desert during the early Ming Dynasty. Rumors claim anyone who seeks the treasure becomes a vengeful ghost, yet fortune hunters, an imperial guard investigator (Yin Fang), a conflicted deputy commissioner (Chen Kun), and a poison</desc>
     <category lang="en">Drama Series</category>
     <episode-num system="xmltv_ns">0.2.</episode-num>
     <episode-num system="onscreen">S1E3</episode-num>
@@ -15866,9 +15873,19 @@
     <desc lang="en">The UEFA Champions League is Europe's premier annual club football tournament, where the continent's elite teams compete to be crowned the ultimate champions of European football.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="beinsports3.unifitv">
+  <programme start="20261222110000 +0000" stop="20261222114000 +0000" channel="beinsports3.unifitv">
     <title lang="en">UEFA Women's Champions League Review - League Phase Review</title>
     <desc lang="en">Match highlights, interviews and key moments from the League Phase of the UEFA Women's Champions League.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222114000 +0000" stop="20261222115000 +0000" channel="beinsports3.unifitv">
+    <title lang="en">UCL - Arsenal vs Man Utd (2008/09)</title>
+    <desc lang="en">Take a walk back in time and relive some of the most dramatic and remarkable moments in the UEFA Champions League</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261222115000 +0000" stop="20261222120000 +0000" channel="beinsports3.unifitv">
+    <title lang="en">UCL - Anderlecht vs PSG (2013/14)</title>
+    <desc lang="en">Take a walk back in time and relive some of the most dramatic and remarkable moments in the UEFA Champions League</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261222120000 +0000" stop="20261222123000 +0000" channel="beinsports3.unifitv">

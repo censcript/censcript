@@ -29,37 +29,34 @@
 <title>Terikat Takdir (Bhootu)</title>
 </programme>
 <programme start="20261222170000 +0000" stop="20261222190000 +0000" channel="RCTI.vision">
-<title>RCTI</title>
+<title>Jangan Bercerai Bunda</title>
 </programme>
 <programme start="20261222190000 +0000" stop="20261222210000 +0000" channel="RCTI.vision">
-<title>RCTI</title>
+<title>Roman Picisan</title>
 </programme>
 <programme start="20261222210000 +0000" stop="20261222221500 +0000" channel="RCTI.vision">
-<title>RCTI</title>
+<title>Roman Picisan</title>
 </programme>
 <programme start="20261222221500 +0000" stop="20261222224500 +0000" channel="RCTI.vision">
-<title>RCTI</title>
+<title>Seputar iNews</title>
 </programme>
-<programme start="20261222224500 +0000" stop="20261223000000 +0000" channel="RCTI.vision">
-<title>RCTI</title>
+<programme start="20261222224500 +0000" stop="20261223020000 +0000" channel="RCTI.vision">
+<title>Preman Pensiun Deui</title>
 </programme>
-<programme start="20261223000000 +0000" stop="20261223011500 +0000" channel="RCTI.vision">
-<title>RCTI</title>
-</programme>
-<programme start="20261223011500 +0000" stop="20261223031500 +0000" channel="RCTI.vision">
-<title>RCTI</title>
+<programme start="20261223020000 +0000" stop="20261223031500 +0000" channel="RCTI.vision">
+<title>Terikat Janji Selamanya</title>
 </programme>
 <programme start="20261223031500 +0000" stop="20261223034500 +0000" channel="RCTI.vision">
-<title>RCTI</title>
+<title>Go Spot Ekslusif (RCTI)</title>
 </programme>
 <programme start="20261223034500 +0000" stop="20261223050000 +0000" channel="RCTI.vision">
-<title>RCTI</title>
+<title>Terikat Janji Selamanya</title>
 </programme>
 <programme start="20261223050000 +0000" stop="20261223103000 +0000" channel="RCTI.vision">
-<title>RCTI</title>
+<title>Ikatan Cinta Aldebaran &amp; Andin</title>
 </programme>
 <programme start="20261223103000 +0000" stop="20261223120000 +0000" channel="RCTI.vision">
-<title>RCTI</title>
+<title>Tertulis Untuk Kita (RCTI)</title>
 </programme>
 <programme start="20261221234500 +0000" stop="20261222004500 +0000" channel="MNCTV.vision">
 <title>Pada Zaman Dahulu</title>
@@ -619,9 +616,6 @@
 <programme start="20261221230000 +0000" stop="20261222023000 +0000" channel="ANTV.vision">
 <title>Radha Mohan</title>
 </programme>
-<programme start="20261222023000 +0000" stop="20261222060000 +0000" channel="ANTV.vision">
-<title>Jab Harry Met Sejal</title>
-</programme>
 <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="ANTV.vision">
 <title>Mannat</title>
 </programme>
@@ -681,9 +675,6 @@
 </programme>
 <programme start="20261222020000 +0000" stop="20261222023000 +0000" channel="RTV.vision">
 <title>Lego City No Limits</title>
-</programme>
-<programme start="20261222023000 +0000" stop="20261222040000 +0000" channel="RTV.vision">
-<title>Lego Jurassic World The Movie</title>
 </programme>
 <programme start="20261222040000 +0000" stop="20261222050000 +0000" channel="RTV.vision">
 <title>Blox Buster</title>
@@ -1496,5 +1487,14 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261222090000 +0000" stop="20261222090300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261222090300 +0000" stop="20261222093000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261222093000 +0000" stop="20261222100000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261222100000 +0000" stop="20261222100300 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>

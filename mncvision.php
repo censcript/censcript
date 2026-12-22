@@ -200,7 +200,7 @@
     <title>Witness: Nanny Nellie</title>
 </programme>
 <programme start="20261222130000 +0000" stop="20261222140000 +0000" channel="Al Jazeera English.mncvision">
-    <title>NewsHour: The World Now</title>
+    <title>NewsHour</title>
 </programme>
 <programme start="20261222140000 +0000" stop="20261222143000 +0000" channel="Al Jazeera English.mncvision">
     <title>News (L)</title>
@@ -209,7 +209,7 @@
     <title>The Listening Post</title>
 </programme>
 <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="Al Jazeera English.mncvision">
-    <title>NewsHour: The Wider Story</title>
+    <title>NewsHour</title>
 </programme>
 <programme start="20261222160000 +0000" stop="20261222163000 +0000" channel="Al Jazeera English.mncvision">
     <title>News (L)</title>
@@ -2939,10 +2939,10 @@
     <title>DW News Focus</title>
 </programme>
 <programme start="20261222031500 +0000" stop="20261222033000 +0000" channel="DW English.mncvision">
-    <title>Best Of DW-Online Content</title>
+    <title>Business</title>
 </programme>
 <programme start="20261222033000 +0000" stop="20261222040000 +0000" channel="DW English.mncvision">
-    <title>Close Up: The Current Affairs</title>
+    <title>Close Up: Pioneering Pizzeria</title>
 </programme>
 <programme start="20261222040000 +0000" stop="20261222040300 +0000" channel="DW English.mncvision">
     <title>DW News</title>
@@ -2966,10 +2966,10 @@
     <title>DW News Focus</title>
 </programme>
 <programme start="20261222061500 +0000" stop="20261222063000 +0000" channel="DW English.mncvision">
-    <title>Best Of DW-Online Content</title>
+    <title>Business</title>
 </programme>
 <programme start="20261222063000 +0000" stop="20261222070000 +0000" channel="DW English.mncvision">
-    <title>Best Of DW Podcasts</title>
+    <title>Under The Baobab</title>
 </programme>
 <programme start="20261222070000 +0000" stop="20261222070200 +0000" channel="DW English.mncvision">
     <title>DW News</title>
@@ -2978,22 +2978,22 @@
     <title>Focus On Europe: People</title>
 </programme>
 <programme start="20261222073000 +0000" stop="20261222080000 +0000" channel="DW English.mncvision">
-    <title>Tomorrow Today: The Science</title>
+    <title>Tough Call: Helsing Explained</title>
 </programme>
 <programme start="20261222080000 +0000" stop="20261222080200 +0000" channel="DW English.mncvision">
     <title>DW News</title>
 </programme>
-<programme start="20261222080200 +0000" stop="20261222083000 +0000" channel="DW English.mncvision">
-    <title>Global Us: What Connects Us All</title>
-</programme>
-<programme start="20261222083000 +0000" stop="20261222090000 +0000" channel="DW English.mncvision">
-    <title>Eco Africa: The Environment</title>
+<programme start="20261222080200 +0000" stop="20261222090000 +0000" channel="DW English.mncvision">
+    <title>DocFilm</title>
 </programme>
 <programme start="20261222090000 +0000" stop="20261222090200 +0000" channel="DW English.mncvision">
     <title>DW News</title>
 </programme>
-<programme start="20261222090200 +0000" stop="20261222093200 +0000" channel="DW English.mncvision">
+<programme start="20261222090200 +0000" stop="20261222091500 +0000" channel="DW English.mncvision">
     <title>DW News Focus</title>
+</programme>
+<programme start="20261222091500 +0000" stop="20261222094500 +0000" channel="DW English.mncvision">
+    <title>Close Up: Pioneering Pizzeria</title>
 </programme>
 <programme start="20261221173000 +0000" stop="20261221181500 +0000" channel="Entertainment.mncvision">
     <title>Cinta Berkalang Noda</title>
