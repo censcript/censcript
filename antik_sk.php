@@ -3838,31 +3838,31 @@
   <programme start="20261224225000 +0000" stop="20261224234500 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">Velmi křehké vztahy III (36)</title>
   </programme>
-  <programme start="20261223225000 +0000" stop="20261223233000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261223224000 +0000" stop="20261223232000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy, které šokovaly XXVI (12)</title>
   </programme>
-  <programme start="20261223233000 +0000" stop="20261224001000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261223232000 +0000" stop="20261224000000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy, které šokovaly XXVI (13)</title>
   </programme>
-  <programme start="20261224001000 +0000" stop="20261224005500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261224000000 +0000" stop="20261224004500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy, které šokovaly XXVI (10)</title>
   </programme>
-  <programme start="20261224005500 +0000" stop="20261224013500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261224004500 +0000" stop="20261224012500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy, které šokovaly XXVI (11)</title>
   </programme>
-  <programme start="20261224013500 +0000" stop="20261224021500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261224012500 +0000" stop="20261224020500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy, které šokovaly XXV (25)</title>
   </programme>
-  <programme start="20261224021500 +0000" stop="20261224030000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261224020500 +0000" stop="20261224024500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Vraždy, které šokovaly XXVI (1)</title>
   </programme>
-  <programme start="20261224030000 +0000" stop="20261224034000 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261224024500 +0000" stop="20261224034000 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Policie v akci</title>
   </programme>
-  <programme start="20261224034000 +0000" stop="20261224042500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261224034000 +0000" stop="20261224041500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Policie v akci</title>
   </programme>
-  <programme start="20261224042500 +0000" stop="20261224044500 +0000" channel="Prima Krimi SK.webtv.sk">
+  <programme start="20261224041500 +0000" stop="20261224044500 +0000" channel="Prima Krimi SK.webtv.sk">
     <title lang="id">Noční Praha</title>
   </programme>
   <programme start="20261224044500 +0000" stop="20261224050000 +0000" channel="Prima Krimi SK.webtv.sk">

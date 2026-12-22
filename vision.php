@@ -74,7 +74,7 @@
 <title>Seleb On News</title>
 </programme>
 <programme start="20261222061500 +0000" stop="20261222090000 +0000" channel="MNCTV.vision">
-<title>Upin dan Ipin (MNCTV)</title>
+<title>Upin &amp; Ipin</title>
 </programme>
 <programme start="20261222090000 +0000" stop="20261222103000 +0000" channel="MNCTV.vision">
 <title>Upin dan Ipin (MNCTV)</title>
@@ -122,7 +122,7 @@
 <title>Seleb On News</title>
 </programme>
 <programme start="20261223061500 +0000" stop="20261223090000 +0000" channel="MNCTV.vision">
-<title>Upin dan Ipin (MNCTV)</title>
+<title>Upin &amp; Ipin</title>
 </programme>
 <programme start="20261223090000 +0000" stop="20261223103000 +0000" channel="MNCTV.vision">
 <title>Upin dan Ipin (MNCTV)</title>
@@ -625,17 +625,8 @@
 <programme start="20261222083000 +0000" stop="20261222101500 +0000" channel="ANTV.vision">
 <title>Sayali</title>
 </programme>
-<programme start="20261222101500 +0000" stop="20261222121500 +0000" channel="ANTV.vision">
-<title>Saur Sepuh 2</title>
-</programme>
 <programme start="20261222121500 +0000" stop="20261222131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
-</programme>
-<programme start="20261222131500 +0000" stop="20261222143000 +0000" channel="ANTV.vision">
-<title>Malam Satu Syuro</title>
-</programme>
-<programme start="20261222143000 +0000" stop="20261222163000 +0000" channel="ANTV.vision">
-<title>Men In Black</title>
 </programme>
 <programme start="20261222163000 +0000" stop="20261222180000 +0000" channel="ANTV.vision">
 <title>I Love Maria</title>
@@ -903,9 +894,6 @@
 </programme>
 <programme start="20261222123000 +0000" stop="20261222133000 +0000" channel="Kompas TV.vision">
 <title>Berita Utama (Live)</title>
-</programme>
-<programme start="20261222133000 +0000" stop="20261222150000 +0000" channel="Kompas TV.vision">
-<title>Anugerah Srikandi Indonesia &#039;26</title>
 </programme>
 <programme start="20261222150000 +0000" stop="20261222160000 +0000" channel="Kompas TV.vision">
 <title>Kompas Malam</title>
@@ -1496,5 +1484,17 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261222100000 +0000" stop="20261222100300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261222100300 +0000" stop="20261222103000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261222103000 +0000" stop="20261222110000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261222110000 +0000" stop="20261222120000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261222120000 +0000" stop="20261222130000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>
