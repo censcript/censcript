@@ -2719,10 +2719,10 @@
   <programme start="20261225003100 +0000" stop="20261225010000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Vánoční strom republiky</title>
   </programme>
-  <programme start="20261225010000 +0000" stop="20261225015000 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261225010000 +0000" stop="20261225015100 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Buďte pozdraven, pane Jouda!</title>
   </programme>
-  <programme start="20261225015000 +0000" stop="20261225021500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261225015100 +0000" stop="20261225021500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Chalupa je hra</title>
   </programme>
   <programme start="20261225021500 +0000" stop="20261225023500 +0000" channel="ČT1.webtv.sk">
@@ -2782,10 +2782,10 @@
   <programme start="20261225190500 +0000" stop="20261225191000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Losování Sportky a Šance</title>
   </programme>
-  <programme start="20261225191000 +0000" stop="20261225204700 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261225191000 +0000" stop="20261225204600 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Anděl Páně 2</title>
   </programme>
-  <programme start="20261225204700 +0000" stop="20261225222200 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261225204600 +0000" stop="20261225222200 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Na samotě u lesa</title>
   </programme>
   <programme start="20261225222200 +0000" stop="20261225222400 +0000" channel="ČT1.webtv.sk">
@@ -15697,8 +15697,11 @@
   <programme start="20261225011500 +0000" stop="20261225013000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World Talks (2023)</title>
   </programme>
-  <programme start="20261225013000 +0000" stop="20261225015000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">News in Depth</title>
+  <programme start="20261225013000 +0000" stop="20261225014500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">World News Flash</title>
+  </programme>
+  <programme start="20261225014500 +0000" stop="20261225015000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
   </programme>
   <programme start="20261225015000 +0000" stop="20261225020000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">Military mind (1208)</title>
@@ -15733,14 +15736,23 @@
   <programme start="20261225040000 +0000" stop="20261225041500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Flash</title>
   </programme>
-  <programme start="20261225041500 +0000" stop="20261225050000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Document</title>
+  <programme start="20261225041500 +0000" stop="20261225045500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Polish Hero of Vietnam</title>
+  </programme>
+  <programme start="20261225045500 +0000" stop="20261225050000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
   </programme>
   <programme start="20261225050000 +0000" stop="20261225053000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News</title>
   </programme>
-  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Document</title>
+  <programme start="20261225053000 +0000" stop="20261225055000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Polish Plate (1)</title>
+  </programme>
+  <programme start="20261225055000 +0000" stop="20261225055500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">World News Online</title>
+  </programme>
+  <programme start="20261225055500 +0000" stop="20261225060000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
   </programme>
   <programme start="20261225060000 +0000" stop="20261225061000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Flash</title>
@@ -15763,56 +15775,38 @@
   <programme start="20261225071500 +0000" stop="20261225073000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World Talks (8976)</title>
   </programme>
-  <programme start="20261225073000 +0000" stop="20261225074000 +0000" channel="TVP World.webtv.sk">
+  <programme start="20261225073000 +0000" stop="20261225074500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Flash</title>
   </programme>
-  <programme start="20261225074000 +0000" stop="20261225074500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News Online</title>
-  </programme>
   <programme start="20261225074500 +0000" stop="20261225080000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World Talks (8977)</title>
+    <title lang="id">World Talks (2024)</title>
   </programme>
   <programme start="20261225080000 +0000" stop="20261225081500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News</title>
   </programme>
   <programme start="20261225081500 +0000" stop="20261225083000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World Talks (2024)</title>
+    <title lang="id">World Talks (8977)</title>
   </programme>
-  <programme start="20261225083000 +0000" stop="20261225084000 +0000" channel="TVP World.webtv.sk">
+  <programme start="20261225083000 +0000" stop="20261225084500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Flash</title>
   </programme>
-  <programme start="20261225084000 +0000" stop="20261225084500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News Online</title>
-  </programme>
-  <programme start="20261225084500 +0000" stop="20261225085500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World Talks (8978)</title>
-  </programme>
-  <programme start="20261225085500 +0000" stop="20261225090000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Weather</title>
+  <programme start="20261225084500 +0000" stop="20261225090000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">World Talks (2024)</title>
   </programme>
   <programme start="20261225090000 +0000" stop="20261225091500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News</title>
   </programme>
-  <programme start="20261225091500 +0000" stop="20261225093000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World Talks (2024)</title>
+  <programme start="20261225091500 +0000" stop="20261225095000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">The Scientific Magnificent Seven</title>
   </programme>
-  <programme start="20261225093000 +0000" stop="20261225094000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News Flash</title>
-  </programme>
-  <programme start="20261225094000 +0000" stop="20261225094500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News Online</title>
-  </programme>
-  <programme start="20261225094500 +0000" stop="20261225095500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World Talks (8979)</title>
-  </programme>
-  <programme start="20261225095500 +0000" stop="20261225100000 +0000" channel="TVP World.webtv.sk">
+  <programme start="20261225095000 +0000" stop="20261225100000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">Weather</title>
   </programme>
-  <programme start="20261225100000 +0000" stop="20261225101000 +0000" channel="TVP World.webtv.sk">
+  <programme start="20261225100000 +0000" stop="20261225101500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News</title>
   </programme>
-  <programme start="20261225101000 +0000" stop="20261225103500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Eastern Express (1566)</title>
+  <programme start="20261225101500 +0000" stop="20261225103500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">World Talks (8978)</title>
   </programme>
   <programme start="20261225103500 +0000" stop="20261225104500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Flash</title>
@@ -15823,16 +15817,13 @@
   <programme start="20261225105500 +0000" stop="20261225110000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">Weather</title>
   </programme>
-  <programme start="20261225110000 +0000" stop="20261225111000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News</title>
+  <programme start="20261225110000 +0000" stop="20261225111500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">World News Flash</title>
   </programme>
-  <programme start="20261225111000 +0000" stop="20261225111500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Weather</title>
+  <programme start="20261225111500 +0000" stop="20261225114000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Eastern Express (1566)</title>
   </programme>
-  <programme start="20261225111500 +0000" stop="20261225113500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">News in Depth</title>
-  </programme>
-  <programme start="20261225113500 +0000" stop="20261225114500 +0000" channel="TVP World.webtv.sk">
+  <programme start="20261225114000 +0000" stop="20261225114500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Flash</title>
   </programme>
   <programme start="20261225114500 +0000" stop="20261225120000 +0000" channel="TVP World.webtv.sk">
@@ -15854,7 +15845,7 @@
     <title lang="id">Weather</title>
   </programme>
   <programme start="20261225130000 +0000" stop="20261225131500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News</title>
+    <title lang="id">World News Flash</title>
   </programme>
   <programme start="20261225131500 +0000" stop="20261225133000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World Talks (2024)</title>
@@ -15871,68 +15862,62 @@
   <programme start="20261225140000 +0000" stop="20261225141500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Flash</title>
   </programme>
-  <programme start="20261225141500 +0000" stop="20261225143000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World Talks (2024)</title>
-  </programme>
-  <programme start="20261225143000 +0000" stop="20261225144000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News Flash</title>
-  </programme>
-  <programme start="20261225144000 +0000" stop="20261225145500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World Talks (2024)</title>
-  </programme>
-  <programme start="20261225145500 +0000" stop="20261225150000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Weather</title>
+  <programme start="20261225141500 +0000" stop="20261225150000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">5% GDP: Europe&apos;s Defense Goal</title>
   </programme>
   <programme start="20261225150000 +0000" stop="20261225151500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News</title>
-  </programme>
-  <programme start="20261225151500 +0000" stop="20261225153000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World Talks (2024)</title>
-  </programme>
-  <programme start="20261225153000 +0000" stop="20261225160000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Document</title>
-  </programme>
-  <programme start="20261225160000 +0000" stop="20261225161000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News</title>
-  </programme>
-  <programme start="20261225161000 +0000" stop="20261225163000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">News in Depth</title>
-  </programme>
-  <programme start="20261225163000 +0000" stop="20261225163500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Weather</title>
-  </programme>
-  <programme start="20261225163500 +0000" stop="20261225164500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Flash</title>
   </programme>
-  <programme start="20261225164500 +0000" stop="20261225170000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Ukraine Brief</title>
+  <programme start="20261225151500 +0000" stop="20261225153000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">UNESCO: Poland&apos;s Treasures (13)</title>
   </programme>
-  <programme start="20261225170000 +0000" stop="20261225171000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News</title>
+  <programme start="20261225153000 +0000" stop="20261225154000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">World News Flash</title>
   </programme>
-  <programme start="20261225171000 +0000" stop="20261225172000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World Talks (8980)</title>
+  <programme start="20261225154000 +0000" stop="20261225154500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
   </programme>
-  <programme start="20261225172000 +0000" stop="20261225174500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Eastern Express</title>
+  <programme start="20261225154500 +0000" stop="20261225160000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">World Talks (2024)</title>
+  </programme>
+  <programme start="20261225160000 +0000" stop="20261225161500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">World News Flash</title>
+  </programme>
+  <programme start="20261225161500 +0000" stop="20261225163500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Polish Plate (2)</title>
+  </programme>
+  <programme start="20261225163500 +0000" stop="20261225164000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
+  </programme>
+  <programme start="20261225164000 +0000" stop="20261225165000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">TVP World Special Report (23)</title>
+  </programme>
+  <programme start="20261225165000 +0000" stop="20261225170000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225171500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">World News Flash</title>
+  </programme>
+  <programme start="20261225171500 +0000" stop="20261225174000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">I Choose Poland (35)</title>
+  </programme>
+  <programme start="20261225174000 +0000" stop="20261225174500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
   </programme>
   <programme start="20261225174500 +0000" stop="20261225180000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World Talks (2024)</title>
   </programme>
   <programme start="20261225180000 +0000" stop="20261225181500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News Flash</title>
+    <title lang="id">World News</title>
   </programme>
-  <programme start="20261225181500 +0000" stop="20261225182000 +0000" channel="TVP World.webtv.sk">
+  <programme start="20261225181500 +0000" stop="20261225183000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Polish Tales (9)</title>
+  </programme>
+  <programme start="20261225183000 +0000" stop="20261225183500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Online</title>
   </programme>
-  <programme start="20261225182000 +0000" stop="20261225183000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Break the Fake</title>
-  </programme>
-  <programme start="20261225183000 +0000" stop="20261225184500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News German</title>
-  </programme>
-  <programme start="20261225184500 +0000" stop="20261225190000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World Talks (2024)</title>
+  <programme start="20261225183500 +0000" stop="20261225190000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">UNESCO: Poland&apos;s Treasures (14)</title>
   </programme>
   <programme start="20261225190000 +0000" stop="20261225193000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News</title>
@@ -15946,53 +15931,53 @@
   <programme start="20261225194500 +0000" stop="20261225200000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">Polish Tales (16)</title>
   </programme>
-  <programme start="20261225200000 +0000" stop="20261225201000 +0000" channel="TVP World.webtv.sk">
+  <programme start="20261225200000 +0000" stop="20261225201500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News</title>
   </programme>
-  <programme start="20261225201000 +0000" stop="20261225201500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News Online</title>
-  </programme>
   <programme start="20261225201500 +0000" stop="20261225203000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World Talks (8981)</title>
+    <title lang="id">World Talks (8979)</title>
   </programme>
   <programme start="20261225203000 +0000" stop="20261225203500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Flash</title>
   </programme>
-  <programme start="20261225203500 +0000" stop="20261225210000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Global Icons (18)</title>
+  <programme start="20261225203500 +0000" stop="20261225204000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">World News Online</title>
+  </programme>
+  <programme start="20261225204000 +0000" stop="20261225205500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">World Talks (8980)</title>
+  </programme>
+  <programme start="20261225205500 +0000" stop="20261225210000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
   </programme>
   <programme start="20261225210000 +0000" stop="20261225211500 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News</title>
   </programme>
-  <programme start="20261225211500 +0000" stop="20261225212500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Military mind</title>
+  <programme start="20261225211500 +0000" stop="20261225214000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Global Icons (18)</title>
   </programme>
-  <programme start="20261225212500 +0000" stop="20261225213000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News Online</title>
-  </programme>
-  <programme start="20261225213000 +0000" stop="20261225214000 +0000" channel="TVP World.webtv.sk">
+  <programme start="20261225214000 +0000" stop="20261225215000 +0000" channel="TVP World.webtv.sk">
     <title lang="id">World News Flash</title>
   </programme>
-  <programme start="20261225214000 +0000" stop="20261225215500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Pulse of Culture (437)</title>
-  </programme>
-  <programme start="20261225215500 +0000" stop="20261225220000 +0000" channel="TVP World.webtv.sk">
+  <programme start="20261225215000 +0000" stop="20261225215100 +0000" channel="TVP World.webtv.sk">
     <title lang="id">Weather</title>
   </programme>
-  <programme start="20261225220000 +0000" stop="20261225222000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">News in Depth</title>
+  <programme start="20261225215100 +0000" stop="20261225220000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">TVP World Special Report (13)</title>
   </programme>
-  <programme start="20261225222000 +0000" stop="20261225222500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World News Online</title>
+  <programme start="20261225220000 +0000" stop="20261225221500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">World News Flash</title>
   </programme>
-  <programme start="20261225222500 +0000" stop="20261225224000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Ukraine Brief</title>
+  <programme start="20261225221500 +0000" stop="20261225223500 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Poland Passion Nation (6)</title>
+  </programme>
+  <programme start="20261225223500 +0000" stop="20261225224000 +0000" channel="TVP World.webtv.sk">
+    <title lang="id">Weather</title>
   </programme>
   <programme start="20261225224000 +0000" stop="20261225224500 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">Weather</title>
+    <title lang="id">World News Online</title>
   </programme>
   <programme start="20261225224500 +0000" stop="20261225230000 +0000" channel="TVP World.webtv.sk">
-    <title lang="id">World Talks (2024)</title>
+    <title lang="id">Greenpoint Tales (6)</title>
   </programme>
   <programme start="20261224224500 +0000" stop="20261224230500 +0000" channel="TVP Info.webtv.sk">
     <title lang="id">Panorama Dnia</title>
@@ -16974,87 +16959,6 @@
   </programme>
   <programme start="20261224233000 +0000" stop="20261224235300 +0000" channel="NHK World Japan.webtv.sk">
     <title lang="id">The Business Keyhole</title>
-  </programme>
-  <programme start="20261224235300 +0000" stop="20261224235400 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">INFO</title>
-  </programme>
-  <programme start="20261224235400 +0000" stop="20261224235500 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">INFO</title>
-  </programme>
-  <programme start="20261224235500 +0000" stop="20261225000000 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">JAPAN DELISH 5min.</title>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225001500 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">NHK NEWSLINE</title>
-  </programme>
-  <programme start="20261225001500 +0000" stop="20261225003000 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">CINEMATIC JOURNEY</title>
-  </programme>
-  <programme start="20261225003000 +0000" stop="20261225005900 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">Backstage Japan</title>
-  </programme>
-  <programme start="20261225005900 +0000" stop="20261225010000 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">INFO</title>
-  </programme>
-  <programme start="20261225010000 +0000" stop="20261225011500 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">NHK NEWSLINE</title>
-  </programme>
-  <programme start="20261225011500 +0000" stop="20261225012500 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">Century Signboards</title>
-  </programme>
-  <programme start="20261225012500 +0000" stop="20261225013000 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">JAPAN FROM ABOVE: UP CLOSE</title>
-  </programme>
-  <programme start="20261225013000 +0000" stop="20261225015800 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">Core Kyoto</title>
-  </programme>
-  <programme start="20261225015800 +0000" stop="20261225015900 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">INFO</title>
-  </programme>
-  <programme start="20261225015900 +0000" stop="20261225020000 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">INFO</title>
-  </programme>
-  <programme start="20261225020000 +0000" stop="20261225021500 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">NHK NEWSLINE</title>
-  </programme>
-  <programme start="20261225021500 +0000" stop="20261225022800 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">BIZ STREAM WINTER 2026 SPECIAL EDITION</title>
-  </programme>
-  <programme start="20261225022800 +0000" stop="20261225024300 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">Direct Talk #269</title>
-  </programme>
-  <programme start="20261225024300 +0000" stop="20261225024800 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">On the Wings 5min.</title>
-  </programme>
-  <programme start="20261225024800 +0000" stop="20261225025300 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">National Parks of Japan</title>
-  </programme>
-  <programme start="20261225025300 +0000" stop="20261225025400 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">INFO</title>
-  </programme>
-  <programme start="20261225025400 +0000" stop="20261225025500 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">INFO</title>
-  </programme>
-  <programme start="20261225025500 +0000" stop="20261225030000 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">Ukiyoe EDO-LIFE</title>
-  </programme>
-  <programme start="20261225030000 +0000" stop="20261225032500 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">Hometown Stories</title>
-  </programme>
-  <programme start="20261225032500 +0000" stop="20261225032600 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">INFO</title>
-  </programme>
-  <programme start="20261225032600 +0000" stop="20261225032700 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">INFO</title>
-  </programme>
-  <programme start="20261225032700 +0000" stop="20261225033000 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">Easy Japanese</title>
-  </programme>
-  <programme start="20261225033000 +0000" stop="20261225035800 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">Japanology Plus</title>
-  </programme>
-  <programme start="20261225035800 +0000" stop="20261225040000 +0000" channel="NHK World Japan.webtv.sk">
-    <title lang="id">INFO</title>
   </programme>
   <programme start="20261225040000 +0000" stop="20261225041500 +0000" channel="NHK World Japan.webtv.sk">
     <title lang="id">NHK NEWSLINE</title>
@@ -18692,7 +18596,7 @@
     <title lang="id">Tg3</title>
   </programme>
   <programme start="20261225112500 +0000" stop="20261225114500 +0000" channel="Rai Tre.webtv.sk">
-    <title lang="id">Mestieri della TV</title>
+    <title lang="id">Mestieri della TV II (5)</title>
   </programme>
   <programme start="20261225114500 +0000" stop="20261225121500 +0000" channel="Rai Tre.webtv.sk">
     <title lang="id">Quante storie</title>

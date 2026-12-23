@@ -12473,8 +12473,8 @@
     <episode-num system="onscreen">S1E51</episode-num>
   </programme>
   <programme start="20261222170300 +0000" stop="20261222173300 +0000" channel="aljazeera.unifitv">
-    <title lang="en">NEWS 30min: Lives in Focus</title>
-    <desc lang="en">A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.</desc>
+    <title lang="en">News Live</title>
+    <desc lang="en">Up-to-date news and analysis from around the world.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261222173300 +0000" stop="20261222180300 +0000" channel="aljazeera.unifitv">

@@ -1042,72 +1042,6 @@
 <programme start="20261223153000 +0000" stop="20261223160000 +0000" channel="BBC World News.mncvision">
     <title>Verified Live</title>
 </programme>
-<programme start="20261222183000 +0000" stop="20261222202000 +0000" channel="beIN Sports 1.mncvision">
-    <title>LaLiga 2026/27: GET Vs LEV</title>
-</programme>
-<programme start="20261222202000 +0000" stop="20261222204500 +0000" channel="beIN Sports 1.mncvision">
-    <title>LaLiga Freetour 2026/27</title>
-</programme>
-<programme start="20261222204500 +0000" stop="20261222220000 +0000" channel="beIN Sports 1.mncvision">
-    <title>Ferrari Challenge Australasia</title>
-</programme>
-<programme start="20261222220000 +0000" stop="20261222230000 +0000" channel="beIN Sports 1.mncvision">
-    <title>DTM HL 2026: Zandvoort</title>
-</programme>
-<programme start="20261222230000 +0000" stop="20261223005000 +0000" channel="beIN Sports 1.mncvision">
-    <title>LaLiga 2026/27: DEP Vs RMA</title>
-</programme>
-<programme start="20261223005000 +0000" stop="20261223015000 +0000" channel="beIN Sports 1.mncvision">
-    <title>Daytona 24hrs Classic 2026 HL</title>
-</programme>
-<programme start="20261223015000 +0000" stop="20261223035000 +0000" channel="beIN Sports 1.mncvision">
-    <title>GT World Challenge Asia 2026</title>
-</programme>
-<programme start="20261223035000 +0000" stop="20261223045000 +0000" channel="beIN Sports 1.mncvision">
-    <title>Ferrari Challenge UK 2026</title>
-</programme>
-<programme start="20261223045000 +0000" stop="20261223064000 +0000" channel="beIN Sports 1.mncvision">
-    <title>LaLiga 2 2026/27: SPG Vs LEG</title>
-</programme>
-<programme start="20261223064000 +0000" stop="20261223083000 +0000" channel="beIN Sports 1.mncvision">
-    <title>LaLiga 2026/27: BAR Vs RSO</title>
-</programme>
-<programme start="20261223083000 +0000" stop="20261223090000 +0000" channel="beIN Sports 1.mncvision">
-    <title>FIA European Rally C&#039;ship HL</title>
-</programme>
-<programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="beIN Sports 1.mncvision">
-    <title>FIA European Truck Racing HL</title>
-</programme>
-<programme start="20261223093000 +0000" stop="20261223100000 +0000" channel="beIN Sports 1.mncvision">
-    <title>Le Mans Cup HL 2026: Portimao</title>
-</programme>
-<programme start="20261223100000 +0000" stop="20261223103000 +0000" channel="beIN Sports 1.mncvision">
-    <title>Mini Match LaLiga: DEP Vs RMA</title>
-</programme>
-<programme start="20261223103000 +0000" stop="20261223110000 +0000" channel="beIN Sports 1.mncvision">
-    <title>Fastzone 2026, Ep 37</title>
-</programme>
-<programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="beIN Sports 1.mncvision">
-    <title>Daytona 24hrs Classic 2026 HL</title>
-</programme>
-<programme start="20261223120000 +0000" stop="20261223140000 +0000" channel="beIN Sports 1.mncvision">
-    <title>LFCTV 2026/27: LIV Vs TOT</title>
-</programme>
-<programme start="20261223140000 +0000" stop="20261223143000 +0000" channel="beIN Sports 1.mncvision">
-    <title>LFCTV HL 2026/27: LIV Vs BOU</title>
-</programme>
-<programme start="20261223143000 +0000" stop="20261223150000 +0000" channel="beIN Sports 1.mncvision">
-    <title>LFC Trending 2026/27, Ep 18</title>
-</programme>
-<programme start="20261223150000 +0000" stop="20261223153000 +0000" channel="beIN Sports 1.mncvision">
-    <title>Fastzone 2026, Ep 37</title>
-</programme>
-<programme start="20261223153000 +0000" stop="20261223160500 +0000" channel="beIN Sports 1.mncvision">
-    <title>LaLiga Highlights 2026/27</title>
-</programme>
-<programme start="20261223160500 +0000" stop="20261223163500 +0000" channel="beIN Sports 1.mncvision">
-    <title>Le Mans Cup: Road To Le Mans</title>
-</programme>
 <programme start="20261222183000 +0000" stop="20261222202000 +0000" channel="beIN Sports 1 HD.mncvision">
     <title>LaLiga 2026/27: GET Vs LEV</title>
 </programme>
@@ -1173,114 +1107,6 @@
 </programme>
 <programme start="20261223160500 +0000" stop="20261223163500 +0000" channel="beIN Sports 1 HD.mncvision">
     <title>Le Mans Cup: Road To Le Mans</title>
-</programme>
-<programme start="20261222181000 +0000" stop="20261222194000 +0000" channel="beIN Sports 2.mncvision">
-    <title>Premier Padel 2026: Kuwait</title>
-</programme>
-<programme start="20261222194000 +0000" stop="20261222205500 +0000" channel="beIN Sports 2.mncvision">
-    <title>Premier Padel 2026: Kuwait</title>
-</programme>
-<programme start="20261222205500 +0000" stop="20261222221000 +0000" channel="beIN Sports 2.mncvision">
-    <title>Premier Padel 2026: Kuwait</title>
-</programme>
-<programme start="20261222221000 +0000" stop="20261222224000 +0000" channel="beIN Sports 2.mncvision">
-    <title>Games Of The Future 2026</title>
-</programme>
-<programme start="20261222224000 +0000" stop="20261222231000 +0000" channel="beIN Sports 2.mncvision">
-    <title>PSG TV Specials 2026/27, Ep 16</title>
-</programme>
-<programme start="20261222231000 +0000" stop="20261222234000 +0000" channel="beIN Sports 2.mncvision">
-    <title>This Is Paris 2026/27, Ep 16</title>
-</programme>
-<programme start="20261222234000 +0000" stop="20261223014000 +0000" channel="beIN Sports 2.mncvision">
-    <title>PSG TV 2026/27: SPM Vs PSG</title>
-</programme>
-<programme start="20261223014000 +0000" stop="20261223025500 +0000" channel="beIN Sports 2.mncvision">
-    <title>FIP World Cup 2026: Day 5</title>
-</programme>
-<programme start="20261223025500 +0000" stop="20261223040500 +0000" channel="beIN Sports 2.mncvision">
-    <title>FIP World Cup 2026: Day 5</title>
-</programme>
-<programme start="20261223040500 +0000" stop="20261223043500 +0000" channel="beIN Sports 2.mncvision">
-    <title>Premier Padel: Padel Explained</title>
-</programme>
-<programme start="20261223043500 +0000" stop="20261223063000 +0000" channel="beIN Sports 2.mncvision">
-    <title>WSL 2026/27: MUN Vs TOT</title>
-</programme>
-<programme start="20261223063000 +0000" stop="20261223082000 +0000" channel="beIN Sports 2.mncvision">
-    <title>WSL 2026/27: BHA Vs CHE</title>
-</programme>
-<programme start="20261223082000 +0000" stop="20261223101000 +0000" channel="beIN Sports 2.mncvision">
-    <title>Super Lig 2026/27: TSR Vs KOC</title>
-</programme>
-<programme start="20261223101000 +0000" stop="20261223120000 +0000" channel="beIN Sports 2.mncvision">
-    <title>Super Lig 2026/27: GAL Vs ALA</title>
-</programme>
-<programme start="20261223120000 +0000" stop="20261223123000 +0000" channel="beIN Sports 2.mncvision">
-    <title>This Is Paris 2026/27, Ep 16</title>
-</programme>
-<programme start="20261223123000 +0000" stop="20261223143000 +0000" channel="beIN Sports 2.mncvision">
-    <title>PSG TV 2026/27: SPM Vs PSG</title>
-</programme>
-<programme start="20261223143000 +0000" stop="20261223162000 +0000" channel="beIN Sports 2.mncvision">
-    <title>Super Lig 2026/27: KAS Vs FEN</title>
-</programme>
-<programme start="20261223162000 +0000" stop="20261223165000 +0000" channel="beIN Sports 2.mncvision">
-    <title>Premier Padel 2026: Kuwait</title>
-</programme>
-<programme start="20261222181000 +0000" stop="20261222194000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>Premier Padel 2026: Kuwait</title>
-</programme>
-<programme start="20261222194000 +0000" stop="20261222205500 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>Premier Padel 2026: Kuwait</title>
-</programme>
-<programme start="20261222205500 +0000" stop="20261222221000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>Premier Padel 2026: Kuwait</title>
-</programme>
-<programme start="20261222221000 +0000" stop="20261222224000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>Games Of The Future 2026</title>
-</programme>
-<programme start="20261222224000 +0000" stop="20261222231000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>PSG TV Specials 2026/27, Ep 16</title>
-</programme>
-<programme start="20261222231000 +0000" stop="20261222234000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>This Is Paris 2026/27, Ep 16</title>
-</programme>
-<programme start="20261222234000 +0000" stop="20261223014000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>PSG TV 2026/27: SPM Vs PSG</title>
-</programme>
-<programme start="20261223014000 +0000" stop="20261223025500 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>FIP World Cup 2026: Day 5</title>
-</programme>
-<programme start="20261223025500 +0000" stop="20261223040500 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>FIP World Cup 2026: Day 5</title>
-</programme>
-<programme start="20261223040500 +0000" stop="20261223043500 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>Premier Padel: Padel Explained</title>
-</programme>
-<programme start="20261223043500 +0000" stop="20261223063000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>WSL 2026/27: MUN Vs TOT</title>
-</programme>
-<programme start="20261223063000 +0000" stop="20261223082000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>WSL 2026/27: BHA Vs CHE</title>
-</programme>
-<programme start="20261223082000 +0000" stop="20261223101000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>Super Lig 2026/27: TSR Vs KOC</title>
-</programme>
-<programme start="20261223101000 +0000" stop="20261223120000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>Super Lig 2026/27: GAL Vs ALA</title>
-</programme>
-<programme start="20261223120000 +0000" stop="20261223123000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>This Is Paris 2026/27, Ep 16</title>
-</programme>
-<programme start="20261223123000 +0000" stop="20261223143000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>PSG TV 2026/27: SPM Vs PSG</title>
-</programme>
-<programme start="20261223143000 +0000" stop="20261223162000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>Super Lig 2026/27: KAS Vs FEN</title>
-</programme>
-<programme start="20261223162000 +0000" stop="20261223165000 +0000" channel="beIN Sports 2 HD.mncvision">
-    <title>Premier Padel 2026: Kuwait</title>
 </programme>
 <programme start="20261222180000 +0000" stop="20261222190000 +0000" channel="beIN Sports 3.mncvision">
     <title>UCI World Tour Highlights 2026</title>
@@ -2946,6 +2772,123 @@
 </programme>
 <programme start="20261223080000 +0000" stop="20261223083000 +0000" channel="DW English.mncvision">
     <title>DW News</title>
+</programme>
+<programme start="20261222173000 +0000" stop="20261222181500 +0000" channel="Entertainment.mncvision">
+    <title>Cinta Berkalang Noda</title>
+</programme>
+<programme start="20261222181500 +0000" stop="20261222190000 +0000" channel="Entertainment.mncvision">
+    <title>Kembalinya Si Manis Jembatan...</title>
+</programme>
+<programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="Entertainment.mncvision">
+    <title>Angin Malam</title>
+</programme>
+<programme start="20261222200000 +0000" stop="20261222203000 +0000" channel="Entertainment.mncvision">
+    <title>Hidup Sehat Cara Hembing</title>
+</programme>
+<programme start="20261222203000 +0000" stop="20261222210000 +0000" channel="Entertainment.mncvision">
+    <title>In Dangdut</title>
+</programme>
+<programme start="20261222210000 +0000" stop="20261222213000 +0000" channel="Entertainment.mncvision">
+    <title>Asep Show</title>
+</programme>
+<programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="Entertainment.mncvision">
+    <title>Ngelaba</title>
+</programme>
+<programme start="20261222220000 +0000" stop="20261222223000 +0000" channel="Entertainment.mncvision">
+    <title>Hikmah Fajar</title>
+</programme>
+<programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="Entertainment.mncvision">
+    <title>Ba-Sho</title>
+</programme>
+<programme start="20261222230000 +0000" stop="20261222233000 +0000" channel="Entertainment.mncvision">
+    <title>Lenong Bocah</title>
+</programme>
+<programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="Entertainment.mncvision">
+    <title>Kuis Piramida</title>
+</programme>
+<programme start="20261223000000 +0000" stop="20261223004500 +0000" channel="Entertainment.mncvision">
+    <title>Keluarga Van Danoe</title>
+</programme>
+<programme start="20261223004500 +0000" stop="20261223011500 +0000" channel="Entertainment.mncvision">
+    <title>OB (Office Boy)</title>
+</programme>
+<programme start="20261223011500 +0000" stop="20261223020000 +0000" channel="Entertainment.mncvision">
+    <title>Pernikahan Dini</title>
+</programme>
+<programme start="20261223020000 +0000" stop="20261223024500 +0000" channel="Entertainment.mncvision">
+    <title>Cinta Berkalang Noda</title>
+</programme>
+<programme start="20261223024500 +0000" stop="20261223033000 +0000" channel="Entertainment.mncvision">
+    <title>Kembalinya Si Manis Jembatan...</title>
+</programme>
+<programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="Entertainment.mncvision">
+    <title>In Dangdut</title>
+</programme>
+<programme start="20261223040000 +0000" stop="20261223043000 +0000" channel="Entertainment.mncvision">
+    <title>Kuis Piramida</title>
+</programme>
+<programme start="20261223043000 +0000" stop="20261223050000 +0000" channel="Entertainment.mncvision">
+    <title>Keluarga Van Danoe</title>
+</programme>
+<programme start="20261223050000 +0000" stop="20261223053000 +0000" channel="Entertainment.mncvision">
+    <title>OB (Office Boy)</title>
+</programme>
+<programme start="20261223053000 +0000" stop="20261223061500 +0000" channel="Entertainment.mncvision">
+    <title>Pernikahan Dini</title>
+</programme>
+<programme start="20261223061500 +0000" stop="20261223070000 +0000" channel="Entertainment.mncvision">
+    <title>Cinta Berkalang Noda</title>
+</programme>
+<programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="Entertainment.mncvision">
+    <title>Hidup Sehat Cara Hembing</title>
+</programme>
+<programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="Entertainment.mncvision">
+    <title>In Dangdut</title>
+</programme>
+<programme start="20261223080000 +0000" stop="20261223083000 +0000" channel="Entertainment.mncvision">
+    <title>Asep Show</title>
+</programme>
+<programme start="20261223083000 +0000" stop="20261223090000 +0000" channel="Entertainment.mncvision">
+    <title>Ngelaba</title>
+</programme>
+<programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="Entertainment.mncvision">
+    <title>Ba-Sho</title>
+</programme>
+<programme start="20261223093000 +0000" stop="20261223100000 +0000" channel="Entertainment.mncvision">
+    <title>Lenong Bocah</title>
+</programme>
+<programme start="20261223100000 +0000" stop="20261223103000 +0000" channel="Entertainment.mncvision">
+    <title>Kuis Piramida</title>
+</programme>
+<programme start="20261223103000 +0000" stop="20261223111500 +0000" channel="Entertainment.mncvision">
+    <title>Keluarga Van Danoe</title>
+</programme>
+<programme start="20261223111500 +0000" stop="20261223114500 +0000" channel="Entertainment.mncvision">
+    <title>OB (Office Boy)</title>
+</programme>
+<programme start="20261223114500 +0000" stop="20261223123000 +0000" channel="Entertainment.mncvision">
+    <title>Pernikahan Dini</title>
+</programme>
+<programme start="20261223123000 +0000" stop="20261223131500 +0000" channel="Entertainment.mncvision">
+    <title>Cinta Berkalang Noda</title>
+</programme>
+<programme start="20261223131500 +0000" stop="20261223140000 +0000" channel="Entertainment.mncvision">
+    <title>Kembalinya Si Manis Jembatan...</title>
+</programme>
+<programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="Entertainment.mncvision">
+    <title>Angin Malam</title>
+</programme>
+<programme start="20261223150000 +0000" stop="20261223153000 +0000" channel="Entertainment.mncvision">
+    <title>Kuis Piramida</title>
+</programme>
+<programme start="20261223153000 +0000" stop="20261223161500 +0000" channel="Entertainment.mncvision">
+    <title>Keluarga Van Danoe</title>
+</programme>
+<programme start="20261223161500 +0000" stop="20261223164500 +0000" channel="Entertainment.mncvision">
+    <title>OB (Office Boy)</title>
+</programme>
+<programme start="20261223164500 +0000" stop="20261222171500 +0000" channel="Entertainment.mncvision">
+    <title>Pernikahan Dini</title>
 </programme>
 <programme start="20261222170000 +0000" stop="20261222173000 +0000" channel="EURONEWS.mncvision">
     <title>News</title>
@@ -4864,10 +4807,7 @@
 <programme start="20261223053000 +0000" stop="20261223060000 +0000" channel="Kids TV.mncvision">
     <title>Dunia Laluna Spc. Liburan</title>
 </programme>
-<programme start="20261223060000 +0000" stop="20261223061500 +0000" channel="Kids TV.mncvision">
-    <title>Morphle</title>
-</programme>
-<programme start="20261223061500 +0000" stop="20261223090000 +0000" channel="Kids TV.mncvision">
+<programme start="20261223060000 +0000" stop="20261223090000 +0000" channel="Kids TV.mncvision">
     <title>Upin &amp; Ipin Geng Durian Runtuh</title>
 </programme>
 <programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="Kids TV.mncvision">
@@ -4999,10 +4939,7 @@
 <programme start="20261223053000 +0000" stop="20261223060000 +0000" channel="Kids TV HD.mncvision">
     <title>Dunia Laluna Spc. Liburan</title>
 </programme>
-<programme start="20261223060000 +0000" stop="20261223061500 +0000" channel="Kids TV HD.mncvision">
-    <title>Morphle</title>
-</programme>
-<programme start="20261223061500 +0000" stop="20261223090000 +0000" channel="Kids TV HD.mncvision">
+<programme start="20261223060000 +0000" stop="20261223090000 +0000" channel="Kids TV HD.mncvision">
     <title>Upin &amp; Ipin Geng Durian Runtuh</title>
 </programme>
 <programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="Kids TV HD.mncvision">
@@ -5172,6 +5109,87 @@
 </programme>
 <programme start="20261223163000 +0000" stop="20261222170000 +0000" channel="Kompas TV.mncvision">
     <title>Kilas Kompas</title>
+</programme>
+<programme start="20261222183000 +0000" stop="20261222190000 +0000" channel="LIFE.mncvision">
+    <title>Way Out</title>
+</programme>
+<programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="LIFE.mncvision">
+    <title>Suara Alfa Omega</title>
+</programme>
+<programme start="20261222200000 +0000" stop="20261222210000 +0000" channel="LIFE.mncvision">
+    <title>Rock Series</title>
+</programme>
+<programme start="20261222210000 +0000" stop="20261222213000 +0000" channel="LIFE.mncvision">
+    <title>Solusi</title>
+</programme>
+<programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="LIFE.mncvision">
+    <title>Life Unlimited</title>
+</programme>
+<programme start="20261222220000 +0000" stop="20261222223000 +0000" channel="LIFE.mncvision">
+    <title>Household Of Faith</title>
+</programme>
+<programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="LIFE.mncvision">
+    <title>Praise And Worship</title>
+</programme>
+<programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="LIFE.mncvision">
+    <title>Suara Alfa Omega</title>
+</programme>
+<programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="LIFE.mncvision">
+    <title>Rock Series</title>
+</programme>
+<programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="LIFE.mncvision">
+    <title>Building A Better You</title>
+</programme>
+<programme start="20261223020000 +0000" stop="20261223033000 +0000" channel="LIFE.mncvision">
+    <title>The Cross</title>
+</programme>
+<programme start="20261223033000 +0000" stop="20261223040000 +0000" channel="LIFE.mncvision">
+    <title>Bimbingan Rohani: Kristen</title>
+</programme>
+<programme start="20261223040000 +0000" stop="20261223050000 +0000" channel="LIFE.mncvision">
+    <title>Masihkah Ada Maaf</title>
+</programme>
+<programme start="20261223050000 +0000" stop="20261223060000 +0000" channel="LIFE.mncvision">
+    <title>Woman Breakthrough</title>
+</programme>
+<programme start="20261223060000 +0000" stop="20261223063000 +0000" channel="LIFE.mncvision">
+    <title>Household Of Faith</title>
+</programme>
+<programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="LIFE.mncvision">
+    <title>Praise And Worship</title>
+</programme>
+<programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="LIFE.mncvision">
+    <title>Madah</title>
+</programme>
+<programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="LIFE.mncvision">
+    <title>Bimbingan Rohani: Katolik</title>
+</programme>
+<programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="LIFE.mncvision">
+    <title>Building A Better You</title>
+</programme>
+<programme start="20261223090000 +0000" stop="20261223093000 +0000" channel="LIFE.mncvision">
+    <title>AOC Teen</title>
+</programme>
+<programme start="20261223093000 +0000" stop="20261223103000 +0000" channel="LIFE.mncvision">
+    <title>Suara Alfa Omega</title>
+</programme>
+<programme start="20261223103000 +0000" stop="20261223113000 +0000" channel="LIFE.mncvision">
+    <title>Rock Series</title>
+</programme>
+<programme start="20261223113000 +0000" stop="20261223123000 +0000" channel="LIFE.mncvision">
+    <title>Good News</title>
+</programme>
+<programme start="20261223123000 +0000" stop="20261223140000 +0000" channel="LIFE.mncvision">
+    <title>Homeschool Awakening</title>
+</programme>
+<programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="LIFE.mncvision">
+    <title>Joy To The Beat</title>
+</programme>
+<programme start="20261223150000 +0000" stop="20261223153000 +0000" channel="LIFE.mncvision">
+    <title>Life Music Spesial Natal</title>
+</programme>
+<programme start="20261223153000 +0000" stop="20261223160000 +0000" channel="LIFE.mncvision">
+    <title>Konser Natal 2025</title>
 </programme>
 <programme start="20261222170500 +0000" stop="20261222173500 +0000" channel="Lifetime.mncvision">
     <title>Global Soul Kitchen S2, Ep 21</title>
@@ -7757,7 +7775,7 @@
     <title>Sports Today</title>
 </programme>
 <programme start="20261223100000 +0000" stop="20261223120000 +0000" channel="Sportstars.mncvision">
-    <title>V-League 2026-27 Women (L)</title>
+    <title>V-League 2026-27: Women (L)</title>
 </programme>
 <programme start="20261223120000 +0000" stop="20261223123000 +0000" channel="Sportstars.mncvision">
     <title>iNews Sport</title>
@@ -8913,69 +8931,6 @@
 </programme>
 <programme start="20261223160000 +0000" stop="20261223163000 +0000" channel="tvN Movies HD.mncvision">
     <title>New Trial</title>
-</programme>
-<programme start="20261222180000 +0000" stop="20261222193000 +0000" channel="tvOne.mncvision">
-    <title>Apa Kabar Indonesia Malam</title>
-</programme>
-<programme start="20261222193000 +0000" stop="20261222200000 +0000" channel="tvOne.mncvision">
-    <title>Kabar Utama 2</title>
-</programme>
-<programme start="20261222200000 +0000" stop="20261222204500 +0000" channel="tvOne.mncvision">
-    <title>Kabar Merah Putih</title>
-</programme>
-<programme start="20261222204500 +0000" stop="20261222211500 +0000" channel="tvOne.mncvision">
-    <title>Kabar Arena Pagi 2</title>
-</programme>
-<programme start="20261222211500 +0000" stop="20261222230000 +0000" channel="tvOne.mncvision">
-    <title>Kabar Pagi</title>
-</programme>
-<programme start="20261222230000 +0000" stop="20261222233000 +0000" channel="tvOne.mncvision">
-    <title>Kabar Arena Pagi 2</title>
-</programme>
-<programme start="20261222233000 +0000" stop="20261223013000 +0000" channel="tvOne.mncvision">
-    <title>Apa Kabar Indonesia Pagi</title>
-</programme>
-<programme start="20261223013000 +0000" stop="20261223020000 +0000" channel="tvOne.mncvision">
-    <title>Hidup Sehat</title>
-</programme>
-<programme start="20261223020000 +0000" stop="20261223023000 +0000" channel="tvOne.mncvision">
-    <title>Inspirasi Pagi</title>
-</programme>
-<programme start="20261223023000 +0000" stop="20261223040000 +0000" channel="tvOne.mncvision">
-    <title>Apa Kabar Indonesia Pagi</title>
-</programme>
-<programme start="20261223040000 +0000" stop="20261223053000 +0000" channel="tvOne.mncvision">
-    <title>Kabar Siang</title>
-</programme>
-<programme start="20261223053000 +0000" stop="20261223070000 +0000" channel="tvOne.mncvision">
-    <title>Apa Kabar Indonesia Siang</title>
-</programme>
-<programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="tvOne.mncvision">
-    <title>Hidup Sehat Plus</title>
-</programme>
-<programme start="20261223073000 +0000" stop="20261223080000 +0000" channel="tvOne.mncvision">
-    <title>Indonesia Plus</title>
-</programme>
-<programme start="20261223080000 +0000" stop="20261223090000 +0000" channel="tvOne.mncvision">
-    <title>Kabar Merah Putih</title>
-</programme>
-<programme start="20261223090000 +0000" stop="20261223110000 +0000" channel="tvOne.mncvision">
-    <title>Kabar Petang</title>
-</programme>
-<programme start="20261223110000 +0000" stop="20261223130000 +0000" channel="tvOne.mncvision">
-    <title>Apa Kabar Indonesia Malam</title>
-</programme>
-<programme start="20261223130000 +0000" stop="20261223143000 +0000" channel="tvOne.mncvision">
-    <title>Catatan Demokrasi</title>
-</programme>
-<programme start="20261223143000 +0000" stop="20261223153000 +0000" channel="tvOne.mncvision">
-    <title>Kabar Utama 2</title>
-</programme>
-<programme start="20261223153000 +0000" stop="20261223160000 +0000" channel="tvOne.mncvision">
-    <title>Kabar Arena Malam</title>
-</programme>
-<programme start="20261223160000 +0000" stop="20261223163000 +0000" channel="tvOne.mncvision">
-    <title>Kabar Utama 2</title>
 </programme>
 <programme start="20261222170000 +0000" stop="20261222210000 +0000" channel="TVRI.mncvision">
     <title>TVRI</title>

@@ -80,7 +80,7 @@
 <title>Upin dan Ipin (MNCTV)</title>
 </programme>
 <programme start="20261223103000 +0000" stop="20261223113000 +0000" channel="MNCTV.vision">
-<title>Entong</title>
+<title>Entong (MNCTV)</title>
 </programme>
 <programme start="20261223113000 +0000" stop="20261223123000 +0000" channel="MNCTV.vision">
 <title>Upin dan Ipin (MNCTV)</title>
@@ -128,64 +128,67 @@
 <title>Upin dan Ipin (MNCTV)</title>
 </programme>
 <programme start="20261224103000 +0000" stop="20261224113000 +0000" channel="MNCTV.vision">
-<title>Entong</title>
+<title>Entong (MNCTV)</title>
 </programme>
 <programme start="20261224113000 +0000" stop="20261224123000 +0000" channel="MNCTV.vision">
 <title>Upin dan Ipin (MNCTV)</title>
 </programme>
-<programme start="20261222233000 +0000" stop="20261223004500 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261222231500 +0000" stop="20261223004500 +0000" channel="GTV.vision">
+<title>Kiko (GTV)</title>
 </programme>
 <programme start="20261223004500 +0000" stop="20261223050000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<title>Pada Zaman Dahulu</title>
 </programme>
-<programme start="20261223050000 +0000" stop="20261223090000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261223050000 +0000" stop="20261223100000 +0000" channel="GTV.vision">
+<title>Kiko</title>
 </programme>
-<programme start="20261223090000 +0000" stop="20261223103000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261223100000 +0000" stop="20261223113000 +0000" channel="GTV.vision">
+<title>Film Keluarga</title>
 </programme>
-<programme start="20261223103000 +0000" stop="20261223120000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261223113000 +0000" stop="20261223121500 +0000" channel="GTV.vision">
+<title>Film Keluarga</title>
 </programme>
-<programme start="20261223120000 +0000" stop="20261223131500 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261223121500 +0000" stop="20261223133000 +0000" channel="GTV.vision">
+<title>Film Keluarga</title>
 </programme>
-<programme start="20261223131500 +0000" stop="20261223154500 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261223133000 +0000" stop="20261223150000 +0000" channel="GTV.vision">
+<title>Shark Attack 3: Megalodon</title>
 </programme>
-<programme start="20261223154500 +0000" stop="20261223180000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="GTV.vision">
+<title>Untold Story Experiment</title>
+</programme>
+<programme start="20261223160000 +0000" stop="20261223180000 +0000" channel="GTV.vision">
+<title>Asmara Di Puncak Tahta</title>
 </programme>
 <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<title>1001 Kisah</title>
 </programme>
 <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<title>Ragam Cerita</title>
 </programme>
-<programme start="20261223210000 +0000" stop="20261223223000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="GTV.vision">
+<title>Petualangan Fantasi</title>
 </programme>
-<programme start="20261223223000 +0000" stop="20261223230000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261223220000 +0000" stop="20261223223500 +0000" channel="GTV.vision">
+<title>CoComelon Dan Sahabat</title>
 </programme>
-<programme start="20261223230000 +0000" stop="20261223233000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261223223500 +0000" stop="20261223231500 +0000" channel="GTV.vision">
+<title>Buletin iNews Pagi</title>
 </programme>
-<programme start="20261223233000 +0000" stop="20261224004500 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261223231500 +0000" stop="20261224004500 +0000" channel="GTV.vision">
+<title>Kiko (GTV)</title>
 </programme>
 <programme start="20261224004500 +0000" stop="20261224050000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<title>Pada Zaman Dahulu</title>
 </programme>
-<programme start="20261224050000 +0000" stop="20261224090000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261224050000 +0000" stop="20261224100000 +0000" channel="GTV.vision">
+<title>Kiko</title>
 </programme>
-<programme start="20261224090000 +0000" stop="20261224103000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261224100000 +0000" stop="20261224113000 +0000" channel="GTV.vision">
+<title>Film Keluarga</title>
 </programme>
-<programme start="20261224103000 +0000" stop="20261224120000 +0000" channel="GTV.vision">
-<title>GTV</title>
+<programme start="20261224113000 +0000" stop="20261224121500 +0000" channel="GTV.vision">
+<title>Film Keluarga</title>
 </programme>
 <programme start="20261223000000 +0000" stop="20261223001500 +0000" channel="iNews.vision">
 <title>Special Report</title>
@@ -618,9 +621,6 @@
 </programme>
 <programme start="20261222230000 +0000" stop="20261223023000 +0000" channel="ANTV.vision">
 <title>Radha Mohan</title>
-</programme>
-<programme start="20261223023000 +0000" stop="20261223060000 +0000" channel="ANTV.vision">
-<title>Dilwale Dulhaina Le Jayenge</title>
 </programme>
 <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="ANTV.vision">
 <title>Mannat</title>
