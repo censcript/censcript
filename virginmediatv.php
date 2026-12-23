@@ -5806,7 +5806,7 @@
 <programme start="20261222185800 +0000" stop="20261223025800 +0000" channel="CBBC.virginmediatv">
     <title>This is CBBC!</title>
 </programme>
-<programme start="20261223025800 +0000" stop="20261223070000 +0000" channel="CBBC.virginmediatv">
+<programme start="20261223025800 +0000" stop="20261223060000 +0000" channel="CBBC.virginmediatv">
     <title>This is CBBC!</title>
 </programme>
 <programme start="20261223113000 +0000" stop="20261223123000 +0000" channel="CBBC.virginmediatv">

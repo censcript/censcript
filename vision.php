@@ -631,9 +631,6 @@
 <programme start="20261223121500 +0000" stop="20261223131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
 </programme>
-<programme start="20261223163000 +0000" stop="20261223180000 +0000" channel="ANTV.vision">
-<title>Looking For Mister</title>
-</programme>
 <programme start="20261223180000 +0000" stop="20261223193000 +0000" channel="ANTV.vision">
 <title>Garis Tangan</title>
 </programme>
@@ -1496,5 +1493,8 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>
