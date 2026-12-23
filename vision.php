@@ -364,17 +364,14 @@
 <programme start="20261223173000 +0000" stop="20261223180000 +0000" channel="SindoNews.vision">
 <title>iNews Sport</title>
 </programme>
-<programme start="20261223180000 +0000" stop="20261223183000 +0000" channel="SindoNews.vision">
+<programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="SindoNews.vision">
 <title>SINDO Breaking News</title>
 </programme>
-<programme start="20261223183000 +0000" stop="20261223190000 +0000" channel="SindoNews.vision">
+<programme start="20261223190000 +0000" stop="20261223193000 +0000" channel="SindoNews.vision">
 <title>Seputar iNews Pagi</title>
 </programme>
-<programme start="20261223190000 +0000" stop="20261223203000 +0000" channel="SindoNews.vision">
+<programme start="20261223193000 +0000" stop="20261223210000 +0000" channel="SindoNews.vision">
 <title>SINDO Prime</title>
-</programme>
-<programme start="20261223203000 +0000" stop="20261223210000 +0000" channel="SindoNews.vision">
-<title>iNews Malam</title>
 </programme>
 <programme start="20261223210000 +0000" stop="20261223220000 +0000" channel="SindoNews.vision">
 <title>SINDO Sore</title>
@@ -631,17 +628,8 @@
 <programme start="20261223083000 +0000" stop="20261223101500 +0000" channel="ANTV.vision">
 <title>Sayali</title>
 </programme>
-<programme start="20261223101500 +0000" stop="20261223121500 +0000" channel="ANTV.vision">
-<title>Saur Sepuh 3</title>
-</programme>
 <programme start="20261223121500 +0000" stop="20261223131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
-</programme>
-<programme start="20261223131500 +0000" stop="20261223143000 +0000" channel="ANTV.vision">
-<title>Nyi Ageng Ratu Pemikat</title>
-</programme>
-<programme start="20261223143000 +0000" stop="20261223163000 +0000" channel="ANTV.vision">
-<title>Men In Black 2</title>
 </programme>
 <programme start="20261223163000 +0000" stop="20261223180000 +0000" channel="ANTV.vision">
 <title>Looking For Mister</title>
@@ -823,19 +811,19 @@
 <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="TVOne.vision">
 <title>Kabar Utama 2</title>
 </programme>
-<programme start="20261223170000 +0000" stop="20261223183000 +0000" channel="TVOne.vision">
+<programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="TVOne.vision">
 <title>Kabar Petang</title>
 </programme>
-<programme start="20261223183000 +0000" stop="20261223193000 +0000" channel="TVOne.vision">
+<programme start="20261223180000 +0000" stop="20261223193000 +0000" channel="TVOne.vision">
 <title>Apa Kabar Indonesia Malam</title>
 </programme>
-<programme start="20261223193000 +0000" stop="20261223200000 +0000" channel="TVOne.vision">
+<programme start="20261223193000 +0000" stop="20261223201500 +0000" channel="TVOne.vision">
 <title>Kabar Utama 2</title>
 </programme>
-<programme start="20261223200000 +0000" stop="20261223204500 +0000" channel="TVOne.vision">
+<programme start="20261223201500 +0000" stop="20261223203500 +0000" channel="TVOne.vision">
 <title>Kabar Merah Putih</title>
 </programme>
-<programme start="20261223204500 +0000" stop="20261223211500 +0000" channel="TVOne.vision">
+<programme start="20261223203500 +0000" stop="20261223211500 +0000" channel="TVOne.vision">
 <title>Kabar Arena Pagi 2</title>
 </programme>
 <programme start="20261223211500 +0000" stop="20261223230000 +0000" channel="TVOne.vision">
@@ -862,11 +850,8 @@
 <programme start="20261224053000 +0000" stop="20261224070000 +0000" channel="TVOne.vision">
 <title>Apa Kabar Indonesia Siang</title>
 </programme>
-<programme start="20261224070000 +0000" stop="20261224073000 +0000" channel="TVOne.vision">
-<title>Hidup Sehat Plus</title>
-</programme>
-<programme start="20261224073000 +0000" stop="20261224080000 +0000" channel="TVOne.vision">
-<title>Indonesia Plus</title>
+<programme start="20261224070000 +0000" stop="20261224080000 +0000" channel="TVOne.vision">
+<title>Breaking News</title>
 </programme>
 <programme start="20261224080000 +0000" stop="20261224090000 +0000" channel="TVOne.vision">
 <title>Kabar Merah Putih</title>
@@ -1496,5 +1481,20 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261223090300 +0000" stop="20261223093000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261223093000 +0000" stop="20261223100000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261223100000 +0000" stop="20261223100300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261223100300 +0000" stop="20261223103000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261223103000 +0000" stop="20261223110000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>

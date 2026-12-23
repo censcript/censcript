@@ -4205,7 +4205,7 @@
     <title>FA Youth Cup - Highlights: Burnley v Manchester United</title>
 </programme>
 <programme start="20261223120000 +0000" stop="20261223123000 +0000" channel="MUTV.virginmediatv">
-    <title>The Official United Podcast - Inside Carrington - Eva Olid</title>
+    <title>Inside the Academy - Facing Juventus</title>
 </programme>
 <programme start="20261223123000 +0000" stop="20261223130000 +0000" channel="MUTV.virginmediatv">
     <title>The Official United Podcast - Inside Carrington - Patrick Dorgu</title>
@@ -7174,10 +7174,7 @@
 <programme start="20261223120000 +0000" stop="20261223123000 +0000" channel="The_God_Channel.virginmediatv">
     <title>Experience Him With Tracy Harris</title>
 </programme>
-<programme start="20261223123000 +0000" stop="20261223130000 +0000" channel="The_God_Channel.virginmediatv">
-    <title>Andrew&#039;s Classics</title>
-</programme>
-<programme start="20261223130000 +0000" stop="20261223133000 +0000" channel="The_God_Channel.virginmediatv">
+<programme start="20261223123000 +0000" stop="20261223133000 +0000" channel="The_God_Channel.virginmediatv">
     <title>Andrew&#039;s Classics</title>
 </programme>
 <programme start="20261223133000 +0000" stop="20261223140000 +0000" channel="The_God_Channel.virginmediatv">
@@ -7198,13 +7195,7 @@
 <programme start="20261223160000 +0000" stop="20261223163000 +0000" channel="The_God_Channel.virginmediatv">
     <title>GOD TV Festive Special</title>
 </programme>
-<programme start="20261223163000 +0000" stop="20261223170000 +0000" channel="The_God_Channel.virginmediatv">
-    <title>Pastor Sue Saves Christmas</title>
-</programme>
-<programme start="20261223170000 +0000" stop="20261223173000 +0000" channel="The_God_Channel.virginmediatv">
-    <title>Pastor Sue Saves Christmas</title>
-</programme>
-<programme start="20261223173000 +0000" stop="20261223180000 +0000" channel="The_God_Channel.virginmediatv">
+<programme start="20261223163000 +0000" stop="20261223180000 +0000" channel="The_God_Channel.virginmediatv">
     <title>Pastor Sue Saves Christmas</title>
 </programme>
 <programme start="20261222233000 +0000" stop="20261223003000 +0000" channel="Zee_TV.virginmediatv">
