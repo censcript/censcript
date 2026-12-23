@@ -13989,210 +13989,210 @@
   </channel>
   <programme start="20261222153300 +0000" stop="20261222160300 +0000" channel="dw.unifitv">
     <title lang="en">The Dip</title>
-    <desc lang="en">The Dip is a weekly business and economics podcast from Deutsche Welle that connects the dots on global money, power, and geopolitical consequences. Hosted by DW, the show delves into major issues like Europe's digital sovereignty, critical supply chains, and the shift in the continent's industrial and defense sectors.</desc>
+    <desc lang="en">Could France's debt troubles become a crisis for the whole eurozone? The programme examines whether Europe could contain the fallout, who could provide a rescue and what France might have to accept in return.</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222160300 +0000" stop="20261222163300 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222163300 +0000" stop="20261222170300 +0000" channel="dw.unifitv">
     <title lang="en">Global Us</title>
-    <desc lang="en">Global Us</desc>
+    <desc lang="en">Three Pakistani women learn to read glaciers. In Turkey, sinkholes pose an increasing threat to farmers. Latvia is struggling to protect its wetlands. And a Malian photographer uses pictures to combat the flood of trash.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222170300 +0000" stop="20261222171800 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222171800 +0000" stop="20261222173300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW-online Content</title>
-    <desc lang="en">Best of DW-online Content</desc>
+    <title lang="en">History</title>
+    <desc lang="en">The Nuremberg Trials between 1945 to 1949 changed the world. For the first time in history, political and military leaders were held accountable for crimes committed in the name of a state.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222173300 +0000" stop="20261222180300 +0000" channel="dw.unifitv">
     <title lang="en">REV</title>
-    <desc lang="en">REV</desc>
+    <desc lang="en">BYD wants to become the world's biggest carmaker by 2030. But factory delays, EU trade barriers and political controversy are testing its European ambitions. Can China's EV giant still win in Europe?</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222180300 +0000" stop="20261222183300 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222183300 +0000" stop="20261222190300 +0000" channel="dw.unifitv">
     <title lang="en">Eco Africa</title>
-    <desc lang="en">Eco Africa</desc>
+    <desc lang="en">Kenya races to prevent two lakes from merging, Malawi explores alternatives to firewood and Uganda balances oil ambitions with climate action. Plus, turning charcoal waste into shoe polish and using art to revive coral reefs.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222190300 +0000" stop="20261222190500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222190500 +0000" stop="20261222191800 +0000" channel="dw.unifitv">
     <title lang="en">DW News Focus</title>
-    <desc lang="en">DW News Focus</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222191800 +0000" stop="20261222193300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW-online Content</title>
-    <desc lang="en">Best of DW-online Content</desc>
+    <title lang="en">History</title>
+    <desc lang="en">The Nuremberg Trials between 1945 to 1949 changed the world. For the first time in history, political and military leaders were held accountable for crimes committed in the name of a state.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222193300 +0000" stop="20261222200300 +0000" channel="dw.unifitv">
-    <title lang="en">Tomorrow Today</title>
-    <desc lang="en">Tomorrow Today</desc>
-    <category lang="en">Magazine</category>
+    <title lang="en">Tough Call</title>
+    <desc lang="en">Helsing has raised $1.8 billion in funding. Now the German startup is developing its own AI-piloted combat drone from scratch, and Stephanie Lingemann is the woman leading the project.</desc>
+    <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222200300 +0000" stop="20261222203300 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222203300 +0000" stop="20261222210300 +0000" channel="dw.unifitv">
     <title lang="en">The Day</title>
-    <desc lang="en">The Day</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222210300 +0000" stop="20261222210500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222210500 +0000" stop="20261222211800 +0000" channel="dw.unifitv">
     <title lang="en">DW News Focus</title>
-    <desc lang="en">DW News Focus</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222211800 +0000" stop="20261222214800 +0000" channel="dw.unifitv">
     <title lang="en">Close up</title>
-    <desc lang="en">The weekly half-hour program delivers in-depth reporting on topical political issues and newsworthy events. Revealing the story behind the stories, "Close up" is informative, gripping and visually powerful.</desc>
+    <desc lang="en">Nico Acampora set up PizzAut, a very special restaurant in northern Italy. Nearly all of his staff are on the autism spectrum - as is Nico's son, who was the inspiration for the idea.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222214800 +0000" stop="20261222220300 +0000" channel="dw.unifitv">
     <title lang="en">Shift</title>
-    <desc lang="en">Shift</desc>
+    <desc lang="en">Can social media change the world? From young climate activists in India and Kenya to ocean protectors in the Philippines and a birdkeeper in Bangladesh, meet people turning online influence into real-world impact.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222220300 +0000" stop="20261222220500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222220500 +0000" stop="20261222223300 +0000" channel="dw.unifitv">
     <title lang="en">The Day</title>
-    <desc lang="en">The Day</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222223300 +0000" stop="20261222230300 +0000" channel="dw.unifitv">
     <title lang="en">The 77 Percent</title>
-    <desc lang="en">The 77 Percent</desc>
+    <desc lang="en">From Christmas lights and ballet to Friendsmas and Detty December! This week's show explores how young Africans are spreading festive cheer, making memories and spending their money this Christmas.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222230300 +0000" stop="20261222230500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222230500 +0000" stop="20261222231800 +0000" channel="dw.unifitv">
     <title lang="en">DW News Focus</title>
-    <desc lang="en">DW News Focus</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222231800 +0000" stop="20261222233300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW-online Content</title>
-    <desc lang="en">Best of DW-online Content</desc>
+    <title lang="en">History</title>
+    <desc lang="en">The Nuremberg Trials between 1945 to 1949 changed the world. For the first time in history, political and military leaders were held accountable for crimes committed in the name of a state.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261222233300 +0000" stop="20261223000300 +0000" channel="dw.unifitv">
     <title lang="en">Global Us</title>
-    <desc lang="en">Global Us</desc>
+    <desc lang="en">Three Pakistani women learn to read glaciers. In Turkey, sinkholes pose an increasing threat to farmers. Latvia is struggling to protect its wetlands. And a Malian photographer uses pictures to combat the flood of trash.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223000300 +0000" stop="20261223000500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223000500 +0000" stop="20261223003300 +0000" channel="dw.unifitv">
     <title lang="en">The Day</title>
-    <desc lang="en">The Day</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223003300 +0000" stop="20261223010300 +0000" channel="dw.unifitv">
     <title lang="en">Made in Germany</title>
-    <desc lang="en">Made in Germany</desc>
+    <desc lang="en">From AI companions and personalized pricing to smart retail and sustainable food production, six stories explore how innovation is reshaping the way people shop, spend and connect.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.5025.</episode-num>
     <episode-num system="onscreen">S1E5026</episode-num>
   </programme>
   <programme start="20261223010300 +0000" stop="20261223010500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223010500 +0000" stop="20261223011800 +0000" channel="dw.unifitv">
     <title lang="en">DW News Focus</title>
-    <desc lang="en">DW News Focus</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -14206,63 +14206,63 @@
   </programme>
   <programme start="20261223020300 +0000" stop="20261223020500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223020500 +0000" stop="20261223023300 +0000" channel="dw.unifitv">
     <title lang="en">The Day</title>
-    <desc lang="en">The Day</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223023300 +0000" stop="20261223030300 +0000" channel="dw.unifitv">
     <title lang="en">Global Us</title>
-    <desc lang="en">Global Us</desc>
+    <desc lang="en">Three Pakistani women learn to read glaciers. In Turkey, sinkholes pose an increasing threat to farmers. Latvia is struggling to protect its wetlands. And a Malian photographer uses pictures to combat the flood of trash.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223030300 +0000" stop="20261223030500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223030500 +0000" stop="20261223031800 +0000" channel="dw.unifitv">
     <title lang="en">DW News Focus</title>
-    <desc lang="en">DW News Focus</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223031800 +0000" stop="20261223033300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW-online Content</title>
-    <desc lang="en">Best of DW-online Content</desc>
+    <title lang="en">History</title>
+    <desc lang="en">The Nuremberg Trials between 1945 to 1949 changed the world. For the first time in history, political and military leaders were held accountable for crimes committed in the name of a state.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223033300 +0000" stop="20261223040300 +0000" channel="dw.unifitv">
     <title lang="en">Eco Africa</title>
-    <desc lang="en">Eco Africa</desc>
+    <desc lang="en">Kenya races to prevent two lakes from merging, Malawi explores alternatives to firewood and Uganda balances oil ambitions with climate action. Plus, turning charcoal waste into shoe polish and using art to revive coral reefs.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223040300 +0000" stop="20261223040500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223040500 +0000" stop="20261223041800 +0000" channel="dw.unifitv">
     <title lang="en">DW News Focus</title>
-    <desc lang="en">DW News Focus</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -14276,105 +14276,105 @@
   </programme>
   <programme start="20261223050300 +0000" stop="20261223050500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223050500 +0000" stop="20261223053300 +0000" channel="dw.unifitv">
     <title lang="en">The Day</title>
-    <desc lang="en">The Day</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223053300 +0000" stop="20261223060300 +0000" channel="dw.unifitv">
     <title lang="en">Made in Germany</title>
-    <desc lang="en">Made in Germany</desc>
+    <desc lang="en">From AI companions and personalized pricing to smart retail and sustainable food production, six stories explore how innovation is reshaping the way people shop, spend and connect.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223060300 +0000" stop="20261223060500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223060500 +0000" stop="20261223061800 +0000" channel="dw.unifitv">
     <title lang="en">DW News Focus</title>
-    <desc lang="en">DW News Focus</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223061800 +0000" stop="20261223063300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW-online Content</title>
-    <desc lang="en">Best of DW-online Content</desc>
+    <title lang="en">History</title>
+    <desc lang="en">The Nuremberg Trials between 1945 to 1949 changed the world. For the first time in history, political and military leaders were held accountable for crimes committed in the name of a state.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223063300 +0000" stop="20261223070300 +0000" channel="dw.unifitv">
-    <title lang="en">Global Us</title>
-    <desc lang="en">Global Us</desc>
-    <category lang="en">Magazine</category>
+    <title lang="en">Tough Call</title>
+    <desc lang="en">Helsing has raised $1.8 billion in funding. Now the German startup is developing its own AI-piloted combat drone from scratch, and Stephanie Lingemann is the woman leading the project.</desc>
+    <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223070300 +0000" stop="20261223070500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223070500 +0000" stop="20261223071800 +0000" channel="dw.unifitv">
     <title lang="en">Shift</title>
-    <desc lang="en">Shift</desc>
+    <desc lang="en">Can social media change the world? From young climate activists in India and Kenya to ocean protectors in the Philippines and a birdkeeper in Bangladesh, meet people turning online influence into real-world impact.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223071800 +0000" stop="20261223073300 +0000" channel="dw.unifitv">
     <title lang="en">Reporter</title>
-    <desc lang="en">Reporter</desc>
+    <desc lang="en">Four months after the devastating floods, survivors struggle with loss, destruction and a lack of help. Rebuilding has hardly begun.</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223073300 +0000" stop="20261223080300 +0000" channel="dw.unifitv">
     <title lang="en">Close up</title>
-    <desc lang="en">The weekly half-hour program delivers in-depth reporting on topical political issues and newsworthy events. Revealing the story behind the stories, "Close up" is informative, gripping and visually powerful.</desc>
+    <desc lang="en">Nico Acampora set up PizzAut, a very special restaurant in northern Italy. Nearly all of his staff are on the autism spectrum - as is Nico's son, who was the inspiration for the idea.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223080300 +0000" stop="20261223080500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223080500 +0000" stop="20261223083300 +0000" channel="dw.unifitv">
     <title lang="en">Eco Africa</title>
-    <desc lang="en">Eco Africa</desc>
+    <desc lang="en">Kenya races to prevent two lakes from merging, Malawi explores alternatives to firewood and Uganda balances oil ambitions with climate action. Plus, turning charcoal waste into shoe polish and using art to revive coral reefs.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223083300 +0000" stop="20261223090300 +0000" channel="dw.unifitv">
     <title lang="en">Eco India</title>
-    <desc lang="en">Eco India</desc>
+    <desc lang="en">From farmers adopting an alternative to burning their fields, to restaurants helping reform diners' eating habits - local initiatives show how small changes can deliver bigger results.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223090300 +0000" stop="20261223090600 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -14388,35 +14388,35 @@
   </programme>
   <programme start="20261223100300 +0000" stop="20261223100500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223100500 +0000" stop="20261223101800 +0000" channel="dw.unifitv">
     <title lang="en">DW News Focus</title>
-    <desc lang="en">DW News Focus</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223101800 +0000" stop="20261223104800 +0000" channel="dw.unifitv">
     <title lang="en">Close up</title>
-    <desc lang="en">The weekly half-hour program delivers in-depth reporting on topical political issues and newsworthy events. Revealing the story behind the stories, "Close up" is informative, gripping and visually powerful.</desc>
+    <desc lang="en">Nico Acampora set up PizzAut, a very special restaurant in northern Italy. Nearly all of his staff are on the autism spectrum - as is Nico's son, who was the inspiration for the idea.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223104800 +0000" stop="20261223110300 +0000" channel="dw.unifitv">
     <title lang="en">Shift</title>
-    <desc lang="en">Shift</desc>
+    <desc lang="en">Can social media change the world? From young climate activists in India and Kenya to ocean protectors in the Philippines and a birdkeeper in Bangladesh, meet people turning online influence into real-world impact.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223110300 +0000" stop="20261223110500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -14430,21 +14430,21 @@
   </programme>
   <programme start="20261223113300 +0000" stop="20261223120300 +0000" channel="dw.unifitv">
     <title lang="en">Made in Germany</title>
-    <desc lang="en">Made in Germany</desc>
+    <desc lang="en">From AI companions and personalized pricing to smart retail and sustainable food production, six stories explore how innovation is reshaping the way people shop, spend and connect.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223120300 +0000" stop="20261223120500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223120500 +0000" stop="20261223121800 +0000" channel="dw.unifitv">
     <title lang="en">DW News Focus</title>
-    <desc lang="en">DW News Focus</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -14458,35 +14458,35 @@
   </programme>
   <programme start="20261223130300 +0000" stop="20261223130500 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223130500 +0000" stop="20261223131800 +0000" channel="dw.unifitv">
     <title lang="en">DW News Focus</title>
-    <desc lang="en">DW News Focus</desc>
+    <desc lang="en">Our deep dive format explains the stories that matter - _x000D_ with clarity, context and journalistic rigor. Each segment goes beyond the headlines to uncover what's driving key developments around the world, featuring sharp analysis, expert voices and exclusive on the ground insights from where events are unfolding.</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223131800 +0000" stop="20261223133300 +0000" channel="dw.unifitv">
-    <title lang="en">Best of DW-online Content</title>
-    <desc lang="en">Best of DW-online Content</desc>
+    <title lang="en">History</title>
+    <desc lang="en">The Nuremberg Trials between 1945 to 1949 changed the world. For the first time in history, political and military leaders were held accountable for crimes committed in the name of a state.</desc>
     <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223133300 +0000" stop="20261223140300 +0000" channel="dw.unifitv">
     <title lang="en">Eco Africa</title>
-    <desc lang="en">Eco Africa</desc>
+    <desc lang="en">Kenya races to prevent two lakes from merging, Malawi explores alternatives to firewood and Uganda balances oil ambitions with climate action. Plus, turning charcoal waste into shoe polish and using art to revive coral reefs.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223140300 +0000" stop="20261223140600 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -14498,16 +14498,23 @@
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
-  <programme start="20261223150300 +0000" stop="20261223153300 +0000" channel="dw.unifitv">
+  <programme start="20261223150300 +0000" stop="20261223151800 +0000" channel="dw.unifitv">
     <title lang="en">DW News</title>
-    <desc lang="en">DW News</desc>
+    <desc lang="en">News</desc>
     <category lang="en">News</category>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <episode-num system="onscreen">S1E1</episode-num>
+  </programme>
+  <programme start="20261223151800 +0000" stop="20261223153300 +0000" channel="dw.unifitv">
+    <title lang="en">Business</title>
+    <desc lang="en">The EU and India have created one of the world's biggest free trade zones, covering nearly two billion people and a fifth of the global economy. But getting there took almost two decades. So why now?</desc>
+    <category lang="en">Documentary</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261223153300 +0000" stop="20261223160300 +0000" channel="dw.unifitv">
     <title lang="en">Eco India</title>
-    <desc lang="en">Eco India</desc>
+    <desc lang="en">From farmers adopting an alternative to burning their fields, to restaurants helping reform diners' eating habits - local initiatives show how small changes can deliver bigger results.</desc>
     <category lang="en">Magazine</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
