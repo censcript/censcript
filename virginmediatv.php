@@ -133,8 +133,11 @@
 <programme start="20261224171500 +0000" stop="20261224173500 +0000" channel="RTE_Two_HD.virginmediatv">
     <title>Cáca Cáca Boom Boom - Mad Hatters Tea Party</title>
 </programme>
-<programme start="20261224173500 +0000" stop="20261224180500 +0000" channel="RTE_Two_HD.virginmediatv">
-    <title>Kabin Crew&#039;s Christmas Special</title>
+<programme start="20261224173500 +0000" stop="20261224175000 +0000" channel="RTE_Two_HD.virginmediatv">
+    <title>American Icons</title>
+</programme>
+<programme start="20261224175000 +0000" stop="20261224180500 +0000" channel="RTE_Two_HD.virginmediatv">
+    <title>Telly Bingo</title>
 </programme>
 <programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="Virgin_Media_Two_HD.virginmediatv">
     <title>Friends - The One Where Rachel Goes Back to Work</title>
@@ -5659,7 +5662,7 @@
 <programme start="20261223185800 +0000" stop="20261224025800 +0000" channel="CBBC.virginmediatv">
     <title>This is CBBC!</title>
 </programme>
-<programme start="20261224025800 +0000" stop="20261224070000 +0000" channel="CBBC.virginmediatv">
+<programme start="20261224025800 +0000" stop="20261224060000 +0000" channel="CBBC.virginmediatv">
     <title>This is CBBC!</title>
 </programme>
 <programme start="20261224113000 +0000" stop="20261224123500 +0000" channel="CBBC.virginmediatv">
