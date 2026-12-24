@@ -4057,17 +4057,41 @@
 <programme start="20261224001500 +0000" stop="20261224004500 +0000" channel="Racing_UK.virginmediatv">
     <title>Dwyer Cabs</title>
 </programme>
-<programme start="20261224004500 +0000" stop="20261224094500 +0000" channel="Racing_UK.virginmediatv">
+<programme start="20261224004500 +0000" stop="20261224071500 +0000" channel="Racing_UK.virginmediatv">
     <title>Racing TV Memories - Punchestown Festival 2026</title>
 </programme>
-<programme start="20261224094500 +0000" stop="20261224123000 +0000" channel="Racing_UK.virginmediatv">
+<programme start="20261224111500 +0000" stop="20261224123000 +0000" channel="Racing_UK.virginmediatv">
+    <title>Racing TV Memories - Epsom Derby Festival 2026</title>
+</programme>
+<programme start="20261224123000 +0000" stop="20261224133000 +0000" channel="Racing_UK.virginmediatv">
     <title>Racing Replay</title>
 </programme>
-<programme start="20261224123000 +0000" stop="20261224151500 +0000" channel="Racing_UK.virginmediatv">
-    <title>Racing Replay</title>
+<programme start="20261224133000 +0000" stop="20261224134500 +0000" channel="Racing_UK.virginmediatv">
+    <title>Racecourses: Then and Now - Exeter</title>
 </programme>
-<programme start="20261224151500 +0000" stop="20261224180000 +0000" channel="Racing_UK.virginmediatv">
-    <title>Racing Replay</title>
+<programme start="20261224134500 +0000" stop="20261224143000 +0000" channel="Racing_UK.virginmediatv">
+    <title>Horse Racing - Racing Royalty - Oujia Board</title>
+</programme>
+<programme start="20261224143000 +0000" stop="20261224150000 +0000" channel="Racing_UK.virginmediatv">
+    <title>George Waud - Maltese Cross - Arc</title>
+</programme>
+<programme start="20261224150000 +0000" stop="20261224151500 +0000" channel="Racing_UK.virginmediatv">
+    <title>Stable Mates - Josh Stacey and Jane Mangan</title>
+</programme>
+<programme start="20261224151500 +0000" stop="20261224154500 +0000" channel="Racing_UK.virginmediatv">
+    <title>This Racing Life</title>
+</programme>
+<programme start="20261224154500 +0000" stop="20261224163000 +0000" channel="Racing_UK.virginmediatv">
+    <title>The Bloodstock Files</title>
+</programme>
+<programme start="20261224163000 +0000" stop="20261224170000 +0000" channel="Racing_UK.virginmediatv">
+    <title>This Racing Life</title>
+</programme>
+<programme start="20261224170000 +0000" stop="20261224174500 +0000" channel="Racing_UK.virginmediatv">
+    <title>The Bloodstock Files</title>
+</programme>
+<programme start="20261224174500 +0000" stop="20261224181500 +0000" channel="Racing_UK.virginmediatv">
+    <title>This Racing Life</title>
 </programme>
 <programme start="20261223221500 +0000" stop="20261224001500 +0000" channel="Racing_TV_HD.virginmediatv">
     <title>Racing Greats - Barry Geraghty</title>
@@ -4075,17 +4099,41 @@
 <programme start="20261224001500 +0000" stop="20261224004500 +0000" channel="Racing_TV_HD.virginmediatv">
     <title>Dwyer Cabs</title>
 </programme>
-<programme start="20261224004500 +0000" stop="20261224094500 +0000" channel="Racing_TV_HD.virginmediatv">
+<programme start="20261224004500 +0000" stop="20261224071500 +0000" channel="Racing_TV_HD.virginmediatv">
     <title>Racing TV Memories - Punchestown Festival 2026</title>
 </programme>
-<programme start="20261224094500 +0000" stop="20261224123000 +0000" channel="Racing_TV_HD.virginmediatv">
+<programme start="20261224111500 +0000" stop="20261224123000 +0000" channel="Racing_TV_HD.virginmediatv">
+    <title>Racing TV Memories - Epsom Derby Festival 2026</title>
+</programme>
+<programme start="20261224123000 +0000" stop="20261224133000 +0000" channel="Racing_TV_HD.virginmediatv">
     <title>Racing Replay</title>
 </programme>
-<programme start="20261224123000 +0000" stop="20261224151500 +0000" channel="Racing_TV_HD.virginmediatv">
-    <title>Racing Replay</title>
+<programme start="20261224133000 +0000" stop="20261224134500 +0000" channel="Racing_TV_HD.virginmediatv">
+    <title>Racecourses: Then and Now - Exeter</title>
 </programme>
-<programme start="20261224151500 +0000" stop="20261224180000 +0000" channel="Racing_TV_HD.virginmediatv">
-    <title>Racing Replay</title>
+<programme start="20261224134500 +0000" stop="20261224143000 +0000" channel="Racing_TV_HD.virginmediatv">
+    <title>Horse Racing - Racing Royalty - Oujia Board</title>
+</programme>
+<programme start="20261224143000 +0000" stop="20261224150000 +0000" channel="Racing_TV_HD.virginmediatv">
+    <title>George Waud - Maltese Cross - Arc</title>
+</programme>
+<programme start="20261224150000 +0000" stop="20261224151500 +0000" channel="Racing_TV_HD.virginmediatv">
+    <title>Stable Mates - Josh Stacey and Jane Mangan</title>
+</programme>
+<programme start="20261224151500 +0000" stop="20261224154500 +0000" channel="Racing_TV_HD.virginmediatv">
+    <title>This Racing Life</title>
+</programme>
+<programme start="20261224154500 +0000" stop="20261224163000 +0000" channel="Racing_TV_HD.virginmediatv">
+    <title>The Bloodstock Files</title>
+</programme>
+<programme start="20261224163000 +0000" stop="20261224170000 +0000" channel="Racing_TV_HD.virginmediatv">
+    <title>This Racing Life</title>
+</programme>
+<programme start="20261224170000 +0000" stop="20261224174500 +0000" channel="Racing_TV_HD.virginmediatv">
+    <title>The Bloodstock Files</title>
+</programme>
+<programme start="20261224174500 +0000" stop="20261224181500 +0000" channel="Racing_TV_HD.virginmediatv">
+    <title>This Racing Life</title>
 </programme>
 <programme start="20261224000000 +0000" stop="20261224003000 +0000" channel="MUTV.virginmediatv">
     <title>Inside the Academy - Facing Juventus</title>
@@ -6977,7 +7025,7 @@
     <title>Humari Radha - Episode 113</title>
 </programme>
 <programme start="20261224020000 +0000" stop="20261224023000 +0000" channel="Zee_TV.virginmediatv">
-    <title>Tu Hi Re Dil Mein - Episode 56</title>
+    <title>Tu Hi Re Dil Mein - Episode 190</title>
 </programme>
 <programme start="20261224023000 +0000" stop="20261224030000 +0000" channel="Zee_TV.virginmediatv">
     <title>Shubh Shagun Shehnaiyan - Episode 18</title>
@@ -6986,7 +7034,7 @@
     <title>Vasudha - Episode 362</title>
 </programme>
 <programme start="20261224033000 +0000" stop="20261224040000 +0000" channel="Zee_TV.virginmediatv">
-    <title>Tumm Se Tumm Tak - Episode 403</title>
+    <title>Tumm Se Tumm Tak - Episode 531</title>
 </programme>
 <programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="Zee_TV.virginmediatv">
     <title>Ganga Mai Ki Betiyan - Episode 103</title>
@@ -6995,7 +7043,7 @@
     <title>Lakshmi Nivas - Episode 342</title>
 </programme>
 <programme start="20261224053000 +0000" stop="20261224060000 +0000" channel="Zee_TV.virginmediatv">
-    <title>Tumm Se Tumm Tak - Episode 403</title>
+    <title>Tumm Se Tumm Tak - Episode 531</title>
 </programme>
 <programme start="20261224110000 +0000" stop="20261224150000 +0000" channel="Zee_TV.virginmediatv">
     <title>Zee Cine Awards 2019</title>
@@ -7007,7 +7055,7 @@
     <title>Lakshmi Nivas - Episode 343</title>
 </programme>
 <programme start="20261224170000 +0000" stop="20261224173000 +0000" channel="Zee_TV.virginmediatv">
-    <title>Tu Hi Re Dil Mein - Tu Hi Re Dil Mein</title>
+    <title>Tu Hi Re Dil Mein - Episode 191</title>
 </programme>
 <programme start="20261224173000 +0000" stop="20261224180000 +0000" channel="Zee_TV.virginmediatv">
     <title>Humari Radha - Episode 114</title>

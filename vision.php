@@ -601,20 +601,8 @@
 <programme start="20261224083000 +0000" stop="20261224101500 +0000" channel="ANTV.vision">
 <title>Sayali</title>
 </programme>
-<programme start="20261224101500 +0000" stop="20261224121500 +0000" channel="ANTV.vision">
-<title>Saur Sepuh 4</title>
-</programme>
 <programme start="20261224121500 +0000" stop="20261224131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
-</programme>
-<programme start="20261224131500 +0000" stop="20261224143000 +0000" channel="ANTV.vision">
-<title>Pusaka Penyebar Maut</title>
-</programme>
-<programme start="20261224143000 +0000" stop="20261224163000 +0000" channel="ANTV.vision">
-<title>Men In Black 3</title>
-</programme>
-<programme start="20261224163000 +0000" stop="20261224180000 +0000" channel="ANTV.vision">
-<title>Where&#039;s Officer Tuba</title>
 </programme>
 <programme start="20261224180000 +0000" stop="20261224193000 +0000" channel="ANTV.vision">
 <title>Garis Tangan</title>
@@ -873,9 +861,6 @@
 </programme>
 <programme start="20261224123000 +0000" stop="20261224133000 +0000" channel="Kompas TV.vision">
 <title>Berita Utama (Live)</title>
-</programme>
-<programme start="20261224133000 +0000" stop="20261224143000 +0000" channel="Kompas TV.vision">
-<title>Rosi</title>
 </programme>
 <programme start="20261224143000 +0000" stop="20261224153000 +0000" channel="Kompas TV.vision">
 <title>Kompas Malam</title>
@@ -1496,5 +1481,20 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261225010000 +0000" stop="20261225020000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261225020000 +0000" stop="20261225020300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261225020300 +0000" stop="20261225023000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261225023000 +0000" stop="20261225030000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261225030000 +0000" stop="20261225030300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261225030300 +0000" stop="20261225033000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>
