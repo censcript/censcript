@@ -280,12 +280,12 @@
   <programme channel="204" start="20261226010800 +0000" stop="20261226025000 +0000">
     <title lang="id">FTV Pagi Spesial: Agak Lain Cewek Samson Satu Ini</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/b_h_4yBSSyAsf--htzVd04DzPjQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5510608/f82a36.jpg"/>
   </programme>
   <programme channel="204" start="20261226025000 +0000" stop="20261226043100 +0000">
     <title lang="id">FTV Pagi: Sesi Jepret Ngejar Mantan</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/diW3cMG4jNTcw75-xMb4P_Kg_kw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5510609/986575.jpg"/>
   </programme>
   <programme channel="204" start="20261226043100 +0000" stop="20261226051000 +0000">
     <title lang="id">Liputan 6 Siang</title>
@@ -294,27 +294,27 @@
   <programme channel="204" start="20261226051000 +0000" stop="20261226100000 +0000">
     <title lang="id">Samudra Cinta</title>
     <desc lang="id">Kisah bermula di dalam rumah sederhana Rusdi dan Bi Lila melakukan kesalahan dalam hubungan yang terlarang kemudian melahirkan bayi mungil bernama Cinta. meskipun terlahir dari seorang wanita penghibur Cinta beruntung bertemu dengan Samudra yang tulus sayang kepadanya. Dibintangi oleh Rangga Azof, Mischa Chandrawinta, Dylan Car, Cut Syifa, Angela Gilsha, Ben Kasyafani, Haico Van der Veken, dan lain lainnya</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/tpl5hHXyyvu2ciRdV8ntsy9TBPg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5510596/2908c7.jpg"/>
   </programme>
   <programme channel="204" start="20261226100000 +0000" stop="20261226112000 +0000">
     <title lang="id">Cinta Seluas Samudra</title>
     <desc lang="id">Sinetron Cinta Seluas Samudra bercerita tentang pernikahan palsu yang terpaksa dijalani Andrian dengan asisten rumah tangganya, Maya, demi menyelamatkan nama baik keluarga pasca-kaburnya sang pengantin asli, perlahan menumbuhkan cinta tulus yang diuji oleh intrik balas dendam. Saksikan setiap hari pukul 18.25 WIB.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/nBaxpy4tDhEiaJcX2Xkh5UliRJ0=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/413911/4472ed.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/DJ9nrxS-wDYFsYSQFcrKs9BzQQw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5510598/d921e6.jpg"/>
   </programme>
   <programme channel="204" start="20261226112000 +0000" stop="20261226124900 +0000">
     <title lang="id">Cahaya Bidadari</title>
     <desc lang="id">Cahaya, seorang dokter muda yang berdedikasi, harus menghadapi rumitnya cinta segitiga antara Aidan, sosok dari masa lalunya, dan Daffa, seseorang yang menawarkan harapan baru. Di tengah dendam keluarga dan perbedaan prinsip, mampukah Cahaya memperjuangkan cintanya sekaligus mewujudkan impiannya untuk menolong sebuah komunitas di daerah terpencil? Dibintangi oleh Alisa Rinita,Haris Vriza, Rio Dewanto, Meriam Bellina, Adjie Pangestu.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/ppQWJztgBIVerdWfGO2pLxJfUfQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/418824/a45737.png"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/P7vGfBuI4NjqnAUPyALfqRzvUpQ=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5510600/a45586.png"/>
   </programme>
   <programme channel="204" start="20261226124900 +0000" stop="20261226142600 +0000">
     <title lang="id">Wajah Cinta Yang Lain</title>
     <desc lang="id">Rasa sakit dan cinta di ingatakanku akan terus kekal. Dan Sekarang, cinta itu kembali dengan wajah yang lain..? Wajah Cinta Yang lain dibintangi oleh Dinda Kirana, Ibrahim Risyad, Oka Antara, Aulia Sarah, Andi Anissa, dan Andri Mashadi.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/62MNXKMdQpqbQQ2C05LyzIJuJsM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/410050/14e87b.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/B8Ai6TZ5WFx6rqyGFp0U9j7AH00=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5510602/4c7890.jpg"/>
   </programme>
   <programme channel="204" start="20261226142600 +0000" stop="20261226154700 +0000">
     <title lang="id">Kesetiaan</title>
     <desc lang="id">Nadya (ANGGIKA BOLSTERLI), seorang dosen sukses, telah menikah dengan Pram (OMAR DANIEL). Setelah Pram kehilangan pekerjaan dan berkali-kali gagal membangun bisnis karena insiden kecelakaan di masa lalu, Nadya menjadi tulang punggung keluarga. Merasa rendah diri, Pram berubah menjadi suami toxic yang suka merendahkan, mengontrol, dan selalu cemburu dengan istrinya, apalagi ada Aris (RIONALDO STOCKHORST) mantan pacar Nadya yang juga menjadi dosen di kampus, semakin membuat Pram menjadi insecure sebagai suami Nadya. Namun semua berubah ketika Nadya membawa Citra (KEYSHA ANGELICA), mahasiswinya yang sedang mengalami kesulitan hidup untuk tinggal di kostan milik Pram dan Nadya. Pram yang merasa minder dengan istrinya ternyata menemukan kenyamanan yang ia dambakan ketika bersama Citra??? Saksikan keseruan ceritanya dalam SINETRON TERBARU KESETIAAN</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/KVTJ-RPVh_sMukzpFnuK0Rk8JEo=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/416099/f74fe5.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/rTIwgyvvwfKFMOnAi-WWL37M45M=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5510604/eabaca.jpg"/>
   </programme>
   <programme channel="204" start="20261226154700 +0000" stop="20261226170200 +0000">
     <title lang="id">FTV Primetime: Luka Cinta</title>
@@ -498,7 +498,7 @@
   <programme channel="205" start="20261225183000 +0000" stop="20261225203000 +0000">
     <title lang="id">Mega Film Asia: Ninja Kids</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/mTzpUTuHxNsfHb_aXlJk4o1l97M=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5502871/040f2d.png"/>
   </programme>
   <programme channel="205" start="20261225203000 +0000" stop="20261225213000 +0000">
     <title lang="id">Mega Series Action Asia : The First Sword Of Wudang: First Sword Of Wudang</title>
@@ -1910,7 +1910,7 @@
     <icon src="https://thumbor.prod.vidiocdn.com/wzZes-mcERlA2YnSvHzdFRvzKQM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/390376/918919.jpg"/>
   </programme>
   <programme channel="733" start="20261225070000 +0000" stop="20261225080000 +0000">
-    <title lang="id">Rumpi: No Secret</title>
+    <title lang="id">No Secret</title>
     <icon src="https://thumbor.prod.vidiocdn.com/dkRv09QWkDuivnkBdH6V0aid5Go=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/390377/d43a93.jpg"/>
   </programme>
   <programme channel="733" start="20261225080000 +0000" stop="20261225090000 +0000">
@@ -1922,31 +1922,47 @@
     <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
   <programme channel="733" start="20261225093000 +0000" stop="20261225103000 +0000">
-    <title lang="id">Monitor Ketua</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/VfgJzcPGSjzhm5_W9J5h3gJsWeE=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/401852/bdb858.jpg"/>
+    <title lang="id">Insert Story</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/FMbqn0c-lX-Ktghj3f14jhSCCHs=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/538/2d0442.png"/>
   </programme>
   <programme channel="733" start="20261225103000 +0000" stop="20261225114500 +0000">
     <title lang="id">Bikin Laper</title>
     <icon src="https://thumbor.prod.vidiocdn.com/w3OIvSDWe1QFx_YzV0Azw_5zuJc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/537/282b15.png"/>
   </programme>
-  <programme channel="733" start="20261225114500 +0000" stop="20261225130000 +0000">
-    <title lang="id">Insert Story</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/FMbqn0c-lX-Ktghj3f14jhSCCHs=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/538/2d0442.png"/>
+  <programme channel="733" start="20261225114500 +0000" stop="20261225124500 +0000">
+    <title lang="id">Kuis Digoda (Digoyang Dangdut)</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
-  <programme channel="733" start="20261225130000 +0000" stop="20261225150000 +0000">
-    <title lang="id">Bioskop Trans TV</title>
+  <programme channel="733" start="20261225124500 +0000" stop="20261225144500 +0000">
+    <title lang="id">Bioskop Trans TV Spesial Natal : 65</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
-  <programme channel="733" start="20261225150000 +0000" stop="20261225170000 +0000">
-    <title lang="id">Bioskop Trans TV</title>
+  <programme channel="733" start="20261225144500 +0000" stop="20261225164500 +0000">
+    <title lang="id">Bioskop Trans TV : Paul Blart: Mall Cop 2</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
-  <programme channel="733" start="20261225150000 +0000" stop="20261225170000 +0000">
-    <title lang="id">Bioskop Trans TV</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
+  <programme channel="733" start="20261225164500 +0000" stop="20261225172000 +0000">
+    <title lang="id">Lacak Kriminal</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
-  <programme channel="733" start="20261225170000 +0000" stop="20261225220000 +0000">
-    <title lang="id">CNN Indonesia Connected</title>
+  <programme channel="733" start="20261225164500 +0000" stop="20261225172000 +0000">
+    <title lang="id">Lacak Kriminal</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
+  </programme>
+  <programme channel="733" start="20261225172000 +0000" stop="20261225185000 +0000">
+    <title lang="id">CNN Indonesia Prime News</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
+  </programme>
+  <programme channel="733" start="20261225185000 +0000" stop="20261225195000 +0000">
+    <title lang="id">Berchandya</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
+  </programme>
+  <programme channel="733" start="20261225195000 +0000" stop="20261225213000 +0000">
+    <title lang="id">Bo Bo Ho</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
+  </programme>
+  <programme channel="733" start="20261225213000 +0000" stop="20261225220000 +0000">
+    <title lang="id">Perjalanan Tiga Wanita</title>
     <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
   <programme channel="733" start="20261225220000 +0000" stop="20261225233000 +0000">
@@ -1982,7 +1998,7 @@
     <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
   <programme channel="733" start="20261226070000 +0000" stop="20261226080000 +0000">
-    <title lang="id">No Secret: Weekend Stories</title>
+    <title lang="id">Brownis on the Weekend</title>
     <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
   <programme channel="733" start="20261226080000 +0000" stop="20261226090000 +0000">
@@ -2001,23 +2017,23 @@
     <title lang="id">Insert Story</title>
     <icon src="https://thumbor.prod.vidiocdn.com/FMbqn0c-lX-Ktghj3f14jhSCCHs=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/538/2d0442.png"/>
   </programme>
-  <programme channel="733" start="20261226120000 +0000" stop="20261226130000 +0000">
+  <programme channel="733" start="20261226120000 +0000" stop="20261226133000 +0000">
     <title lang="id">Kejora Show</title>
     <icon src="https://thumbor.prod.vidiocdn.com/AQXRGqolSx8I5iHVSSDuA6iLY2M=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/416444/17f029.jpg"/>
   </programme>
-  <programme channel="733" start="20261226130000 +0000" stop="20261226150000 +0000">
-    <title lang="id">Bioskop Trans TV</title>
+  <programme channel="733" start="20261226133000 +0000" stop="20261226154500 +0000">
+    <title lang="id">Bioskop Trans TV : Jumanji: Welcome to the Jungle</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
-  <programme channel="733" start="20261226150000 +0000" stop="20261226171500 +0000">
-    <title lang="id">Bioskop Trans TV</title>
+  <programme channel="733" start="20261226154500 +0000" stop="20261226180000 +0000">
+    <title lang="id">Bioskop Trans TV : The Bayou</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
-  <programme channel="733" start="20261226150000 +0000" stop="20261226171500 +0000">
-    <title lang="id">Bioskop Trans TV</title>
+  <programme channel="733" start="20261226154500 +0000" stop="20261226180000 +0000">
+    <title lang="id">Bioskop Trans TV : The Bayou</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
-  <programme channel="733" start="20261226171500 +0000" stop="20261226220000 +0000">
+  <programme channel="733" start="20261226180000 +0000" stop="20261226220000 +0000">
     <title lang="id">CNN Tech News</title>
     <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
@@ -2800,27 +2816,27 @@
   <programme channel="782" start="20261226003000 +0000" stop="20261226030000 +0000">
     <title lang="id">Mega Bollywood : Yuvvraaj</title>
     <desc lang="id">Mega Bollywood : Yuvvraaj</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/lNE9I98hNzZXIst54STpIKC-ESs=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504322/6b4ab9.png"/>
   </programme>
   <programme channel="782" start="20261226030000 +0000" stop="20261226070000 +0000">
     <title lang="id">Mega Bollywood : Dunki</title>
     <desc lang="id">Mega Bollywood : Dunki</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/X7EVyOFP1c6xqmxbijz1YAUoSoI=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504323/df87c5.png"/>
   </programme>
   <programme channel="782" start="20261226070000 +0000" stop="20261226090000 +0000">
     <title lang="id">Mega Hollywood: The Mask Of Zorro</title>
     <desc lang="id">Program film layar lebar Barat (Hollywood) yang ditayangkan di stasiun televisi ANTV di Indonesia, menghadirkan deretan film box office bergenre laga, horor, thriller, petualangan, hingga komedi fiksi ilmiah</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/cJ4kPrh9FQCnPJBQNBSE5V5BtLg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504571/2a6617.png"/>
   </programme>
   <programme channel="782" start="20261226090000 +0000" stop="20261226121500 +0000">
     <title lang="id">Mega Bollywood : Mujhse Dosti Karoge</title>
     <desc lang="id">Mega Bollywood : Mujhse Dosti Karoge</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/Lmd1KMZ73ii45HopgD_t40xwm8o=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504325/2a0424.png"/>
   </programme>
   <programme channel="782" start="20261226121500 +0000" stop="20261226131500 +0000">
     <title lang="id">Pursuit Of Jade</title>
     <desc lang="id">Pursuit Of Jade</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/-LDGHOqz7V9HpFE2IWmCAzbk_Yw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417821/e5f4f7.png"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/gPWnHG8NgzfcNOg9LJ8ndcCl0T8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5500202/96e90a.png"/>
   </programme>
   <programme channel="782" start="20261226131500 +0000" stop="20261226143000 +0000">
     <title lang="id">Sinema Spesial Suzanna : Ratu Ilmu Hitam</title>
@@ -4922,6 +4938,54 @@
   </programme>
   <programme channel="6441" start="20261225060000 +0000" stop="20261225070000 +0000">
     <title lang="id">Berita Siang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261225070000 +0000" stop="20261225090000 +0000">
+    <title lang="id">Drama Natal</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261225090000 +0000" stop="20261225093000 +0000">
+    <title lang="id">Kampung Vibe</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261225093000 +0000" stop="20261225103000 +0000">
+    <title lang="id">Superbook</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261225103000 +0000" stop="20261225110000 +0000">
+    <title lang="id">Teras Istana</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261225110000 +0000" stop="20261225120000 +0000">
+    <title lang="id">Berita Petang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261225120000 +0000" stop="20261225130000 +0000">
+    <title lang="id">Indonesia Bicara</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261225130000 +0000" stop="20261225140000 +0000">
+    <title lang="id">Natal Nusantara</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261225140000 +0000" stop="20261225143000 +0000">
+    <title lang="id">Dunia Dalam Berita</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261225143000 +0000" stop="20261225150000 +0000">
+    <title lang="id">Indonesia Raya Jelajah Sains</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261225150000 +0000" stop="20261225163000 +0000">
+    <title lang="id">Film Religi : Yesus</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261225163000 +0000" stop="20261225170000 +0000">
+    <title lang="id">Berita Malam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261225163000 +0000" stop="20261225170000 +0000">
+    <title lang="id">Berita Malam</title>
     <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
   </programme>
   <programme channel="6441" start="20261226060000 +0000" stop="20261226130000 +0000">
@@ -12662,12 +12726,12 @@
     <title lang="id">Filler NFL</title>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261225010500 +0000" stop="20261225043000 +0000">
+  <programme channel="6786" start="20261225010500 +0000" stop="20261225042500 +0000">
     <title lang="id">NFL Christmas Eve: Houston Texans vs Philadelphia Eagles - NFL</title>
     <desc lang="id">Christmas eve! Mampukah play-action Texans membongkar shell coverage di laga ini?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/qmGvTYkwtd0jDiKowGJeg7__YI8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504294/5f9003.jpg"/>
   </programme>
-  <programme channel="6786" start="20261225043000 +0000" stop="20261225063000 +0000">
+  <programme channel="6786" start="20261225042500 +0000" stop="20261225063000 +0000">
     <title lang="id">INTER vs LAZIO : EA Sport FC Supercup 2026</title>
     <desc lang="id">INTER vs LAZIO</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>

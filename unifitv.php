@@ -15416,12 +15416,12 @@
     <desc lang="en">The Roshn Saudi League features Saudi Arabia's top clubs competing for the league title in an exciting season of elite football action.</desc>
     <category lang="en">Football</category>
   </programme>
-  <programme start="20261225053000 +0000" stop="20261225073000 +0000" channel="spotv.unifitv">
+  <programme start="20261225053000 +0000" stop="20261225080000 +0000" channel="spotv.unifitv">
     <title lang="en">Saudi Super Cup 26/27 - Final: Al Ahli vs Al Nassr</title>
     <desc lang="en">Saudi Arabia's top clubs compete for the Saudi Super Cup title, battling for domestic honours in a showcase of skill, determination and top-level football.</desc>
     <category lang="en">Football</category>
   </programme>
-  <programme start="20261225073000 +0000" stop="20261225110000 +0000" channel="spotv.unifitv">
+  <programme start="20261225080000 +0000" stop="20261225110000 +0000" channel="spotv.unifitv">
     <title lang="en">2026 LET: Andalucia Costa Del Sol Open De Espana - Day 4</title>
     <desc lang="en">The Ladies European Tour season reaches its climax in Spain, as the world's leading women golfers compete for the Andalucia Costa del Sol Open de Espana title in the final tournament of the season.</desc>
     <category lang="en">Golf</category>
@@ -15452,9 +15452,9 @@
     <category lang="en">Football</category>
   </programme>
   <programme start="20261225150000 +0000" stop="20261225170000 +0000" channel="spotv.unifitv">
-    <title lang="en">Women's Team Golf League S1 - Final 3 New York vs Detroit *if necessary</title>
-    <desc lang="en">The world's top LPGA stars compete in WTGL, a new indoor team golf league combining virtual and physical play in a technology-driven format, where strategy and teamwork are key to victory.</desc>
-    <category lang="en">Golf</category>
+    <title lang="en">Roshn Saudi League 26/27 - MD 9 Al Riyadh vs Al Hilal</title>
+    <desc lang="en">The Roshn Saudi League features Saudi Arabia's top clubs competing for the league title in an exciting season of elite football action.</desc>
+    <category lang="en">Football</category>
   </programme>
   <channel id="spotv2.unifitv">
     <display-name>SPOTV2</display-name>
