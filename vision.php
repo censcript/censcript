@@ -589,8 +589,17 @@
 <programme start="20261224230000 +0000" stop="20261225003000 +0000" channel="ANTV.vision">
 <title>Radha Mohan</title>
 </programme>
+<programme start="20261225003000 +0000" stop="20261225023000 +0000" channel="ANTV.vision">
+<title>Milenge Milenge</title>
+</programme>
+<programme start="20261225023000 +0000" stop="20261225070000 +0000" channel="ANTV.vision">
+<title>Dilwale</title>
+</programme>
 <programme start="20261225070000 +0000" stop="20261225090000 +0000" channel="ANTV.vision">
 <title>The Legend Of Zorro</title>
+</programme>
+<programme start="20261225090000 +0000" stop="20261225121500 +0000" channel="ANTV.vision">
+<title>Kaho Naa Pyaar Hai</title>
 </programme>
 <programme start="20261225121500 +0000" stop="20261225131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
@@ -636,6 +645,9 @@
 </programme>
 <programme start="20261225020000 +0000" stop="20261225023000 +0000" channel="RTV.vision">
 <title>Lego City No Limits</title>
+</programme>
+<programme start="20261225023000 +0000" stop="20261225040000 +0000" channel="RTV.vision">
+<title>Hot Wheels Monster Trucks</title>
 </programme>
 <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="RTV.vision">
 <title>Blox Buster</title>
@@ -1285,6 +1297,12 @@
 <programme start="20261226113000 +0000" stop="20261226120000 +0000" channel="Metro TV.vision">
 <title>Metro TV</title>
 </programme>
+<programme start="20261225000000 +0000" stop="20261225020000 +0000" channel="BTV.vision">
+<title>Ibadah Natal GMS 2026</title>
+</programme>
+<programme start="20261225020000 +0000" stop="20261225040000 +0000" channel="BTV.vision">
+<title>Film Spesial Natal: Savior</title>
+</programme>
 <programme start="20261225040000 +0000" stop="20261225050000 +0000" channel="BTV.vision">
 <title>Jendela Dunia</title>
 </programme>
@@ -1478,23 +1496,5 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261225153000 +0000" stop="20261225163000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261225163000 +0000" stop="20261225170000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261225170000 +0000" stop="20261225210000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261225210000 +0000" stop="20261225213000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261225213000 +0000" stop="20261225230000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>
