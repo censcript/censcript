@@ -589,14 +589,8 @@
 <programme start="20261224230000 +0000" stop="20261225003000 +0000" channel="ANTV.vision">
 <title>Radha Mohan</title>
 </programme>
-<programme start="20261225023000 +0000" stop="20261225070000 +0000" channel="ANTV.vision">
-<title>Dilwale</title>
-</programme>
 <programme start="20261225070000 +0000" stop="20261225090000 +0000" channel="ANTV.vision">
 <title>The Legend Of Zorro</title>
-</programme>
-<programme start="20261225090000 +0000" stop="20261225121500 +0000" channel="ANTV.vision">
-<title>Kaho Naa Pyaar Hai</title>
 </programme>
 <programme start="20261225121500 +0000" stop="20261225131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
@@ -1496,5 +1490,11 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261225213000 +0000" stop="20261225230000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>

@@ -355,12 +355,12 @@
   <programme channel="204" start="20261227011200 +0000" stop="20261227024900 +0000">
     <title lang="id">FTV Pagi Spesial: Bidadara Ketembak Panah Asmara</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/-2wiErlhJT9rreW4wg59ZL9kOaE=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5510614/c1285a.jpg"/>
   </programme>
   <programme channel="204" start="20261227024900 +0000" stop="20261227043800 +0000">
     <title lang="id">FTV Pagi: Aura Oppa Koreanya Gak Bisa Ketolong</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/8bYG_kbco7Pw7D5ZeuUV7FvT9dw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5510615/ca781a.jpg"/>
   </programme>
   <programme channel="204" start="20261227043800 +0000" stop="20261227051300 +0000">
     <title lang="id">Liputan 6 Siang</title>
@@ -369,7 +369,7 @@
   <programme channel="204" start="20261227051300 +0000" stop="20261227100000 +0000">
     <title lang="id">Samudra Cinta</title>
     <desc lang="id">Kisah bermula di dalam rumah sederhana Rusdi dan Bi Lila melakukan kesalahan dalam hubungan yang terlarang kemudian melahirkan bayi mungil bernama Cinta. meskipun terlahir dari seorang wanita penghibur Cinta beruntung bertemu dengan Samudra yang tulus sayang kepadanya. Dibintangi oleh Rangga Azof, Mischa Chandrawinta, Dylan Car, Cut Syifa, Angela Gilsha, Ben Kasyafani, Haico Van der Veken, dan lain lainnya</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/nJ3ZSWz3WOxm3w636B7N_HsmIEM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5510597/c7e721.jpg"/>
   </programme>
   <programme channel="204" start="20261227100000 +0000" stop="20261227112400 +0000">
     <title lang="id">Cinta Seluas Samudra</title>
@@ -503,7 +503,7 @@
   <programme channel="205" start="20261225203000 +0000" stop="20261225213000 +0000">
     <title lang="id">Mega Series Action Asia : The First Sword Of Wudang: First Sword Of Wudang</title>
     <desc lang="id">Mega Series Action Asia : The First Sword Of Wudang</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/xc5T4WxABqT25nPIUbXUro0fHH8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5502841/7d95be.jpg"/>
   </programme>
   <programme channel="205" start="20261225213000 +0000" stop="20261225230000 +0000">
     <title lang="id">Fokus Pagi</title>
@@ -578,7 +578,7 @@
   <programme channel="205" start="20261226200000 +0000" stop="20261226213000 +0000">
     <title lang="id">Mega Series Action Asia : The First Sword Of Wudang: First Sword Of Wudang</title>
     <desc lang="id">Mega Series Action Asia : The First Sword Of Wudang</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/cBZL7ITaJCof6cqtayFee2uJCX8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/205/indosiar-d9a3d0.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/E1AEHaHdTl4qWSo8cABkxk6h-Kk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5502842/5d48d4.jpg"/>
   </programme>
   <programme channel="205" start="20261226213000 +0000" stop="20261226230000 +0000">
     <title lang="id">Fokus Pagi</title>
@@ -2221,6 +2221,10 @@
     <title lang="id">Kabar Pagi</title>
     <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
   </programme>
+  <programme channel="783" start="20261225230000 +0000" stop="20261225233000 +0000">
+    <title lang="id">Kabar Arena Pagi 2</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
+  </programme>
   <programme channel="783" start="20261225233000 +0000" stop="20261226010000 +0000">
     <title lang="id">Apakabar Indonesia Pagi</title>
     <icon src="https://thumbor.prod.vidiocdn.com/TyXbaZqF_g2hn94imFJllHzaz_Q=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/783/tvone-bb42ce.jpg"/>
@@ -2826,7 +2830,7 @@
   <programme channel="782" start="20261226070000 +0000" stop="20261226090000 +0000">
     <title lang="id">Mega Hollywood: The Mask Of Zorro</title>
     <desc lang="id">Program film layar lebar Barat (Hollywood) yang ditayangkan di stasiun televisi ANTV di Indonesia, menghadirkan deretan film box office bergenre laga, horor, thriller, petualangan, hingga komedi fiksi ilmiah</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/cJ4kPrh9FQCnPJBQNBSE5V5BtLg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504571/2a6617.png"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/jUXdFoadW1axOethe3O8PgunHNw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504571/d94b68.jpg"/>
   </programme>
   <programme channel="782" start="20261226090000 +0000" stop="20261226121500 +0000">
     <title lang="id">Mega Bollywood : Mujhse Dosti Karoge</title>
@@ -2896,7 +2900,7 @@
   <programme channel="782" start="20261227070000 +0000" stop="20261227090000 +0000">
     <title lang="id">Mega Hollywood Spesial Liburan Natal : Jumanji</title>
     <desc lang="id">Mega Hollywood Spesial Liburan Natal : Jumanji</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/GeOHRQd6jtYqlfjVMlsjeQun3i4=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504320/fe338f.jpg"/>
   </programme>
   <programme channel="782" start="20261227090000 +0000" stop="20261227121500 +0000">
     <title lang="id">Mega Bollywood : Dil Se</title>
@@ -2916,7 +2920,7 @@
   <programme channel="782" start="20261227143000 +0000" stop="20261227163000 +0000">
     <title lang="id">Mega Hollywood Spesial Liburan Natal : Robin Hood Prince Of Thieves</title>
     <desc lang="id">Mega Hollywood Spesial Liburan Natal : Robin Hood Prince Of Thieves</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/lS9hHBnHdJmd6VXCSiHDyeWomow=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504331/504845.jpg"/>
   </programme>
   <programme channel="782" start="20261227163000 +0000" stop="20261227180000 +0000">
     <title lang="id">Bioskop Asia : Mojin Return To South China Sea</title>
@@ -6048,11 +6052,11 @@
     <title lang="id">Bts Love Yourself In New York</title>
     <icon src="https://thumbor.prod.vidiocdn.com/4Czw1-Pd6U37CKeatnuB7yB0wm8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/875/mdtv-ff5756.jpg"/>
   </programme>
-  <programme channel="875" start="20261225110000 +0000" stop="20261225120000 +0000">
+  <programme channel="875" start="20261225110000 +0000" stop="20261225120600 +0000">
     <title lang="id">Md Teledrama: Cinta Paulina</title>
     <icon src="https://thumbor.prod.vidiocdn.com/4Czw1-Pd6U37CKeatnuB7yB0wm8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/875/mdtv-ff5756.jpg"/>
   </programme>
-  <programme channel="875" start="20261225120000 +0000" stop="20261225130000 +0000">
+  <programme channel="875" start="20261225120600 +0000" stop="20261225130000 +0000">
     <title lang="id">Md Series: Dendam Terindah</title>
     <icon src="https://thumbor.prod.vidiocdn.com/4Czw1-Pd6U37CKeatnuB7yB0wm8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/875/mdtv-ff5756.jpg"/>
   </programme>
