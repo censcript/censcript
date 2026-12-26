@@ -607,12 +607,6 @@
 <programme start="20261226121500 +0000" stop="20261226131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
 </programme>
-<programme start="20261226131500 +0000" stop="20261226143000 +0000" channel="ANTV.vision">
-<title>Ratu Ilmu Hitam</title>
-</programme>
-<programme start="20261226143000 +0000" stop="20261226163000 +0000" channel="ANTV.vision">
-<title>Three Musketeers</title>
-</programme>
 <programme start="20261226163000 +0000" stop="20261226180000 +0000" channel="ANTV.vision">
 <title>Lop Nor Tomb</title>
 </programme>
@@ -777,9 +771,6 @@
 </programme>
 <programme start="20261226110000 +0000" stop="20261226130000 +0000" channel="TVOne.vision">
 <title>Apa Kabar Indonesia Malam</title>
-</programme>
-<programme start="20261226130000 +0000" stop="20261226143000 +0000" channel="TVOne.vision">
-<title>Anugerah Perempuan Inspiratif</title>
 </programme>
 <programme start="20261226143000 +0000" stop="20261226163000 +0000" channel="TVOne.vision">
 <title>Kabar Utama 2</title>
@@ -1496,5 +1487,14 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261226100300 +0000" stop="20261226103000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261226103000 +0000" stop="20261226110000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261226120000 +0000" stop="20261226130000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>
