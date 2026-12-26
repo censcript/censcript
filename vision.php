@@ -604,15 +604,6 @@
 <programme start="20261227113000 +0000" stop="20261227121500 +0000" channel="Trans 7.vision">
 <title>Secret Story</title>
 </programme>
-<programme start="20261226023000 +0000" stop="20261226070000 +0000" channel="ANTV.vision">
-<title>Dunki</title>
-</programme>
-<programme start="20261226070000 +0000" stop="20261226090000 +0000" channel="ANTV.vision">
-<title>The Mask Of Zorro</title>
-</programme>
-<programme start="20261226090000 +0000" stop="20261226121500 +0000" channel="ANTV.vision">
-<title>Mujhse Dosti Karoge</title>
-</programme>
 <programme start="20261226121500 +0000" stop="20261226131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
 </programme>
@@ -1496,5 +1487,14 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261226090300 +0000" stop="20261226093000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261226093000 +0000" stop="20261226100000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261226100000 +0000" stop="20261226100300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261226100300 +0000" stop="20261226103000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>
