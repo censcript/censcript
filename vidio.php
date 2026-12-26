@@ -13573,11 +13573,11 @@
     <desc lang="id">Adu strategi siap tersaji kala Spurs berjumpa Bournemouth di Boxing Day!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/3I9pD3lSDFutM19aopClK9zfalU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504442/1174f5.jpg"/>
   </programme>
-  <programme channel="9182" start="20261226170700 +0000" stop="20261226193000 +0000">
+  <programme channel="9182" start="20261226170700 +0000" stop="20261226193400 +0000">
     <title lang="id">Hull City vs Liverpool : [LIVE] Premier League 2026/27</title>
     <icon src="https://thumbor.prod.vidiocdn.com/IL9iR4zOR2RhBXo3fgRZEI0eA8k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9182/champions-tv-5-829fa0.png"/>
   </programme>
-  <programme channel="9182" start="20261226193000 +0000" stop="20261226220000 +0000">
+  <programme channel="9182" start="20261226193400 +0000" stop="20261226220000 +0000">
     <title lang="id">Newcastle vs Man City - Premier League</title>
     <desc lang="id">Seperti apa daya upaya The Magpies menahan serangan Haaland cs?</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/5tNp3HP2rVBxrXPh7B3r2rPSmRY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504565/5c55b9.jpg"/>
@@ -14432,10 +14432,15 @@ THAILAND</desc>
     <desc lang="id">PADEL WOMENS PAIRS</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
+  <programme channel="6786" start="20261227180000 +0000" stop="20261227211000 +0000">
+    <title lang="id">Carolina Panthers vs Pittsburgh Steelers - NFL</title>
+    <desc lang="id">Serangan tajam Carolina bertemu tekanan lini depan tuan rumah di tiap drive!</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/UNsJnza0kyfuhhQcC9FH9KGfHDI=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5513831/5c81e0.jpg"/>
+  </programme>
   <programme channel="6786" start="20261227212500 +0000" stop="20261228005500 +0000">
     <title lang="id">San Francisco 49ers vs Kansas City Chiefs - NFL</title>
-    <desc lang="id">Nonton streaming pertandingan seru San Francisco 49ers vs Kansas City Chiefs - NFL. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/16do0IfpFP8d7FeyMSGBXnLAz-k=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5513829/ef53fe.jpg"/>
+    <desc lang="id">Suara bising Arrowhead menguji rekor 13-1 milik 49ers-siapa pegang kendali sejak awal?</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/PufW9Z6tP8iMXCCQAMQboi0oQY4=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5513832/506e56.jpg"/>
   </programme>
   <programme channel="6786" start="20261228012000 +0000" stop="20261228045000 +0000">
     <title lang="id">Jacksonville Jaguars vs Dallas Cowboys - NFL</title>

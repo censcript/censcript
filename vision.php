@@ -607,9 +607,6 @@
 <programme start="20261226121500 +0000" stop="20261226131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
 </programme>
-<programme start="20261226163000 +0000" stop="20261226180000 +0000" channel="ANTV.vision">
-<title>Lop Nor Tomb</title>
-</programme>
 <programme start="20261226180000 +0000" stop="20261226193000 +0000" channel="ANTV.vision">
 <title>Garis Tangan</title>
 </programme>
@@ -1496,5 +1493,8 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261226120000 +0000" stop="20261226130000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261226130000 +0000" stop="20261226133000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>
