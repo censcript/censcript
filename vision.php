@@ -604,9 +604,6 @@
 <programme start="20261227113000 +0000" stop="20261227121500 +0000" channel="Trans 7.vision">
 <title>Secret Story</title>
 </programme>
-<programme start="20261226000000 +0000" stop="20261226023000 +0000" channel="ANTV.vision">
-<title>Yuvraaj</title>
-</programme>
 <programme start="20261226023000 +0000" stop="20261226070000 +0000" channel="ANTV.vision">
 <title>Dunki</title>
 </programme>
@@ -663,9 +660,6 @@
 </programme>
 <programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="RTV.vision">
 <title>Shinbi&#039;s House</title>
-</programme>
-<programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="RTV.vision">
-<title>MTLB Goo!</title>
 </programme>
 <programme start="20261226020000 +0000" stop="20261226033000 +0000" channel="RTV.vision">
 <title>SpongeBob SquarePants</title>
@@ -1324,12 +1318,6 @@
 <programme start="20261226014500 +0000" stop="20261226023000 +0000" channel="BTV.vision">
 <title>Masak Ala Devina Hermawan</title>
 </programme>
-<programme start="20261226023000 +0000" stop="20261226033000 +0000" channel="BTV.vision">
-<title>Film Spesial Natal: Noah</title>
-</programme>
-<programme start="20261226033000 +0000" stop="20261226040000 +0000" channel="BTV.vision">
-<title>Film Pendek: Kembali Pulang</title>
-</programme>
 <programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="BTV.vision">
 <title>Jendela Dunia</title>
 </programme>
@@ -1496,5 +1484,17 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261226070300 +0000" stop="20261226080000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261226080000 +0000" stop="20261226080300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261226080300 +0000" stop="20261226090000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261226090000 +0000" stop="20261226090300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261226090300 +0000" stop="20261226093000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>

@@ -2402,12 +2402,12 @@
   <programme channel="782" start="20261227003000 +0000" stop="20261227030000 +0000">
     <title lang="id">Mega Bollywood : Chaand Kaa Tukdaa</title>
     <desc lang="id">Mega Bollywood : Chaand Kaa Tukdaa</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/CQ08PNEIs9m8cxWTBqZ_5hE4KV0=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504328/f95748.png"/>
   </programme>
   <programme channel="782" start="20261227030000 +0000" stop="20261227070000 +0000">
     <title lang="id">Mega Bollywood : Pathan</title>
     <desc lang="id">Mega Bollywood : Pathan</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/FkjXX-3f-2YcSF1UgREVGtY4MJc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504329/45212e.png"/>
   </programme>
   <programme channel="782" start="20261227070000 +0000" stop="20261227090000 +0000">
     <title lang="id">Mega Hollywood Spesial Liburan Natal : Jumanji</title>
@@ -2417,12 +2417,12 @@
   <programme channel="782" start="20261227090000 +0000" stop="20261227121500 +0000">
     <title lang="id">Mega Bollywood : Dil Se</title>
     <desc lang="id">Mega Bollywood : Dil Se</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/3iy5-_PAOumndrSPG2sR6vwqOmI=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504330/e8654f.png"/>
   </programme>
   <programme channel="782" start="20261227121500 +0000" stop="20261227131500 +0000">
     <title lang="id">Pursuit Of Jade</title>
     <desc lang="id">Pursuit Of Jade</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/-LDGHOqz7V9HpFE2IWmCAzbk_Yw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417821/e5f4f7.png"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/BSRwpc7-_glhICEH6cN0q34MKvk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5500203/9e7ae4.png"/>
   </programme>
   <programme channel="782" start="20261227131500 +0000" stop="20261227143000 +0000">
     <title lang="id">Sinema Spesial Horor : Nyi Blorong</title>
@@ -12518,6 +12518,471 @@
     <desc lang="id">Highlight - Round 17</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
   </programme>
+  <programme channel="6685" start="20261227170000 +0000" stop="20261227173000 +0000">
+    <title lang="id">Eps 5 : Racing On The Edge - S6</title>
+    <desc lang="id">Eps 5</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261227173000 +0000" stop="20261227183000 +0000">
+    <title lang="id">INDONESIA VS IRAN - A.PRATAMA/C.PUTRI : Asian Games 2026 - TABLE TENNIS MIXED DOUBLES</title>
+    <desc lang="id">INDONESIA VS IRAN - A.PRATAMA/C.PUTRI</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261227183000 +0000" stop="20261227193000 +0000">
+    <title lang="id">INDONESIA VS IRAN : Asian Games 2026 - TABLE TENNIS WOMEN SINGLE</title>
+    <desc lang="id">INDONESIA VS IRAN</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261227193000 +0000" stop="20261227203000 +0000">
+    <title lang="id">INDIVIDUAL FINAL DEWA PUTU YADI SUTEJA INDONESIA : Asian Games 2026 - 25M RAPID FIRE PISTOL MEN</title>
+    <desc lang="id">INDIVIDUAL FINAL DEWA PUTU YADI SUTEJA INDONESIA</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261227203000 +0000" stop="20261227233000 +0000">
+    <title lang="id">INDONESIA MATCH : Asian Games 2026 - SEPAKTAKRAW WOMEN</title>
+    <desc lang="id">INDONESIA MATCH</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261227233000 +0000" stop="20261228000000 +0000">
+    <title lang="id">Best of League 1 Show - Eps 1 : LIGUE 1 PRANCIS 2026/27</title>
+    <desc lang="id">Best of League 1 Show - Eps 1</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228000000 +0000" stop="20261228010000 +0000">
+    <title lang="id">Highlight - Round 16 : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">Highlight - Round 16</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228010000 +0000" stop="20261228033000 +0000">
+    <title lang="id">ASIAN GAMES 2026 FULL HIGHLIGHT : Asian Games 2026</title>
+    <desc lang="id">ASIAN GAMES 2026 FULL HIGHLIGHT</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228033000 +0000" stop="20261228053000 +0000">
+    <title lang="id">PSV Eindhoven vs PEC Zwolle : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">PSV Eindhoven vs PEC Zwolle</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228053000 +0000" stop="20261228060000 +0000">
+    <title lang="id">Highlight - Show 21 : EFL 2026/27</title>
+    <desc lang="id">Highlight - Show 21</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228060000 +0000" stop="20261228063000 +0000">
+    <title lang="id">Round 5 Highlight : Carabao Cup 2026/27</title>
+    <desc lang="id">Round 5 Highlight</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228063000 +0000" stop="20261228083000 +0000">
+    <title lang="id">Sheffield United vs Middlebrough : EFL Championship 2026/27</title>
+    <desc lang="id">Sheffield United vs Middlebrough</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228083000 +0000" stop="20261228103000 +0000">
+    <title lang="id">Blackburn Rovers vs Birmingham City : EFL Championship 2026/27</title>
+    <desc lang="id">Blackburn Rovers vs Birmingham City</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228103000 +0000" stop="20261228110000 +0000">
+    <title lang="id">Eps 6 : Racing On The Edge - S6</title>
+    <desc lang="id">Eps 6</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228110000 +0000" stop="20261228120000 +0000">
+    <title lang="id">10 SPAIN SAIL GRAND PRIX Valencia : SailGP 2026 - Highlight</title>
+    <desc lang="id">10 SPAIN SAIL GRAND PRIX Valencia</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228120000 +0000" stop="20261228140000 +0000">
+    <title lang="id">AFC Ajax vs SC Cambuur : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">AFC Ajax vs SC Cambuur</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228140000 +0000" stop="20261228160000 +0000">
+    <title lang="id">LECCE vs SASSUOLO : Serie A 2026/27</title>
+    <desc lang="id">LECCE vs SASSUOLO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228160000 +0000" stop="20261228170000 +0000">
+    <title lang="id">Mid Season Review : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">Mid Season Review</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228160000 +0000" stop="20261228170000 +0000">
+    <title lang="id">Mid Season Review : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">Mid Season Review</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228170000 +0000" stop="20261228173000 +0000">
+    <title lang="id">Best of League 1 Show - Eps 1 : LIGUE 1 PRANCIS 2026/27</title>
+    <desc lang="id">Best of League 1 Show - Eps 1</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228173000 +0000" stop="20261228193000 +0000">
+    <title lang="id">Sheffield United vs Middlebrough : EFL Championship 2026/27</title>
+    <desc lang="id">Sheffield United vs Middlebrough</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228193000 +0000" stop="20261228213000 +0000">
+    <title lang="id">Blackburn Rovers vs Birmingham City : EFL Championship 2026/27</title>
+    <desc lang="id">Blackburn Rovers vs Birmingham City</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228213000 +0000" stop="20261228233000 +0000">
+    <title lang="id">AFC Ajax vs SC Cambuur : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">AFC Ajax vs SC Cambuur</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261228233000 +0000" stop="20261229000000 +0000">
+    <title lang="id">Best of League 1 Show - Eps 2 : LIGUE 1 PRANCIS 2026/27</title>
+    <desc lang="id">Best of League 1 Show - Eps 2</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229000000 +0000" stop="20261229010000 +0000">
+    <title lang="id">Mid Season Review : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">Mid Season Review</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229010000 +0000" stop="20261229030000 +0000">
+    <title lang="id">LECCE vs SASSUOLO : Serie A 2026/27</title>
+    <desc lang="id">LECCE vs SASSUOLO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229030000 +0000" stop="20261229050000 +0000">
+    <title lang="id">Feyenoord vs FC Twente : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">Feyenoord vs FC Twente</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229050000 +0000" stop="20261229053000 +0000">
+    <title lang="id">Eps 8 : Racing On The Edge - S6</title>
+    <desc lang="id">Eps 8</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229053000 +0000" stop="20261229063000 +0000">
+    <title lang="id">Highlight - Round 17 : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">Highlight - Round 17</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229063000 +0000" stop="20261229083000 +0000">
+    <title lang="id">Uzbekistan vs Arab Saudi : Asian Games 2026 - FOOTBALL</title>
+    <desc lang="id">Uzbekistan vs Arab Saudi</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229083000 +0000" stop="20261229103000 +0000">
+    <title lang="id">Korea vs Vietnam : Asian Games 2026 - FOOTBALL</title>
+    <desc lang="id">Korea vs Vietnam</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229103000 +0000" stop="20261229110000 +0000">
+    <title lang="id">Eps 7 : Racing On The Edge - S6</title>
+    <desc lang="id">Eps 7</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229110000 +0000" stop="20261229120000 +0000">
+    <title lang="id">11 ROLEX SWITZERLAND SAIL GRAND PRIX Geneva : SailGP 2026 - Highlight</title>
+    <desc lang="id">11 ROLEX SWITZERLAND SAIL GRAND PRIX Geneva</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229120000 +0000" stop="20261229140000 +0000">
+    <title lang="id">Go Ahead Eagles vs AFC Ajax : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">Go Ahead Eagles vs AFC Ajax</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229140000 +0000" stop="20261229160000 +0000">
+    <title lang="id">SASSUOLO vs PARMA : Serie A 2026/27</title>
+    <desc lang="id">SASSUOLO vs PARMA</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229160000 +0000" stop="20261229163000 +0000">
+    <title lang="id">Best of League 1 Show - Eps 1 : LIGUE 1 PRANCIS 2026/27</title>
+    <desc lang="id">Best of League 1 Show - Eps 1</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229163000 +0000" stop="20261229170000 +0000">
+    <title lang="id">Highlight - Show 19 : EFL 2026/27</title>
+    <desc lang="id">Highlight - Show 19</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229163000 +0000" stop="20261229170000 +0000">
+    <title lang="id">Highlight - Show 19 : EFL 2026/27</title>
+    <desc lang="id">Highlight - Show 19</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229170000 +0000" stop="20261229173000 +0000">
+    <title lang="id">Best of League 1 Show - Eps 2 : LIGUE 1 PRANCIS 2026/27</title>
+    <desc lang="id">Best of League 1 Show - Eps 2</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229173000 +0000" stop="20261229175500 +0000">
+    <title lang="id">Filler</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229175500 +0000" stop="20261229200000 +0000">
+    <title lang="id">Wrexham vs Blackburn Rovers : [LIVE] EFL Championship 2026/27</title>
+    <desc lang="id">Wrexham vs Blackburn Rovers</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229200000 +0000" stop="20261229201000 +0000">
+    <title lang="id">Filler</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229201000 +0000" stop="20261229222000 +0000">
+    <title lang="id">Southampton vs West Ham United : [LIVE] EFL Championship 2026/27</title>
+    <desc lang="id">Southampton vs West Ham United</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229222000 +0000" stop="20261229223000 +0000">
+    <title lang="id">Filler</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261229223000 +0000" stop="20261230003000 +0000">
+    <title lang="id">Uzbekistan vs Arab Saudi : Asian Games 2026 - FOOTBALL</title>
+    <desc lang="id">Uzbekistan vs Arab Saudi</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230003000 +0000" stop="20261230010000 +0000">
+    <title lang="id">Highlight - Show 21 : EFL 2026/27</title>
+    <desc lang="id">Highlight - Show 21</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230010000 +0000" stop="20261230030000 +0000">
+    <title lang="id">Korea vs Vietnam : Asian Games 2026 - FOOTBALL</title>
+    <desc lang="id">Korea vs Vietnam</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230030000 +0000" stop="20261230050000 +0000">
+    <title lang="id">Wrexham vs Blackburn Rovers : EFL Championship 2026/27</title>
+    <desc lang="id">Wrexham vs Blackburn Rovers</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230050000 +0000" stop="20261230053000 +0000">
+    <title lang="id">Eps 7 : Racing On The Edge - S6</title>
+    <desc lang="id">Eps 7</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230053000 +0000" stop="20261230063000 +0000">
+    <title lang="id">Mid Season Review : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">Mid Season Review</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230063000 +0000" stop="20261230083000 +0000">
+    <title lang="id">Southampton vs West Ham United : EFL Championship 2026/27</title>
+    <desc lang="id">Southampton vs West Ham United</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230083000 +0000" stop="20261230103000 +0000">
+    <title lang="id">China vs Thailand : Asian Games 2026 - FOOTBALL</title>
+    <desc lang="id">China vs Thailand</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230103000 +0000" stop="20261230110000 +0000">
+    <title lang="id">Eps 8 : Racing On The Edge - S6</title>
+    <desc lang="id">Eps 8</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230110000 +0000" stop="20261230120000 +0000">
+    <title lang="id">12 EMIRATES DUBAI SAIL GRAND PRIX Dubai : SailGP 2026 - Highlight</title>
+    <desc lang="id">12 EMIRATES DUBAI SAIL GRAND PRIX Dubai</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230120000 +0000" stop="20261230140000 +0000">
+    <title lang="id">Fortuna Sittard vs PEC Zwolle : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">Fortuna Sittard vs PEC Zwolle</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230140000 +0000" stop="20261230160000 +0000">
+    <title lang="id">Lorient vs LOSC : Ligue 1 Prancis 2026/27</title>
+    <desc lang="id">Lorient vs LOSC</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230160000 +0000" stop="20261230163000 +0000">
+    <title lang="id">Best of League 1 Show - Eps 2 : LIGUE 1 PRANCIS 2026/27</title>
+    <desc lang="id">Best of League 1 Show - Eps 2</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230163000 +0000" stop="20261230170000 +0000">
+    <title lang="id">Highlight - Show 20 : EFL 2026/27</title>
+    <desc lang="id">Highlight - Show 20</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230163000 +0000" stop="20261230170000 +0000">
+    <title lang="id">Highlight - Show 20 : EFL 2026/27</title>
+    <desc lang="id">Highlight - Show 20</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230170000 +0000" stop="20261230173000 +0000">
+    <title lang="id">Best of League 1 Show - Eps 3 : LIGUE 1 PRANCIS 2026/27</title>
+    <desc lang="id">Best of League 1 Show - Eps 3</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230173000 +0000" stop="20261230193000 +0000">
+    <title lang="id">Southampton vs West Ham United : EFL Championship 2026/27</title>
+    <desc lang="id">Southampton vs West Ham United</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230193000 +0000" stop="20261230213000 +0000">
+    <title lang="id">China vs Thailand : Asian Games 2026 - FOOTBALL</title>
+    <desc lang="id">China vs Thailand</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230213000 +0000" stop="20261230233000 +0000">
+    <title lang="id">Fortuna Sittard vs PEC Zwolle : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">Fortuna Sittard vs PEC Zwolle</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261230233000 +0000" stop="20261231000000 +0000">
+    <title lang="id">Best of League 1 Show - Eps 3 : LIGUE 1 PRANCIS 2026/27</title>
+    <desc lang="id">Best of League 1 Show - Eps 3</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231000000 +0000" stop="20261231010000 +0000">
+    <title lang="id">Highlight - Round 17 : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">Highlight - Round 17</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231010000 +0000" stop="20261231030000 +0000">
+    <title lang="id">Lorient vs LOSC : Ligue 1 Prancis 2026/27</title>
+    <desc lang="id">Lorient vs LOSC</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231030000 +0000" stop="20261231050000 +0000">
+    <title lang="id">Go Ahead Eagles vs AFC Ajax : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">Go Ahead Eagles vs AFC Ajax</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231050000 +0000" stop="20261231053000 +0000">
+    <title lang="id">Preview - Matchday 15 : Ligue 1 Prancis 2026/27</title>
+    <desc lang="id">Preview - Matchday 15</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231053000 +0000" stop="20261231063000 +0000">
+    <title lang="id">08 EMIRATES GREAT BRITAIN SAIL GRAND PRIX Portsmouth : SailGP 2026 - Highlight</title>
+    <desc lang="id">08 EMIRATES GREAT BRITAIN SAIL GRAND PRIX Portsmouth</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231063000 +0000" stop="20261231090000 +0000">
+    <title lang="id">China vs Uzbekistan : Asian Games 2026 - FOOTBALL</title>
+    <desc lang="id">China vs Uzbekistan</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231090000 +0000" stop="20261231110000 +0000">
+    <title lang="id">Korea vs Japan : Asian Games 2026 - FOOTBALL</title>
+    <desc lang="id">Korea vs Japan</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231110000 +0000" stop="20261231120000 +0000">
+    <title lang="id">13 MUBADALA ABU DHABI SAIL GRAND PRIX Abu Dhabi : SailGP 2026 - Highlight</title>
+    <desc lang="id">13 MUBADALA ABU DHABI SAIL GRAND PRIX Abu Dhabi</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231120000 +0000" stop="20261231140000 +0000">
+    <title lang="id">Manchester City vs Bradford : Carabao Cup 2026/27</title>
+    <desc lang="id">Manchester City vs Bradford</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231140000 +0000" stop="20261231160000 +0000">
+    <title lang="id">Fleetwood vs Everton : Carabao Cup 2026/27</title>
+    <desc lang="id">Fleetwood vs Everton</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231160000 +0000" stop="20261231163000 +0000">
+    <title lang="id">Best of League 1 Show - Eps 3 : LIGUE 1 PRANCIS 2026/27</title>
+    <desc lang="id">Best of League 1 Show - Eps 3</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231163000 +0000" stop="20261231170000 +0000">
+    <title lang="id">Highlight - Show 21 : EFL 2026/27</title>
+    <desc lang="id">Highlight - Show 21</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231163000 +0000" stop="20261231170000 +0000">
+    <title lang="id">Highlight - Show 21 : EFL 2026/27</title>
+    <desc lang="id">Highlight - Show 21</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231170000 +0000" stop="20261231173000 +0000">
+    <title lang="id">Eps 8 : Racing On The Edge - S6</title>
+    <desc lang="id">Eps 8</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231173000 +0000" stop="20261231200000 +0000">
+    <title lang="id">China vs Uzbekistan : Asian Games 2026 - FOOTBALL</title>
+    <desc lang="id">China vs Uzbekistan</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231200000 +0000" stop="20261231220000 +0000">
+    <title lang="id">Korea vs Japan : Asian Games 2026 - FOOTBALL</title>
+    <desc lang="id">Korea vs Japan</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20261231220000 +0000" stop="20270101000000 +0000">
+    <title lang="id">Manchester City vs Bradford : Carabao Cup 2026/27</title>
+    <desc lang="id">Manchester City vs Bradford</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20270101000000 +0000" stop="20270101010000 +0000">
+    <title lang="id">Mid Season Review : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">Mid Season Review</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20270101010000 +0000" stop="20270101030000 +0000">
+    <title lang="id">Fleetwood vs Everton : Carabao Cup 2026/27</title>
+    <desc lang="id">Fleetwood vs Everton</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20270101030000 +0000" stop="20270101050000 +0000">
+    <title lang="id">MUBADALA ABU DHABI SAIL GRAND PRIX Abu Dhabi : SailGP 2026 #13</title>
+    <desc lang="id">MUBADALA ABU DHABI SAIL GRAND PRIX Abu Dhabi</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20270101050000 +0000" stop="20270101053000 +0000">
+    <title lang="id">Inside - Round 17 : Serie A 2026/27 - Magazine</title>
+    <desc lang="id">Inside - Round 17</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20270101053000 +0000" stop="20270101063000 +0000">
+    <title lang="id">09 ROCKWOOL GERMANY SAIL GRAND PRIX Sassnitz : SailGP 2026 - Highlight</title>
+    <desc lang="id">09 ROCKWOOL GERMANY SAIL GRAND PRIX Sassnitz</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20270101063000 +0000" stop="20270101083000 +0000">
+    <title lang="id">Wrexham vs Blackburn Rovers : EFL Championship 2026/27</title>
+    <desc lang="id">Wrexham vs Blackburn Rovers</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20270101083000 +0000" stop="20270101103000 +0000">
+    <title lang="id">Southampton vs West Ham United : EFL Championship 2026/27</title>
+    <desc lang="id">Southampton vs West Ham United</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20270101103000 +0000" stop="20270101110000 +0000">
+    <title lang="id">Eps 8 : Racing On The Edge - S6</title>
+    <desc lang="id">Eps 8</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20270101110000 +0000" stop="20270101120000 +0000">
+    <title lang="id">Mid Season Review : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">Mid Season Review</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20270101120000 +0000" stop="20270101122500 +0000">
+    <title lang="id">Filler</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20270101122500 +0000" stop="20270101143000 +0000">
+    <title lang="id">Millwall vs Wolverhampton Wanderers : [LIVE] EFL Championship 2026/27</title>
+    <desc lang="id">Millwall vs Wolverhampton Wanderers</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20270101143000 +0000" stop="20270101145500 +0000">
+    <title lang="id">Filler</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
+  <programme channel="6685" start="20270101145500 +0000" stop="20270101170000 +0000">
+    <title lang="id">Wrexham vs Bolton Wanderers : [LIVE] EFL Championship 2026/27</title>
+    <desc lang="id">Wrexham vs Bolton Wanderers</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/edoqRinFCRhrRwQ2ngcXacb_q74=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-54e282.jpg"/>
+  </programme>
   <programme channel="9182" start="20261225150000 +0000" stop="20261225170000 +0000">
     <title lang="id">Rennes vs Brest : Ligue 1 Prancis 2026/27</title>
     <desc lang="id">RENNES vs BREST</desc>
@@ -13346,12 +13811,12 @@
     <title lang="id">Filler NFL</title>
     <icon src="https://thumbor.prod.vidiocdn.com/nY0aFklpYf6yONLaFJjxhiSuthc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6786/champions-tv-3-76ca7c.jpg"/>
   </programme>
-  <programme channel="6786" start="20261226010500 +0000" stop="20261226043000 +0000">
+  <programme channel="6786" start="20261226010500 +0000" stop="20261226042000 +0000">
     <title lang="id">NFL Christmas: Los Angeles Rams vs Seattle Seahawks - NFL</title>
     <desc lang="id">Skema 11 personnel McVay bongkar disguised coverage di Christmas Day!</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/jDEIXxfMrjuKzl2LRDhsM4Ub5Ow=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5504295/621ab4.jpg"/>
   </programme>
-  <programme channel="6786" start="20261226043000 +0000" stop="20261226063000 +0000">
+  <programme channel="6786" start="20261226042000 +0000" stop="20261226063000 +0000">
     <title lang="id">Classification Group A - Indonesia vs Thailand : The 2026 Asian Games Women's Basketball</title>
     <desc lang="id">CLASSIFICATION GROUP A - INDONESIA VS
 THAILAND</desc>
@@ -14345,6 +14810,394 @@ THAILAND</desc>
   <programme channel="6686" start="20261227150000 +0000" stop="20261227170000 +0000">
     <title lang="id">Sepaktakraw Men'S Final Gold Medals : 20Th Asian Games Aichi-Nagoya 2026</title>
     <desc lang="id">SEPAKTAKRAW MEN'S FINAL GOLD MEDALS</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261227170000 +0000" stop="20261227203000 +0000">
+    <title lang="id">Czechia (Jakub Mensik) vs Usa (Learner Tien) &amp; Czechia (Jiri Lehecka) vs Usa (Ben Shelton) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CZECHIA (JAKUB MENSIK) vs USA (LEARNER TIEN) &amp; CZECHIA (JIRI LEHECKA) vs USA (BEN SHELTON)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261227203000 +0000" stop="20261227210000 +0000">
+    <title lang="id">Daily Highlight Show - Day 3 : Billie Jean King Cup Play Off 2026</title>
+    <desc lang="id">DAILY HIGHLIGHT SHOW - DAY 3</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261227210000 +0000" stop="20261227230000 +0000">
+    <title lang="id">Famalicao vs Fc Porto : Portuguese League 2026/27</title>
+    <desc lang="id">FAMALICAO vs FC PORTO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261227230000 +0000" stop="20261228010000 +0000">
+    <title lang="id">West Ham vs Middlesbrough : EFL 2026/27 - Championship</title>
+    <desc lang="id">WEST HAM vs MIDDLESBROUGH</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228010000 +0000" stop="20261228043000 +0000">
+    <title lang="id">Czechia (Jakub Mensik) vs Usa (Learner Tien) &amp; Czechia (Jiri Lehecka) vs Usa (Ben Shelton) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CZECHIA (JAKUB MENSIK) vs USA (LEARNER TIEN) &amp; CZECHIA (JIRI LEHECKA) vs USA (BEN SHELTON)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228043000 +0000" stop="20261228050000 +0000">
+    <title lang="id">Daily Highlight Show - Day 3 : Billie Jean King Cup Play Off 2026</title>
+    <desc lang="id">DAILY HIGHLIGHT SHOW - DAY 3</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228050000 +0000" stop="20261228070000 +0000">
+    <title lang="id">Famalicao vs Fc Porto : Portuguese League 2026/27</title>
+    <desc lang="id">FAMALICAO vs FC PORTO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228070000 +0000" stop="20261228090000 +0000">
+    <title lang="id">West Ham vs Middlesbrough : EFL 2026/27 - Championship</title>
+    <desc lang="id">WEST HAM vs MIDDLESBROUGH</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228090000 +0000" stop="20261228123000 +0000">
+    <title lang="id">Czechia (Jakub Mensik) vs Usa (Learner Tien) &amp; Czechia (Jiri Lehecka) vs Usa (Ben Shelton) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CZECHIA (JAKUB MENSIK) vs USA (LEARNER TIEN) &amp; CZECHIA (JIRI LEHECKA) vs USA (BEN SHELTON)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228123000 +0000" stop="20261228130000 +0000">
+    <title lang="id">Daily Highlight Show - Day 3 : Billie Jean King Cup Play Off 2026</title>
+    <desc lang="id">DAILY HIGHLIGHT SHOW - DAY 3</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228130000 +0000" stop="20261228150000 +0000">
+    <title lang="id">Famalicao vs Fc Porto : Portuguese League 2026/27</title>
+    <desc lang="id">FAMALICAO vs FC PORTO</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228150000 +0000" stop="20261228170000 +0000">
+    <title lang="id">West Ham vs Middlesbrough : EFL 2026/27 - Championship</title>
+    <desc lang="id">WEST HAM vs MIDDLESBROUGH</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228150000 +0000" stop="20261228170000 +0000">
+    <title lang="id">West Ham vs Middlesbrough : EFL 2026/27 - Championship</title>
+    <desc lang="id">WEST HAM vs MIDDLESBROUGH</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228170000 +0000" stop="20261228200000 +0000">
+    <title lang="id">Czechia (Pavlasek-Rikl) vs Usa (Harrison-Krajicek) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CZECHIA (PAVLASEK-RIKL) vs USA (HARRISON-KRAJICEK)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228200000 +0000" stop="20261228203000 +0000">
+    <title lang="id">Highlight - Match Round 05 : Carabao Cup 2026/27</title>
+    <desc lang="id">HIGHLIGHT - MATCH ROUND 05</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228203000 +0000" stop="20261228204000 +0000">
+    <title lang="id">Filler Ligue 1 2026/27</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228204000 +0000" stop="20261228224500 +0000">
+    <title lang="id">Fc Porto vs Nacional : [LIVE] Portuguese League 2026/27</title>
+    <desc lang="id">FC PORTO vs NACIONAL</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228224500 +0000" stop="20261228230000 +0000">
+    <title lang="id">Filler Ligue 1 2026/27</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261228230000 +0000" stop="20261229010000 +0000">
+    <title lang="id">Bolton Wanderers vs Blackburn Rovers : EFL 2026/27 - Championship</title>
+    <desc lang="id">BOLTON WANDERERS vs BLACKBURN ROVERS</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229010000 +0000" stop="20261229040000 +0000">
+    <title lang="id">Czechia (Pavlasek-Rikl) vs Usa (Harrison-Krajicek) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CZECHIA (PAVLASEK-RIKL) vs USA (HARRISON-KRAJICEK)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229040000 +0000" stop="20261229043000 +0000">
+    <title lang="id">Highlight - Match Round 05 : Carabao Cup 2026/27</title>
+    <desc lang="id">HIGHLIGHT - MATCH ROUND 05</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229043000 +0000" stop="20261229050000 +0000">
+    <title lang="id">Eps 08 : Racing On The Edge - S6</title>
+    <desc lang="id">EPS 08</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229050000 +0000" stop="20261229070000 +0000">
+    <title lang="id">Fc Porto vs Nacional : Portuguese League 2026/27</title>
+    <desc lang="id">FC PORTO vs NACIONAL</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229070000 +0000" stop="20261229090000 +0000">
+    <title lang="id">Bolton Wanderers vs Blackburn Rovers : EFL 2026/27 - Championship</title>
+    <desc lang="id">BOLTON WANDERERS vs BLACKBURN ROVERS</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229090000 +0000" stop="20261229120000 +0000">
+    <title lang="id">Czechia (Pavlasek-Rikl) vs Usa (Harrison-Krajicek) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CZECHIA (PAVLASEK-RIKL) vs USA (HARRISON-KRAJICEK)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229120000 +0000" stop="20261229123000 +0000">
+    <title lang="id">Highlight - Match Round 05 : Carabao Cup 2026/27</title>
+    <desc lang="id">HIGHLIGHT - MATCH ROUND 05</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229123000 +0000" stop="20261229130000 +0000">
+    <title lang="id">Eps 08 : Racing On The Edge - S6</title>
+    <desc lang="id">EPS 08</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229130000 +0000" stop="20261229150000 +0000">
+    <title lang="id">Fc Porto vs Nacional : Portuguese League 2026/27</title>
+    <desc lang="id">FC PORTO vs NACIONAL</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229150000 +0000" stop="20261229170000 +0000">
+    <title lang="id">Bolton Wanderers vs Blackburn Rovers : EFL 2026/27 - Championship</title>
+    <desc lang="id">BOLTON WANDERERS vs BLACKBURN ROVERS</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229150000 +0000" stop="20261229170000 +0000">
+    <title lang="id">Bolton Wanderers vs Blackburn Rovers : EFL 2026/27 - Championship</title>
+    <desc lang="id">BOLTON WANDERERS vs BLACKBURN ROVERS</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229170000 +0000" stop="20261229190000 +0000">
+    <title lang="id">Canada (Liam Draxl) vs France (Arthur) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CANADA (LIAM DRAXL) vs FRANCE (ARTHUR)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229190000 +0000" stop="20261229210000 +0000">
+    <title lang="id">Swimming - Day 3 : 20Th Asian Games Aichi Nagoya 2026</title>
+    <desc lang="id">SWIMMING - DAY 3</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229210000 +0000" stop="20261229230000 +0000">
+    <title lang="id">Troyes vs Marseille : Ligue 1 Prancis 2026/27</title>
+    <desc lang="id">TROYES vs MARSEILLE</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261229230000 +0000" stop="20261230010000 +0000">
+    <title lang="id">Southampton vs Burnley : EFL 2026/27 - Championship</title>
+    <desc lang="id">SOUTHAMPTON vs BURNLEY</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261230010000 +0000" stop="20261230030000 +0000">
+    <title lang="id">Canada (Liam Draxl) vs France (Arthur) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CANADA (LIAM DRAXL) vs FRANCE (ARTHUR)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261230030000 +0000" stop="20261230050000 +0000">
+    <title lang="id">Swimming - Day 3 : 20Th Asian Games Aichi Nagoya 2026</title>
+    <desc lang="id">SWIMMING - DAY 3</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261230050000 +0000" stop="20261230070000 +0000">
+    <title lang="id">Troyes vs Marseille : Ligue 1 Prancis 2026/27</title>
+    <desc lang="id">TROYES vs MARSEILLE</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261230070000 +0000" stop="20261230090000 +0000">
+    <title lang="id">Southampton vs Burnley : EFL 2026/27 - Championship</title>
+    <desc lang="id">SOUTHAMPTON vs BURNLEY</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261230090000 +0000" stop="20261230110000 +0000">
+    <title lang="id">Canada (Liam Draxl) vs France (Arthur) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CANADA (LIAM DRAXL) vs FRANCE (ARTHUR)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261230110000 +0000" stop="20261230130000 +0000">
+    <title lang="id">Swimming - Day 3 : 20Th Asian Games Aichi Nagoya 2026</title>
+    <desc lang="id">SWIMMING - DAY 3</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261230130000 +0000" stop="20261230150000 +0000">
+    <title lang="id">Troyes vs Marseille : Ligue 1 Prancis 2026/27</title>
+    <desc lang="id">TROYES vs MARSEILLE</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261230150000 +0000" stop="20261230170000 +0000">
+    <title lang="id">Southampton vs Burnley : EFL 2026/27 - Championship</title>
+    <desc lang="id">SOUTHAMPTON vs BURNLEY</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261230150000 +0000" stop="20261230170000 +0000">
+    <title lang="id">Southampton vs Burnley : EFL 2026/27 - Championship</title>
+    <desc lang="id">SOUTHAMPTON vs BURNLEY</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261230170000 +0000" stop="20261230193000 +0000">
+    <title lang="id">Canada (Felix Auger) vs France (Quentin Halys Quentin) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CANADA (FELIX AUGER) vs FRANCE (QUENTIN HALYS QUENTIN)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261230193000 +0000" stop="20261230200000 +0000">
+    <title lang="id">Show 19 : EFL 2026/27 - Highlight</title>
+    <desc lang="id">SHOW 19</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261230200000 +0000" stop="20261230210000 +0000">
+    <title lang="id">Highlight : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">HIGHLIGHT</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261230210000 +0000" stop="20261230230000 +0000">
+    <title lang="id">Rennes vs Auxerre : Ligue 1 Prancis 2026/27</title>
+    <desc lang="id">RENNES vs AUXERRE</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261230230000 +0000" stop="20261231010000 +0000">
+    <title lang="id">Leicester City vs Sheffield Wednesday : EFL 2026/27 - League ONE</title>
+    <desc lang="id">LEICESTER CITY vs SHEFFIELD WEDNESDAY</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231010000 +0000" stop="20261231033000 +0000">
+    <title lang="id">Canada (Felix Auger) vs France (Quentin Halys Quentin) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CANADA (FELIX AUGER) vs FRANCE (QUENTIN HALYS QUENTIN)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231033000 +0000" stop="20261231040000 +0000">
+    <title lang="id">Show 19 : EFL 2026/27 - Highlight</title>
+    <desc lang="id">SHOW 19</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231040000 +0000" stop="20261231050000 +0000">
+    <title lang="id">Highlight : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">HIGHLIGHT</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231050000 +0000" stop="20261231070000 +0000">
+    <title lang="id">Rennes vs Auxerre : Ligue 1 Prancis 2026/27</title>
+    <desc lang="id">RENNES vs AUXERRE</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231070000 +0000" stop="20261231090000 +0000">
+    <title lang="id">Leicester City vs Sheffield Wednesday : EFL 2026/27 - League ONE</title>
+    <desc lang="id">LEICESTER CITY vs SHEFFIELD WEDNESDAY</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231090000 +0000" stop="20261231113000 +0000">
+    <title lang="id">Canada (Felix Auger) vs France (Quentin Halys Quentin) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CANADA (FELIX AUGER) vs FRANCE (QUENTIN HALYS QUENTIN)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231113000 +0000" stop="20261231120000 +0000">
+    <title lang="id">Show 19 : EFL 2026/27 - Highlight</title>
+    <desc lang="id">SHOW 19</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231120000 +0000" stop="20261231130000 +0000">
+    <title lang="id">Highlight : Dutch League Eredivisie 2026/27</title>
+    <desc lang="id">HIGHLIGHT</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231130000 +0000" stop="20261231150000 +0000">
+    <title lang="id">Rennes vs Auxerre : Ligue 1 Prancis 2026/27</title>
+    <desc lang="id">RENNES vs AUXERRE</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231150000 +0000" stop="20261231170000 +0000">
+    <title lang="id">Leicester City vs Sheffield Wednesday : EFL 2026/27 - League ONE</title>
+    <desc lang="id">LEICESTER CITY vs SHEFFIELD WEDNESDAY</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231150000 +0000" stop="20261231170000 +0000">
+    <title lang="id">Leicester City vs Sheffield Wednesday : EFL 2026/27 - League ONE</title>
+    <desc lang="id">LEICESTER CITY vs SHEFFIELD WEDNESDAY</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231170000 +0000" stop="20261231190000 +0000">
+    <title lang="id">Fc Porto vs Nacional : Portuguese League 2026/27</title>
+    <desc lang="id">FC PORTO vs NACIONAL</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231190000 +0000" stop="20261231193000 +0000">
+    <title lang="id">Daily Highlight Show - Day 3 : Billie Jean King Cup Play Off 2026</title>
+    <desc lang="id">DAILY HIGHLIGHT SHOW - DAY 3</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231193000 +0000" stop="20261231200000 +0000">
+    <title lang="id">Eps 08 : Racing On The Edge - S6</title>
+    <desc lang="id">EPS 08</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231200000 +0000" stop="20261231220000 +0000">
+    <title lang="id">Canada (Liam Draxl) vs France (Arthur) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CANADA (LIAM DRAXL) vs FRANCE (ARTHUR)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231220000 +0000" stop="20261231233000 +0000">
+    <title lang="id">Event 10 - Race 1 : Sail Grand Prix 2026</title>
+    <desc lang="id">EVENT 10 - RACE 1</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20261231233000 +0000" stop="20270101010000 +0000">
+    <title lang="id">Event 10 - Race 2 : Sail Grand Prix 2026</title>
+    <desc lang="id">EVENT 10 - RACE 2</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20270101010000 +0000" stop="20270101030000 +0000">
+    <title lang="id">Fc Porto vs Nacional : Portuguese League 2026/27</title>
+    <desc lang="id">FC PORTO vs NACIONAL</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20270101030000 +0000" stop="20270101033000 +0000">
+    <title lang="id">Daily Highlight Show - Day 3 : Billie Jean King Cup Play Off 2026</title>
+    <desc lang="id">DAILY HIGHLIGHT SHOW - DAY 3</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20270101033000 +0000" stop="20270101040000 +0000">
+    <title lang="id">Eps 08 : Racing On The Edge - S6</title>
+    <desc lang="id">EPS 08</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20270101040000 +0000" stop="20270101060000 +0000">
+    <title lang="id">Canada (Liam Draxl) vs France (Arthur) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CANADA (LIAM DRAXL) vs FRANCE (ARTHUR)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20270101060000 +0000" stop="20270101073000 +0000">
+    <title lang="id">Event 10 - Race 1 : Sail Grand Prix 2026</title>
+    <desc lang="id">EVENT 10 - RACE 1</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20270101073000 +0000" stop="20270101090000 +0000">
+    <title lang="id">Event 10 - Race 2 : Sail Grand Prix 2026</title>
+    <desc lang="id">EVENT 10 - RACE 2</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20270101090000 +0000" stop="20270101110000 +0000">
+    <title lang="id">Fc Porto vs Nacional : Portuguese League 2026/27</title>
+    <desc lang="id">FC PORTO vs NACIONAL</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20270101110000 +0000" stop="20270101113000 +0000">
+    <title lang="id">Daily Highlight Show - Day 3 : Billie Jean King Cup Play Off 2026</title>
+    <desc lang="id">DAILY HIGHLIGHT SHOW - DAY 3</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20270101113000 +0000" stop="20270101120000 +0000">
+    <title lang="id">Eps 08 : Racing On The Edge - S6</title>
+    <desc lang="id">EPS 08</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20270101120000 +0000" stop="20270101140000 +0000">
+    <title lang="id">Canada (Liam Draxl) vs France (Arthur) : Davis Cup 2026 2Nd Qualifiers</title>
+    <desc lang="id">CANADA (LIAM DRAXL) vs FRANCE (ARTHUR)</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20270101140000 +0000" stop="20270101143000 +0000">
+    <title lang="id">Highlight - Match Round 05 : Carabao Cup 2026/27</title>
+    <desc lang="id">HIGHLIGHT - MATCH ROUND 05</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20270101143000 +0000" stop="20270101145500 +0000">
+    <title lang="id">Show 19 : EFL 2026/27 - Highlight</title>
+    <desc lang="id">SHOW 19</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
+  </programme>
+  <programme channel="6686" start="20270101145500 +0000" stop="20270101170000 +0000">
+    <title lang="id">Accrington Stanley vs Shrewsbury Town : [LIVE] EFL 2026/27 - League ONE</title>
+    <desc lang="id">ACCRINGTON STANLEY vs SHREWSBURY TOWN</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/xgkik6iws0EJ01bi5cJsIjYWjOM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6686/champions-tv-2-681a27.jpg"/>
   </programme>
   <programme channel="9183" start="20261225163000 +0000" stop="20261225170000 +0000">
@@ -16070,7 +16923,7 @@ THAILAND</desc>
   <programme channel="6362" start="20261228143000 +0000" stop="20261228150000 +0000">
     <title lang="id">Hong Kong Unlocked</title>
     <desc lang="id">Four curious Southeast Asian contestants explore Hong Kong's iconic spots and hidden gems on a high-energy journey, putting the city's biggest rumors and cultural mysteries to the test.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/PT0LQo0qQ7O_RDowPb8Uvz6Dtdg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6362/tvn-40a16d.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/PxY6TrnggFOfNwxTtnP19LizV1I=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5464408/8ccc10.jpg"/>
   </programme>
   <programme channel="6362" start="20261228150000 +0000" stop="20261228165000 +0000">
     <title lang="id">Europe Outside Your Tent: Romantic Italy</title>
