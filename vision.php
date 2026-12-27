@@ -532,12 +532,6 @@
 <programme start="20261227143000 +0000" stop="20261227154500 +0000" channel="Trans 7.vision">
 <title>BTS</title>
 </programme>
-<programme start="20261227154500 +0000" stop="20261227174500 +0000" channel="Trans 7.vision">
-<title>Sijjin</title>
-</programme>
-<programme start="20261227174500 +0000" stop="20261227190000 +0000" channel="Trans 7.vision">
-<title>Cinta Yang Tersembunyi</title>
-</programme>
 <programme start="20261227190000 +0000" stop="20261227193000 +0000" channel="Trans 7.vision">
 <title>Best Fishing</title>
 </programme>
@@ -604,29 +598,8 @@
 <programme start="20261228114500 +0000" stop="20261228121500 +0000" channel="Trans 7.vision">
 <title>Secret Story</title>
 </programme>
-<programme start="20261227000000 +0000" stop="20261227023000 +0000" channel="ANTV.vision">
-<title>Chaand Kaa Tukdaa</title>
-</programme>
-<programme start="20261227023000 +0000" stop="20261227070000 +0000" channel="ANTV.vision">
-<title>Pathaan</title>
-</programme>
-<programme start="20261227070000 +0000" stop="20261227090000 +0000" channel="ANTV.vision">
-<title>Jumanji</title>
-</programme>
-<programme start="20261227090000 +0000" stop="20261227121500 +0000" channel="ANTV.vision">
-<title>Dil Se</title>
-</programme>
 <programme start="20261227121500 +0000" stop="20261227131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
-</programme>
-<programme start="20261227131500 +0000" stop="20261227143000 +0000" channel="ANTV.vision">
-<title>Nyi Blorong</title>
-</programme>
-<programme start="20261227143000 +0000" stop="20261227163000 +0000" channel="ANTV.vision">
-<title>Robin Hood: Prince Of Thieves</title>
-</programme>
-<programme start="20261227163000 +0000" stop="20261227180000 +0000" channel="ANTV.vision">
-<title>Mojin Return To South China Sea</title>
 </programme>
 <programme start="20261227180000 +0000" stop="20261227193000 +0000" channel="ANTV.vision">
 <title>Garis Tangan</title>
@@ -664,9 +637,6 @@
 <programme start="20261227003000 +0000" stop="20261227013000 +0000" channel="RTV.vision">
 <title>Shinbi&#039;s House</title>
 </programme>
-<programme start="20261227013000 +0000" stop="20261227020000 +0000" channel="RTV.vision">
-<title>Cerita Anak Indonesia Yoo Yoo</title>
-</programme>
 <programme start="20261227020000 +0000" stop="20261227033000 +0000" channel="RTV.vision">
 <title>SpongeBob SquarePants</title>
 </programme>
@@ -679,9 +649,6 @@
 <programme start="20261227053000 +0000" stop="20261227080000 +0000" channel="RTV.vision">
 <title>SpongeBob SquarePants</title>
 </programme>
-<programme start="20261227080000 +0000" stop="20261227083000 +0000" channel="RTV.vision">
-<title>Riko The Series</title>
-</programme>
 <programme start="20261227083000 +0000" stop="20261227103000 +0000" channel="RTV.vision">
 <title>Bread Barbershop</title>
 </programme>
@@ -690,9 +657,6 @@
 </programme>
 <programme start="20261227113000 +0000" stop="20261227133000 +0000" channel="RTV.vision">
 <title>SpongeBob SquarePants</title>
-</programme>
-<programme start="20261227133000 +0000" stop="20261227143000 +0000" channel="RTV.vision">
-<title>Ular Tangga</title>
 </programme>
 <programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="RTV.vision">
 <title>BOBA (Bombastis Banget)</title>
@@ -786,9 +750,6 @@
 </programme>
 <programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="TVOne.vision">
 <title>Apa Kabar Indonesia Malam</title>
-</programme>
-<programme start="20261227130000 +0000" stop="20261227140000 +0000" channel="TVOne.vision">
-<title>Tausyah Madina Bersama UAS</title>
 </programme>
 <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="TVOne.vision">
 <title>One On One</title>
@@ -1360,12 +1321,6 @@
 <programme start="20261227153000 +0000" stop="20261227163000 +0000" channel="BTV.vision">
 <title>Mitos Tengah Malam</title>
 </programme>
-<programme start="20261227163000 +0000" stop="20261227173000 +0000" channel="BTV.vision">
-<title>Waterjet World Grand Prix</title>
-</programme>
-<programme start="20261227173000 +0000" stop="20261227180000 +0000" channel="BTV.vision">
-<title>Inside Sailing</title>
-</programme>
 <programme start="20261227180000 +0000" stop="20261227182700 +0000" channel="BTV.vision">
 <title>Gearing Up</title>
 </programme>
@@ -1496,5 +1451,50 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261227120000 +0000" stop="20261227123000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261227123000 +0000" stop="20261227130000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261227130000 +0000" stop="20261227150000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261227150000 +0000" stop="20261227153000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261227180000 +0000" stop="20261227183000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261227183000 +0000" stop="20261227203000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261227203000 +0000" stop="20261227210000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261227210000 +0000" stop="20261227213000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261227213000 +0000" stop="20261227230000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261228010000 +0000" stop="20261228013000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>
