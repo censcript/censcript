@@ -2728,15 +2728,22 @@
     <desc lang="en">Detik Dunia membawakan rangkuman berita antarabangsa, mengetengahkan perkembangan global serta kisah-kisah yang membentuk landskap dunia hari ini.</desc>
     <category lang="en">Current Affairs</category>
   </programme>
-  <programme start="20261227020000 +0000" stop="20261227020500 +0000" channel="tvs.unifitv">
-    <title lang="en">(DL) TVS Ringkas</title>
-    <desc lang="en">TVS Ringkas brings the latest breaking news, offering quick and essential updates from both within the country and around the globe.</desc>
+  <programme start="20261227020000 +0000" stop="20261227021500 +0000" channel="tvs.unifitv">
+    <title lang="en">(L) Terkini TVS</title>
+    <desc lang="en">Siaran langsung Terkini TVS: Sidang Media Khas YAB Premier Sarawak.</desc>
     <category lang="en">News</category>
   </programme>
-  <programme start="20261227020500 +0000" stop="20261227030000 +0000" channel="tvs.unifitv">
-    <title lang="en">Guardian of The Shore</title>
-    <desc lang="en">Uncovers the heroes who are working to protect the marine lives of Sarawak's waters. This is a story of Sarawak's attempt to deploy the longest reef ball project in the world.</desc>
+  <programme start="20261227021500 +0000" stop="20261227023000 +0000" channel="tvs.unifitv">
+    <title lang="en">TVS Fillers</title>
+    <desc lang="en">TVS Fillers delivers quick, engaging segments on Sarawakian culture, local trends, and more, keeping viewers entertained between programs.</desc>
+    <category lang="en">Culture</category>
+  </programme>
+  <programme start="20261227023000 +0000" stop="20261227030000 +0000" channel="tvs.unifitv">
+    <title lang="en">Caves &amp; Caverns</title>
+    <desc lang="en">Our hostess explores Borneo's hidden gems, documenting her experiences, flora, fauna, paragliding, bird watching, and stunning sunsets, ensuring a captivating and exciting adventure.</desc>
     <category lang="en">Documentary</category>
+    <episode-num system="xmltv_ns">0.10.</episode-num>
+    <episode-num system="onscreen">S1E11</episode-num>
   </programme>
   <programme start="20261227030000 +0000" stop="20261227031500 +0000" channel="tvs.unifitv">
     <title lang="en">(L) Berita Iban TVS</title>
