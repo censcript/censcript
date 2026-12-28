@@ -1,15 +1,3 @@
-<programme start="20261227183000 +0000" stop="20261227210000 +0000" channel="Now Sports 4K 1.nowtv">
-    <title>[4K]Premier League 26/27 -Crystal Palace vs Arsenal[Live]</title>
-</programme>
-<programme start="20261227210000 +0000" stop="20261227220000 +0000" channel="Now Sports 4K 1.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261227220000 +0000" stop="20261227230000 +0000" channel="Now Sports 4K 1.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261227230000 +0000" stop="20261228000000 +0000" channel="Now Sports 4K 1.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
 <programme start="20261228000000 +0000" stop="20261228010000 +0000" channel="Now Sports 4K 1.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
@@ -61,12 +49,6 @@
 <programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="Now Sports 4K 1.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
-<programme start="20261227200000 +0000" stop="20261227220000 +0000" channel="Now Sports 4K 2.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261227220000 +0000" stop="20261228000000 +0000" channel="Now Sports 4K 2.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
 <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="Now Sports 4K 2.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
@@ -92,12 +74,6 @@
     <title>Stay tuned for the next broadcast</title>
 </programme>
 <programme start="20261228160000 +0000" stop="20261228180000 +0000" channel="Now Sports 4K 2.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261227200000 +0000" stop="20261227220000 +0000" channel="Now Sports 4K 3.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261227220000 +0000" stop="20261228000000 +0000" channel="Now Sports 4K 3.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
 <programme start="20261228000000 +0000" stop="20261228020000 +0000" channel="Now Sports 4K 3.nowtv">
@@ -126,30 +102,6 @@
 </programme>
 <programme start="20261228160000 +0000" stop="20261228180000 +0000" channel="Now Sports 4K 3.nowtv">
     <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261227183000 +0000" stop="20261227210000 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>Premier League 26/27 -Crystal Palace vs Arsenal[Live]</title>
-</programme>
-<programme start="20261227210000 +0000" stop="20261227211500 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Goals 26/27 -Week 15</title>
-</programme>
-<programme start="20261227211500 +0000" stop="20261227213000 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Goals 26/27 -Week 16</title>
-</programme>
-<programme start="20261227213000 +0000" stop="20261227233000 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>Premier League 26/27 -Coventry City vs Chelsea</title>
-</programme>
-<programme start="20261227233000 +0000" stop="20261227234500 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Online 26/27 E51</title>
-</programme>
-<programme start="20261227234500 +0000" stop="20261228000000 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Online 26/27 E51</title>
-</programme>
-<programme start="20261228000000 +0000" stop="20261228001500 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Online 26/27 E51</title>
-</programme>
-<programme start="20261228001500 +0000" stop="20261228003000 +0000" channel="Now Sports Premier League 1.nowtv">
-    <title>PL Online 26/27 E51</title>
 </programme>
 <programme start="20261228003000 +0000" stop="20261228004500 +0000" channel="Now Sports Premier League 1.nowtv">
     <title>PL Online 26/27 E51</title>
@@ -229,9 +181,6 @@
 <programme start="20261228160000 +0000" stop="20261228180000 +0000" channel="Now Sports Premier League 1.nowtv">
     <title>Premier League 26/27 -Newcastle United vs Manchester City</title>
 </programme>
-<programme start="20261227200000 +0000" stop="20261228000000 +0000" channel="Now Sports Premier League 2.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
 <programme start="20261228000000 +0000" stop="20261228040000 +0000" channel="Now Sports Premier League 2.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
@@ -247,9 +196,6 @@
 <programme start="20261228160000 +0000" stop="20261228200000 +0000" channel="Now Sports Premier League 2.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
-<programme start="20261227200000 +0000" stop="20261228000000 +0000" channel="Now Sports Premier League 3.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
 <programme start="20261228000000 +0000" stop="20261228040000 +0000" channel="Now Sports Premier League 3.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
@@ -263,9 +209,6 @@
     <title>Stay tuned for the next broadcast</title>
 </programme>
 <programme start="20261228160000 +0000" stop="20261228200000 +0000" channel="Now Sports Premier League 3.nowtv">
-    <title>Stay tuned for the next broadcast</title>
-</programme>
-<programme start="20261227200000 +0000" stop="20261228000000 +0000" channel="Now Sports Premier League 4.nowtv">
     <title>Stay tuned for the next broadcast</title>
 </programme>
 <programme start="20261228000000 +0000" stop="20261228040000 +0000" channel="Now Sports Premier League 4.nowtv">

@@ -3495,19 +3495,24 @@
     <episode-num system="xmltv_ns">0.6.</episode-num>
     <episode-num system="onscreen">S1E7</episode-num>
   </programme>
-  <programme start="20261227194000 +0000" stop="20261227202000 +0000" channel="tvbjade.unifitv">
+  <programme start="20261227194000 +0000" stop="20261227201000 +0000" channel="tvbjade.unifitv">
     <title lang="en">Star Weekly</title>
     <desc lang="en">The talk show "Star Weekly" invites celebrities and industry leaders each episode, along with entertainment anchors such as Au Wing-Kuen, Hsu Wen-Hsuan, and Wang Chen-Chuan, to share their recent work plans and discuss special topics related to movies, television, and concerts, especially people and events that netizens and friends in the industry are concerned about and discussing! With so much surrounding information, the show features a special "Fact Check" segment, where guests personally respond to various rumors, allowing the parties involved to clarify the truth!</desc>
     <category lang="en">Entertainment</category>
     <episode-num system="xmltv_ns">0.54.</episode-num>
     <episode-num system="onscreen">S1E55</episode-num>
   </programme>
-  <programme start="20261227202000 +0000" stop="20261227210500 +0000" channel="tvbjade.unifitv">
+  <programme start="20261227201000 +0000" stop="20261227203500 +0000" channel="tvbjade.unifitv">
     <title lang="en">Gourmet Express Weekly</title>
     <desc lang="en">Hong Kong is a melting pot of global cuisine! Food anchors and hosts like Carmaney Wong,Carmen Ngai,Gillian Ng stay up-to-date with the latest culinary trends, gathering information on top-rated restaurants from various platforms. The hosts personally sample the food and provide honest reviews; they uncover hidden gems in different districts and invite long-time expatriates to visit their favorite hometown eateries; renowned chefs and food critics also guide the way, offering expert recommendations. The program features a selection of popular restaurants featured in "Food News Report," highlighting their signature dishes and delivering quick deals, ensuring viewers stay up-to-date with the most delicious and affordable dining information.</desc>
     <category lang="en">Entertainment</category>
     <episode-num system="xmltv_ns">0.99.</episode-num>
     <episode-num system="onscreen">S1E100</episode-num>
+  </programme>
+  <programme start="20261227203500 +0000" stop="20261227210500 +0000" channel="tvbjade.unifitv">
+    <title lang="en">World Review 2026</title>
+    <desc lang="en">During a routine internal beta test, tech-savvy game designer Song Lingling finds her consciousness hijacked by Xing Tian—a character she herself designed. Because the client, Xiao Ran, inadvertently caused the death of Xing Tian's wife during the test, the character repeatedly seizes control of Song Lingling's body while she sleeps to exact his revenge, leaving her in a state of constant distress. After several failed assassination attempts, Xiao Ran finally uncovers the pattern behind Xing Tian's manifestations. To ensure the game's development stays on track, he enters into a cohabitation agreement with Song Lingling, and the two begin living together. She is a disheveled, eccentric homebody with a wild imagination; he is a decisive, cold-hearted CEO. Their life under the same roof is nothing short of chaotic! Yet, as they get to know one another, their initial mutual disdain gives way to familiarity and growing admiration—and soon, romantic feelings begin to blossom. But just as happiness takes hold, the game faces a brand-new crisis. Caught up in a series of conflicts and disputes, their budding romance faces a gauntlet of trials. How will they resolve these crises, and will the couple ultimately find their "happily ever after"?</desc>
+    <category lang="en">News</category>
   </programme>
   <programme start="20261227210500 +0000" stop="20261227220500 +0000" channel="tvbjade.unifitv">
     <title lang="en">Cantopop At 50</title>
