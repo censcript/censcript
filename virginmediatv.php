@@ -7234,11 +7234,11 @@
 <programme start="20261228053000 +0000" stop="20261228060000 +0000" channel="Zee_TV.virginmediatv">
     <title>Tumm Se Tumm Tak - Episode 535</title>
 </programme>
-<programme start="20261228120000 +0000" stop="20261228150000 +0000" channel="Zee_TV.virginmediatv">
-    <title>Zee Cine Awards 2020</title>
+<programme start="20261228110000 +0000" stop="20261228150000 +0000" channel="Zee_TV.virginmediatv">
+    <title>ZEE Cine Awards 2023</title>
 </programme>
 <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="Zee_TV.virginmediatv">
-    <title>Zindagi - Episode 37</title>
+    <title>Pink Shirt - Episode 7</title>
 </programme>
 <programme start="20261228160000 +0000" stop="20261228170000 +0000" channel="Zee_TV.virginmediatv">
     <title>Lakshmi Nivas - Episode 77</title>

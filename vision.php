@@ -547,9 +547,6 @@
 <programme start="20261228143000 +0000" stop="20261228154500 +0000" channel="Trans 7.vision">
 <title>Lapor Pak!</title>
 </programme>
-<programme start="20261228154500 +0000" stop="20261228174500 +0000" channel="Trans 7.vision">
-<title>Kitab Sijjin &amp; Illiyin</title>
-</programme>
 <programme start="20261228174500 +0000" stop="20261228190000 +0000" channel="Trans 7.vision">
 <title>Warkop Spesial Liburan: Chips</title>
 </programme>
@@ -620,70 +617,58 @@
 <title>Secret Story</title>
 </programme>
 <programme start="20261227230000 +0000" stop="20261228023000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<title>Radha Mohan</title>
 </programme>
 <programme start="20261228023000 +0000" stop="20261228060000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<title>Om Shanti Om</title>
 </programme>
-<programme start="20261228060000 +0000" stop="20261228073000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261228060000 +0000" stop="20261228070000 +0000" channel="ANTV.vision">
+<title>Mannat</title>
 </programme>
-<programme start="20261228073000 +0000" stop="20261228093000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261228070000 +0000" stop="20261228083000 +0000" channel="ANTV.vision">
+<title>Jhanak</title>
 </programme>
-<programme start="20261228093000 +0000" stop="20261228104500 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261228083000 +0000" stop="20261228101500 +0000" channel="ANTV.vision">
+<title>Sayali</title>
 </programme>
-<programme start="20261228104500 +0000" stop="20261228131500 +0000" channel="ANTV.vision">
-<title>ANTV</title>
-</programme>
-<programme start="20261228131500 +0000" stop="20261228150000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
-</programme>
-<programme start="20261228150000 +0000" stop="20261228170000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
-</programme>
-<programme start="20261228170000 +0000" stop="20261228183000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261228121500 +0000" stop="20261228131500 +0000" channel="ANTV.vision">
+<title>Pursuit Of Jade</title>
 </programme>
 <programme start="20261228183000 +0000" stop="20261228193000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<title>Garis Tangan</title>
 </programme>
 <programme start="20261228193000 +0000" stop="20261228203000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<title>Karma</title>
 </programme>
 <programme start="20261228203000 +0000" stop="20261228213000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<title>Bikin Mewek</title>
 </programme>
 <programme start="20261228213000 +0000" stop="20261228230000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<title>Hati Ke Hati Bersama Mamah...</title>
 </programme>
 <programme start="20261228230000 +0000" stop="20261229023000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<title>Radha Mohan</title>
 </programme>
 <programme start="20261229023000 +0000" stop="20261229060000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<title>Kuch Kuch Hota Hai</title>
 </programme>
-<programme start="20261229060000 +0000" stop="20261229073000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="ANTV.vision">
+<title>Mannat</title>
 </programme>
-<programme start="20261229073000 +0000" stop="20261229093000 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261229070000 +0000" stop="20261229083000 +0000" channel="ANTV.vision">
+<title>Jhanak</title>
 </programme>
-<programme start="20261229093000 +0000" stop="20261229104500 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261229083000 +0000" stop="20261229101500 +0000" channel="ANTV.vision">
+<title>Sayali</title>
 </programme>
-<programme start="20261229104500 +0000" stop="20261229131500 +0000" channel="ANTV.vision">
-<title>ANTV</title>
+<programme start="20261229101500 +0000" stop="20261229121500 +0000" channel="ANTV.vision">
+<title>Pendekar Jagad Kelana</title>
 </programme>
 <programme start="20261227233000 +0000" stop="20261228020000 +0000" channel="RTV.vision">
 <title>SpongeBob SquarePants</title>
 </programme>
 <programme start="20261228020000 +0000" stop="20261228023000 +0000" channel="RTV.vision">
 <title>Lego City No Limits</title>
-</programme>
-<programme start="20261228023000 +0000" stop="20261228040000 +0000" channel="RTV.vision">
-<title>Boonie Bears: Back To Earth</title>
 </programme>
 <programme start="20261228040000 +0000" stop="20261228050000 +0000" channel="RTV.vision">
 <title>Blox Buster</title>
@@ -1496,5 +1481,20 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261228100000 +0000" stop="20261228100300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261228100300 +0000" stop="20261228103000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261228103000 +0000" stop="20261228110000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261228110000 +0000" stop="20261228120000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261228130000 +0000" stop="20261228133000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>

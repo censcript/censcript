@@ -955,22 +955,22 @@
   <programme start="20261230214000 +0000" stop="20261230233500 +0000" channel="JOJ Plus.webtv.sk">
     <title lang="id">Smrtonosná fraška: Opäť v akcii</title>
   </programme>
-  <programme start="20261229220500 +0000" stop="20261230004500 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261229220000 +0000" stop="20261230001000 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">IIHF MS juniorov 2027</title>
   </programme>
-  <programme start="20261230004500 +0000" stop="20261230050500 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261230001000 +0000" stop="20261230051500 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">Padel</title>
   </programme>
-  <programme start="20261230050500 +0000" stop="20261230074500 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261230052500 +0000" stop="20261230080000 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">Spengler Cup</title>
   </programme>
-  <programme start="20261230074500 +0000" stop="20261230103500 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261230080000 +0000" stop="20261230105500 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">Spengler Cup</title>
   </programme>
-  <programme start="20261230103500 +0000" stop="20261230131000 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261230105500 +0000" stop="20261230132500 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">IIHF MS juniorov 2027</title>
   </programme>
-  <programme start="20261230131000 +0000" stop="20261230160500 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261230132500 +0000" stop="20261230160500 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">Hokej - Tipsport liga</title>
   </programme>
   <programme start="20261230160500 +0000" stop="20261230170000 +0000" channel="JOJ Šport.webtv.sk">
@@ -979,10 +979,10 @@
   <programme start="20261230170000 +0000" stop="20261230172500 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">Štúdio Hokej</title>
   </programme>
-  <programme start="20261230172500 +0000" stop="20261230201000 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261230172500 +0000" stop="20261230200500 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">Hokej - Tipsport liga</title>
   </programme>
-  <programme start="20261230201000 +0000" stop="20261230220000 +0000" channel="JOJ Šport.webtv.sk">
+  <programme start="20261230200500 +0000" stop="20261230220000 +0000" channel="JOJ Šport.webtv.sk">
     <title lang="id">FIS Svetový pohár zjazd muži</title>
   </programme>
   <programme start="20261230220000 +0000" stop="20261230223000 +0000" channel="JOJ Šport.webtv.sk">
@@ -994,19 +994,19 @@
   <programme start="20261229224000 +0000" stop="20261230011000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Basketbal - Tipos SBL</title>
   </programme>
-  <programme start="20261230011000 +0000" stop="20261230032500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261230011000 +0000" stop="20261230032000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Volejbal - ME 2026 ženy</title>
   </programme>
-  <programme start="20261230032500 +0000" stop="20261230053000 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261230032000 +0000" stop="20261230053000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Volejbal - ME 2026 muži</title>
   </programme>
-  <programme start="20261230053000 +0000" stop="20261230073500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261230053000 +0000" stop="20261230075500 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Hádzaná - EHF Euro 2026 ženy</title>
   </programme>
-  <programme start="20261230073500 +0000" stop="20261230092500 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261230075500 +0000" stop="20261230102000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Hádzaná - EHF Euro 2026 ženy</title>
   </programme>
-  <programme start="20261230092500 +0000" stop="20261230120000 +0000" channel="JOJ Šport 2.webtv.sk">
+  <programme start="20261230102000 +0000" stop="20261230120000 +0000" channel="JOJ Šport 2.webtv.sk">
     <title lang="id">Basketbal - Tipos SBL</title>
   </programme>
   <programme start="20261230120000 +0000" stop="20261230140500 +0000" channel="JOJ Šport 2.webtv.sk">
@@ -1022,7 +1022,7 @@
     <title lang="id">Spengler Cup</title>
   </programme>
   <programme start="20261230220500 +0000" stop="20261231001000 +0000" channel="JOJ Šport 2.webtv.sk">
-    <title lang="id">FIBA Europe Cup</title>
+    <title lang="id">FIS Skoky na lyžiach</title>
   </programme>
   <programme start="20261229230000 +0000" stop="20261230000500 +0000" channel="WAU.webtv.sk">
     <title lang="id">Šťastné a krvavé: Vraždy cez Vianoce (10)</title>
@@ -2479,6 +2479,12 @@
   <programme start="20261229230000 +0000" stop="20261230050000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Lidový Šlágr mišmaš</title>
   </programme>
+  <programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Z dechovky do dechovky</title>
+  </programme>
+  <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Harmoniky</title>
+  </programme>
   <programme start="20261230070000 +0000" stop="20261230100000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Zábava na dvojce</title>
   </programme>
@@ -2500,8 +2506,11 @@
   <programme start="20261230133000 +0000" stop="20261230153000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Zábava na dvojce</title>
   </programme>
-  <programme start="20261230153000 +0000" stop="20261230183000 +0000" channel="Šláger Muzika.webtv.sk">
+  <programme start="20261230153000 +0000" stop="20261230163000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Nákupy z pohodlí domova</title>
+  </programme>
+  <programme start="20261230163000 +0000" stop="20261230183000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Sedmkrát z kompletu</title>
   </programme>
   <programme start="20261230183000 +0000" stop="20261230193000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Zábava na dvojce</title>
@@ -2806,22 +2815,22 @@
   <programme start="20261229222400 +0000" stop="20261229231500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Výsledky losování Šťastných 10 a Euromiliony</title>
   </programme>
-  <programme start="20261229231500 +0000" stop="20261230001200 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261229231500 +0000" stop="20261230001300 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Banánové chybičky</title>
   </programme>
-  <programme start="20261230001200 +0000" stop="20261230002500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261230001300 +0000" stop="20261230002600 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Horalďan</title>
   </programme>
-  <programme start="20261230002500 +0000" stop="20261230005200 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261230002600 +0000" stop="20261230005300 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Zajímavosti z regionů</title>
   </programme>
-  <programme start="20261230005200 +0000" stop="20261230015100 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261230005300 +0000" stop="20261230015200 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Kam se poděla (národní) babička?</title>
   </programme>
-  <programme start="20261230015100 +0000" stop="20261230021800 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261230015200 +0000" stop="20261230021900 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Vánoce bez ryb</title>
   </programme>
-  <programme start="20261230021800 +0000" stop="20261230032000 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261230021900 +0000" stop="20261230032000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Do roka a do dna</title>
   </programme>
   <programme start="20261230032000 +0000" stop="20261230041100 +0000" channel="ČT1.webtv.sk">
@@ -4195,7 +4204,100 @@
   <programme start="20261230224000 +0000" stop="20261231024500 +0000" channel="Barrandov Krimi.webtv.sk">
     <title lang="id">Intim s Heidi Janků</title>
   </programme>
-  <programme start="20261229225500 +0000" stop="20261230015500 +0000" channel="A11.webtv.sk">
+  <programme start="20261229225500 +0000" stop="20261230010500 +0000" channel="A11.webtv.sk">
+    <title lang="id">Dobrý večer s A11</title>
+  </programme>
+  <programme start="20261230010500 +0000" stop="20261230012500 +0000" channel="A11.webtv.sk">
+    <title lang="id">Magazín ze Strakonicka</title>
+  </programme>
+  <programme start="20261230012500 +0000" stop="20261230015500 +0000" channel="A11.webtv.sk">
+    <title lang="id">Olomoucký magazín</title>
+  </programme>
+  <programme start="20261230015500 +0000" stop="20261230022500 +0000" channel="A11.webtv.sk">
+    <title lang="id">Cesta na Olymp</title>
+  </programme>
+  <programme start="20261230022500 +0000" stop="20261230031000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Ztráty a nálezy Michala Jančaříka</title>
+  </programme>
+  <programme start="20261230031000 +0000" stop="20261230035500 +0000" channel="A11.webtv.sk">
+    <title lang="id">Vtipkování</title>
+  </programme>
+  <programme start="20261230035500 +0000" stop="20261230042500 +0000" channel="A11.webtv.sk">
+    <title lang="id">Zločin jak ho pamatuju</title>
+  </programme>
+  <programme start="20261230042500 +0000" stop="20261230044000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Ufouni</title>
+  </programme>
+  <programme start="20261230044000 +0000" stop="20261230051000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Cesta na Olymp</title>
+  </programme>
+  <programme start="20261230051000 +0000" stop="20261230053000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Magazín ze Strakonicka</title>
+  </programme>
+  <programme start="20261230053000 +0000" stop="20261230060000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Olomoucký magazín</title>
+  </programme>
+  <programme start="20261230060000 +0000" stop="20261230062000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Týden ze západu Čech</title>
+  </programme>
+  <programme start="20261230062000 +0000" stop="20261230064500 +0000" channel="A11.webtv.sk">
+    <title lang="id">O letadlech a létání</title>
+  </programme>
+  <programme start="20261230064500 +0000" stop="20261230070500 +0000" channel="A11.webtv.sk">
+    <title lang="id">Můry na tripu</title>
+  </programme>
+  <programme start="20261230070500 +0000" stop="20261230092000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Dobrý večer s A11</title>
+  </programme>
+  <programme start="20261230092000 +0000" stop="20261230101500 +0000" channel="A11.webtv.sk">
+    <title lang="id">Dobrá zpráva podle Ježíše</title>
+  </programme>
+  <programme start="20261230101500 +0000" stop="20261230110000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Vtipkování</title>
+  </programme>
+  <programme start="20261230110000 +0000" stop="20261230115000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Dobro je nakažlivé</title>
+  </programme>
+  <programme start="20261230115000 +0000" stop="20261230122000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Cesta na Olymp</title>
+  </programme>
+  <programme start="20261230122000 +0000" stop="20261230130500 +0000" channel="A11.webtv.sk">
+    <title lang="id">Pozor vlak</title>
+  </programme>
+  <programme start="20261230130500 +0000" stop="20261230133000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Putování v regionech</title>
+  </programme>
+  <programme start="20261230133000 +0000" stop="20261230135500 +0000" channel="A11.webtv.sk">
+    <title lang="id">Za krásami...</title>
+  </programme>
+  <programme start="20261230135500 +0000" stop="20261230141500 +0000" channel="A11.webtv.sk">
+    <title lang="id">Magazín z Orlickoústecka</title>
+  </programme>
+  <programme start="20261230141500 +0000" stop="20261230144500 +0000" channel="A11.webtv.sk">
+    <title lang="id">Magazín z Prostějova</title>
+  </programme>
+  <programme start="20261230144500 +0000" stop="20261230154000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Dobrá zpráva podle Ježíše</title>
+  </programme>
+  <programme start="20261230154000 +0000" stop="20261230163000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Pozor vlak</title>
+  </programme>
+  <programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="A11.webtv.sk">
+    <title lang="id">A11 Rozhovor</title>
+  </programme>
+  <programme start="20261230170000 +0000" stop="20261230191500 +0000" channel="A11.webtv.sk">
+    <title lang="id">Dobrý večer s A11</title>
+  </programme>
+  <programme start="20261230191500 +0000" stop="20261230195000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Potlesk pro...</title>
+  </programme>
+  <programme start="20261230195000 +0000" stop="20261230211000 +0000" channel="A11.webtv.sk">
+    <title lang="id">Hvězdná kavárna Pepy Melena</title>
+  </programme>
+  <programme start="20261230211000 +0000" stop="20261230215500 +0000" channel="A11.webtv.sk">
+    <title lang="id">Vtipkování</title>
+  </programme>
+  <programme start="20261230215500 +0000" stop="20261231000500 +0000" channel="A11.webtv.sk">
     <title lang="id">Dobrý večer s A11</title>
   </programme>
   <programme start="20261229224500 +0000" stop="20261229231500 +0000" channel="Arena Sport 1.webtv.sk">
@@ -14458,11 +14560,8 @@
   <programme start="20261230020600 +0000" stop="20261230040000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Záznam zo zastupiteľstva PSK - 14.12.2026</title>
   </programme>
-  <programme start="20261230040000 +0000" stop="20261230040500 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261230040000 +0000" stop="20261230043500 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Otcovia púšte</title>
-  </programme>
-  <programme start="20261230040500 +0000" stop="20261230043500 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">FOLKLÓR NA VÝCHODE - FS Fiomáčik</title>
   </programme>
   <programme start="20261230043500 +0000" stop="20261230045500 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Evanjelium na dnes</title>
@@ -14587,11 +14686,8 @@
   <programme start="20261230181500 +0000" stop="20261230191000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Binatinski chlopci</title>
   </programme>
-  <programme start="20261230191000 +0000" stop="20261230200400 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20261230191000 +0000" stop="20261230203900 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Téma na Zemplíne - Ako sa na Vianoce pripravovali naši predkovia?</title>
-  </programme>
-  <programme start="20261230200400 +0000" stop="20261230203900 +0000" channel="TV Zemplín.webtv.sk">
-    <title lang="id">FOLKLÓR NA VÝCHODE - FS Fiomáčik</title>
   </programme>
   <programme start="20261230203900 +0000" stop="20261230212000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">NA VÝCHODE - Sebastian Karp</title>
@@ -14992,8 +15088,83 @@
   <programme start="20261230224500 +0000" stop="20261230230000 +0000" channel="CETV.webtv.sk">
     <title lang="id">Spravodajstvo</title>
   </programme>
-  <programme start="20261229210000 +0000" stop="20261230000000 +0000" channel="TV8.webtv.sk">
-    <title lang="id">Ezoterická poradňa Tamara</title>
+  <programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Teleshopping</title>
+  </programme>
+  <programme start="20261229233000 +0000" stop="20261230020000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Nočné vysielanie</title>
+  </programme>
+  <programme start="20261230020000 +0000" stop="20261230040000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Nočné vysielanie</title>
+  </programme>
+  <programme start="20261230040000 +0000" stop="20261230043000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Teleshopping</title>
+  </programme>
+  <programme start="20261230043000 +0000" stop="20261230044000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Horoskopy</title>
+  </programme>
+  <programme start="20261230044000 +0000" stop="20261230050000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Teleshopping</title>
+  </programme>
+  <programme start="20261230050000 +0000" stop="20261230064000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Veštenie</title>
+  </programme>
+  <programme start="20261230064000 +0000" stop="20261230065000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Horoskopy</title>
+  </programme>
+  <programme start="20261230065000 +0000" stop="20261230080000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Teleshopping</title>
+  </programme>
+  <programme start="20261230080000 +0000" stop="20261230093000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Klenot TV</title>
+  </programme>
+  <programme start="20261230093000 +0000" stop="20261230094000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Teleshopping</title>
+  </programme>
+  <programme start="20261230094000 +0000" stop="20261230100000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Teleshopping</title>
+  </programme>
+  <programme start="20261230100000 +0000" stop="20261230110000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Ezoterická poradňa Synthia</title>
+  </programme>
+  <programme start="20261230110000 +0000" stop="20261230114000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Teleshopping</title>
+  </programme>
+  <programme start="20261230114000 +0000" stop="20261230120000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Teleshopping</title>
+  </programme>
+  <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Ezoterická poradňa Synthia</title>
+  </programme>
+  <programme start="20261230130000 +0000" stop="20261230134500 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Médium Adam</title>
+  </programme>
+  <programme start="20261230134500 +0000" stop="20261230135500 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Teleshopping</title>
+  </programme>
+  <programme start="20261230135500 +0000" stop="20261230140000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Horoskopy</title>
+  </programme>
+  <programme start="20261230140000 +0000" stop="20261230154000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Médium Adam</title>
+  </programme>
+  <programme start="20261230154000 +0000" stop="20261230160000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Teleshopping</title>
+  </programme>
+  <programme start="20261230160000 +0000" stop="20261230173000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Médium Adam</title>
+  </programme>
+  <programme start="20261230173000 +0000" stop="20261230185000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Klenot TV</title>
+  </programme>
+  <programme start="20261230185000 +0000" stop="20261230190000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Horoskopy</title>
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230220000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Médium Adam</title>
+  </programme>
+  <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="TV8.webtv.sk">
+    <title lang="id">Médium Adam</title>
   </programme>
   <programme start="20261229230000 +0000" stop="20261229231000 +0000" channel="Polar TV.webtv.sk">
     <title lang="id">Regionální zprávy POLAR</title>
@@ -16156,8 +16327,11 @@
   <programme start="20261230042500 +0000" stop="20261230043000 +0000" channel="TVP Polonia.webtv.sk">
     <title lang="id">Pogoda</title>
   </programme>
-  <programme start="20261230043000 +0000" stop="20261230053000 +0000" channel="TVP Polonia.webtv.sk">
+  <programme start="20261230043000 +0000" stop="20261230052500 +0000" channel="TVP Polonia.webtv.sk">
     <title lang="id">Barwy szczescia (3435)</title>
+  </programme>
+  <programme start="20261230052500 +0000" stop="20261230053000 +0000" channel="TVP Polonia.webtv.sk">
+    <title lang="id">Niezwykłe miejsca (66)</title>
   </programme>
   <programme start="20261230053000 +0000" stop="20261230060000 +0000" channel="TVP Polonia.webtv.sk">
     <title lang="id">Przyrodnik na tropie (18)</title>
@@ -16171,8 +16345,11 @@
   <programme start="20261230065500 +0000" stop="20261230103500 +0000" channel="TVP Polonia.webtv.sk">
     <title lang="id">Pytanie na sniadanie (7781)</title>
   </programme>
-  <programme start="20261230103500 +0000" stop="20261230110000 +0000" channel="TVP Polonia.webtv.sk">
+  <programme start="20261230103500 +0000" stop="20261230105000 +0000" channel="TVP Polonia.webtv.sk">
     <title lang="id">Polacy na ratunek Zydom (73)</title>
+  </programme>
+  <programme start="20261230105000 +0000" stop="20261230110000 +0000" channel="TVP Polonia.webtv.sk">
+    <title lang="id">Przepis dnia (145)</title>
   </programme>
   <programme start="20261230110000 +0000" stop="20261230111000 +0000" channel="TVP Polonia.webtv.sk">
     <title lang="id">Serwis Info</title>
@@ -17251,8 +17428,173 @@
   <programme start="20261230225800 +0000" stop="20261230230000 +0000" channel="NHK World Japan.webtv.sk">
     <title lang="id">INFO</title>
   </programme>
-  <programme start="20261229225000 +0000" stop="20261230015000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">HERITAGE WALKS WITH LITTLE FRIEND (11)</title>
+  <programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">MOO NO PLAN (16)</title>
+  </programme>
+  <programme start="20261229233000 +0000" stop="20261229235000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">K-CULTURE MINUTES: K-MARKET (9)</title>
+  </programme>
+  <programme start="20261229235000 +0000" stop="20261230000000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">HELLO, K-HERITAGE (3)</title>
+  </programme>
+  <programme start="20261230000000 +0000" stop="20261230003000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">ARIRANG SPECIAL (240)</title>
+  </programme>
+  <programme start="20261230003000 +0000" stop="20261230005000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">KOREA TRAVELOGUE 6(20) (3)</title>
+  </programme>
+  <programme start="20261230005000 +0000" stop="20261230010000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">EXPLORING KOREAN LITERATURE B (3)</title>
+  </programme>
+  <programme start="20261230010000 +0000" stop="20261230013000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">NEW DAY AT ARIRANG</title>
+  </programme>
+  <programme start="20261230013000 +0000" stop="20261230020000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">NEWS GENERATION [L]</title>
+  </programme>
+  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">CULTURE CRUNCH [L] (1)</title>
+  </programme>
+  <programme start="20261230030000 +0000" stop="20261230033000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">ARIRANG NEWS 12:00</title>
+  </programme>
+  <programme start="20261230033000 +0000" stop="20261230040000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">ARIRANG SPECIAL (240)</title>
+  </programme>
+  <programme start="20261230040000 +0000" stop="20261230043000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">I&apos;M LIVE (451)</title>
+  </programme>
+  <programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">K-STAGE PAN (191)</title>
+  </programme>
+  <programme start="20261230050000 +0000" stop="20261230053000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">K-CULTURE DIVE [L]</title>
+  </programme>
+  <programme start="20261230053000 +0000" stop="20261230060000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">NEWS GENERATION [R] (3)</title>
+  </programme>
+  <programme start="20261230060000 +0000" stop="20261230063000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">MOO NO PLAN (16)</title>
+  </programme>
+  <programme start="20261230063000 +0000" stop="20261230065000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">K-CULTURE MINUTES: K-MARKET (9)</title>
+  </programme>
+  <programme start="20261230065000 +0000" stop="20261230070000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">HELLO, K-HERITAGE (3)</title>
+  </programme>
+  <programme start="20261230070000 +0000" stop="20261230072000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">ARIRANG SPECIAL (195)</title>
+  </programme>
+  <programme start="20261230072000 +0000" stop="20261230073000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">KOREANS ARE WEIRD!? (8)</title>
+  </programme>
+  <programme start="20261230073000 +0000" stop="20261230080000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">ARIRANG SPECIAL (240)</title>
+  </programme>
+  <programme start="20261230080000 +0000" stop="20261230083000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">THE DAILY REPORT</title>
+  </programme>
+  <programme start="20261230083000 +0000" stop="20261230090000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">PRESS PERSPECTIVE [L]</title>
+  </programme>
+  <programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">I&apos;M LIVE (451)</title>
+  </programme>
+  <programme start="20261230093000 +0000" stop="20261230100000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">K-STAGE PAN (191)</title>
+  </programme>
+  <programme start="20261230100000 +0000" stop="20261230103000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">PREMIUM COLLECTION (85)</title>
+  </programme>
+  <programme start="20261230103000 +0000" stop="20261230110000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">DIPLOMAT&apos;S ARCHIVE: HIDDEN STORIES (74)</title>
+  </programme>
+  <programme start="20261230110000 +0000" stop="20261230113000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">NEWSCENTER</title>
+  </programme>
+  <programme start="20261230113000 +0000" stop="20261230120000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">WITHIN THE FRAME [R] (3)</title>
+  </programme>
+  <programme start="20261230120000 +0000" stop="20261230123000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">K-CULTURE DIVE [R] (3)</title>
+  </programme>
+  <programme start="20261230123000 +0000" stop="20261230125000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">K-CULTURE MINUTES: K-MARKET (9)</title>
+  </programme>
+  <programme start="20261230125000 +0000" stop="20261230130000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">HELLO, K-HERITAGE (3)</title>
+  </programme>
+  <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">ARIRANG SPECIAL (108)</title>
+  </programme>
+  <programme start="20261230140000 +0000" stop="20261230143000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">PRESS PERSPECTIVE [R] (3)</title>
+  </programme>
+  <programme start="20261230143000 +0000" stop="20261230145000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">THE GRAND HERITAGE K-ASMR(20) (23)</title>
+  </programme>
+  <programme start="20261230145000 +0000" stop="20261230150000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">KOREANS ARE WEIRD!? (8)</title>
+  </programme>
+  <programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">NEWS GENERATION [R] (3)</title>
+  </programme>
+  <programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">MOO NO PLAN (16)</title>
+  </programme>
+  <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">PREMIUM COLLECTION (85)</title>
+  </programme>
+  <programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">ARIRANG SPECIAL (161)</title>
+  </programme>
+  <programme start="20261230170000 +0000" stop="20261230173000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">I&apos;M LIVE (451)</title>
+  </programme>
+  <programme start="20261230173000 +0000" stop="20261230180000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">K-STAGE PAN (191)</title>
+  </programme>
+  <programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">K-CULTURE DIVE [R] (3)</title>
+  </programme>
+  <programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">DIPLOMAT&apos;S ARCHIVE: HIDDEN STORIES (74)</title>
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">WITHIN THE FRAME [R] (3)</title>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230195000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">K-CULTURE MINUTES: K-MARKET (9)</title>
+  </programme>
+  <programme start="20261230195000 +0000" stop="20261230200000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">HELLO, K-HERITAGE (3)</title>
+  </programme>
+  <programme start="20261230200000 +0000" stop="20261230202000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">KOREA TRAVELOGUE 6(20) (3)</title>
+  </programme>
+  <programme start="20261230202000 +0000" stop="20261230203000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">EXPLORING KOREAN LITERATURE B (3)</title>
+  </programme>
+  <programme start="20261230203000 +0000" stop="20261230205000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">THE GRAND HERITAGE K-ASMR(20) (23)</title>
+  </programme>
+  <programme start="20261230205000 +0000" stop="20261230210000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">ARIRANG SPECIAL (17)</title>
+  </programme>
+  <programme start="20261230210000 +0000" stop="20261230213000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">I&apos;M LIVE (451)</title>
+  </programme>
+  <programme start="20261230213000 +0000" stop="20261230220000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">K-STAGE PAN (191)</title>
+  </programme>
+  <programme start="20261230220000 +0000" stop="20261230223000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">PREMIUM COLLECTION (218)</title>
+  </programme>
+  <programme start="20261230223000 +0000" stop="20261230225000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">K-ARTS ARTISTS (30)</title>
+  </programme>
+  <programme start="20261230225000 +0000" stop="20261230230000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">HERITAGE WALKS WITH LITTLE FRIEND (12)</title>
   </programme>
   <programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="TRT World.webtv.sk">
     <title lang="id">News</title>
@@ -17617,7 +17959,127 @@
   <programme start="20261230220500 +0000" stop="20261230230000 +0000" channel="Al Jazeera.webtv.sk">
     <title lang="id">Opposite Direction</title>
   </programme>
-  <programme start="20261229223000 +0000" stop="20261230013000 +0000" channel="Sky News.webtv.sk">
+  <programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">The Wrap</title>
+  </programme>
+  <programme start="20261229233000 +0000" stop="20261230000000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">The Wrap</title>
+  </programme>
+  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News</title>
+  </programme>
+  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News</title>
+  </programme>
+  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News</title>
+  </programme>
+  <programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News</title>
+  </programme>
+  <programme start="20261230040000 +0000" stop="20261230050000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News</title>
+  </programme>
+  <programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News</title>
+  </programme>
+  <programme start="20261230060000 +0000" stop="20261230063000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Mornings</title>
+  </programme>
+  <programme start="20261230063000 +0000" stop="20261230070000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Mornings</title>
+  </programme>
+  <programme start="20261230070000 +0000" stop="20261230073000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Mornings</title>
+  </programme>
+  <programme start="20261230073000 +0000" stop="20261230080000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Mornings</title>
+  </programme>
+  <programme start="20261230080000 +0000" stop="20261230083000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Mornings</title>
+  </programme>
+  <programme start="20261230083000 +0000" stop="20261230090000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Mornings</title>
+  </programme>
+  <programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Mornings</title>
+  </programme>
+  <programme start="20261230093000 +0000" stop="20261230100000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Mornings</title>
+  </programme>
+  <programme start="20261230100000 +0000" stop="20261230103000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News Today</title>
+  </programme>
+  <programme start="20261230103000 +0000" stop="20261230110000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News Today</title>
+  </programme>
+  <programme start="20261230110000 +0000" stop="20261230113000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News Today</title>
+  </programme>
+  <programme start="20261230113000 +0000" stop="20261230120000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News Today</title>
+  </programme>
+  <programme start="20261230120000 +0000" stop="20261230123000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News Today</title>
+  </programme>
+  <programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News Today</title>
+  </programme>
+  <programme start="20261230130000 +0000" stop="20261230133000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News Today</title>
+  </programme>
+  <programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News Today</title>
+  </programme>
+  <programme start="20261230140000 +0000" stop="20261230143000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News Today</title>
+  </programme>
+  <programme start="20261230143000 +0000" stop="20261230150000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News Today</title>
+  </programme>
+  <programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News Today</title>
+  </programme>
+  <programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News Today</title>
+  </programme>
+  <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News Today</title>
+  </programme>
+  <programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News Today</title>
+  </programme>
+  <programme start="20261230170000 +0000" stop="20261230173000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">The News Hour</title>
+  </programme>
+  <programme start="20261230173000 +0000" stop="20261230180000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">The News Hour</title>
+  </programme>
+  <programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">The News Hour</title>
+  </programme>
+  <programme start="20261230183000 +0000" stop="20261230190000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">The News Hour</title>
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News</title>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Backstory With Cathy Newman</title>
+  </programme>
+  <programme start="20261230200000 +0000" stop="20261230203000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News</title>
+  </programme>
+  <programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">Sky News</title>
+  </programme>
+  <programme start="20261230210000 +0000" stop="20261230220000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">The Com: Online, Sadistic And Deadly</title>
+  </programme>
+  <programme start="20261230220000 +0000" stop="20261230223000 +0000" channel="Sky News.webtv.sk">
+    <title lang="id">The Wrap</title>
+  </programme>
+  <programme start="20261230223000 +0000" stop="20261230230000 +0000" channel="Sky News.webtv.sk">
     <title lang="id">The Wrap</title>
   </programme>
   <programme start="20261229230000 +0000" stop="20261229231300 +0000" channel="France 24 English.webtv.sk">
@@ -18277,7 +18739,7 @@
   <programme start="20261230222500 +0000" stop="20261230223000 +0000" channel="Rai Uno.webtv.sk">
     <title lang="id">Tg1</title>
   </programme>
-  <programme start="20261230223000 +0000" stop="20261231013000 +0000" channel="Rai Uno.webtv.sk">
+  <programme start="20261230223000 +0000" stop="20261231004500 +0000" channel="Rai Uno.webtv.sk">
     <title lang="id">Pattini d&apos;argento</title>
   </programme>
   <programme start="20261229222500 +0000" stop="20261229232000 +0000" channel="Rai Tre.webtv.sk">
@@ -18317,7 +18779,7 @@
     <title lang="id">Tg3</title>
   </programme>
   <programme start="20261230112500 +0000" stop="20261230114500 +0000" channel="Rai Tre.webtv.sk">
-    <title lang="id">Mestieri della TV II (8)</title>
+    <title lang="id">Mestieri della TV II (7)</title>
   </programme>
   <programme start="20261230114500 +0000" stop="20261230122000 +0000" channel="Rai Tre.webtv.sk">
     <title lang="id">Quante storie</title>
@@ -18388,7 +18850,7 @@
   <programme start="20261230220500 +0000" stop="20261230221000 +0000" channel="Rai Tre.webtv.sk">
     <title lang="id">Meteo 3</title>
   </programme>
-  <programme start="20261230221000 +0000" stop="20261231011000 +0000" channel="Rai Tre.webtv.sk">
+  <programme start="20261230221000 +0000" stop="20261230234000 +0000" channel="Rai Tre.webtv.sk">
     <title lang="id">Il quadro rubato</title>
   </programme>
   <programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="CGTN.webtv.sk">
