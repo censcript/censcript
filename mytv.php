@@ -50,7 +50,7 @@
         <title> Khát vọng sống</title>
     </programme>
     <programme start="20261229090000 +0000" stop="20261229091500 +0000" channel="VTV1 HD.mytv">
-        <title> Sống xanh: Sống xanh 27/12/2026</title>
+        <title> Sống xanh</title>
     </programme>
     <programme start="20261229091500 +0000" stop="20261229094500 +0000" channel="VTV1 HD.mytv">
         <title> Cải cách hành chính: Cải cách từ tư duy gần dân</title>
@@ -134,7 +134,7 @@
         <title> Thật - Giả kiểm chứng</title>
     </programme>
     <programme start="20261229205500 +0000" stop="20261229210000 +0000" channel="VTV1 HD.mytv">
-        <title> S - Việt Nam: Dak Lak người gìn giữ nếp nhà dài</title>
+        <title> S - Việt Nam: Đắk Lắk người gìn giữ nếp nhà dài</title>
     </programme>
     <programme start="20261229210000 +0000" stop="20261229210500 +0000" channel="VTV1 HD.mytv">
         <title> Việt Nam vui khỏe</title>
@@ -143,7 +143,7 @@
         <title> Đảng trong kỷ nguyên mới: Nhận diện sớm nguy cơ tham nhũng, lãng phí</title>
     </programme>
     <programme start="20261229211000 +0000" stop="20261229213000 +0000" channel="VTV1 HD.mytv">
-        <title> Net Zero - Gửi tương lai: Net Zero - Gửi tương lai 29/12/2026</title>
+        <title> Net Zero - Gửi tương lai</title>
     </programme>
     <programme start="20261229213000 +0000" stop="20261229215500 +0000" channel="VTV1 HD.mytv">
         <title> Hải quan Việt Nam</title>

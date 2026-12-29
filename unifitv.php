@@ -603,8 +603,6 @@
     <title lang="en">Diari Harimau Muda (Ulangan)</title>
     <desc lang="en">Program majalah sukan yang menampilkan atlet muda negara mencabar diri dalam aktiviti sukan lasak yang belum pernah dicuba. Mereka turut berkongsi kisah peribadi dan menunjukkan bakat memasak menu kegemaran masing-masing.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.3.</episode-num>
-    <episode-num system="onscreen">S1E4</episode-num>
   </programme>
   <programme start="20261228160000 +0000" stop="20261228163000 +0000" channel="tv1.unifitv">
     <title lang="en">BERITA TENGAH MALAM</title>
@@ -615,15 +613,11 @@
     <title lang="en">Cinta Maya (Ulangan)</title>
     <desc lang="en">Shamsul yang mula goyah dalam rumah tangga selepas kembali berhubung denganbekas kekasihnya, Wan Alina melalui aplikasi teks. Hubungan mereka yang kembali berputik mencetuskan konflik sehingga Hashimah membawa diri bersama anak mereka. Dalam masa yang sama, Waan Alina dan suaminya, Zainuddin turu berdepan pergolakan rumah tangga akibat fitnah dan salah faham.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.10.</episode-num>
-    <episode-num system="onscreen">S1E11</episode-num>
   </programme>
   <programme start="20261228173000 +0000" stop="20261228180000 +0000" channel="tv1.unifitv">
     <title lang="en">Nadi Cerdas</title>
     <desc lang="en">Saksikan perkongsian senaman, resepi masakan berkhasiat oleh pakar nutrisi serta pandangan doktor.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.0.</episode-num>
-    <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261228180000 +0000" stop="20261228190000 +0000" channel="tv1.unifitv">
     <title lang="en">Hari Itu Dalam Sejarah</title>
@@ -634,29 +628,21 @@
     <title lang="en">Ritma Jiwa</title>
     <desc lang="en">Program majalah ini memaparkan keunikan seni tarian dan muzik tradisional dari seluruh pelosok negeri di Malaysia, sekali gus mengangkat warisan budaya dan kepelbagaian seni tempatan.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.11.</episode-num>
-    <episode-num system="onscreen">S1E12</episode-num>
   </programme>
   <programme start="20261228193000 +0000" stop="20261228203000 +0000" channel="tv1.unifitv">
     <title lang="en">Buang Segala Tentang Dia (Ulangan)</title>
     <desc lang="en">Alisa yang terpaksa menghadapi penderitaan rumah tangga apabila suaminya, Zaid, berubah sikap dan bertindak kasar sehingga meninggalkan trauma mendalam. Kehadiran Via, bekas kekasih Zaid, serta Ibra yang kembali meluahkan perasaan menambahkan konflik dalam hidup Alisa. Namun, trauma masa lalu membuatkan Alisa sukar untuk membuka kembali pintu hatinya.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.12.</episode-num>
-    <episode-num system="onscreen">S1E13</episode-num>
   </programme>
   <programme start="20261228203000 +0000" stop="20261228210000 +0000" channel="tv1.unifitv">
     <title lang="en">Etnisiti</title>
     <desc lang="en">Membawa kita melihat pelbagai budaya dan kaum yang ada di Malaysia dan mempelajari keunikan kawasan yang dilawati.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.7.</episode-num>
-    <episode-num system="onscreen">S1E8</episode-num>
   </programme>
   <programme start="20261228210000 +0000" stop="20261228213500 +0000" channel="tv1.unifitv">
     <title lang="en">Dimensi Teknologi</title>
     <desc lang="en">Program ini memaparkan perkembangan teknologi pintar yang membentuk gaya hidup moden, serta memperkenalkan inovasi terkini yang memudahkan kehidupan harian.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.10.</episode-num>
-    <episode-num system="onscreen">S1E11</episode-num>
   </programme>
   <programme start="20261228213500 +0000" stop="20261228220200 +0000" channel="tv1.unifitv">
     <title lang="en">Surah Yassin (2023)</title>
@@ -664,7 +650,7 @@
     <category lang="en">Drama</category>
   </programme>
   <programme start="20261228220200 +0000" stop="20261228230000 +0000" channel="tv1.unifitv">
-    <title lang="en">Anda Musykil 2026</title>
+    <title lang="en">Anda Musykil 2026 (Ulangan)</title>
     <desc lang="en">Saksikan program bual bicara bersama tetamu istimewa dalam Anda Musykil.</desc>
     <category lang="en">Drama</category>
   </programme>
@@ -684,40 +670,29 @@
     <category lang="en">Drama</category>
   </programme>
   <programme start="20261229020000 +0000" stop="20261229023000 +0000" channel="tv1.unifitv">
-    <title lang="en">Nadi Cergas</title>
+    <title lang="en">Nadi Cergas (Ulangan)</title>
     <desc lang="en">Saksikan perkongsian senaman, resepi masakan berkhasiat oleh pakar nutrisi serta pandangan doktor.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
   </programme>
   <programme start="20261229023000 +0000" stop="20261229030000 +0000" channel="tv1.unifitv">
-    <title lang="en">Etnisiti</title>
-    <desc lang="en">Memaparkan budaya dan adat 13 etnik yang terdapat di Malaysia keunikan cara hidup serta aktiviti ekonomi setempat yang dijalankan masyarakat setempat.</desc>
+    <title lang="en">Etnisiti (Ulangan)</title>
+    <desc lang="en">Membawa kita melihat pelbagai budaya dan kaum yang ada di Malaysia dan mempelajari keunikan kawasan yang dilawati.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.8.</episode-num>
-    <episode-num system="onscreen">S1E9</episode-num>
   </programme>
   <programme start="20261229030000 +0000" stop="20261229033000 +0000" channel="tv1.unifitv">
-    <title lang="en">Ritma Jiwa</title>
-    <desc lang="en">Sebuah program majalah memaparkan seni tarian dan muzik di setiap pelusuk negeri.</desc>
+    <title lang="en">Ritma Jiwa (Ulangan)</title>
+    <desc lang="en">Program majalah ini memaparkan keunikan seni tarian dan muzik tradisional dari seluruh pelosok negeri di Malaysia, sekali gus mengangkat warisan budaya dan kepelbagaian seni tempatan.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.12.</episode-num>
-    <episode-num system="onscreen">S1E13</episode-num>
   </programme>
   <programme start="20261229033000 +0000" stop="20261229040000 +0000" channel="tv1.unifitv">
-    <title lang="en">Dimensi Teknologi</title>
-    <desc lang="en">Program yang memaparkan teknologi pintar yang memberikan definisi baru kepada kehidupan moden.</desc>
+    <title lang="en">Dimensi Teknologi (Ulangan)</title>
+    <desc lang="en">Program ini memaparkan perkembangan teknologi pintar yang membentuk gaya hidup moden, serta memperkenalkan inovasi terkini yang memudahkan kehidupan harian.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.11.</episode-num>
-    <episode-num system="onscreen">S1E12</episode-num>
   </programme>
   <programme start="20261229040000 +0000" stop="20261229050000 +0000" channel="tv1.unifitv">
     <title lang="en">Deep Water Salvage</title>
-    <desc lang="en">Mengisahkan pasukan penyelamat marin antarabangsa yang berusaha mendapatkan semula kapal-kapal yang karam akibat ribut ganas. Siri dokumentari
-ini memaparkan operasi penyelamatan berisiko tinggi di Amerika Syarikat, Amerika Tengah dan United Kingdom serta cabaran yang dihadapi oleh kru penyelamat.</desc>
+    <desc lang="en">Mengisahkan pasukan penyelamat marin antarabangsa yang berusaha mendapatkan semula kapal-kapal yang karam akibat ribut ganas. Siri dokumentari ini memaparkan operasi penyelamatan berisiko tinggi di Amerika Syarikat, Amerika Tengah dan United Kingdom serta cabaran yang dihadapi oleh kru penyelamat.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.15.</episode-num>
-    <episode-num system="onscreen">S1E16</episode-num>
   </programme>
   <programme start="20261229050000 +0000" stop="20261229053000 +0000" channel="tv1.unifitv">
     <title lang="en">BERITA TENGAH HARI</title>
@@ -725,19 +700,14 @@ ini memaparkan operasi penyelamatan berisiko tinggi di Amerika Syarikat, Amerika
     <category lang="en">Drama</category>
   </programme>
   <programme start="20261229053000 +0000" stop="20261229063000 +0000" channel="tv1.unifitv">
-    <title lang="en">Cinta Maya</title>
-    <desc lang="en">Shamsul yang mula goyah dalam rumah tangga selepas kembali berhubung dengan bekas kekasihnya, Wan Alina melalui aplikasi teks. Hubungan mereka yang kembali berputik mencetuskan konflik sehingga Hashimah membawa diri bersama anak mereka. Dalam masa yang sama, Wan Alina dan suaminya, Zainudin turut berdepan pergolakan rumah tangga akibat fitnah dan salah faham. 
-Pelakon: Yana Samsudin, Afiq Muiz, Beego, Wan Nor Azlin, Nazeera Sardi, Zarina Zainudin, Ema Akma, Shakilla Khoriri, Riz Amin.</desc>
+    <title lang="en">Cinta Maya (Ulangan)</title>
+    <desc lang="en">Shamsul yang mula goyah dalam rumah tangga selepas kembali berhubung denganbekas kekasihnya, Wan Alina melalui aplikasi teks. Hubungan mereka yang kembali berputik mencetuskan konflik sehingga Hashimah membawa diri bersama anak mereka. Dalam masa yang sama, Waan Alina dan suaminya, Zainuddin turu berdepan pergolakan rumah tangga akibat fitnah dan salah faham.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.11.</episode-num>
-    <episode-num system="onscreen">S1E12</episode-num>
   </programme>
   <programme start="20261229063000 +0000" stop="20261229070000 +0000" channel="tv1.unifitv">
-    <title lang="en">Keringat Firdausi</title>
-    <desc lang="en">Faridah dan Ahmad yang berhadapan dengan cabaran apabila menyedari anak mereka, Haziq, mengalami autisme akibat tiada tindak balas komunikasi. Faridah bergelut untuk menerima kenyataan ini, manakala Ahmad berusaha untuk menyokong keluarga. Kisah ini menyoroti perjuangan mereka dalam mencari pemahaman dan penerimaan terhadap keadaan Haziq. Pelakon: Izreen Azminda, Zamarul Hisham, Aiman Badrol, Izzy Reef, Jay Nazif, Hafidz Roshdi, Hanna Aqeela, Mak Wan, Bahari Ibrahim, Scha Elinnea.</desc>
+    <title lang="en">Keringat Firdausi (Ulangan)</title>
+    <desc lang="en">Kehidupan Ahmad dan Faridah yang berubah selepas anak bongsu mereka, Haziq, disahkan autisme. Kebahagiaan keluarga bertukar duka apabila kedua-duanya meninggal dunia dalam kemalangan, menyebabkan Aiman mengambil tanggungjawab menjaga Haziq. Pelbagai cabaran terpaksa ditempuhi Aiman dalam membesarkan adiknya.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.6.</episode-num>
-    <episode-num system="onscreen">S1E7</episode-num>
   </programme>
   <programme start="20261229070000 +0000" stop="20261229070500 +0000" channel="tv1.unifitv">
     <title lang="en">LIVE : BERITA SEMASA</title>
@@ -758,8 +728,6 @@ Pelakon: Yana Samsudin, Afiq Muiz, Beego, Wan Nor Azlin, Nazeera Sardi, Zarina Z
     <title lang="en">Dapur Ribut PJRM</title>
     <desc lang="en">Saksikan Dapur Ribut PJRM.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.9.</episode-num>
-    <episode-num system="onscreen">S1E10</episode-num>
   </programme>
   <programme start="20261229083000 +0000" stop="20261229090000 +0000" channel="tv1.unifitv">
     <title lang="en">Biz Malaysia 2026</title>
@@ -772,17 +740,14 @@ Pelakon: Yana Samsudin, Afiq Muiz, Beego, Wan Nor Azlin, Nazeera Sardi, Zarina Z
     <category lang="en">Drama</category>
   </programme>
   <programme start="20261229100000 +0000" stop="20261229104500 +0000" channel="tv1.unifitv">
-    <title lang="en">Bismillah 2026</title>
+    <title lang="en">Bismillah 2026 (Ulangan)</title>
     <desc lang="en">Saksikan Bismillah menghayati Tilawah &amp; Tadabbur surah al-fatihah yang menceritakan tentang kebesaran Allah dan pedoman hidup manusia dalam damaikan jiwamu dengan bismillah.</desc>
     <category lang="en">Drama</category>
   </programme>
   <programme start="20261229104500 +0000" stop="20261229114400 +0000" channel="tv1.unifitv">
-    <title lang="en">Buang Segala Tentang Dia</title>
-    <desc lang="en">Alisa yang terpaksa menghadapi penderitaan rumah tangga apabila suaminya, Zaid, berubah sikap dan bertindak kasar sehingga meninggalkan trauma mendalam. Kehadiran Via, bekas kekasih Zaid, serta Ibra yang kembali meluahkan perasaan menambahkan konflik dalam hidup Alisa. Namun, trauma masa lalu membuatkan Alisa sukar untuk membuka kembali pintu hatinya. 
-Pelakon : Dayang Areeda, Syaffiq Sahli, Mustaqim Bahadon, Aishah Azman, Jay Iswazir, Azzahra Ahmad, Ily Mokhtar, Silfeny Osman, Juita Johari.</desc>
+    <title lang="en">Buang Segala Tentang Dia (Ulangan)</title>
+    <desc lang="en">Alisa yang terpaksa menghadapi penderitaan rumah tangga apabila suaminya, Zaid, berubah sikap dan bertindak kasar sehingga meninggalkan trauma mendalam. Kehadiran Via, bekas kekasih Zaid, serta Ibra yang kembali meluahkan perasaan menambahkan konflik dalam hidup Alisa. Namun, trauma masa lalu membuatkan Alisa sukar untuk membuka kembali pintu hatinya.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.13.</episode-num>
-    <episode-num system="onscreen">S1E14</episode-num>
   </programme>
   <programme start="20261229114400 +0000" stop="20261229120000 +0000" channel="tv1.unifitv">
     <title lang="en">LIVE : KANTA 744</title>
@@ -804,26 +769,25 @@ Pelakon : Dayang Areeda, Syaffiq Sahli, Mustaqim Bahadon, Aishah Azman, Jay Iswa
     <desc lang="en">Program bicarawara bertema Naratif bersama tetamu undangan dan membincangkan isu semasa sebagai topik pilihan.</desc>
     <category lang="en">Drama</category>
   </programme>
-  <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="tv1.unifitv">
+  <programme start="20261229140000 +0000" stop="20261229141500 +0000" channel="tv1.unifitv">
     <title lang="en">DUNIA 10</title>
     <desc lang="en">Berita Dunia</desc>
     <category lang="en">Drama</category>
   </programme>
-  <programme start="20261229143000 +0000" stop="20261229153000 +0000" channel="tv1.unifitv">
-    <title lang="en">Isteri Untuk Diiktiraf</title>
-    <desc lang="en">Safiyya dan Tengku Wildan yang disatukan atas pilihan keluarga walaupun pernah mempunyai konflik sebelum berkahwin. Perkahwinan mereka dipenuhi pertelingkahan, cemburu dan salah faham sehingga Tengku Wildan mula menyedari perasaannya terhadap Safiyya. Namun, tuduhan serius terhadap Wildan serta campur tangan keluarga terus menguji hubungan dan peluang mereka untuk mengecapi kebahagiaan.
-
-Pelakon : Redza Rosli, Elvina Mohamad, Janna Nick dan Dayana Roza</desc>
+  <programme start="20261229141500 +0000" stop="20261229143000 +0000" channel="tv1.unifitv">
+    <title lang="en">Promo / PSA / Kapsul</title>
+    <desc lang="en">Promo / PSA / Kapsul</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.29.</episode-num>
-    <episode-num system="onscreen">S1E30</episode-num>
+  </programme>
+  <programme start="20261229143000 +0000" stop="20261229153000 +0000" channel="tv1.unifitv">
+    <title lang="en">Isteri Untuk Diiktiraf (Ulangan)</title>
+    <desc lang="en">Sebuah drama bersiri berkisar kekeluargaan lakonan Elvina Mohamad, Redza Rosli, Dayana Roza, Janna Nick, Shiela Rusly, Shah Jazle.</desc>
+    <category lang="en">Drama</category>
   </programme>
   <programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="tv1.unifitv">
-    <title lang="en">Renovation Nations</title>
+    <title lang="en">Renovation Nation (Ulangan)</title>
     <desc lang="en">Sebuah majalah yang memaparkan pengubahsuaian semula hartanah yang hampir runtuh.</desc>
     <category lang="en">Drama</category>
-    <episode-num system="xmltv_ns">0.4.</episode-num>
-    <episode-num system="onscreen">S1E5</episode-num>
   </programme>
   <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="tv1.unifitv">
     <title lang="en">BERITA TENGAH MALAM</title>

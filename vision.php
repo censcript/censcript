@@ -610,9 +610,6 @@
 <programme start="20261228230000 +0000" stop="20261229023000 +0000" channel="ANTV.vision">
 <title>Radha Mohan</title>
 </programme>
-<programme start="20261229023000 +0000" stop="20261229060000 +0000" channel="ANTV.vision">
-<title>Kuch Kuch Hota Hai</title>
-</programme>
 <programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="ANTV.vision">
 <title>Mannat</title>
 </programme>
@@ -672,9 +669,6 @@
 </programme>
 <programme start="20261229020000 +0000" stop="20261229023000 +0000" channel="RTV.vision">
 <title>Lego City No Limits</title>
-</programme>
-<programme start="20261229023000 +0000" stop="20261229040000 +0000" channel="RTV.vision">
-<title>Ultraman Arc The Movie</title>
 </programme>
 <programme start="20261229040000 +0000" stop="20261229050000 +0000" channel="RTV.vision">
 <title>Blox Buster</title>
@@ -1496,5 +1490,11 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261229143000 +0000" stop="20261229163000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261229163000 +0000" stop="20261229170000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>

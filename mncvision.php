@@ -182,7 +182,7 @@
     <title>Witness: Balomania</title>
 </programme>
 <programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="Al Jazeera English.mncvision">
-    <title>NewsHour: The World Now</title>
+    <title>NewsHour</title>
 </programme>
 <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="Al Jazeera English.mncvision">
     <title>News (L)</title>
@@ -191,7 +191,7 @@
     <title>The Listening Post</title>
 </programme>
 <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="Al Jazeera English.mncvision">
-    <title>NewsHour: The Wider Story</title>
+    <title>NewsHour</title>
 </programme>
 <programme start="20261229160000 +0000" stop="20261229163000 +0000" channel="Al Jazeera English.mncvision">
     <title>News (L)</title>
@@ -406,11 +406,8 @@
 <programme start="20261229070000 +0000" stop="20261229083000 +0000" channel="ANTV.mncvision">
     <title>Jhanak</title>
 </programme>
-<programme start="20261229083000 +0000" stop="20261229101500 +0000" channel="ANTV.mncvision">
-    <title>Sayali</title>
-</programme>
-<programme start="20261229101500 +0000" stop="20261229121500 +0000" channel="ANTV.mncvision">
-    <title>Pendekar Jagad Kelana</title>
+<programme start="20261229083000 +0000" stop="20261229121500 +0000" channel="ANTV.mncvision">
+    <title>Koi Mil Gaya</title>
 </programme>
 <programme start="20261229121500 +0000" stop="20261229131500 +0000" channel="ANTV.mncvision">
     <title>Pursuit Of Jade</title>
@@ -7580,7 +7577,7 @@
     <title>Putri Jadul Idamanku</title>
 </programme>
 <programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="SCTV.mncvision">
-    <title>Ini Baru Real Isinya Daging...</title>
+    <title>Dicari Onty-Onty WO Anti Tikung</title>
 </programme>
 <programme start="20261229050000 +0000" stop="20261229053000 +0000" channel="SCTV.mncvision">
     <title>Liputan 6 Siang (L)</title>
@@ -7634,7 +7631,7 @@
     <title>Putri Jadul Idamanku</title>
 </programme>
 <programme start="20261229030000 +0000" stop="20261229050000 +0000" channel="SCTV HD.mncvision">
-    <title>Ini Baru Real Isinya Daging...</title>
+    <title>Dicari Onty-Onty WO Anti Tikung</title>
 </programme>
 <programme start="20261229050000 +0000" stop="20261229053000 +0000" channel="SCTV HD.mncvision">
     <title>Liputan 6 Siang (L)</title>
@@ -8215,11 +8212,8 @@
 <programme start="20261228190000 +0000" stop="20261228210000 +0000" channel="Sportstars HD.mncvision">
     <title>Indonesia Juara Badminton</title>
 </programme>
-<programme start="20261228210000 +0000" stop="20261228230000 +0000" channel="Sportstars HD.mncvision">
+<programme start="20261228210000 +0000" stop="20261228233000 +0000" channel="Sportstars HD.mncvision">
     <title>The Championship Wimbledon</title>
-</programme>
-<programme start="20261228230000 +0000" stop="20261228233000 +0000" channel="Sportstars HD.mncvision">
-    <title>Sports Today</title>
 </programme>
 <programme start="20261228233000 +0000" stop="20261229000000 +0000" channel="Sportstars HD.mncvision">
     <title>Bloopers</title>
@@ -8249,7 +8243,7 @@
     <title>Sports Today</title>
 </programme>
 <programme start="20261229100000 +0000" stop="20261229120000 +0000" channel="Sportstars HD.mncvision">
-    <title>V-League 2026-27 Women (L)</title>
+    <title>V-League 2026-27: Women (L)</title>
 </programme>
 <programme start="20261229120000 +0000" stop="20261229123000 +0000" channel="Sportstars HD.mncvision">
     <title>iNews Sport</title>
@@ -9370,23 +9364,14 @@
 <programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="Vision Prime.mncvision">
     <title>Terbaik Itu Kamu</title>
 </programme>
-<programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="Vision Prime.mncvision">
+<programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="Vision Prime.mncvision">
     <title>Liontin</title>
 </programme>
-<programme start="20261229080000 +0000" stop="20261229090000 +0000" channel="Vision Prime.mncvision">
+<programme start="20261229090000 +0000" stop="20261229120000 +0000" channel="Vision Prime.mncvision">
     <title>Terikat Janji</title>
-</programme>
-<programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="Vision Prime.mncvision">
-    <title>Harimau Putih Terikat Cinta</title>
-</programme>
-<programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="Vision Prime.mncvision">
-    <title>Takdir Cinta Terindah</title>
-</programme>
-<programme start="20261229110000 +0000" stop="20261229120000 +0000" channel="Vision Prime.mncvision">
-    <title>Terbaik Itu Kamu</title>
 </programme>
 <programme start="20261229120000 +0000" stop="20261229140000 +0000" channel="Vision Prime.mncvision">
-    <title>Terikat Janji</title>
+    <title>Terbaik Itu Kamu</title>
 </programme>
 <programme start="20261229140000 +0000" stop="20261229150000 +0000" channel="Vision Prime.mncvision">
     <title>Pay Later</title>
@@ -9427,23 +9412,14 @@
 <programme start="20261229060000 +0000" stop="20261229070000 +0000" channel="Vision Prime HD.mncvision">
     <title>Terbaik Itu Kamu</title>
 </programme>
-<programme start="20261229070000 +0000" stop="20261229080000 +0000" channel="Vision Prime HD.mncvision">
+<programme start="20261229070000 +0000" stop="20261229090000 +0000" channel="Vision Prime HD.mncvision">
     <title>Liontin</title>
 </programme>
-<programme start="20261229080000 +0000" stop="20261229090000 +0000" channel="Vision Prime HD.mncvision">
+<programme start="20261229090000 +0000" stop="20261229120000 +0000" channel="Vision Prime HD.mncvision">
     <title>Terikat Janji</title>
-</programme>
-<programme start="20261229090000 +0000" stop="20261229100000 +0000" channel="Vision Prime HD.mncvision">
-    <title>Harimau Putih Terikat Cinta</title>
-</programme>
-<programme start="20261229100000 +0000" stop="20261229110000 +0000" channel="Vision Prime HD.mncvision">
-    <title>Takdir Cinta Terindah</title>
-</programme>
-<programme start="20261229110000 +0000" stop="20261229120000 +0000" channel="Vision Prime HD.mncvision">
-    <title>Terbaik Itu Kamu</title>
 </programme>
 <programme start="20261229120000 +0000" stop="20261229140000 +0000" channel="Vision Prime HD.mncvision">
-    <title>Terikat Janji</title>
+    <title>Terbaik Itu Kamu</title>
 </programme>
 <programme start="20261229140000 +0000" stop="20261229150000 +0000" channel="Vision Prime HD.mncvision">
     <title>Pay Later</title>
