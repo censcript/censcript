@@ -9403,308 +9403,308 @@
   <programme start="20261231225000 +0000" stop="20261231230500 +0000" channel="Disney Channel.webtv.sk">
     <title lang="id">Kluk Holka atd. (42)</title>
   </programme>
-  <programme start="20261230225000 +0000" stop="20261230231500 +0000" channel="Disney Junior.webtv.sk">
-    <title lang="id">Mickey Mouse Clubhouse+ I (5)</title>
-  </programme>
-  <programme start="20261230231500 +0000" stop="20261230233500 +0000" channel="Disney Junior.webtv.sk">
-    <title lang="id">SuperKitties I (16)</title>
-  </programme>
-  <programme start="20261230233500 +0000" stop="20261230235500 +0000" channel="Disney Junior.webtv.sk">
-    <title lang="id">SuperKitties I (17)</title>
-  </programme>
-  <programme start="20261230235500 +0000" stop="20261231001500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261230225500 +0000" stop="20261230231500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">SuperKitties I (18)</title>
   </programme>
-  <programme start="20261231001500 +0000" stop="20261231003000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261230231500 +0000" stop="20261230233000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">SuperKitties: Su-Purr Charged S2 Splits II (19)</title>
   </programme>
-  <programme start="20261231003000 +0000" stop="20261231005000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261230233000 +0000" stop="20261230235000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Spidey and His Amazing Friends II (35)</title>
   </programme>
-  <programme start="20261231005000 +0000" stop="20261231011500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261230235000 +0000" stop="20261231001500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Spidey and His Amazing Friends II (36)</title>
   </programme>
-  <programme start="20261231011500 +0000" stop="20261231014500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231001500 +0000" stop="20261231004500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Spidey and His Amazing Friends II (37)</title>
   </programme>
-  <programme start="20261231014500 +0000" stop="20261231020500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231004500 +0000" stop="20261231010500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">RobogoboI (10)</title>
   </programme>
-  <programme start="20261231020500 +0000" stop="20261231023000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231010500 +0000" stop="20261231013000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">RobogoboI (11)</title>
   </programme>
-  <programme start="20261231023000 +0000" stop="20261231025500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231013000 +0000" stop="20261231015500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">RobogoboI (12)</title>
   </programme>
-  <programme start="20261231025500 +0000" stop="20261231030000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231015500 +0000" stop="20261231020000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (42)</title>
   </programme>
-  <programme start="20261231030000 +0000" stop="20261231031000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231020000 +0000" stop="20261231021000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (41)</title>
   </programme>
-  <programme start="20261231031000 +0000" stop="20261231031500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231021000 +0000" stop="20261231021500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (40)</title>
   </programme>
-  <programme start="20261231031500 +0000" stop="20261231032000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231021500 +0000" stop="20261231022000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (4)</title>
   </programme>
-  <programme start="20261231032000 +0000" stop="20261231032500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231022000 +0000" stop="20261231022500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (39)</title>
   </programme>
-  <programme start="20261231032500 +0000" stop="20261231033500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231022500 +0000" stop="20261231023500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (38)</title>
   </programme>
-  <programme start="20261231033500 +0000" stop="20261231034000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231023500 +0000" stop="20261231024000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (37)</title>
   </programme>
-  <programme start="20261231034000 +0000" stop="20261231034500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231024000 +0000" stop="20261231024500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (36)</title>
   </programme>
-  <programme start="20261231034500 +0000" stop="20261231035500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231024500 +0000" stop="20261231025500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (35)</title>
   </programme>
-  <programme start="20261231035500 +0000" stop="20261231040000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231025500 +0000" stop="20261231030000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (34)</title>
   </programme>
-  <programme start="20261231040000 +0000" stop="20261231041000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231030000 +0000" stop="20261231031000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (33)</title>
   </programme>
-  <programme start="20261231041000 +0000" stop="20261231043500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231031000 +0000" stop="20261231033500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Spidey and His Amazing Friends II (38)</title>
   </programme>
-  <programme start="20261231043500 +0000" stop="20261231050000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231033500 +0000" stop="20261231040000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Spidey and His Amazing Friends II (39)</title>
   </programme>
-  <programme start="20261231050000 +0000" stop="20261231052500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231040000 +0000" stop="20261231042500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Mickey Mouse Clubhouse+ II (31)</title>
   </programme>
-  <programme start="20261231052500 +0000" stop="20261231055000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231042500 +0000" stop="20261231045000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Sofia the First: Royal Magic I (5)</title>
   </programme>
-  <programme start="20261231055000 +0000" stop="20261231061500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231045000 +0000" stop="20261231051500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">SuperKitties: Su-Purr Charged II (31)</title>
   </programme>
-  <programme start="20261231061500 +0000" stop="20261231062500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231051500 +0000" stop="20261231052500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (10)</title>
   </programme>
-  <programme start="20261231062500 +0000" stop="20261231063000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231052500 +0000" stop="20261231053000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (11)</title>
   </programme>
-  <programme start="20261231063000 +0000" stop="20261231064000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231053000 +0000" stop="20261231054000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (12)</title>
   </programme>
-  <programme start="20261231064000 +0000" stop="20261231064500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231054000 +0000" stop="20261231054500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (13)</title>
   </programme>
-  <programme start="20261231064500 +0000" stop="20261231065500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231054500 +0000" stop="20261231055500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (14)</title>
   </programme>
-  <programme start="20261231065500 +0000" stop="20261231070000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231055500 +0000" stop="20261231060000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (15)</title>
   </programme>
-  <programme start="20261231070000 +0000" stop="20261231071000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231060000 +0000" stop="20261231061000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (16)</title>
   </programme>
-  <programme start="20261231071000 +0000" stop="20261231073500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231061000 +0000" stop="20261231063500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Spidey and His Amazing Friends IV (93)</title>
   </programme>
-  <programme start="20261231073500 +0000" stop="20261231080000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231063500 +0000" stop="20261231070000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Sofia the First: Royal Magic I (11)</title>
   </programme>
-  <programme start="20261231080000 +0000" stop="20261231082500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231070000 +0000" stop="20261231072500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Mickey Mouse Clubhouse+ I (3)</title>
   </programme>
-  <programme start="20261231082500 +0000" stop="20261231085000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231072500 +0000" stop="20261231075000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Mickey Mouse Clubhouse+ II (32)</title>
   </programme>
-  <programme start="20261231085000 +0000" stop="20261231085500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231075000 +0000" stop="20261231075500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (38)</title>
   </programme>
-  <programme start="20261231085500 +0000" stop="20261231090500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231075500 +0000" stop="20261231080500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (40)</title>
   </programme>
-  <programme start="20261231090500 +0000" stop="20261231091000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231080500 +0000" stop="20261231081000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (42)</title>
   </programme>
-  <programme start="20261231091000 +0000" stop="20261231092000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231081000 +0000" stop="20261231082000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (44)</title>
   </programme>
-  <programme start="20261231092000 +0000" stop="20261231092500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231082000 +0000" stop="20261231082500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (46)</title>
   </programme>
-  <programme start="20261231092500 +0000" stop="20261231093000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231082500 +0000" stop="20261231083000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (48)</title>
   </programme>
-  <programme start="20261231093000 +0000" stop="20261231094000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231083000 +0000" stop="20261231084000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (50)</title>
   </programme>
-  <programme start="20261231094000 +0000" stop="20261231094500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231084000 +0000" stop="20261231084500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (52)</title>
   </programme>
-  <programme start="20261231094500 +0000" stop="20261231101000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231084500 +0000" stop="20261231091000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Sofia the First: Royal Magic I (13)</title>
   </programme>
-  <programme start="20261231101000 +0000" stop="20261231102500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231091000 +0000" stop="20261231092500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">SuperKitties III (47)</title>
   </programme>
-  <programme start="20261231102500 +0000" stop="20261231103500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231092500 +0000" stop="20261231093500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">SuperKitties III (48)</title>
   </programme>
-  <programme start="20261231103500 +0000" stop="20261231110000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231093500 +0000" stop="20261231100000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Pupstruction III (60)</title>
   </programme>
-  <programme start="20261231110000 +0000" stop="20261231112500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231100000 +0000" stop="20261231102500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Spidey and His Amazing Friends IV (92)</title>
   </programme>
-  <programme start="20261231112500 +0000" stop="20261231113500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231102500 +0000" stop="20261231103500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey III (128)</title>
   </programme>
-  <programme start="20261231113500 +0000" stop="20261231114000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231103500 +0000" stop="20261231104000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey III (127)</title>
   </programme>
-  <programme start="20261231114000 +0000" stop="20261231115000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231104000 +0000" stop="20261231105000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey III (126)</title>
   </programme>
-  <programme start="20261231115000 +0000" stop="20261231115500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231105000 +0000" stop="20261231105500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey III (125)</title>
   </programme>
-  <programme start="20261231115500 +0000" stop="20261231120500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231105500 +0000" stop="20261231110500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey III (124)</title>
   </programme>
-  <programme start="20261231120500 +0000" stop="20261231121000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231110500 +0000" stop="20261231111000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey III (123)</title>
   </programme>
-  <programme start="20261231121000 +0000" stop="20261231122000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231111000 +0000" stop="20261231112000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey III (122)</title>
   </programme>
-  <programme start="20261231122000 +0000" stop="20261231122500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231112000 +0000" stop="20261231112500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey III (121)</title>
   </programme>
-  <programme start="20261231122500 +0000" stop="20261231125000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231112500 +0000" stop="20261231115000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Mickey Mouse Clubhouse+ II (39)</title>
   </programme>
-  <programme start="20261231125000 +0000" stop="20261231131500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231115000 +0000" stop="20261231121500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">SuperKitties III (74)</title>
   </programme>
-  <programme start="20261231131500 +0000" stop="20261231134000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231121500 +0000" stop="20261231124000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Sofia the First: Royal Magic I (3)</title>
   </programme>
-  <programme start="20261231134000 +0000" stop="20261231140500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231124000 +0000" stop="20261231130500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Iron Man and His Awesome Friends I (27)</title>
   </programme>
-  <programme start="20261231140500 +0000" stop="20261231143000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231130500 +0000" stop="20261231133000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Spidey and His Amazing Friends: Season 5 V (104)</title>
   </programme>
-  <programme start="20261231143000 +0000" stop="20261231144500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231133000 +0000" stop="20261231134500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Spidey and His Amazing Friends III (35)</title>
   </programme>
-  <programme start="20261231144500 +0000" stop="20261231145500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231134500 +0000" stop="20261231135500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (5)</title>
   </programme>
-  <programme start="20261231145500 +0000" stop="20261231150000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231135500 +0000" stop="20261231140000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (7)</title>
   </programme>
-  <programme start="20261231150000 +0000" stop="20261231151000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231140000 +0000" stop="20261231141000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (9)</title>
   </programme>
-  <programme start="20261231151000 +0000" stop="20261231151500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231141000 +0000" stop="20261231141500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (11)</title>
   </programme>
-  <programme start="20261231151500 +0000" stop="20261231152500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231141500 +0000" stop="20261231142500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (13)</title>
   </programme>
-  <programme start="20261231152500 +0000" stop="20261231153000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231142500 +0000" stop="20261231143000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (15)</title>
   </programme>
-  <programme start="20261231153000 +0000" stop="20261231154000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231143000 +0000" stop="20261231144000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (17)</title>
   </programme>
-  <programme start="20261231154000 +0000" stop="20261231160500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231144000 +0000" stop="20261231150500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Mickey Mouse Clubhouse+ I (13)</title>
   </programme>
-  <programme start="20261231160500 +0000" stop="20261231163000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231150500 +0000" stop="20261231153000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Mickey Mouse Clubhouse+ I (28)</title>
   </programme>
-  <programme start="20261231163000 +0000" stop="20261231165500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231153000 +0000" stop="20261231155500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Sofia the First: Royal Magic I (9)</title>
   </programme>
-  <programme start="20261231165500 +0000" stop="20261231172000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231155500 +0000" stop="20261231162000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Spidey and His Amazing Friends II (27)</title>
   </programme>
-  <programme start="20261231172000 +0000" stop="20261231173500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231162000 +0000" stop="20261231163500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Spidey and his Amazing Friends I (35)</title>
   </programme>
-  <programme start="20261231173500 +0000" stop="20261231180000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231163500 +0000" stop="20261231170000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">SuperKitties III (74)</title>
   </programme>
-  <programme start="20261231180000 +0000" stop="20261231182500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231170000 +0000" stop="20261231172500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Mickey Mouse Clubhouse+ I (17)</title>
   </programme>
-  <programme start="20261231182500 +0000" stop="20261231183000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231172500 +0000" stop="20261231173000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (23)</title>
   </programme>
-  <programme start="20261231183000 +0000" stop="20261231184000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231173000 +0000" stop="20261231174000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey II (76)</title>
   </programme>
-  <programme start="20261231184000 +0000" stop="20261231184500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231174000 +0000" stop="20261231174500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey III (131)</title>
   </programme>
-  <programme start="20261231184500 +0000" stop="20261231185500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231174500 +0000" stop="20261231175500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (24)</title>
   </programme>
-  <programme start="20261231185500 +0000" stop="20261231190000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231175500 +0000" stop="20261231180000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey II (77)</title>
   </programme>
-  <programme start="20261231190000 +0000" stop="20261231191000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231180000 +0000" stop="20261231181000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey III (132)</title>
   </programme>
-  <programme start="20261231191000 +0000" stop="20261231191500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231181000 +0000" stop="20261231181500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey I (25)</title>
   </programme>
-  <programme start="20261231191500 +0000" stop="20261231192500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231181500 +0000" stop="20261231182500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey II (78)</title>
   </programme>
-  <programme start="20261231192500 +0000" stop="20261231195000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231182500 +0000" stop="20261231185000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Spidey and His Amazing Friends II (36)</title>
   </programme>
-  <programme start="20261231195000 +0000" stop="20261231201500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231185000 +0000" stop="20261231191500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Sofia the First: Royal Magic I (2)</title>
   </programme>
-  <programme start="20261231201500 +0000" stop="20261231204000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231191500 +0000" stop="20261231194000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">SuperKitties III (74)</title>
   </programme>
-  <programme start="20261231204000 +0000" stop="20261231210500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231194000 +0000" stop="20261231200500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">SuperKitties: Su-Purr Charged II (45)</title>
   </programme>
-  <programme start="20261231210500 +0000" stop="20261231213000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231200500 +0000" stop="20261231203000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Pupstruction I (17)</title>
   </programme>
-  <programme start="20261231213000 +0000" stop="20261231214000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231203000 +0000" stop="20261231204000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey II (10)</title>
   </programme>
-  <programme start="20261231214000 +0000" stop="20261231214500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231204000 +0000" stop="20261231204500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey II (11)</title>
   </programme>
-  <programme start="20261231214500 +0000" stop="20261231215500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231204500 +0000" stop="20261231205500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey II (12)</title>
   </programme>
-  <programme start="20261231215500 +0000" stop="20261231220000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231205500 +0000" stop="20261231210000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey II (65)</title>
   </programme>
-  <programme start="20261231220000 +0000" stop="20261231221000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231210000 +0000" stop="20261231211000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey II (66)</title>
   </programme>
-  <programme start="20261231221000 +0000" stop="20261231221500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231211000 +0000" stop="20261231211500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey II (67)</title>
   </programme>
-  <programme start="20261231221500 +0000" stop="20261231222500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231211500 +0000" stop="20261231212500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Bluey II (68)</title>
   </programme>
-  <programme start="20261231222500 +0000" stop="20261231225000 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231212500 +0000" stop="20261231215000 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Mickey Mouse Clubhouse+ I (18)</title>
   </programme>
-  <programme start="20261231225000 +0000" stop="20261231231500 +0000" channel="Disney Junior.webtv.sk">
+  <programme start="20261231215000 +0000" stop="20261231221500 +0000" channel="Disney Junior.webtv.sk">
     <title lang="id">Mickey Mouse Clubhouse+ I (16)</title>
+  </programme>
+  <programme start="20261231221500 +0000" stop="20261231223500 +0000" channel="Disney Junior.webtv.sk">
+    <title lang="id">SuperKitties I (19)</title>
+  </programme>
+  <programme start="20261231223500 +0000" stop="20261231225500 +0000" channel="Disney Junior.webtv.sk">
+    <title lang="id">SuperKitties: Su-Purr Charged II (39)</title>
+  </programme>
+  <programme start="20261231225500 +0000" stop="20261231231500 +0000" channel="Disney Junior.webtv.sk">
+    <title lang="id">SuperKitties I (21)</title>
   </programme>
   <programme start="20261230224500 +0000" stop="20261230231000 +0000" channel="Nickelodeon.webtv.sk">
     <title lang="id">Spongebob v kalhotách VIII (175)</title>

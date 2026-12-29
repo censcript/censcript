@@ -226,28 +226,28 @@
     <desc lang="id">Rasa sakit dan cinta di ingatakanku akan terus kekal. Dan Sekarang, cinta itu kembali dengan wajah yang lain..? Wajah Cinta Yang lain dibintangi oleh Dinda Kirana, Ibrahim Risyad, Oka Antara, Aulia Sarah, Andi Anissa, dan Andri Mashadi.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/62MNXKMdQpqbQQ2C05LyzIJuJsM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/410050/14e87b.jpg"/>
   </programme>
-  <programme channel="204" start="20261229142200 +0000" stop="20261229154600 +0000">
+  <programme channel="204" start="20261229142200 +0000" stop="20261229154800 +0000">
     <title lang="id">Kesetiaan</title>
     <desc lang="id">Nadya (ANGGIKA BOLSTERLI), seorang dosen sukses, telah menikah dengan Pram (OMAR DANIEL). Setelah Pram kehilangan pekerjaan dan berkali-kali gagal membangun bisnis karena insiden kecelakaan di masa lalu, Nadya menjadi tulang punggung keluarga. Merasa rendah diri, Pram berubah menjadi suami toxic yang suka merendahkan, mengontrol, dan selalu cemburu dengan istrinya, apalagi ada Aris (RIONALDO STOCKHORST) mantan pacar Nadya yang juga menjadi dosen di kampus, semakin membuat Pram menjadi insecure sebagai suami Nadya. Namun semua berubah ketika Nadya membawa Citra (KEYSHA ANGELICA), mahasiswinya yang sedang mengalami kesulitan hidup untuk tinggal di kostan milik Pram dan Nadya. Pram yang merasa minder dengan istrinya ternyata menemukan kenyamanan yang ia dambakan ketika bersama Citra??? Saksikan keseruan ceritanya dalam SINETRON TERBARU KESETIAAN</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/KVTJ-RPVh_sMukzpFnuK0Rk8JEo=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/416099/f74fe5.jpg"/>
   </programme>
-  <programme channel="204" start="20261229154600 +0000" stop="20261229174600 +0000">
+  <programme channel="204" start="20261229154800 +0000" stop="20261229174800 +0000">
     <title lang="id">Film Layar Lebar Spesial Tahun Baru: Ali Topan</title>
     <desc lang="id">Ali Topan (Jefri Nichol), anak jalanan yang akrab dengan tongkrongan Warung Seni di Blok M bersama Opung Brotpang dan gengnya, jatuh cinta pada Anna Karenina (Lutesha), putri keluarga pebisnis properti. Hubungan yang ditentang keras membuat keduanya kabur menyusuri Pulau Jawa sambil diburu berbagai pihaktermasuk Boydi tengah tudingan penculikan dan kerusuhan.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/KgCNCTJO_u91VYzmoZnd7Uofh84=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5524000/b698b0.jpg"/>
   </programme>
-  <programme channel="204" start="20261229154600 +0000" stop="20261229174600 +0000">
+  <programme channel="204" start="20261229154800 +0000" stop="20261229174800 +0000">
     <title lang="id">Film Layar Lebar Spesial Tahun Baru: Ali Topan</title>
     <desc lang="id">Ali Topan (Jefri Nichol), anak jalanan yang akrab dengan tongkrongan Warung Seni di Blok M bersama Opung Brotpang dan gengnya, jatuh cinta pada Anna Karenina (Lutesha), putri keluarga pebisnis properti. Hubungan yang ditentang keras membuat keduanya kabur menyusuri Pulau Jawa sambil diburu berbagai pihaktermasuk Boydi tengah tudingan penculikan dan kerusuhan.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/KgCNCTJO_u91VYzmoZnd7Uofh84=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5524000/b698b0.jpg"/>
   </programme>
-  <programme channel="204" start="20261229174600 +0000" stop="20261229190000 +0000">
+  <programme channel="204" start="20261229174800 +0000" stop="20261229190000 +0000">
     <title lang="id">FTV Utama: Mertuaku Musuh Bebuyutanku</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
-  <programme channel="204" start="20261229190000 +0000" stop="20261229213000 +0000">
-    <title lang="id">Spurs Vs Brighton - Premier League - Live</title>
+  <programme channel="204" start="20261229190300 +0000" stop="20261229213000 +0000">
+    <title lang="id">Tottenham Hotspur vs Brighton : Premier League 2026/27</title>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
   <programme channel="204" start="20261229213000 +0000" stop="20261229220000 +0000">
@@ -259,30 +259,30 @@
     <title lang="id">Liputan 6 Pagi</title>
     <icon src="https://thumbor.prod.vidiocdn.com/TU0JVjSw8srrF_L7wqEtyaKj63A=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/382358/3bec7e.jpg"/>
   </programme>
-  <programme channel="204" start="20261229230000 +0000" stop="20261230001500 +0000">
+  <programme channel="204" start="20261229230000 +0000" stop="20261230001000 +0000">
     <title lang="id">Hot Shot</title>
     <icon src="https://thumbor.prod.vidiocdn.com/GYmeH7x3PXYQQVxHKcqc4u2C_4k=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/382433/e64ad9.jpg"/>
   </programme>
-  <programme channel="204" start="20261230001500 +0000" stop="20261230011500 +0000">
+  <programme channel="204" start="20261230001000 +0000" stop="20261230011300 +0000">
     <title lang="id">Pop Up!</title>
     <desc lang="id">Merangkum berbagai peristiwa mengejutkan, kejadian unik, dan momen viral di masyarakat dengan gaya dan sudut pandang netizen Indonesia. Tayang setiap hari, hanya di SCTV.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/K6vvvAuP7aU1Rp_hjjKW26aU0Kk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417428/5980a7.jpg"/>
   </programme>
-  <programme channel="204" start="20261230011500 +0000" stop="20261230030000 +0000">
+  <programme channel="204" start="20261230011300 +0000" stop="20261230024600 +0000">
     <title lang="id">FTV Pagi Spesial: Jodohku Pangeran Masa Lalu</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/48S_7nu-QX9VdvlHqO7u5y36otY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5513510/f16cc4.jpg"/>
   </programme>
-  <programme channel="204" start="20261230030000 +0000" stop="20261230050000 +0000">
+  <programme channel="204" start="20261230024600 +0000" stop="20261230042000 +0000">
     <title lang="id">FTV Pagi: Cintanya Sewangi Mawar Gak Tuh Ketua</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/BLIU_YtYJu9lfs7m196hctx-D6c=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5524001/80f927.jpg"/>
   </programme>
-  <programme channel="204" start="20261230050000 +0000" stop="20261230053000 +0000">
+  <programme channel="204" start="20261230042000 +0000" stop="20261230045400 +0000">
     <title lang="id">Liputan 6 Siang</title>
     <icon src="https://thumbor.prod.vidiocdn.com/IGI8qDFSLfdIxthSscvzj-ea41s=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/382359/6232e3.jpg"/>
   </programme>
-  <programme channel="204" start="20261230053000 +0000" stop="20261230100000 +0000">
+  <programme channel="204" start="20261230045400 +0000" stop="20261230100000 +0000">
     <title lang="id">Samudra Cinta</title>
     <desc lang="id">Kisah bermula di dalam rumah sederhana Rusdi dan Bi Lila melakukan kesalahan dalam hubungan yang terlarang kemudian melahirkan bayi mungil bernama Cinta. meskipun terlahir dari seorang wanita penghibur Cinta beruntung bertemu dengan Samudra yang tulus sayang kepadanya. Dibintangi oleh Rangga Azof, Mischa Chandrawinta, Dylan Car, Cut Syifa, Angela Gilsha, Ben Kasyafani, Haico Van der Veken, dan lain lainnya</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/O2W3902jt5yBnCYnrklCT8Ft-lw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5513465/63a235.jpg"/>
@@ -724,12 +724,17 @@
     <desc lang="id">Mega Series Terbaru Raden Rakha Dan Basmalah Gralind Di Indosiar Merangkai Kisah Indah Tayang Setiap Hari, Mulai Senin, 14 Juli 2025 Pukul 17:00 Wib. Kisah Derita Mutiara Yang Mencari Orangtua Kandungnya Karena Sewaktu Bayi Ditukar Oleh Ibu Angkatnya. Nasib Membawa Dirinya Bertemu Dengan Keluarga Yang Tanpa Dia Ketahui Adalah Orangtua Kandungnya Dan Juga Bertemu Kenzo. Apakah Kenzo Dan Mutiara Akan Berjodoh? Dibintangi Raden Rakha, Basmalah Gralind, Panji Saputra, Tsania Marwa, Gita Sinaga, Vayala Maulidina, Washifa, Haura Lathifa, Dan Emiliano Cortizo. Saksikan Mega Series Terbaru Indosiar : Merangkai Kisah Indah, Tayang Setiap Hari, Mulai Senin, 14 Juli 2025 Pukul 17:00 WIB Hanya Di Indosiar.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/WIl2jiaTLEzHnNAo61AGzfdEXh8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/389747/fc3ce1.jpg"/>
   </programme>
-  <programme channel="205" start="20261229120000 +0000" stop="20261229160000 +0000">
+  <programme channel="205" start="20261229120000 +0000" stop="20261229171100 +0000">
     <title lang="id">D'Academy 8 Top 6 2.0 Result</title>
-    <desc lang="id">D' Academy (Musim 8) adalah ajang pencarian bakat menyanyi dangdut musim ke tujuh dari D'Academy yang ditayangkan di Indosiar. Acara ini di selenggarakan pada tahun 2026</desc>
+    <desc lang="id">D'Academy (Musim 8) adalah ajang pencarian bakat menyanyi dangdut musim ke delapan dari D'Academy yang ditayangkan di Indosiar. Acara ini di selenggarakan pada tahun 2026</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/ondzqnbiK6ANnhBnlqMmOhoIcpg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5516812/c52acc.jpg"/>
   </programme>
-  <programme channel="205" start="20261229170000 +0000" stop="20261229183000 +0000">
+  <programme channel="205" start="20261229120000 +0000" stop="20261229171100 +0000">
+    <title lang="id">D'Academy 8 Top 6 2.0 Result</title>
+    <desc lang="id">D'Academy (Musim 8) adalah ajang pencarian bakat menyanyi dangdut musim ke delapan dari D'Academy yang ditayangkan di Indosiar. Acara ini di selenggarakan pada tahun 2026</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/ondzqnbiK6ANnhBnlqMmOhoIcpg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5516812/c52acc.jpg"/>
+  </programme>
+  <programme channel="205" start="20261229171100 +0000" stop="20261229183000 +0000">
     <title lang="id">Blockbuster Asia Spesial Tahun Baru : Who Am I</title>
     <desc lang="id">Blockbuster Special Liburan</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/oBd3yqgY365CB9wrhx0G_l0NWsk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5514677/6255c7.png"/>
@@ -801,12 +806,12 @@
   </programme>
   <programme channel="205" start="20261230130000 +0000" stop="20261230170000 +0000">
     <title lang="id">D'Academy 8</title>
-    <desc lang="id">D'Academy 8</desc>
+    <desc lang="id">D'Academy (Musim 8) adalah ajang pencarian bakat menyanyi dangdut musim ke delapan dari D'Academy yang ditayangkan di Indosiar. Acara ini di selenggarakan pada tahun 2026</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/uuMRP1B2FADWol8Lx2wuKxvZyoY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/408946/fbc57c.jpg"/>
   </programme>
   <programme channel="205" start="20261230130000 +0000" stop="20261230170000 +0000">
     <title lang="id">D'Academy 8</title>
-    <desc lang="id">D'Academy 8</desc>
+    <desc lang="id">D'Academy (Musim 8) adalah ajang pencarian bakat menyanyi dangdut musim ke delapan dari D'Academy yang ditayangkan di Indosiar. Acara ini di selenggarakan pada tahun 2026</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/uuMRP1B2FADWol8Lx2wuKxvZyoY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/408946/fbc57c.jpg"/>
   </programme>
   <programme channel="205" start="20261230170000 +0000" stop="20261230191500 +0000">
@@ -1338,16 +1343,16 @@
     <title lang="id">Arisan</title>
     <icon src="https://thumbor.prod.vidiocdn.com/VyDWgGuvUtZp5M006MXkTEIEpxw=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/734/trans7-9dade4.jpg"/>
   </programme>
-  <programme channel="734" start="20261229143000 +0000" stop="20261229154500 +0000">
+  <programme channel="734" start="20261229143000 +0000" stop="20261229154200 +0000">
     <title lang="id">Lapor Pak</title>
     <icon src="https://thumbor.prod.vidiocdn.com/VyDWgGuvUtZp5M006MXkTEIEpxw=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/734/trans7-9dade4.jpg"/>
   </programme>
-  <programme channel="734" start="20261229154500 +0000" stop="20261229171500 +0000">
+  <programme channel="734" start="20261229154200 +0000" stop="20261229171500 +0000">
     <title lang="id">Movievaganza: Kemah Terlarang</title>
     <desc lang="id">Rini, siswi SMA Pandega, ikut kemah tiga hari di hutan Wana Alus. Kuncen desa, Mbah Sonto, mengizinkan kegiatan itu dengan syarat tempat sesajen tidak diganggu.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/KNXCULiFKRlPb09PSLRHxG5Dqy0=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5516813/214563.jpg"/>
   </programme>
-  <programme channel="734" start="20261229154500 +0000" stop="20261229171500 +0000">
+  <programme channel="734" start="20261229154200 +0000" stop="20261229171500 +0000">
     <title lang="id">Movievaganza: Kemah Terlarang</title>
     <desc lang="id">Rini, siswi SMA Pandega, ikut kemah tiga hari di hutan Wana Alus. Kuncen desa, Mbah Sonto, mengizinkan kegiatan itu dengan syarat tempat sesajen tidak diganggu.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/KNXCULiFKRlPb09PSLRHxG5Dqy0=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5516813/214563.jpg"/>
@@ -1755,15 +1760,15 @@
     <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
   <programme channel="733" start="20261229141500 +0000" stop="20261229161500 +0000">
-    <title lang="id">Bioskop Trans TV</title>
+    <title lang="id">Bioskop Trans TV : Pixels</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
   <programme channel="733" start="20261229161500 +0000" stop="20261229181500 +0000">
-    <title lang="id">Bioskop Trans TV</title>
+    <title lang="id">Bioskop Trans TV : Kandahar</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
   <programme channel="733" start="20261229161500 +0000" stop="20261229181500 +0000">
-    <title lang="id">Bioskop Trans TV</title>
+    <title lang="id">Bioskop Trans TV : Kandahar</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
   <programme channel="733" start="20261229181500 +0000" stop="20261229220000 +0000">
@@ -4271,8 +4276,12 @@
     <title lang="id">Dunia Dalam Berita</title>
     <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
   </programme>
-  <programme channel="6441" start="20261229143000 +0000" stop="20261229153000 +0000">
-    <title lang="id">Sudut Istana</title>
+  <programme channel="6441" start="20261229143000 +0000" stop="20261229150000 +0000">
+    <title lang="id">Indonesia Raya Jelajah Sains</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261229150000 +0000" stop="20261229153000 +0000">
+    <title lang="id">Monitor Olahraga</title>
     <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
   </programme>
   <programme channel="6441" start="20261229153000 +0000" stop="20261229163000 +0000">
@@ -13721,14 +13730,14 @@
     <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
   </programme>
   <programme channel="17875" start="20270101013000 +0000" stop="20270101090000 +0000">
-    <title lang="id">Day 1 : United Cup 2027</title>
-    <desc lang="id">Day 1</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
+    <title lang="id">United Cup 2027 - Day 1 (Day Session)</title>
+    <desc lang="id">Nonton streaming pertandingan seru United Cup 2027 - Day 1 (Day Session). Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/OhMk3y-Gib7Thb1Z7LFEo26zFEg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5526901/1ab760.png"/>
   </programme>
   <programme channel="17875" start="20270101090000 +0000" stop="20270101150000 +0000">
-    <title lang="id">Night 1 : United Cup 2027</title>
-    <desc lang="id">Night 1</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
+    <title lang="id">United Cup 2027 - Day 1 (Night Session)</title>
+    <desc lang="id">Nonton streaming pertandingan seru United Cup 2027 - Day 1 (Night Session). Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/nxp6KFs7Hb51CNG0UhrTKG1rGvw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5526902/727785.png"/>
   </programme>
   <programme channel="17875" start="20270101150000 +0000" stop="20270101193000 +0000">
     <title lang="id">Day 1 Croatia v Kazakhstan : United Cup 2027</title>
@@ -13761,14 +13770,14 @@
     <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
   </programme>
   <programme channel="17875" start="20270101230000 +0000" stop="20270102063000 +0000">
-    <title lang="id">Day 2 : United Cup 2027</title>
-    <desc lang="id">Day 2</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
+    <title lang="id">United Cup 2027 - Day 2 (Day Session)</title>
+    <desc lang="id">Nonton streaming pertandingan seru United Cup 2027 - Day 2 (Day Session). Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/c4kJJGiY5YI8Yy8DtVmfXL6h-y4=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5526903/0abc3b.png"/>
   </programme>
   <programme channel="17875" start="20270102063000 +0000" stop="20270102150000 +0000">
-    <title lang="id">Night 2 : United Cup 2027</title>
-    <desc lang="id">Night 2</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
+    <title lang="id">United Cup 2027 - Day 2 (Night Session)</title>
+    <desc lang="id">Nonton streaming pertandingan seru United Cup 2027 - Day 2 (Night Session). Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/lUSfG39jbCzrAcqfRVdaFBQdn-k=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5526904/ef6e61.png"/>
   </programme>
   <programme channel="17875" start="20270102150000 +0000" stop="20270102193000 +0000">
     <title lang="id">Day 2 France v Great Britain : United Cup 2027</title>
@@ -13801,14 +13810,14 @@
     <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
   </programme>
   <programme channel="17875" start="20270102230000 +0000" stop="20270103063000 +0000">
-    <title lang="id">Day 3 : United Cup 2027</title>
-    <desc lang="id">Day 3</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
+    <title lang="id">United Cup 2027 - Day 3 (Day Session)</title>
+    <desc lang="id">Nonton streaming pertandingan seru United Cup 2027 - Day 3 (Day Session). Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/gwWoaR-9t2GsBEc7pdIs0Hc3Z1A=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5526905/678e8b.png"/>
   </programme>
   <programme channel="17875" start="20270103063000 +0000" stop="20270103150000 +0000">
-    <title lang="id">Night 3 : United Cup 2027</title>
-    <desc lang="id">Night 3</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
+    <title lang="id">United Cup 2027 - Day 3 (Night Session)</title>
+    <desc lang="id">Nonton streaming pertandingan seru United Cup 2027 - Day 3 (Night Session). Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/tojAOXGlKD4dMLHrWLy7D0gLe7o=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5526906/d70bf2.png"/>
   </programme>
   <programme channel="17875" start="20270103150000 +0000" stop="20270103170000 +0000">
     <title lang="id">Men's Singles SF 1 Alcaraz v Zverev : Best Of AO 2026</title>
@@ -14465,11 +14474,11 @@
     <desc lang="id">SHOW 08 - KASPER SCHMEICHEL</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nlnibO0uAP7jbvzqilD2waGzXjs=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9183/champions-tv-6-646d1e.png"/>
   </programme>
-  <programme channel="9183" start="20261229193000 +0000" stop="20261229194000 +0000">
+  <programme channel="9183" start="20261229193000 +0000" stop="20261229194500 +0000">
     <title lang="id">Filler</title>
     <icon src="https://thumbor.prod.vidiocdn.com/nlnibO0uAP7jbvzqilD2waGzXjs=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9183/champions-tv-6-646d1e.png"/>
   </programme>
-  <programme channel="9183" start="20261229194000 +0000" stop="20261229221000 +0000">
+  <programme channel="9183" start="20261229194500 +0000" stop="20261229221000 +0000">
     <title lang="id">Everton vs Manchester City : Premier League 2026/27</title>
     <desc lang="id">Everton vs Manchester City</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nlnibO0uAP7jbvzqilD2waGzXjs=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9183/champions-tv-6-646d1e.png"/>
@@ -15068,13 +15077,23 @@
     <desc lang="id">A fast-paced music and commentary driven ISO angle highlights show featuring every game and every goal from each match round.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
   </programme>
-  <programme channel="9353" start="20261229180000 +0000" stop="20261229190000 +0000">
+  <programme channel="9353" start="20261229180000 +0000" stop="20261229183000 +0000">
     <title lang="id">Sol Campbell: Premier League Hall Of Fame : PL Stories</title>
     <desc lang="id">As Sol Campbell becomes one of the newest inductees into the Premier League Hall of Fame, we celebrate the remarkable career of one of England's greatest ever defenders. With 503 Premier League appearances and two league titles, including Arsenal's historic Invincibles campaign, Campbell reflects on the defining moments, challenges and triumphs of his career as he takes his place among the Premier League's all-time greats.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
   </programme>
-  <programme channel="9353" start="20261229190000 +0000" stop="20261229230000 +0000">
+  <programme channel="9353" start="20261229183000 +0000" stop="20261229192500 +0000">
+    <title lang="id">Tottenham Hotspur V Brighton &amp; Hove Albion / Everton V Manchester City (Goal Rush) : Premier League Live Preview</title>
+    <desc lang="id">Matchweek 18 kicks off with a three-game Goal Rush, showing the full 90 minutes of Tottenham Hotspur against Brighton followed by the second half of Everton versus Manchester City.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
+  </programme>
+  <programme channel="9353" start="20261229192500 +0000" stop="20261229222000 +0000">
     <title lang="id">Tottenham Hotspur V Brighton &amp; Hove Albion / Everton V Manchester City (Goal Rush) : Premier League LIVE</title>
+    <desc lang="id">Matchweek 18 kicks off with a three-game Goal Rush, showing the full 90 minutes of Tottenham Hotspur against Brighton followed by the second half of Everton versus Manchester City.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
+  </programme>
+  <programme channel="9353" start="20261229222000 +0000" stop="20261229230000 +0000">
+    <title lang="id">Tottenham Hotspur V Brighton &amp; Hove Albion / Everton V Manchester City (Goal Rush) : Premier League Live Review</title>
     <desc lang="id">Matchweek 18 kicks off with a three-game Goal Rush, showing the full 90 minutes of Tottenham Hotspur against Brighton followed by the second half of Everton versus Manchester City.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
   </programme>

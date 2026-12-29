@@ -535,9 +535,6 @@
 <programme start="20261229143000 +0000" stop="20261229154500 +0000" channel="Trans 7.vision">
 <title>Lapor Pak!</title>
 </programme>
-<programme start="20261229154500 +0000" stop="20261229174500 +0000" channel="Trans 7.vision">
-<title>Kemah Terlarang</title>
-</programme>
 <programme start="20261229174500 +0000" stop="20261229190000 +0000" channel="Trans 7.vision">
 <title>Warkop: IQ Jongkok</title>
 </programme>
@@ -619,20 +616,8 @@
 <programme start="20261229083000 +0000" stop="20261229101500 +0000" channel="ANTV.vision">
 <title>Sayali</title>
 </programme>
-<programme start="20261229101500 +0000" stop="20261229121500 +0000" channel="ANTV.vision">
-<title>Pendekar Jagad Kelana</title>
-</programme>
 <programme start="20261229121500 +0000" stop="20261229131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
-</programme>
-<programme start="20261229131500 +0000" stop="20261229150000 +0000" channel="ANTV.vision">
-<title>The Doll 3</title>
-</programme>
-<programme start="20261229150000 +0000" stop="20261229170000 +0000" channel="ANTV.vision">
-<title>Vertical Limit</title>
-</programme>
-<programme start="20261229170000 +0000" stop="20261229183000 +0000" channel="ANTV.vision">
-<title>Flaming Brothers</title>
 </programme>
 <programme start="20261229183000 +0000" stop="20261229193000 +0000" channel="ANTV.vision">
 <title>Garis Tangan</title>
@@ -777,9 +762,6 @@
 </programme>
 <programme start="20261229110000 +0000" stop="20261229130000 +0000" channel="TVOne.vision">
 <title>Apa Kabar Indonesia Malam</title>
-</programme>
-<programme start="20261229130000 +0000" stop="20261229143000 +0000" channel="TVOne.vision">
-<title>Catatan Demokrasi</title>
 </programme>
 <programme start="20261229143000 +0000" stop="20261229153000 +0000" channel="TVOne.vision">
 <title>Kabar Utama 2</title>
@@ -1496,5 +1478,23 @@
 <title>TVRI</title>
 </programme>
 <programme start="20261229170000 +0000" stop="20261229190000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261229190000 +0000" stop="20261229210000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261229210000 +0000" stop="20261229213000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261229213000 +0000" stop="20261229230000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261229230000 +0000" stop="20261230000000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261230010000 +0000" stop="20261230013000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
 </programme>
