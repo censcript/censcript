@@ -980,7 +980,7 @@
     <title>BBC News</title>
 </programme>
 <programme start="20261230103000 +0000" stop="20261230110000 +0000" channel="BBC World News.mncvision">
-    <title>The President&#039;s Path</title>
+    <title>President&#039;s Path: Trump&#039;s 2026</title>
 </programme>
 <programme start="20261230110000 +0000" stop="20261230113000 +0000" channel="BBC World News.mncvision">
     <title>BBC News</title>

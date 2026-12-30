@@ -523,14 +523,8 @@
 <programme start="20261230070000 +0000" stop="20261230083000 +0000" channel="ANTV.vision">
 <title>Jhanak</title>
 </programme>
-<programme start="20261230083000 +0000" stop="20261230121500 +0000" channel="ANTV.vision">
-<title>Chori Chori Chupke Chupke</title>
-</programme>
 <programme start="20261230121500 +0000" stop="20261230131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
-</programme>
-<programme start="20261230131500 +0000" stop="20261230150000 +0000" channel="ANTV.vision">
-<title>The Sacred Riana</title>
 </programme>
 <programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="ANTV.vision">
 <title>The Impossible</title>
@@ -691,9 +685,6 @@
 <programme start="20261230130000 +0000" stop="20261230140000 +0000" channel="TVOne.vision">
 <title>Kabar Utama 2</title>
 </programme>
-<programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="TVOne.vision">
-<title>Indonesia Business Forum</title>
-</programme>
 <programme start="20261230150000 +0000" stop="20261230163000 +0000" channel="TVOne.vision">
 <title>Kabar Arena Malam</title>
 </programme>
@@ -752,109 +743,109 @@
 <title>Apa Kabar Indonesia Malam</title>
 </programme>
 <programme start="20261230000000 +0000" stop="20261230023000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Sapa Indonesia Pagi</title>
 </programme>
-<programme start="20261230023000 +0000" stop="20261230033000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<programme start="20261230023000 +0000" stop="20261230030000 +0000" channel="Kompas TV.vision">
+<title>Newsroom Rewind 2026</title>
 </programme>
-<programme start="20261230033000 +0000" stop="20261230040000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<programme start="20261230030000 +0000" stop="20261230040000 +0000" channel="Kompas TV.vision">
+<title>Breaking News</title>
 </programme>
 <programme start="20261230040000 +0000" stop="20261230060000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Kompas Siang</title>
 </programme>
 <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Sapa Indonesia Siang</title>
 </programme>
 <programme start="20261230070000 +0000" stop="20261230073000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Laporan Khusus</title>
 </programme>
 <programme start="20261230073000 +0000" stop="20261230080000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Jurnal Nusantara</title>
 </programme>
-<programme start="20261230080000 +0000" stop="20261230082959 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<programme start="20261230080000 +0000" stop="20261230083000 +0000" channel="Kompas TV.vision">
+<title>Jurnal Merah Putih</title>
 </programme>
-<programme start="20261230082959 +0000" stop="20261230090000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<programme start="20261230083000 +0000" stop="20261230090000 +0000" channel="Kompas TV.vision">
+<title>Borgol</title>
 </programme>
 <programme start="20261230090000 +0000" stop="20261230103000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Kompas Petang</title>
 </programme>
 <programme start="20261230103000 +0000" stop="20261230123000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Sapa Indonesia Malam</title>
 </programme>
 <programme start="20261230123000 +0000" stop="20261230133000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Berita Utama (Live)</title>
 </programme>
 <programme start="20261230133000 +0000" stop="20261230143000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Satu Meja The Forum</title>
 </programme>
 <programme start="20261230143000 +0000" stop="20261230153000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Kompas Malam</title>
 </programme>
 <programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Berita Utama</title>
 </programme>
 <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Kompas Sport</title>
 </programme>
 <programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Kilas Kompas</title>
 </programme>
 <programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Berita Utama</title>
 </programme>
 <programme start="20261230180000 +0000" stop="20261230193000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Kompas Petang</title>
 </programme>
 <programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Jurnal Merah Putih</title>
 </programme>
 <programme start="20261230200000 +0000" stop="20261230210000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Kalam Hati</title>
 </programme>
 <programme start="20261230210000 +0000" stop="20261230213000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Borgol</title>
 </programme>
 <programme start="20261230213000 +0000" stop="20261230233000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Kompas Pagi</title>
 </programme>
 <programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Jurnal Nusantara</title>
 </programme>
 <programme start="20261231000000 +0000" stop="20261231023000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Sapa Indonesia Pagi</title>
 </programme>
-<programme start="20261231023000 +0000" stop="20261231033000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<programme start="20261231023000 +0000" stop="20261231030000 +0000" channel="Kompas TV.vision">
+<title>Newsroom Rewind 2026</title>
 </programme>
-<programme start="20261231033000 +0000" stop="20261231040000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="Kompas TV.vision">
+<title>Breaking News</title>
 </programme>
 <programme start="20261231040000 +0000" stop="20261231060000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Kompas Siang</title>
 </programme>
 <programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Sapa Indonesia Siang</title>
 </programme>
 <programme start="20261231070000 +0000" stop="20261231073000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Berkas Kompas</title>
 </programme>
 <programme start="20261231073000 +0000" stop="20261231080000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Jurnal Nusantara</title>
 </programme>
-<programme start="20261231080000 +0000" stop="20261231083000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<programme start="20261231080000 +0000" stop="20261231082959 +0000" channel="Kompas TV.vision">
+<title>Jurnal Merah Putih</title>
 </programme>
-<programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<programme start="20261231082959 +0000" stop="20261231090000 +0000" channel="Kompas TV.vision">
+<title>Borgol</title>
 </programme>
 <programme start="20261231090000 +0000" stop="20261231103000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<title>Kompas Petang</title>
 </programme>
-<programme start="20261231103000 +0000" stop="20261231120000 +0000" channel="Kompas TV.vision">
-<title>Kompas TV</title>
+<programme start="20261231103000 +0000" stop="20261231123000 +0000" channel="Kompas TV.vision">
+<title>Sapa Indonesia Malam</title>
 </programme>
 <programme start="20261229230300 +0000" stop="20261230003000 +0000" channel="BTV.vision">
 <title>Jalan Dakwah</title>
@@ -897,12 +888,6 @@
 </programme>
 <programme start="20261230120000 +0000" stop="20261230130000 +0000" channel="BTV.vision">
 <title>Jendela Dunia</title>
-</programme>
-<programme start="20261230130000 +0000" stop="20261230143000 +0000" channel="BTV.vision">
-<title>Berita Satu Utama</title>
-</programme>
-<programme start="20261230143000 +0000" stop="20261230153000 +0000" channel="BTV.vision">
-<title>Berita Satu Malam</title>
 </programme>
 <programme start="20261230153000 +0000" stop="20261230163000 +0000" channel="BTV.vision">
 <title>Mitos Tengah Malam</title>
@@ -975,180 +960,6 @@
 </programme>
 <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="BTV.vision">
 <title>Berita Satu Malam</title>
-</programme>
-<programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230010000 +0000" stop="20261230013000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230013000 +0000" stop="20261230020000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230020000 +0000" stop="20261230020300 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230020300 +0000" stop="20261230023000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230023000 +0000" stop="20261230030000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230030000 +0000" stop="20261230030300 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230030300 +0000" stop="20261230033000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230033000 +0000" stop="20261230040000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230040000 +0000" stop="20261230040300 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230040300 +0000" stop="20261230043000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230050000 +0000" stop="20261230060000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230060000 +0000" stop="20261230063000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230063000 +0000" stop="20261230070000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230070000 +0000" stop="20261230090000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230090000 +0000" stop="20261230090300 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230090300 +0000" stop="20261230093000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230093000 +0000" stop="20261230100000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230100000 +0000" stop="20261230100300 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230100300 +0000" stop="20261230103000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230103000 +0000" stop="20261230110000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230110000 +0000" stop="20261230120000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230120000 +0000" stop="20261230123000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230123000 +0000" stop="20261230130000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230130000 +0000" stop="20261230150000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230170000 +0000" stop="20261230180000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230183000 +0000" stop="20261230203000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230210000 +0000" stop="20261230213000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230213000 +0000" stop="20261230230000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231010000 +0000" stop="20261231013000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231013000 +0000" stop="20261231020000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231020000 +0000" stop="20261231020300 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231020300 +0000" stop="20261231023000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231023000 +0000" stop="20261231030000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231030000 +0000" stop="20261231030300 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231030300 +0000" stop="20261231033000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231033000 +0000" stop="20261231040000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231040000 +0000" stop="20261231040300 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231040300 +0000" stop="20261231043000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231090000 +0000" stop="20261231090300 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231090300 +0000" stop="20261231093000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231100000 +0000" stop="20261231100300 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231100300 +0000" stop="20261231103000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231103000 +0000" stop="20261231110000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
-</programme>
-<programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="TVRI.vision">
-<title>TVRI</title>
 </programme>
 <programme start="20261229235000 +0000" stop="20261230010500 +0000" channel="MDTV.vision">
 <title>Keajaiban Dunia</title>
@@ -1272,9 +1083,6 @@
 </programme>
 <programme start="20261230071600 +0000" stop="20261230072500 +0000" channel="Originals.vision">
 <title>73 Questions With Emily Blunt</title>
-</programme>
-<programme start="20261230072500 +0000" stop="20261230084900 +0000" channel="Originals.vision">
-<title>Wedding Planner Mystery</title>
 </programme>
 <programme start="20261230084900 +0000" stop="20261230085300 +0000" channel="Originals.vision">
 <title>4 Celebrities: Serial Cheaters</title>
@@ -1408,17 +1216,14 @@
 <programme start="20261231115200 +0000" stop="20261231120100 +0000" channel="Originals.vision">
 <title>73 Questions With Emma Stone</title>
 </programme>
+<programme start="20261230050300 +0000" stop="20261230070300 +0000" channel="Buddy Star.vision">
+<title>Little Angels (Buddy Star)</title>
+</programme>
 <programme start="20261230070300 +0000" stop="20261230091700 +0000" channel="Buddy Star.vision">
 <title>House Of Wonder</title>
 </programme>
-<programme start="20261230091700 +0000" stop="20261230110200 +0000" channel="Buddy Star.vision">
-<title>Ribbit (Buddy Star)</title>
-</programme>
 <programme start="20261230110200 +0000" stop="20261230125500 +0000" channel="Buddy Star.vision">
 <title>Space Racers</title>
-</programme>
-<programme start="20261230125500 +0000" stop="20261230143800 +0000" channel="Buddy Star.vision">
-<title>Meet The Santas (Buddy Star)</title>
 </programme>
 <programme start="20261230143800 +0000" stop="20261230163400 +0000" channel="Buddy Star.vision">
 <title>Song Of The Sea (Buddy Star)</title>
@@ -1459,23 +1264,14 @@
 <programme start="20261229232900 +0000" stop="20261230012200 +0000" channel="Uniques.vision">
 <title>Hunt To Kill</title>
 </programme>
-<programme start="20261230012200 +0000" stop="20261230030500 +0000" channel="Uniques.vision">
-<title>Iron Fist: Rebellion</title>
-</programme>
 <programme start="20261230030500 +0000" stop="20261230043500 +0000" channel="Uniques.vision">
 <title>Carter And June</title>
 </programme>
 <programme start="20261230043500 +0000" stop="20261230061500 +0000" channel="Uniques.vision">
 <title>Coyote Lake</title>
 </programme>
-<programme start="20261230061500 +0000" stop="20261230081400 +0000" channel="Uniques.vision">
-<title>Sinister Tales: The Haunting</title>
-</programme>
 <programme start="20261230081400 +0000" stop="20261230095400 +0000" channel="Uniques.vision">
 <title>Emu Runner</title>
-</programme>
-<programme start="20261230095400 +0000" stop="20261230113100 +0000" channel="Uniques.vision">
-<title>Laugh Riot: The Misadventure</title>
 </programme>
 <programme start="20261230113100 +0000" stop="20261230131200 +0000" channel="Uniques.vision">
 <title>Starving In Suburbia</title>
@@ -1483,18 +1279,222 @@
 <programme start="20261230131200 +0000" stop="20261230151500 +0000" channel="Uniques.vision">
 <title>Piazza Fontana: Conspiracy</title>
 </programme>
-<programme start="20261230151500 +0000" stop="20261230165800 +0000" channel="Uniques.vision">
-<title>Iron Fist: Rebellion</title>
-</programme>
 <programme start="20261230165800 +0000" stop="20261230181900 +0000" channel="Uniques.vision">
 <title>Girl Missing</title>
 </programme>
 <programme start="20261230181900 +0000" stop="20261230192900 +0000" channel="Uniques.vision">
 <title>Beyond The Line</title>
 </programme>
-<programme start="20261230192900 +0000" stop="20261230211200 +0000" channel="Uniques.vision">
-<title>Sinister Tales: The Haunting</title>
-</programme>
 <programme start="20261230211200 +0000" stop="20261230223600 +0000" channel="Uniques.vision">
 <title>Learning To Love</title>
+</programme>
+<programme start="20261230223600 +0000" stop="20261231002300 +0000" channel="Uniques.vision">
+<title>The Rebound</title>
+</programme>
+<programme start="20261231020900 +0000" stop="20261231035400 +0000" channel="Uniques.vision">
+<title>Hope Gap</title>
+</programme>
+<programme start="20261231035400 +0000" stop="20261231051200 +0000" channel="Uniques.vision">
+<title>Code Of A Killer, Pt 1</title>
+</programme>
+<programme start="20261231070300 +0000" stop="20261231084000 +0000" channel="Uniques.vision">
+<title>Finding Love In Saint Lucia</title>
+</programme>
+<programme start="20261231103000 +0000" stop="20261231121200 +0000" channel="Uniques.vision">
+<title>Instakiller</title>
+</programme>
+<programme start="20261229220400 +0000" stop="20261230003200 +0000" channel="Superrix.vision">
+<title>Lost Souls: The Return</title>
+</programme>
+<programme start="20261230003200 +0000" stop="20261230021200 +0000" channel="Superrix.vision">
+<title>Polycarp</title>
+</programme>
+<programme start="20261230021200 +0000" stop="20261230040800 +0000" channel="Superrix.vision">
+<title>Deadly Secrets: The Confession</title>
+</programme>
+<programme start="20261230040800 +0000" stop="20261230063100 +0000" channel="Superrix.vision">
+<title>Princess Cursed In Time...</title>
+</programme>
+<programme start="20261230140600 +0000" stop="20261230162100 +0000" channel="Superrix.vision">
+<title>Lost Souls: The Return</title>
+</programme>
+<programme start="20261230162100 +0000" stop="20261230180100 +0000" channel="Superrix.vision">
+<title>Killer Mom</title>
+</programme>
+<programme start="20261230180100 +0000" stop="20261230201000 +0000" channel="Superrix.vision">
+<title>Deadly Secrets: The Confession</title>
+</programme>
+<programme start="20261230201000 +0000" stop="20261230220600 +0000" channel="Superrix.vision">
+<title>Off The Menu</title>
+</programme>
+<programme start="20261230220600 +0000" stop="20261230235700 +0000" channel="Superrix.vision">
+<title>Poker Face</title>
+</programme>
+<programme start="20261230235700 +0000" stop="20261231014800 +0000" channel="Superrix.vision">
+<title>Little Joe</title>
+</programme>
+<programme start="20261231014800 +0000" stop="20261231033100 +0000" channel="Superrix.vision">
+<title>The Wedding In The Hamptons</title>
+</programme>
+<programme start="20261231033100 +0000" stop="20261231051000 +0000" channel="Superrix.vision">
+<title>It&#039;s A Disaster</title>
+</programme>
+<programme start="20261231051000 +0000" stop="20261231074500 +0000" channel="Superrix.vision">
+<title>Lost Souls: The Return</title>
+</programme>
+<programme start="20261231074500 +0000" stop="20261231094900 +0000" channel="Superrix.vision">
+<title>The Lost Girls</title>
+</programme>
+<programme start="20261231094900 +0000" stop="20261231114500 +0000" channel="Superrix.vision">
+<title>Deadly Secrets: The Confession</title>
+</programme>
+<programme start="20261231114500 +0000" stop="20261231134400 +0000" channel="Superrix.vision">
+<title>Silent Heart</title>
+</programme>
+<programme start="20261230011900 +0000" stop="20261230025400 +0000" channel="Cineedge.vision">
+<title>Disturbing The Peace</title>
+</programme>
+<programme start="20261230025400 +0000" stop="20261230044600 +0000" channel="Cineedge.vision">
+<title>Security</title>
+</programme>
+<programme start="20261230044600 +0000" stop="20261230063000 +0000" channel="Cineedge.vision">
+<title>The Channel</title>
+</programme>
+<programme start="20261230082000 +0000" stop="20261230102700 +0000" channel="Cineedge.vision">
+<title>Kickboxer Retaliation</title>
+</programme>
+<programme start="20261230120900 +0000" stop="20261230133100 +0000" channel="Cineedge.vision">
+<title>2012: Supernova</title>
+</programme>
+<programme start="20261230133100 +0000" stop="20261230152200 +0000" channel="Cineedge.vision">
+<title>Spooks: The Greater Good</title>
+</programme>
+<programme start="20261230172200 +0000" stop="20261230183500 +0000" channel="Cineedge.vision">
+<title>The Wide West</title>
+</programme>
+<programme start="20261230183500 +0000" stop="20261230202800 +0000" channel="Cineedge.vision">
+<title>The Silencing</title>
+</programme>
+<programme start="20261230202800 +0000" stop="20261230220500 +0000" channel="Cineedge.vision">
+<title>Renegades</title>
+</programme>
+<programme start="20261231000400 +0000" stop="20261231020500 +0000" channel="Cineedge.vision">
+<title>Pound Of Flesh</title>
+</programme>
+<programme start="20261231032700 +0000" stop="20261231044900 +0000" channel="Cineedge.vision">
+<title>The Rendezvous</title>
+</programme>
+<programme start="20261231044900 +0000" stop="20261231062500 +0000" channel="Cineedge.vision">
+<title>The Assault</title>
+</programme>
+<programme start="20261231082300 +0000" stop="20261231102700 +0000" channel="Cineedge.vision">
+<title>The Grey</title>
+</programme>
+<programme start="20261231102700 +0000" stop="20261231121600 +0000" channel="Cineedge.vision">
+<title>The Gardener</title>
+</programme>
+<programme start="20261229223500 +0000" stop="20261230001000 +0000" channel="Thrill.vision">
+<title>Waning moon</title>
+</programme>
+<programme start="20261230001000 +0000" stop="20261230014500 +0000" channel="Thrill.vision">
+<title>Jealousy</title>
+</programme>
+<programme start="20261230014500 +0000" stop="20261230032000 +0000" channel="Thrill.vision">
+<title>The Ice Cream Truck</title>
+</programme>
+<programme start="20261230032000 +0000" stop="20261230050000 +0000" channel="Thrill.vision">
+<title>Mid-Night Two</title>
+</programme>
+<programme start="20261230050000 +0000" stop="20261230063500 +0000" channel="Thrill.vision">
+<title>The Ghost Writer</title>
+</programme>
+<programme start="20261230063500 +0000" stop="20261230081000 +0000" channel="Thrill.vision">
+<title>Waning moon</title>
+</programme>
+<programme start="20261230081000 +0000" stop="20261230094500 +0000" channel="Thrill.vision">
+<title>Jealousy</title>
+</programme>
+<programme start="20261230094500 +0000" stop="20261230112000 +0000" channel="Thrill.vision">
+<title>The Ice Cream Truck</title>
+</programme>
+<programme start="20261230112000 +0000" stop="20261230130000 +0000" channel="Thrill.vision">
+<title>Mid-Night Two (Thrill)</title>
+</programme>
+<programme start="20261230130000 +0000" stop="20261230144000 +0000" channel="Thrill.vision">
+<title>Anak Perjanjian Syaitan</title>
+</programme>
+<programme start="20261230144000 +0000" stop="20261230162500 +0000" channel="Thrill.vision">
+<title>3 Demons</title>
+</programme>
+<programme start="20261230162500 +0000" stop="20261230180000 +0000" channel="Thrill.vision">
+<title>Fengmen Village Horror (Thrill)</title>
+</programme>
+<programme start="20261230180000 +0000" stop="20261230192500 +0000" channel="Thrill.vision">
+<title>Chop Chop</title>
+</programme>
+<programme start="20261230192500 +0000" stop="20261230210000 +0000" channel="Thrill.vision">
+<title>Mama Ghost</title>
+</programme>
+<programme start="20261230210000 +0000" stop="20261230224000 +0000" channel="Thrill.vision">
+<title>Anak Perjanjian Syaitan</title>
+</programme>
+<programme start="20261230224000 +0000" stop="20261231002500 +0000" channel="Thrill.vision">
+<title>3 Demons</title>
+</programme>
+<programme start="20261231002500 +0000" stop="20261231020000 +0000" channel="Thrill.vision">
+<title>Fengmen Village Horror</title>
+</programme>
+<programme start="20261231020000 +0000" stop="20261231032500 +0000" channel="Thrill.vision">
+<title>Chop Chop</title>
+</programme>
+<programme start="20261231032500 +0000" stop="20261231050000 +0000" channel="Thrill.vision">
+<title>Mama Ghost</title>
+</programme>
+<programme start="20261231050000 +0000" stop="20261231064000 +0000" channel="Thrill.vision">
+<title>Anak Perjanjian Syaitan</title>
+</programme>
+<programme start="20261231064000 +0000" stop="20261231082500 +0000" channel="Thrill.vision">
+<title>3 Demons</title>
+</programme>
+<programme start="20261231082500 +0000" stop="20261231100000 +0000" channel="Thrill.vision">
+<title>Fengmen Village Horror</title>
+</programme>
+<programme start="20261231100000 +0000" stop="20261231112500 +0000" channel="Thrill.vision">
+<title>Chop Chop</title>
+</programme>
+<programme start="20261231112500 +0000" stop="20261231130000 +0000" channel="Thrill.vision">
+<title>Mama Ghost</title>
+</programme>
+<programme start="20261229224500 +0000" stop="20261230010000 +0000" channel="Hits Movies.vision">
+<title>Freedom Writers</title>
+</programme>
+<programme start="20261230010000 +0000" stop="20261230030000 +0000" channel="Hits Movies.vision">
+<title>Xanadu</title>
+</programme>
+<programme start="20261230030000 +0000" stop="20261230050000 +0000" channel="Hits Movies.vision">
+<title>Rear Window</title>
+</programme>
+<programme start="20261230050000 +0000" stop="20261230071500 +0000" channel="Hits Movies.vision">
+<title>A Civil Action</title>
+</programme>
+<programme start="20261230071500 +0000" stop="20261230093000 +0000" channel="Hits Movies.vision">
+<title>Freedom Writers</title>
+</programme>
+<programme start="20261230093000 +0000" stop="20261230120000 +0000" channel="Hits Movies.vision">
+<title>It&#039;s A Wonderful Life</title>
+</programme>
+<programme start="20261230120000 +0000" stop="20261230140000 +0000" channel="Hits Movies.vision">
+<title>Hotel Transylvania</title>
+</programme>
+<programme start="20261230140000 +0000" stop="20261230160000 +0000" channel="Hits Movies.vision">
+<title>The Taking Of Pelham 123</title>
+</programme>
+<programme start="20261230160000 +0000" stop="20261230174500 +0000" channel="Hits Movies.vision">
+<title>Little Fockers</title>
+</programme>
+<programme start="20261230174500 +0000" stop="20261230201500 +0000" channel="Hits Movies.vision">
+<title>Coach Carter</title>
+</programme>
+<programme start="20261230201500 +0000" stop="20261230223000 +0000" channel="Hits Movies.vision">
+<title>Rear Window</title>
 </programme>
