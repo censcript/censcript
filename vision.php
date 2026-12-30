@@ -463,12 +463,6 @@
 <programme start="20261230143000 +0000" stop="20261230154500 +0000" channel="Trans 7.vision">
 <title>Lapor Pak!</title>
 </programme>
-<programme start="20261230154500 +0000" stop="20261230174500 +0000" channel="Trans 7.vision">
-<title>Sakaratul Maut</title>
-</programme>
-<programme start="20261230174500 +0000" stop="20261230190000 +0000" channel="Trans 7.vision">
-<title>Warkop: Setan Kredit</title>
-</programme>
 <programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="Trans 7.vision">
 <title>Best Fishing</title>
 </programme>
@@ -525,12 +519,6 @@
 </programme>
 <programme start="20261230121500 +0000" stop="20261230131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
-</programme>
-<programme start="20261230150000 +0000" stop="20261230170000 +0000" channel="ANTV.vision">
-<title>The Impossible</title>
-</programme>
-<programme start="20261230170000 +0000" stop="20261230183000 +0000" channel="ANTV.vision">
-<title>Sworn Brothers</title>
 </programme>
 <programme start="20261230183000 +0000" stop="20261230193000 +0000" channel="ANTV.vision">
 <title>Garis Tangan</title>
@@ -1126,9 +1114,6 @@
 <programme start="20261230155800 +0000" stop="20261230160700 +0000" channel="Originals.vision">
 <title>24 Hours With Burna Boy</title>
 </programme>
-<programme start="20261230160700 +0000" stop="20261230175100 +0000" channel="Originals.vision">
-<title>The Girl In The Park</title>
-</programme>
 <programme start="20261230175100 +0000" stop="20261230175900 +0000" channel="Originals.vision">
 <title>73 Questions With Daisy Ridley</title>
 </programme>
@@ -1224,12 +1209,6 @@
 </programme>
 <programme start="20261230110200 +0000" stop="20261230125500 +0000" channel="Buddy Star.vision">
 <title>Space Racers</title>
-</programme>
-<programme start="20261230143800 +0000" stop="20261230163400 +0000" channel="Buddy Star.vision">
-<title>Song Of The Sea (Buddy Star)</title>
-</programme>
-<programme start="20261230163400 +0000" stop="20261230182200 +0000" channel="Buddy Star.vision">
-<title>Northpole: Open For Christmas</title>
 </programme>
 <programme start="20261230182200 +0000" stop="20261230202600 +0000" channel="Buddy Star.vision">
 <title>Skellig: The Owl Man</title>
@@ -1497,4 +1476,25 @@
 </programme>
 <programme start="20261230201500 +0000" stop="20261230223000 +0000" channel="Hits Movies.vision">
 <title>Rear Window</title>
+</programme>
+<programme start="20261230223000 +0000" stop="20261231003000 +0000" channel="Hits Movies.vision">
+<title>Hotel Transylvania</title>
+</programme>
+<programme start="20261231003000 +0000" stop="20261231023000 +0000" channel="Hits Movies.vision">
+<title>The Taking Of Pelham 123</title>
+</programme>
+<programme start="20261231023000 +0000" stop="20261231044500 +0000" channel="Hits Movies.vision">
+<title>A Civil Action</title>
+</programme>
+<programme start="20261231044500 +0000" stop="20261231074500 +0000" channel="Hits Movies.vision">
+<title>The English Patient (Hits Movies)</title>
+</programme>
+<programme start="20261231074500 +0000" stop="20261231100000 +0000" channel="Hits Movies.vision">
+<title>Freedom Writers</title>
+</programme>
+<programme start="20261231100000 +0000" stop="20261231120000 +0000" channel="Hits Movies.vision">
+<title>Hotel Transylvania</title>
+</programme>
+<programme start="20261230081000 +0000" stop="20261230093500 +0000" channel="Celestial Movies.vision">
+<title>Hidden Heroine</title>
 </programme>

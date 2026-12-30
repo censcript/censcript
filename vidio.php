@@ -228,26 +228,30 @@
     <desc lang="id">Nadya (ANGGIKA BOLSTERLI), seorang dosen sukses, telah menikah dengan Pram (OMAR DANIEL). Setelah Pram kehilangan pekerjaan dan berkali-kali gagal membangun bisnis karena insiden kecelakaan di masa lalu, Nadya menjadi tulang punggung keluarga. Merasa rendah diri, Pram berubah menjadi suami toxic yang suka merendahkan, mengontrol, dan selalu cemburu dengan istrinya, apalagi ada Aris (RIONALDO STOCKHORST) mantan pacar Nadya yang juga menjadi dosen di kampus, semakin membuat Pram menjadi insecure sebagai suami Nadya. Namun semua berubah ketika Nadya membawa Citra (KEYSHA ANGELICA), mahasiswinya yang sedang mengalami kesulitan hidup untuk tinggal di kostan milik Pram dan Nadya. Pram yang merasa minder dengan istrinya ternyata menemukan kenyamanan yang ia dambakan ketika bersama Citra??? Saksikan keseruan ceritanya dalam SINETRON TERBARU KESETIAAN</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/KVTJ-RPVh_sMukzpFnuK0Rk8JEo=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/416099/f74fe5.jpg"/>
   </programme>
-  <programme channel="204" start="20261230154200 +0000" stop="20261230173800 +0000">
+  <programme channel="204" start="20261230154200 +0000" stop="20261230174400 +0000">
     <title lang="id">Film Layar Lebar Spesial Tahun Baru: Ambyar Mak Byar</title>
     <desc lang="id">Berlatar di Solo dengan nuansa bahasa Indonesia dan Jawa, Jeru berupaya membesarkan band Konco Seneng serta menjaga usaha batik keluarganya. Hubungannya dengan Bethariputri Keraton Kasunanan Surakartamemicu konflik keluarga, terutama penolakan pamannya, Argo, yang ikut mengancam masa depan band dan persahabatan di dalamnya. Dibintangi oleh Gilga Sahid sebagai Jeru, Happy Asmara sebagai Bethari, Evan Loss sebagai Rick, Anngie Williams sebagai Aruna, dll.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
-  <programme channel="204" start="20261230154200 +0000" stop="20261230173800 +0000">
+  <programme channel="204" start="20261230154200 +0000" stop="20261230174400 +0000">
     <title lang="id">Film Layar Lebar Spesial Tahun Baru: Ambyar Mak Byar</title>
     <desc lang="id">Berlatar di Solo dengan nuansa bahasa Indonesia dan Jawa, Jeru berupaya membesarkan band Konco Seneng serta menjaga usaha batik keluarganya. Hubungannya dengan Bethariputri Keraton Kasunanan Surakartamemicu konflik keluarga, terutama penolakan pamannya, Argo, yang ikut mengancam masa depan band dan persahabatan di dalamnya. Dibintangi oleh Gilga Sahid sebagai Jeru, Happy Asmara sebagai Bethari, Evan Loss sebagai Rick, Anngie Williams sebagai Aruna, dll.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
-  <programme channel="204" start="20261230173800 +0000" stop="20261230185400 +0000">
+  <programme channel="204" start="20261230174400 +0000" stop="20261230190100 +0000">
     <title lang="id">FTV Utama: Cinta Pada Pandangan Kedua</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
-  <programme channel="204" start="20261230185400 +0000" stop="20261230213000 +0000">
-    <title lang="id">Fulham Vs Arsenal - Premier League - Live</title>
+  <programme channel="204" start="20261230190100 +0000" stop="20261230192000 +0000">
+    <title lang="id">Fulham vs Arsenal : Premier League 2026/27 (Pre-match Studio)</title>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
-  <programme channel="204" start="20261230213000 +0000" stop="20261230220000 +0000">
+  <programme channel="204" start="20261230192000 +0000" stop="20261230212700 +0000">
+    <title lang="id">Fulham vs Arsenal : Premier League 2026/27</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
+  </programme>
+  <programme channel="204" start="20261230212700 +0000" stop="20261230220000 +0000">
     <title lang="id">Buser</title>
     <desc lang="id">Ceramah islami penuh makna. Tayang setiap Selasa - minggu, mulai pukul 04.00 WIB</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
@@ -655,27 +659,27 @@
     <desc lang="id">Mega Series Terbaru Raden Rakha Dan Basmalah Gralind Di Indosiar Merangkai Kisah Indah Tayang Setiap Hari, Mulai Senin, 14 Juli 2025 Pukul 17:00 Wib. Kisah Derita Mutiara Yang Mencari Orangtua Kandungnya Karena Sewaktu Bayi Ditukar Oleh Ibu Angkatnya. Nasib Membawa Dirinya Bertemu Dengan Keluarga Yang Tanpa Dia Ketahui Adalah Orangtua Kandungnya Dan Juga Bertemu Kenzo. Apakah Kenzo Dan Mutiara Akan Berjodoh? Dibintangi Raden Rakha, Basmalah Gralind, Panji Saputra, Tsania Marwa, Gita Sinaga, Vayala Maulidina, Washifa, Haura Lathifa, Dan Emiliano Cortizo. Saksikan Mega Series Terbaru Indosiar : Merangkai Kisah Indah, Tayang Setiap Hari, Mulai Senin, 14 Juli 2025 Pukul 17:00 WIB Hanya Di Indosiar.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/WIl2jiaTLEzHnNAo61AGzfdEXh8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/389747/fc3ce1.jpg"/>
   </programme>
-  <programme channel="205" start="20261230130000 +0000" stop="20261230170000 +0000">
+  <programme channel="205" start="20261230130000 +0000" stop="20261230171200 +0000">
     <title lang="id">D'Academy 8 : Best of Top 6 2.0 Show</title>
     <desc lang="id">D'Academy (Musim 8) adalah ajang pencarian bakat menyanyi dangdut musim ke delapan dari D'Academy yang ditayangkan di Indosiar. Acara ini di selenggarakan pada tahun 2026</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/uuMRP1B2FADWol8Lx2wuKxvZyoY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/408946/fbc57c.jpg"/>
   </programme>
-  <programme channel="205" start="20261230130000 +0000" stop="20261230170000 +0000">
+  <programme channel="205" start="20261230130000 +0000" stop="20261230171200 +0000">
     <title lang="id">D'Academy 8 : Best of Top 6 2.0 Show</title>
     <desc lang="id">D'Academy (Musim 8) adalah ajang pencarian bakat menyanyi dangdut musim ke delapan dari D'Academy yang ditayangkan di Indosiar. Acara ini di selenggarakan pada tahun 2026</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/uuMRP1B2FADWol8Lx2wuKxvZyoY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/408946/fbc57c.jpg"/>
   </programme>
-  <programme channel="205" start="20261230170000 +0000" stop="20261230191500 +0000">
+  <programme channel="205" start="20261230171200 +0000" stop="20261230183400 +0000">
     <title lang="id">Blockbuster Asia Spesial Tahun Baru : Rumble In The Bronx</title>
     <desc lang="id">Blockbuster Asia Spesial Tahun Baru</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/aL1mlBz64oaEq6fWJ3cOn-eyZ0s=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5514687/9f8a93.png"/>
   </programme>
-  <programme channel="205" start="20261230191500 +0000" stop="20261230203000 +0000">
+  <programme channel="205" start="20261230183400 +0000" stop="20261230200000 +0000">
     <title lang="id">Mega Film Asia: Ten Brothers</title>
     <desc lang="id">Mega Film Asia Adalah Program Yang Memutarkan Film-Film Asia Yang Ditayangkan Di Indosiar. Acara Ini Ditayangkan Perdana Pada Tahun 1996 Silam.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/A9RfqJWh70zWR7WLXckWjrioKbw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5514688/c118ea.png"/>
   </programme>
-  <programme channel="205" start="20261230203000 +0000" stop="20261230213000 +0000">
+  <programme channel="205" start="20261230200000 +0000" stop="20261230213000 +0000">
     <title lang="id">Mega Series Action Asia : Pendekar Hina Kelana: Pendekar Hina Kelana</title>
     <desc lang="id">Kisah Perjalanan Epik Seorang Murid Sekte Beladiri Yang Dipenuhi Tema Persahabatan, Cinta, Pengkhianatan Dan Perebutan Kekuasaan, Dalam Mengungkap Kitab Sakti Untuk Menjadi Seorang Pendekar Yang Tak Terkalahkan. Saksikan Mega Series Action Asia Terbaru: Pendekar Hina Kelana New Season, Mulai Sabtu 8 Juni 2024, Setiap Hari Pukul 21.00 WIB Hanya Di Indosiar.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/_w2RLCWqW_gCLhvOKOlY_pFKbDg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5514669/806a44.jpg"/>
@@ -1713,25 +1717,21 @@
     <title lang="id">Kuis Digoda (Digoyang Dangdut)</title>
     <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
-  <programme channel="733" start="20261230124500 +0000" stop="20261230141500 +0000">
-    <title lang="id">Ramenya Disini</title>
+  <programme channel="733" start="20261230124500 +0000" stop="20261230144500 +0000">
+    <title lang="id">Bioskop Trans TV : The Expendables 4</title>
     <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
-  <programme channel="733" start="20261230141500 +0000" stop="20261230161500 +0000">
-    <title lang="id">Bioskop Trans TV</title>
+  <programme channel="733" start="20261230144500 +0000" stop="20261230164500 +0000">
+    <title lang="id">Bioskop Trans TV : Chappie</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
-  <programme channel="733" start="20261230161500 +0000" stop="20261230181500 +0000">
-    <title lang="id">Bioskop Trans TV</title>
+  <programme channel="733" start="20261230164500 +0000" stop="20261230184500 +0000">
+    <title lang="id">Bioskop Trans TV : The Marksman</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
-  <programme channel="733" start="20261230161500 +0000" stop="20261230181500 +0000">
-    <title lang="id">Bioskop Trans TV</title>
+  <programme channel="733" start="20261230164500 +0000" stop="20261230184500 +0000">
+    <title lang="id">Bioskop Trans TV : The Marksman</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
-  </programme>
-  <programme channel="733" start="20261230181500 +0000" stop="20261230220000 +0000">
-    <title lang="id">CNN Indonesia Connected</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
   <programme channel="733" start="20261230220000 +0000" stop="20261230233000 +0000">
     <title lang="id">Islam Itu Indah</title>
@@ -1781,19 +1781,23 @@
     <title lang="id">Kuis Digoda (Digoyang Dangdut)</title>
     <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
-  <programme channel="733" start="20261231124500 +0000" stop="20261231144500 +0000">
-    <title lang="id">Bioskop Trans TV: The Beekeeper</title>
+  <programme channel="733" start="20261231124500 +0000" stop="20261231160000 +0000">
+    <title lang="id">Bioskop Trans TV Spesial Tahun Baru : The Beekeeper</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
   </programme>
-  <programme channel="733" start="20261231144500 +0000" stop="20261231164500 +0000">
-    <title lang="id">Bioskop Trans TV</title>
-    <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
-  </programme>
-  <programme channel="733" start="20261231164500 +0000" stop="20261231173000 +0000">
-    <title lang="id">Lacak Kriminal</title>
+  <programme channel="733" start="20261231160000 +0000" stop="20261231173000 +0000">
+    <title lang="id">Special Program : Saya, Kamu, Kita Semua Sambut Tahun Baru 2027 di Jakarta</title>
     <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
-  <programme channel="733" start="20261231164500 +0000" stop="20261231173000 +0000">
+  <programme channel="733" start="20261231160000 +0000" stop="20261231173000 +0000">
+    <title lang="id">Special Program : Saya, Kamu, Kita Semua Sambut Tahun Baru 2027 di Jakarta</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
+  </programme>
+  <programme channel="733" start="20261231173000 +0000" stop="20261231190000 +0000">
+    <title lang="id">Bioskop Trans TV : Hard Kill</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png"/>
+  </programme>
+  <programme channel="733" start="20261231190000 +0000" stop="20261231193000 +0000">
     <title lang="id">Lacak Kriminal</title>
     <icon src="https://thumbor.prod.vidiocdn.com/eDxnkfbC9tu2_nK1bM0d9sAA8pc=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/733/trans-tv-3836a5.jpg"/>
   </programme>
@@ -11219,7 +11223,7 @@
     <icon src="https://thumbor.prod.vidiocdn.com/IL9iR4zOR2RhBXo3fgRZEI0eA8k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9182/champions-tv-5-829fa0.png"/>
   </programme>
   <programme channel="9182" start="20261230170000 +0000" stop="20261230190000 +0000">
-    <title lang="id">Psg vs Paris Fc : Ligue 1 Prancis 2026/27</title>
+    <title lang="id">PSG vs Paris FC : Ligue 1 Prancis 2026/27</title>
     <desc lang="id">PSG vs PARIS FC</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/IL9iR4zOR2RhBXo3fgRZEI0eA8k=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9182/champions-tv-5-829fa0.png"/>
   </programme>
@@ -13776,11 +13780,11 @@
     <desc lang="id">EPS 19</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nlnibO0uAP7jbvzqilD2waGzXjs=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9183/champions-tv-6-646d1e.png"/>
   </programme>
-  <programme channel="9183" start="20261230193000 +0000" stop="20261230194000 +0000">
+  <programme channel="9183" start="20261230193000 +0000" stop="20261230194500 +0000">
     <title lang="id">Filler</title>
     <icon src="https://thumbor.prod.vidiocdn.com/nlnibO0uAP7jbvzqilD2waGzXjs=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9183/champions-tv-6-646d1e.png"/>
   </programme>
-  <programme channel="9183" start="20261230194000 +0000" stop="20261230221000 +0000">
+  <programme channel="9183" start="20261230194500 +0000" stop="20261230221000 +0000">
     <title lang="id">Aston Villa vs Liverpool : Premier League 2026/27</title>
     <desc lang="id">Aston Villa vs Liverpool</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nlnibO0uAP7jbvzqilD2waGzXjs=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9183/champions-tv-6-646d1e.png"/>
@@ -14306,8 +14310,18 @@
     <desc lang="id">Few players have possessed the vision, creativity and passing ability of Cesc Fabregas. From his emergence as a teenage sensation at Arsenal to winning two Premier League titles with Chelsea, Fabregas reflects on a remarkable career that saw him score 50 goals and 111 assists in 350 Premier League appearances, as he joins an exclusive group of footballing legends in the Premier League Hall of Fame.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
   </programme>
-  <programme channel="9353" start="20261230183000 +0000" stop="20261230230000 +0000">
+  <programme channel="9353" start="20261230183000 +0000" stop="20261230192600 +0000">
+    <title lang="id">Manchester United V Sunderland / Aston Villa V Liverpool (Goal Rush) : Premier League Live Preview</title>
+    <desc lang="id">The final Matchday of 2026 sees Manchester United against Sunderland headline a seven-game Goal Rush. The full 90 minutes at Old Trafford is followed by the second half of Aston Villa versus Liverpool.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
+  </programme>
+  <programme channel="9353" start="20261230192600 +0000" stop="20261230222000 +0000">
     <title lang="id">Manchester United V Sunderland / Aston Villa V Liverpool (Goal Rush) : Premier League LIVE</title>
+    <desc lang="id">The final Matchday of 2026 sees Manchester United against Sunderland headline a seven-game Goal Rush. The full 90 minutes at Old Trafford is followed by the second half of Aston Villa versus Liverpool.</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
+  </programme>
+  <programme channel="9353" start="20261230222000 +0000" stop="20261230230000 +0000">
+    <title lang="id">Manchester United V Sunderland / Aston Villa V Liverpool (Goal Rush) : Premier League Live Review</title>
     <desc lang="id">The final Matchday of 2026 sees Manchester United against Sunderland headline a seven-game Goal Rush. The full 90 minutes at Old Trafford is followed by the second half of Aston Villa versus Liverpool.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/kVQp-Ruzgrl_YjveAVjaxlZ-bLA=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/9353/premier-league-tv-28c9ae.jpg"/>
   </programme>
