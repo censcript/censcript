@@ -1884,7 +1884,7 @@
   </programme>
   <programme start="20261229230000 +0000" stop="20261229233000 +0000" channel="unknown.unifitv">
     <title lang="en">DIMENSI CERGAS</title>
-    <desc lang="en">DIMENSI CERGAS</desc>
+    <desc lang="en">Sebuah rancangan sukan dan kesihatan yang memaparkan perkongsian mengenai pelbagai rutin latihan kecergasan untuk diamalkan dalam kehidupan seharian</desc>
     <category lang="en">sports</category>
     <episode-num system="xmltv_ns">0.0.</episode-num>
     <episode-num system="onscreen">S1E1</episode-num>
@@ -12502,14 +12502,14 @@
   </programme>
   <programme start="20261229163300 +0000" stop="20261229170300 +0000" channel="aljazeera.unifitv">
     <title lang="en">The Bottom Line</title>
-    <desc lang="en">Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.</desc>
+    <desc lang="en">Estonian Foreign Minister Margus Tsahkna argues that the West needs 'to continue another year' of support for Ukraine 'and we'll see the results.'</desc>
     <category lang="en">News</category>
-    <episode-num system="xmltv_ns">0.51.</episode-num>
-    <episode-num system="onscreen">S1E52</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261229170300 +0000" stop="20261229173300 +0000" channel="aljazeera.unifitv">
-    <title lang="en">NEWS 30min: Lives in Focus</title>
-    <desc lang="en">A people-centred show amplifying human stories and voices, bringing attention to global events and underreported regions.</desc>
+    <title lang="en">News Live</title>
+    <desc lang="en">Up-to-date news and analysis from around the world.</desc>
     <category lang="en">News</category>
   </programme>
   <programme start="20261229173300 +0000" stop="20261229180300 +0000" channel="aljazeera.unifitv">
@@ -12598,7 +12598,7 @@
   </programme>
   <programme start="20261230043300 +0000" stop="20261230050300 +0000" channel="aljazeera.unifitv">
     <title lang="en">Al Jazeera Explains</title>
-    <desc lang="en">Al Jazeera Explains goes beyond the headlines to bring clarity, context and the bigger picture to the stories shaping the world today.</desc>
+    <desc lang="en">As wars, rivalries and shifting alliances test the global order, Al Jazeera explains what 2026 revealed about power and what could redefine it in 2027.</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.12.</episode-num>
     <episode-num system="onscreen">S1E13</episode-num>
@@ -12622,10 +12622,10 @@
   </programme>
   <programme start="20261230063300 +0000" stop="20261230070300 +0000" channel="aljazeera.unifitv">
     <title lang="en">The Bottom Line</title>
-    <desc lang="en">Weekly discussion show on U.S. politics and policies hosted by Steve Clemons.</desc>
+    <desc lang="en">Estonian Foreign Minister Margus Tsahkna argues that the West needs 'to continue another year' of support for Ukraine 'and we'll see the results.'</desc>
     <category lang="en">News</category>
-    <episode-num system="xmltv_ns">0.51.</episode-num>
-    <episode-num system="onscreen">S1E52</episode-num>
+    <episode-num system="xmltv_ns">0.0.</episode-num>
+    <episode-num system="onscreen">S1E1</episode-num>
   </programme>
   <programme start="20261230070300 +0000" stop="20261230080300 +0000" channel="aljazeera.unifitv">
     <title lang="en">Newshour</title>
@@ -12639,7 +12639,7 @@
   </programme>
   <programme start="20261230083300 +0000" stop="20261230090300 +0000" channel="aljazeera.unifitv">
     <title lang="en">The Listening Post</title>
-    <desc lang="en">What is being reported by world media and how? Richard Gizbert guides you through the global news maze.</desc>
+    <desc lang="en">Three news outlets - The Continent, Equator and The Kyiv Independent - speak about challenging mainstream thinking and offering audiences new perspectives.</desc>
     <category lang="en">News</category>
     <episode-num system="xmltv_ns">0.47.</episode-num>
     <episode-num system="onscreen">S1E48</episode-num>

@@ -406,87 +406,6 @@
 <programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="SindoNews.vision">
 <title>SINDO Files</title>
 </programme>
-<programme start="20261229233000 +0000" stop="20261230003000 +0000" channel="Trans TV.vision">
-<title>Insert Pagi (L)</title>
-</programme>
-<programme start="20261230003000 +0000" stop="20261230013000 +0000" channel="Trans TV.vision">
-<title>CNN Indonesia Good Morning</title>
-</programme>
-<programme start="20261230013000 +0000" stop="20261230033000 +0000" channel="Trans TV.vision">
-<title>Pagi-Pagi Ambyar</title>
-</programme>
-<programme start="20261230033000 +0000" stop="20261230053000 +0000" channel="Trans TV.vision">
-<title>Insert Siang</title>
-</programme>
-<programme start="20261230053000 +0000" stop="20261230070000 +0000" channel="Trans TV.vision">
-<title>Brownis (Obrolan Manis)</title>
-</programme>
-<programme start="20261230070000 +0000" stop="20261230080000 +0000" channel="Trans TV.vision">
-<title>Rumpi: No Secret</title>
-</programme>
-<programme start="20261230080000 +0000" stop="20261230090000 +0000" channel="Trans TV.vision">
-<title>Insert Today</title>
-</programme>
-<programme start="20261230090000 +0000" stop="20261230093000 +0000" channel="Trans TV.vision">
-<title>CNN Indonesia News Update</title>
-</programme>
-<programme start="20261230093000 +0000" stop="20261230103000 +0000" channel="Trans TV.vision">
-<title>Insert Story</title>
-</programme>
-<programme start="20261230103000 +0000" stop="20261230114500 +0000" channel="Trans TV.vision">
-<title>Bikin Laper</title>
-</programme>
-<programme start="20261230114500 +0000" stop="20261230124500 +0000" channel="Trans TV.vision">
-<title>Kuis Digoda (Digoyang Dangdut)</title>
-</programme>
-<programme start="20261230124500 +0000" stop="20261230141500 +0000" channel="Trans TV.vision">
-<title>Ramenya Disini</title>
-</programme>
-<programme start="20261230141500 +0000" stop="20261230161500 +0000" channel="Trans TV.vision">
-<title>Bioskop Trans TV</title>
-</programme>
-<programme start="20261230161500 +0000" stop="20261230181500 +0000" channel="Trans TV.vision">
-<title>Bioskop Trans TV</title>
-</programme>
-<programme start="20261230181500 +0000" stop="20261230220000 +0000" channel="Trans TV.vision">
-<title>Pilihan Indonesia: Debat Capres</title>
-</programme>
-<programme start="20261230220000 +0000" stop="20261230233000 +0000" channel="Trans TV.vision">
-<title>Islam Itu Indah</title>
-</programme>
-<programme start="20261230233000 +0000" stop="20261231003000 +0000" channel="Trans TV.vision">
-<title>Insert Pagi (L)</title>
-</programme>
-<programme start="20261231003000 +0000" stop="20261231013000 +0000" channel="Trans TV.vision">
-<title>CNN Indonesia Good Morning</title>
-</programme>
-<programme start="20261231013000 +0000" stop="20261231033000 +0000" channel="Trans TV.vision">
-<title>Pagi-Pagi Ambyar</title>
-</programme>
-<programme start="20261231033000 +0000" stop="20261231053000 +0000" channel="Trans TV.vision">
-<title>Insert Siang</title>
-</programme>
-<programme start="20261231053000 +0000" stop="20261231070000 +0000" channel="Trans TV.vision">
-<title>Brownis (Obrolan Manis)</title>
-</programme>
-<programme start="20261231070000 +0000" stop="20261231080000 +0000" channel="Trans TV.vision">
-<title>Rumpi: No Secret</title>
-</programme>
-<programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="Trans TV.vision">
-<title>Insert Today</title>
-</programme>
-<programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="Trans TV.vision">
-<title>CNN Indonesia News Update</title>
-</programme>
-<programme start="20261231093000 +0000" stop="20261231103000 +0000" channel="Trans TV.vision">
-<title>Insert Story</title>
-</programme>
-<programme start="20261231103000 +0000" stop="20261231114500 +0000" channel="Trans TV.vision">
-<title>Bikin Laper</title>
-</programme>
-<programme start="20261231114500 +0000" stop="20261231124500 +0000" channel="Trans TV.vision">
-<title>Kuis Digoda (Digoyang Dangdut)</title>
-</programme>
 <programme start="20261229233000 +0000" stop="20261230003000 +0000" channel="Trans 7.vision">
 <title>Spotlite</title>
 </programme>
@@ -596,7 +515,7 @@
 <title>Radha Mohan</title>
 </programme>
 <programme start="20261230023000 +0000" stop="20261230060000 +0000" channel="ANTV.vision">
-<title>Mega Bollywood</title>
+<title>Mannat</title>
 </programme>
 <programme start="20261230060000 +0000" stop="20261230070000 +0000" channel="ANTV.vision">
 <title>Mannat</title>
@@ -604,11 +523,8 @@
 <programme start="20261230070000 +0000" stop="20261230083000 +0000" channel="ANTV.vision">
 <title>Jhanak</title>
 </programme>
-<programme start="20261230083000 +0000" stop="20261230101500 +0000" channel="ANTV.vision">
-<title>Sayali</title>
-</programme>
-<programme start="20261230101500 +0000" stop="20261230121500 +0000" channel="ANTV.vision">
-<title>Malin Kundang</title>
+<programme start="20261230083000 +0000" stop="20261230121500 +0000" channel="ANTV.vision">
+<title>Chori Chori Chupke Chupke</title>
 </programme>
 <programme start="20261230121500 +0000" stop="20261230131500 +0000" channel="ANTV.vision">
 <title>Pursuit Of Jade</title>
@@ -940,351 +856,6 @@
 <programme start="20261231103000 +0000" stop="20261231120000 +0000" channel="Kompas TV.vision">
 <title>Kompas TV</title>
 </programme>
-<programme start="20261230000000 +0000" stop="20261230000500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230000500 +0000" stop="20261230003000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230003000 +0000" stop="20261230010000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230010000 +0000" stop="20261230010500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230010500 +0000" stop="20261230013000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230013000 +0000" stop="20261230015500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230015500 +0000" stop="20261230020000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230020000 +0000" stop="20261230020500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230020500 +0000" stop="20261230023000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230023000 +0000" stop="20261230030000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230030000 +0000" stop="20261230030500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230030500 +0000" stop="20261230033000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230033000 +0000" stop="20261230040000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230040000 +0000" stop="20261230040500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230040500 +0000" stop="20261230043000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230043000 +0000" stop="20261230050000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230050000 +0000" stop="20261230053000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230053000 +0000" stop="20261230055500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230055500 +0000" stop="20261230060000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230060000 +0000" stop="20261230062500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230062500 +0000" stop="20261230063000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230063000 +0000" stop="20261230065500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230065500 +0000" stop="20261230070000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230070000 +0000" stop="20261230070500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230070500 +0000" stop="20261230072500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230072500 +0000" stop="20261230073000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230073000 +0000" stop="20261230075500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230075500 +0000" stop="20261230080000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230080000 +0000" stop="20261230080500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230080500 +0000" stop="20261230082500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230082500 +0000" stop="20261230083000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230083000 +0000" stop="20261230090000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230090000 +0000" stop="20261230090500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230090500 +0000" stop="20261230093000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230093000 +0000" stop="20261230100000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230100000 +0000" stop="20261230103000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230103000 +0000" stop="20261230110000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230110000 +0000" stop="20261230113000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230113000 +0000" stop="20261230120000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230120000 +0000" stop="20261230120500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230120500 +0000" stop="20261230123000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230123000 +0000" stop="20261230124500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230124500 +0000" stop="20261230130000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230130000 +0000" stop="20261230130500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230130500 +0000" stop="20261230133000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230133000 +0000" stop="20261230140000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230140000 +0000" stop="20261230140500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230140500 +0000" stop="20261230150000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230150000 +0000" stop="20261230150500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230150500 +0000" stop="20261230153000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230160000 +0000" stop="20261230160500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230160500 +0000" stop="20261230163000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230163000 +0000" stop="20261230170000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230170000 +0000" stop="20261230170500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230170500 +0000" stop="20261230173000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230173000 +0000" stop="20261230180000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230180000 +0000" stop="20261230180500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230180500 +0000" stop="20261230183000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230183000 +0000" stop="20261230184500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230184500 +0000" stop="20261230190000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230190000 +0000" stop="20261230190500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230190500 +0000" stop="20261230193000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230200000 +0000" stop="20261230200500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230200500 +0000" stop="20261230203000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230210000 +0000" stop="20261230210500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230210500 +0000" stop="20261230213000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230213000 +0000" stop="20261230220000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230220000 +0000" stop="20261230220500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230220500 +0000" stop="20261230223000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230223000 +0000" stop="20261230230000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230230000 +0000" stop="20261230230500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230230500 +0000" stop="20261230233000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261230233000 +0000" stop="20261231000000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231000000 +0000" stop="20261231000500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231000500 +0000" stop="20261231003000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231003000 +0000" stop="20261231010000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231010000 +0000" stop="20261231010500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231010500 +0000" stop="20261231013000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231013000 +0000" stop="20261231015500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231015500 +0000" stop="20261231020000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231020000 +0000" stop="20261231020500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231020500 +0000" stop="20261231023000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231023000 +0000" stop="20261231030000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231030000 +0000" stop="20261231030500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231030500 +0000" stop="20261231033000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231033000 +0000" stop="20261231040000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231040000 +0000" stop="20261231040500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231040500 +0000" stop="20261231043000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231050000 +0000" stop="20261231053000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231053000 +0000" stop="20261231055500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231055500 +0000" stop="20261231060000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231060000 +0000" stop="20261231062500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231062500 +0000" stop="20261231063000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231063000 +0000" stop="20261231065500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231065500 +0000" stop="20261231070000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231070000 +0000" stop="20261231070500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231070500 +0000" stop="20261231072500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231072500 +0000" stop="20261231073000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231073000 +0000" stop="20261231075500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231075500 +0000" stop="20261231080000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231080000 +0000" stop="20261231080500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231080500 +0000" stop="20261231082500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231082500 +0000" stop="20261231083000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231090000 +0000" stop="20261231090500 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231090500 +0000" stop="20261231093000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231100000 +0000" stop="20261231103000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231103000 +0000" stop="20261231110000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231110000 +0000" stop="20261231113000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
-<programme start="20261231113000 +0000" stop="20261231120000 +0000" channel="Metro TV.vision">
-<title>Metro TV</title>
-</programme>
 <programme start="20261229230300 +0000" stop="20261230003000 +0000" channel="BTV.vision">
 <title>Jalan Dakwah</title>
 </programme>
@@ -1497,4 +1068,433 @@
 </programme>
 <programme start="20261230180000 +0000" stop="20261230183000 +0000" channel="TVRI.vision">
 <title>TVRI</title>
+</programme>
+<programme start="20261230183000 +0000" stop="20261230203000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261230210000 +0000" stop="20261230213000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261230213000 +0000" stop="20261230230000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231010000 +0000" stop="20261231013000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231013000 +0000" stop="20261231020000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231020000 +0000" stop="20261231020300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231020300 +0000" stop="20261231023000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231023000 +0000" stop="20261231030000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231030000 +0000" stop="20261231030300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231030300 +0000" stop="20261231033000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231033000 +0000" stop="20261231040000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231040000 +0000" stop="20261231040300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231040300 +0000" stop="20261231043000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231043000 +0000" stop="20261231050000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231050000 +0000" stop="20261231060000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231060000 +0000" stop="20261231070000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231090000 +0000" stop="20261231090300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231090300 +0000" stop="20261231093000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231100000 +0000" stop="20261231100300 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231100300 +0000" stop="20261231103000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231103000 +0000" stop="20261231110000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="TVRI.vision">
+<title>TVRI</title>
+</programme>
+<programme start="20261229235000 +0000" stop="20261230010500 +0000" channel="MDTV.vision">
+<title>Keajaiban Dunia</title>
+</programme>
+<programme start="20261230010500 +0000" stop="20261230015500 +0000" channel="MDTV.vision">
+<title>Fakta 62</title>
+</programme>
+<programme start="20261230015500 +0000" stop="20261230025500 +0000" channel="MDTV.vision">
+<title>Sensasihot</title>
+</programme>
+<programme start="20261230025500 +0000" stop="20261230043000 +0000" channel="MDTV.vision">
+<title>Kuliner Viral</title>
+</programme>
+<programme start="20261230043000 +0000" stop="20261230063000 +0000" channel="MDTV.vision">
+<title>Makan Enak</title>
+</programme>
+<programme start="20261230063000 +0000" stop="20261230082500 +0000" channel="MDTV.vision">
+<title>Laper Mata</title>
+</programme>
+<programme start="20261230082500 +0000" stop="20261230093000 +0000" channel="MDTV.vision">
+<title>Masak Gesss!!!</title>
+</programme>
+<programme start="20261230093000 +0000" stop="20261230110000 +0000" channel="MDTV.vision">
+<title>BTS Love Yourself In Seoul</title>
+</programme>
+<programme start="20261230110000 +0000" stop="20261230120500 +0000" channel="MDTV.vision">
+<title>Antara Cinta &amp; Dusta</title>
+</programme>
+<programme start="20261230120500 +0000" stop="20261230130000 +0000" channel="MDTV.vision">
+<title>Dendam Terindah</title>
+</programme>
+<programme start="20261230130000 +0000" stop="20261230135500 +0000" channel="MDTV.vision">
+<title>La Tahzan The Series</title>
+</programme>
+<programme start="20261230135500 +0000" stop="20261230150500 +0000" channel="MDTV.vision">
+<title>AADD: Ada Apa Dengan Dunia</title>
+</programme>
+<programme start="20261230150500 +0000" stop="20261230161500 +0000" channel="MDTV.vision">
+<title>Jatanras</title>
+</programme>
+<programme start="20261230161500 +0000" stop="20261230170500 +0000" channel="MDTV.vision">
+<title>Customs Protection</title>
+</programme>
+<programme start="20261230170500 +0000" stop="20261230181000 +0000" channel="MDTV.vision">
+<title>86</title>
+</programme>
+<programme start="20261230181000 +0000" stop="20261230190000 +0000" channel="MDTV.vision">
+<title>Inilah Kisahnya</title>
+</programme>
+<programme start="20261230190000 +0000" stop="20261230200000 +0000" channel="MDTV.vision">
+<title>Di Balik Mitos</title>
+</programme>
+<programme start="20261230200000 +0000" stop="20261230221000 +0000" channel="MDTV.vision">
+<title>Top Spot</title>
+</programme>
+<programme start="20261230221000 +0000" stop="20261230230000 +0000" channel="MDTV.vision">
+<title>Resep Chef Devina</title>
+</programme>
+<programme start="20261230230000 +0000" stop="20261230235000 +0000" channel="MDTV.vision">
+<title>Menjemput Berkah</title>
+</programme>
+<programme start="20261230235000 +0000" stop="20261231010500 +0000" channel="MDTV.vision">
+<title>AADD: Ada Apa Dengan Dunia</title>
+</programme>
+<programme start="20261231010500 +0000" stop="20261231015500 +0000" channel="MDTV.vision">
+<title>Fakta 62</title>
+</programme>
+<programme start="20261231015500 +0000" stop="20261231025500 +0000" channel="MDTV.vision">
+<title>Sensasihot</title>
+</programme>
+<programme start="20261231025500 +0000" stop="20261231043000 +0000" channel="MDTV.vision">
+<title>Kuliner Viral</title>
+</programme>
+<programme start="20261231043000 +0000" stop="20261231063000 +0000" channel="MDTV.vision">
+<title>Makan Enak</title>
+</programme>
+<programme start="20261231063000 +0000" stop="20261231082500 +0000" channel="MDTV.vision">
+<title>Laper Mata</title>
+</programme>
+<programme start="20261231082500 +0000" stop="20261231093000 +0000" channel="MDTV.vision">
+<title>Masak Gesss!!!</title>
+</programme>
+<programme start="20261231093000 +0000" stop="20261231110000 +0000" channel="MDTV.vision">
+<title>BTS Love Yourself In Seoul</title>
+</programme>
+<programme start="20261231110000 +0000" stop="20261231120500 +0000" channel="MDTV.vision">
+<title>Antara Cinta &amp; Dusta</title>
+</programme>
+<programme start="20261229230200 +0000" stop="20261230012900 +0000" channel="Originals.vision">
+<title>Legendary Voyages</title>
+</programme>
+<programme start="20261230012900 +0000" stop="20261230013800 +0000" channel="Originals.vision">
+<title>73 Questions With Emily Blunt</title>
+</programme>
+<programme start="20261230013800 +0000" stop="20261230014300 +0000" channel="Originals.vision">
+<title>24 Hours With Cole Sprouse</title>
+</programme>
+<programme start="20261230014300 +0000" stop="20261230031200 +0000" channel="Originals.vision">
+<title>Double Identity</title>
+</programme>
+<programme start="20261230031200 +0000" stop="20261230032000 +0000" channel="Originals.vision">
+<title>73 Questions With Hailey Bieber</title>
+</programme>
+<programme start="20261230032000 +0000" stop="20261230032700 +0000" channel="Originals.vision">
+<title>73 Questions With G. Rodriguez</title>
+</programme>
+<programme start="20261230032700 +0000" stop="20261230050800 +0000" channel="Originals.vision">
+<title>Nightmare Alley: Possession</title>
+</programme>
+<programme start="20261230050800 +0000" stop="20261230051900 +0000" channel="Originals.vision">
+<title>7 Riverdale Fans Explain Why...</title>
+</programme>
+<programme start="20261230051900 +0000" stop="20261230052300 +0000" channel="Originals.vision">
+<title>4 Celebrities: Serial Cheaters</title>
+</programme>
+<programme start="20261230052300 +0000" stop="20261230070800 +0000" channel="Originals.vision">
+<title>Forever Strong</title>
+</programme>
+<programme start="20261230070800 +0000" stop="20261230071600 +0000" channel="Originals.vision">
+<title>73 Questions With Hailey Bieber</title>
+</programme>
+<programme start="20261230071600 +0000" stop="20261230072500 +0000" channel="Originals.vision">
+<title>73 Questions With Emily Blunt</title>
+</programme>
+<programme start="20261230072500 +0000" stop="20261230084900 +0000" channel="Originals.vision">
+<title>Wedding Planner Mystery</title>
+</programme>
+<programme start="20261230084900 +0000" stop="20261230085300 +0000" channel="Originals.vision">
+<title>4 Celebrities: Serial Cheaters</title>
+</programme>
+<programme start="20261230085300 +0000" stop="20261230085900 +0000" channel="Originals.vision">
+<title>73 Questions With D. Radcliffe</title>
+</programme>
+<programme start="20261230085900 +0000" stop="20261230102800 +0000" channel="Originals.vision">
+<title>Killing Season</title>
+</programme>
+<programme start="20261230102800 +0000" stop="20261230103600 +0000" channel="Originals.vision">
+<title>73 Questions With G. Rodriguez</title>
+</programme>
+<programme start="20261230103600 +0000" stop="20261230104400 +0000" channel="Originals.vision">
+<title>73 Questions With Hailey Bieber</title>
+</programme>
+<programme start="20261230104400 +0000" stop="20261230121100 +0000" channel="Originals.vision">
+<title>Daughter For Sale</title>
+</programme>
+<programme start="20261230121100 +0000" stop="20261230121700 +0000" channel="Originals.vision">
+<title>73 Questions With D. Radcliffe</title>
+</programme>
+<programme start="20261230121700 +0000" stop="20261230122900 +0000" channel="Originals.vision">
+<title>73 Questions With Daisy Ridley</title>
+</programme>
+<programme start="20261230122900 +0000" stop="20261230123900 +0000" channel="Originals.vision">
+<title>24 Hours With Ellie Goulding</title>
+</programme>
+<programme start="20261230123900 +0000" stop="20261230124900 +0000" channel="Originals.vision">
+<title>24 Hours With Ellie Goulding</title>
+</programme>
+<programme start="20261230124900 +0000" stop="20261230141700 +0000" channel="Originals.vision">
+<title>I Dream Too Much</title>
+</programme>
+<programme start="20261230141700 +0000" stop="20261230155000 +0000" channel="Originals.vision">
+<title>Legendary Voyages</title>
+</programme>
+<programme start="20261230155000 +0000" stop="20261230155800 +0000" channel="Originals.vision">
+<title>73 Questions With G. Rodriguez</title>
+</programme>
+<programme start="20261230155800 +0000" stop="20261230160700 +0000" channel="Originals.vision">
+<title>24 Hours With Burna Boy</title>
+</programme>
+<programme start="20261230160700 +0000" stop="20261230175100 +0000" channel="Originals.vision">
+<title>The Girl In The Park</title>
+</programme>
+<programme start="20261230175100 +0000" stop="20261230175900 +0000" channel="Originals.vision">
+<title>73 Questions With Daisy Ridley</title>
+</programme>
+<programme start="20261230175900 +0000" stop="20261230181100 +0000" channel="Originals.vision">
+<title>7 Riverdale Fans Explain Why...</title>
+</programme>
+<programme start="20261230181100 +0000" stop="20261230200600 +0000" channel="Originals.vision">
+<title>Nightmare Alley: Possession</title>
+</programme>
+<programme start="20261230200600 +0000" stop="20261230201200 +0000" channel="Originals.vision">
+<title>24 Hours With Megan Thee...</title>
+</programme>
+<programme start="20261230201200 +0000" stop="20261230201700 +0000" channel="Originals.vision">
+<title>24 Hours With Megan Thee...</title>
+</programme>
+<programme start="20261230201700 +0000" stop="20261230214600 +0000" channel="Originals.vision">
+<title>Stonehenge Apocalypse</title>
+</programme>
+<programme start="20261230214600 +0000" stop="20261230215400 +0000" channel="Originals.vision">
+<title>73 Questions With Emily Blunt</title>
+</programme>
+<programme start="20261230215400 +0000" stop="20261230220200 +0000" channel="Originals.vision">
+<title>73 Questions With G. Rodriguez</title>
+</programme>
+<programme start="20261230220200 +0000" stop="20261230233500 +0000" channel="Originals.vision">
+<title>Mike Says Goodbye</title>
+</programme>
+<programme start="20261230233500 +0000" stop="20261230234200 +0000" channel="Originals.vision">
+<title>73 Questions With G. Rodriguez</title>
+</programme>
+<programme start="20261230234700 +0000" stop="20261231011800 +0000" channel="Originals.vision">
+<title>Boiling Point</title>
+</programme>
+<programme start="20261231011800 +0000" stop="20261231013000 +0000" channel="Originals.vision">
+<title>73 Questions With Gal Gadot</title>
+</programme>
+<programme start="20261231013000 +0000" stop="20261231013700 +0000" channel="Originals.vision">
+<title>73 Questions With D. Radcliffe</title>
+</programme>
+<programme start="20261231013700 +0000" stop="20261231033100 +0000" channel="Originals.vision">
+<title>Logan Lucky</title>
+</programme>
+<programme start="20261231033100 +0000" stop="20261231033900 +0000" channel="Originals.vision">
+<title>73 Questions With Hailey Bieber</title>
+</programme>
+<programme start="20261231033900 +0000" stop="20261231035200 +0000" channel="Originals.vision">
+<title>24 Hours With Sofia Carson</title>
+</programme>
+<programme start="20261231035200 +0000" stop="20261231035600 +0000" channel="Originals.vision">
+<title>24 Hours With Katy Perry</title>
+</programme>
+<programme start="20261231035600 +0000" stop="20261231040400 +0000" channel="Originals.vision">
+<title>73 Questions With D. Zoolander</title>
+</programme>
+<programme start="20261231040400 +0000" stop="20261231053100 +0000" channel="Originals.vision">
+<title>Runt</title>
+</programme>
+<programme start="20261231053100 +0000" stop="20261231065100 +0000" channel="Originals.vision">
+<title>Legendary Voyages</title>
+</programme>
+<programme start="20261231065100 +0000" stop="20261231070200 +0000" channel="Originals.vision">
+<title>7 Riverdale Fans Explain Why...</title>
+</programme>
+<programme start="20261231070200 +0000" stop="20261231070900 +0000" channel="Originals.vision">
+<title>4 Celebrities: Serial Cheaters</title>
+</programme>
+<programme start="20261231070900 +0000" stop="20261231082900 +0000" channel="Originals.vision">
+<title>Last Journey Of Paul W.R.</title>
+</programme>
+<programme start="20261231082900 +0000" stop="20261231083300 +0000" channel="Originals.vision">
+<title>4 Celebrities: Serial Cheaters</title>
+</programme>
+<programme start="20261231083300 +0000" stop="20261231084200 +0000" channel="Originals.vision">
+<title>73 Questions With Emily Blunt</title>
+</programme>
+<programme start="20261231084200 +0000" stop="20261231100500 +0000" channel="Originals.vision">
+<title>Nightmare Alley: Possession</title>
+</programme>
+<programme start="20261231100500 +0000" stop="20261231101500 +0000" channel="Originals.vision">
+<title>24 Hours With Ellie Goulding</title>
+</programme>
+<programme start="20261231102200 +0000" stop="20261231115200 +0000" channel="Originals.vision">
+<title>Almighty Thor</title>
+</programme>
+<programme start="20261231115200 +0000" stop="20261231120100 +0000" channel="Originals.vision">
+<title>73 Questions With Emma Stone</title>
+</programme>
+<programme start="20261230070300 +0000" stop="20261230091700 +0000" channel="Buddy Star.vision">
+<title>House Of Wonder</title>
+</programme>
+<programme start="20261230091700 +0000" stop="20261230110200 +0000" channel="Buddy Star.vision">
+<title>Ribbit (Buddy Star)</title>
+</programme>
+<programme start="20261230110200 +0000" stop="20261230125500 +0000" channel="Buddy Star.vision">
+<title>Space Racers</title>
+</programme>
+<programme start="20261230125500 +0000" stop="20261230143800 +0000" channel="Buddy Star.vision">
+<title>Meet The Santas (Buddy Star)</title>
+</programme>
+<programme start="20261230143800 +0000" stop="20261230163400 +0000" channel="Buddy Star.vision">
+<title>Song Of The Sea (Buddy Star)</title>
+</programme>
+<programme start="20261230163400 +0000" stop="20261230182200 +0000" channel="Buddy Star.vision">
+<title>Northpole: Open For Christmas</title>
+</programme>
+<programme start="20261230182200 +0000" stop="20261230202600 +0000" channel="Buddy Star.vision">
+<title>Skellig: The Owl Man</title>
+</programme>
+<programme start="20261230202600 +0000" stop="20261230220600 +0000" channel="Buddy Star.vision">
+<title>Against The Wild 2: Serengeti</title>
+</programme>
+<programme start="20261230220600 +0000" stop="20261230235000 +0000" channel="Buddy Star.vision">
+<title>Future TX</title>
+</programme>
+<programme start="20261230235000 +0000" stop="20261231014100 +0000" channel="Buddy Star.vision">
+<title>House Of Wonder</title>
+</programme>
+<programme start="20261231014100 +0000" stop="20261231031700 +0000" channel="Buddy Star.vision">
+<title>The Christmas Project Reunion</title>
+</programme>
+<programme start="20261231031700 +0000" stop="20261231050600 +0000" channel="Buddy Star.vision">
+<title>Space Racers</title>
+</programme>
+<programme start="20261231050600 +0000" stop="20261231071200 +0000" channel="Buddy Star.vision">
+<title>Skellig: The Owl Man</title>
+</programme>
+<programme start="20261231071200 +0000" stop="20261231085800 +0000" channel="Buddy Star.vision">
+<title>The Terrible Adventure (Buddy Star)</title>
+</programme>
+<programme start="20261231085800 +0000" stop="20261231104600 +0000" channel="Buddy Star.vision">
+<title>Karla &amp; Katrine (Buddy Star)</title>
+</programme>
+<programme start="20261231104600 +0000" stop="20261231121800 +0000" channel="Buddy Star.vision">
+<title>A Family Matters Christmas</title>
+</programme>
+<programme start="20261229232900 +0000" stop="20261230012200 +0000" channel="Uniques.vision">
+<title>Hunt To Kill</title>
+</programme>
+<programme start="20261230012200 +0000" stop="20261230030500 +0000" channel="Uniques.vision">
+<title>Iron Fist: Rebellion</title>
+</programme>
+<programme start="20261230030500 +0000" stop="20261230043500 +0000" channel="Uniques.vision">
+<title>Carter And June</title>
+</programme>
+<programme start="20261230043500 +0000" stop="20261230061500 +0000" channel="Uniques.vision">
+<title>Coyote Lake</title>
+</programme>
+<programme start="20261230061500 +0000" stop="20261230081400 +0000" channel="Uniques.vision">
+<title>Sinister Tales: The Haunting</title>
+</programme>
+<programme start="20261230081400 +0000" stop="20261230095400 +0000" channel="Uniques.vision">
+<title>Emu Runner</title>
+</programme>
+<programme start="20261230095400 +0000" stop="20261230113100 +0000" channel="Uniques.vision">
+<title>Laugh Riot: The Misadventure</title>
+</programme>
+<programme start="20261230113100 +0000" stop="20261230131200 +0000" channel="Uniques.vision">
+<title>Starving In Suburbia</title>
+</programme>
+<programme start="20261230131200 +0000" stop="20261230151500 +0000" channel="Uniques.vision">
+<title>Piazza Fontana: Conspiracy</title>
+</programme>
+<programme start="20261230151500 +0000" stop="20261230165800 +0000" channel="Uniques.vision">
+<title>Iron Fist: Rebellion</title>
+</programme>
+<programme start="20261230165800 +0000" stop="20261230181900 +0000" channel="Uniques.vision">
+<title>Girl Missing</title>
+</programme>
+<programme start="20261230181900 +0000" stop="20261230192900 +0000" channel="Uniques.vision">
+<title>Beyond The Line</title>
+</programme>
+<programme start="20261230192900 +0000" stop="20261230211200 +0000" channel="Uniques.vision">
+<title>Sinister Tales: The Haunting</title>
+</programme>
+<programme start="20261230211200 +0000" stop="20261230223600 +0000" channel="Uniques.vision">
+<title>Learning To Love</title>
 </programme>

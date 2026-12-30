@@ -8758,11 +8758,8 @@
 <programme start="20261229192000 +0000" stop="20261229210000 +0000" channel="Thrill.mncvision">
     <title>Mid-Night Two</title>
 </programme>
-<programme start="20261229210000 +0000" stop="20261229223500 +0000" channel="Thrill.mncvision">
+<programme start="20261229210000 +0000" stop="20261230001000 +0000" channel="Thrill.mncvision">
     <title>The Ghost Writer</title>
-</programme>
-<programme start="20261229223500 +0000" stop="20261230001000 +0000" channel="Thrill.mncvision">
-    <title>Waning Moon</title>
 </programme>
 <programme start="20261230001000 +0000" stop="20261230014500 +0000" channel="Thrill.mncvision">
     <title>Jealousy</title>
@@ -8773,11 +8770,8 @@
 <programme start="20261230032000 +0000" stop="20261230050000 +0000" channel="Thrill.mncvision">
     <title>Mid-Night Two</title>
 </programme>
-<programme start="20261230050000 +0000" stop="20261230063500 +0000" channel="Thrill.mncvision">
+<programme start="20261230050000 +0000" stop="20261230081000 +0000" channel="Thrill.mncvision">
     <title>The Ghost Writer</title>
-</programme>
-<programme start="20261230063500 +0000" stop="20261230081000 +0000" channel="Thrill.mncvision">
-    <title>Waning Moon</title>
 </programme>
 <programme start="20261230081000 +0000" stop="20261230094500 +0000" channel="Thrill.mncvision">
     <title>Jealousy</title>

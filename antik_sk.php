@@ -547,16 +547,16 @@
   <programme start="20270101062000 +0000" stop="20270101073500 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Labková patrola vo filme</title>
   </programme>
-  <programme start="20270101073500 +0000" stop="20270101090500 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20270101073500 +0000" stop="20270101091000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Mrázik</title>
   </programme>
-  <programme start="20270101090500 +0000" stop="20270101110500 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20270101091000 +0000" stop="20270101110500 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Kúzelná opatrovateľka 2</title>
   </programme>
-  <programme start="20270101110500 +0000" stop="20270101124500 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20270101110500 +0000" stop="20270101124000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Šmolkovia: Zabudnutá dedinka</title>
   </programme>
-  <programme start="20270101124500 +0000" stop="20270101145000 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20270101124000 +0000" stop="20270101145000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Princezna ze mlejna</title>
   </programme>
   <programme start="20270101145000 +0000" stop="20270101171000 +0000" channel="Markíza +1.webtv.sk">
@@ -580,7 +580,7 @@
   <programme start="20270101203500 +0000" stop="20270101225000 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Na horách</title>
   </programme>
-  <programme start="20270101225000 +0000" stop="20270102011000 +0000" channel="Markíza +1.webtv.sk">
+  <programme start="20270101225000 +0000" stop="20270102010500 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Stážista</title>
   </programme>
   <programme start="20261231214500 +0000" stop="20270101003500 +0000" channel="Markíza Klasik.webtv.sk">
@@ -775,13 +775,13 @@
   <programme start="20270101081500 +0000" stop="20270101105500 +0000" channel="Doma.webtv.sk">
     <title lang="id">Navždy mladý</title>
   </programme>
-  <programme start="20270101105500 +0000" stop="20270101131000 +0000" channel="Doma.webtv.sk">
+  <programme start="20270101105500 +0000" stop="20270101130500 +0000" channel="Doma.webtv.sk">
     <title lang="id">Šťastný Nový rok</title>
   </programme>
-  <programme start="20270101131000 +0000" stop="20270101145000 +0000" channel="Doma.webtv.sk">
+  <programme start="20270101130500 +0000" stop="20270101144500 +0000" channel="Doma.webtv.sk">
     <title lang="id">Svadba pána Darcyho</title>
   </programme>
-  <programme start="20270101145000 +0000" stop="20270101171500 +0000" channel="Doma.webtv.sk">
+  <programme start="20270101144500 +0000" stop="20270101171500 +0000" channel="Doma.webtv.sk">
     <title lang="id">Prvý rytier</title>
   </programme>
   <programme start="20270101171500 +0000" stop="20270101193000 +0000" channel="Doma.webtv.sk">
@@ -2611,40 +2611,40 @@
   <programme start="20270101222500 +0000" stop="20270101234000 +0000" channel="NOE.webtv.sk">
     <title lang="id">Má vlast</title>
   </programme>
-  <programme start="20261231220100 +0000" stop="20261231230100 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261231220200 +0000" stop="20261231230100 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Zlaté hity hezky česky</title>
   </programme>
   <programme start="20261231230100 +0000" stop="20261231230400 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Novoroční přání</title>
   </programme>
-  <programme start="20261231230400 +0000" stop="20270101000100 +0000" channel="ČT1.webtv.sk">
+  <programme start="20261231230400 +0000" stop="20270101000000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">U muziky na Silvestra</title>
   </programme>
-  <programme start="20270101000100 +0000" stop="20270101002900 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270101000000 +0000" stop="20270101002900 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Silvestr s četníky</title>
   </programme>
-  <programme start="20270101002900 +0000" stop="20270101005700 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270101002900 +0000" stop="20270101005800 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Silvestrovské Banánové rybičky aneb co v Rybičkách bylo a nebylo</title>
   </programme>
-  <programme start="20270101005700 +0000" stop="20270101015100 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270101005800 +0000" stop="20270101015200 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Do roka a do dna</title>
   </programme>
-  <programme start="20270101015100 +0000" stop="20270101021900 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270101015200 +0000" stop="20270101022000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Silvestrovské překvapení</title>
   </programme>
-  <programme start="20270101021900 +0000" stop="20270101024300 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270101022000 +0000" stop="20270101024400 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Příprava na zimu</title>
   </programme>
-  <programme start="20270101024300 +0000" stop="20270101032500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270101024400 +0000" stop="20270101032500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Na forbíně TM</title>
   </programme>
-  <programme start="20270101032500 +0000" stop="20270101041700 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270101032500 +0000" stop="20270101041800 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Světáci</title>
   </programme>
-  <programme start="20270101041700 +0000" stop="20270101044100 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270101041800 +0000" stop="20270101044200 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Přes nový práh</title>
   </programme>
-  <programme start="20270101044100 +0000" stop="20270101050000 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270101044200 +0000" stop="20270101050000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Sofia</title>
   </programme>
   <programme start="20270101050000 +0000" stop="20270101052700 +0000" channel="ČT1.webtv.sk">
@@ -2656,10 +2656,10 @@
   <programme start="20270101065500 +0000" stop="20270101083000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">To neznáte Hadimršku</title>
   </programme>
-  <programme start="20270101083000 +0000" stop="20270101100300 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270101083000 +0000" stop="20270101100100 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Duch nad zlato</title>
   </programme>
-  <programme start="20270101100300 +0000" stop="20270101120000 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270101100100 +0000" stop="20270101120000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Dalskabáty, hříšná ves aneb Zapomenutý čert</title>
   </programme>
   <programme start="20270101120000 +0000" stop="20270101121000 +0000" channel="ČT1.webtv.sk">
@@ -2692,14 +2692,14 @@
   <programme start="20270101190500 +0000" stop="20270101191000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Losování Sportky a Šance</title>
   </programme>
-  <programme start="20270101191000 +0000" stop="20270101211100 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270101191000 +0000" stop="20270101211000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Neporazitelní</title>
   </programme>
-  <programme start="20270101211100 +0000" stop="20270101211500 +0000" channel="ČT1.webtv.sk">
-    <title lang="id">Občanský průkaz</title>
-  </programme>
-  <programme start="20270101211500 +0000" stop="20270101232000 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270101211000 +0000" stop="20270101211400 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Výsledky losování Šťastných 10</title>
+  </programme>
+  <programme start="20270101211400 +0000" stop="20270101232400 +0000" channel="ČT1.webtv.sk">
+    <title lang="id">Občanský průkaz</title>
   </programme>
   <programme start="20261231210500 +0000" stop="20261231230100 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Dny hněvu</title>
@@ -8527,8 +8527,62 @@
   <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="DocuBox.webtv.sk">
     <title lang="id">Quirky Science (11)</title>
   </programme>
-  <programme start="20261231230000 +0000" stop="20270102000000 +0000" channel="360 TuneBox.webtv.sk">
+  <programme start="20261231230000 +0000" stop="20270101050000 +0000" channel="360 TuneBox.webtv.sk">
     <title lang="id">Ultra Mix</title>
+  </programme>
+  <programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">Morning Spin</title>
+  </programme>
+  <programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">Morning Spin</title>
+  </programme>
+  <programme start="20270101070000 +0000" stop="20270101080000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">Morning Spin</title>
+  </programme>
+  <programme start="20270101080000 +0000" stop="20270101090000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">DJ Mixes premiere</title>
+  </programme>
+  <programme start="20270101090000 +0000" stop="20270101100000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">Artist Breakout</title>
+  </programme>
+  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">Fresh Out The Box</title>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">Ultra Mix</title>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">DJ Mixes premiere</title>
+  </programme>
+  <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">Bounce &amp; Fun</title>
+  </programme>
+  <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">Flow</title>
+  </programme>
+  <programme start="20270101150000 +0000" stop="20270101160000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">Ultra Mix</title>
+  </programme>
+  <programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">DJ Mixes premiere</title>
+  </programme>
+  <programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">Artist Breakout</title>
+  </programme>
+  <programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">Ultra Mix</title>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">Fresh Out The Box</title>
+  </programme>
+  <programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">DJ Mixes premiere</title>
+  </programme>
+  <programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">Totally Indie</title>
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="360 TuneBox.webtv.sk">
+    <title lang="id">Rough Riff</title>
   </programme>
   <programme start="20261231225000 +0000" stop="20261231230500 +0000" channel="Disney Channel.webtv.sk">
     <title lang="id">Kluk Holka atd. (42)</title>
@@ -15427,11 +15481,14 @@
   <programme start="20261231220100 +0000" stop="20261231233000 +0000" channel="UA TV.webtv.sk">
     <title lang="id">Одного літа в Україні</title>
   </programme>
-  <programme start="20261231233000 +0000" stop="20270101020000 +0000" channel="UA TV.webtv.sk">
+  <programme start="20261231233000 +0000" stop="20270101013500 +0000" channel="UA TV.webtv.sk">
     <title lang="id">FreeДОМ</title>
   </programme>
-  <programme start="20270101020000 +0000" stop="20270101025000 +0000" channel="UA TV.webtv.sk">
+  <programme start="20270101013500 +0000" stop="20270101022500 +0000" channel="UA TV.webtv.sk">
     <title lang="id">Ярослав Мудрий - тесть Європи</title>
+  </programme>
+  <programme start="20270101022500 +0000" stop="20270101025000 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Інформаційні сюжети</title>
   </programme>
   <programme start="20270101025000 +0000" stop="20270101033000 +0000" channel="UA TV.webtv.sk">
     <title lang="id">Популярна історія</title>
@@ -15451,17 +15508,8 @@
   <programme start="20270101060000 +0000" stop="20270101061500 +0000" channel="UA TV.webtv.sk">
     <title lang="id">Громадянська оборона</title>
   </programme>
-  <programme start="20270101061500 +0000" stop="20270101063500 +0000" channel="UA TV.webtv.sk">
-    <title lang="id">Тюрма народів</title>
-  </programme>
-  <programme start="20270101063500 +0000" stop="20270101070000 +0000" channel="UA TV.webtv.sk">
+  <programme start="20270101061500 +0000" stop="20270101080000 +0000" channel="UA TV.webtv.sk">
     <title lang="id">Інформаційні сюжети</title>
-  </programme>
-  <programme start="20270101070000 +0000" stop="20270101070100 +0000" channel="UA TV.webtv.sk">
-    <title lang="id">Хвилина мовчання</title>
-  </programme>
-  <programme start="20270101070100 +0000" stop="20270101080000 +0000" channel="UA TV.webtv.sk">
-    <title lang="id">СБУ. Спецоперації перемоги</title>
   </programme>
   <programme start="20270101080000 +0000" stop="20270101081500 +0000" channel="UA TV.webtv.sk">
     <title lang="id">Антизомбі</title>
@@ -15469,10 +15517,10 @@
   <programme start="20270101081500 +0000" stop="20270101083000 +0000" channel="UA TV.webtv.sk">
     <title lang="id">Громадянська оборона</title>
   </programme>
-  <programme start="20270101083000 +0000" stop="20270101085000 +0000" channel="UA TV.webtv.sk">
+  <programme start="20270101083000 +0000" stop="20270101083500 +0000" channel="UA TV.webtv.sk">
     <title lang="id">Pеальна історія</title>
   </programme>
-  <programme start="20270101085000 +0000" stop="20270101092000 +0000" channel="UA TV.webtv.sk">
+  <programme start="20270101083500 +0000" stop="20270101092000 +0000" channel="UA TV.webtv.sk">
     <title lang="id">Інформаційні сюжети</title>
   </programme>
   <programme start="20270101092000 +0000" stop="20270101093500 +0000" channel="UA TV.webtv.sk">
@@ -15481,10 +15529,10 @@
   <programme start="20270101093500 +0000" stop="20270101100000 +0000" channel="UA TV.webtv.sk">
     <title lang="id">За законами Кремля</title>
   </programme>
-  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="UA TV.webtv.sk">
+  <programme start="20270101100000 +0000" stop="20270101104500 +0000" channel="UA TV.webtv.sk">
     <title lang="id">Інформаційні сюжети</title>
   </programme>
-  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="UA TV.webtv.sk">
+  <programme start="20270101104500 +0000" stop="20270101110000 +0000" channel="UA TV.webtv.sk">
     <title lang="id">Федя, дичина!</title>
   </programme>
   <programme start="20270101110000 +0000" stop="20270101112500 +0000" channel="UA TV.webtv.sk">
@@ -15547,8 +15595,11 @@
   <programme start="20270101220000 +0000" stop="20270101220100 +0000" channel="UA TV.webtv.sk">
     <title lang="id">Гімн України</title>
   </programme>
-  <programme start="20270101220100 +0000" stop="20270101230500 +0000" channel="UA TV.webtv.sk">
+  <programme start="20270101220100 +0000" stop="20270101223500 +0000" channel="UA TV.webtv.sk">
     <title lang="id">Інформаційні сюжети</title>
+  </programme>
+  <programme start="20270101223500 +0000" stop="20270101230500 +0000" channel="UA TV.webtv.sk">
+    <title lang="id">Тюрма народів</title>
   </programme>
   <programme start="20261231230000 +0000" stop="20270101000000 +0000" channel="Espreso TV.webtv.sk">
     <title lang="id">Актуальне інтерв&apos;ю</title>
@@ -16394,7 +16445,7 @@
     <title lang="id">ARIRANG SPECIAL (244)</title>
   </programme>
   <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">CULTURE CRUNCH [L] (1)</title>
+    <title lang="id">CULTURE CRUNCH [R] (5)</title>
   </programme>
   <programme start="20270101030000 +0000" stop="20270101031000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">ARIRANG NEWS 12:00</title>
@@ -17600,13 +17651,10 @@
     <title lang="id">L&apos;Anno che Verra</title>
   </programme>
   <programme start="20270101010000 +0000" stop="20270101010500 +0000" channel="Rai Uno.webtv.sk">
-    <title lang="id">Che tempo fa</title>
+    <title lang="id">La Pennicanza</title>
   </programme>
-  <programme start="20270101010500 +0000" stop="20270101020000 +0000" channel="Rai Uno.webtv.sk">
-    <title lang="id">Tutti pazzi per amore II (11)</title>
-  </programme>
-  <programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="Rai Uno.webtv.sk">
-    <title lang="id">Tutti pazzi per amore II (12)</title>
+  <programme start="20270101010500 +0000" stop="20270101030000 +0000" channel="Rai Uno.webtv.sk">
+    <title lang="id">Tutti pazzi per amore</title>
   </programme>
   <programme start="20270101030000 +0000" stop="20270101045500 +0000" channel="Rai Uno.webtv.sk">
     <title lang="id">RaiNews</title>
@@ -17657,7 +17705,7 @@
     <title lang="id">A Sua immagine</title>
   </programme>
   <programme start="20270101112000 +0000" stop="20270101123000 +0000" channel="Rai Uno.webtv.sk">
-    <title lang="id">Concerto di Capodanno La Fenice 2026</title>
+    <title lang="id">Concerto di Capodanno La Fenice 2027</title>
   </programme>
   <programme start="20270101123000 +0000" stop="20270101130500 +0000" channel="Rai Uno.webtv.sk">
     <title lang="id">Tg1</title>
