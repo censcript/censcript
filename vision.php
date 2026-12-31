@@ -448,17 +448,8 @@
 <programme start="20261231013000 +0000" stop="20261231023000 +0000" channel="Trans 7.vision">
 <title>FYP (For Your Pagi)</title>
 </programme>
-<programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="Trans 7.vision">
-<title>Gampang Cuan</title>
-</programme>
-<programme start="20261231110000 +0000" stop="20261231133000 +0000" channel="Trans 7.vision">
-<title>Agak Laen</title>
-</programme>
 <programme start="20261231133000 +0000" stop="20261231150000 +0000" channel="Trans 7.vision">
 <title>Arisan Episode Tahun Baru</title>
-</programme>
-<programme start="20261231150000 +0000" stop="20261231180000 +0000" channel="Trans 7.vision">
-<title>Kang Mak</title>
 </programme>
 <programme start="20261231180000 +0000" stop="20261231193000 +0000" channel="Trans 7.vision">
 <title>Temurun</title>
@@ -498,18 +489,6 @@
 </programme>
 <programme start="20261230230000 +0000" stop="20261231003000 +0000" channel="ANTV.vision">
 <title>Radha Mohan</title>
-</programme>
-<programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="ANTV.vision">
-<title>Sosok Ketiga</title>
-</programme>
-<programme start="20261231110000 +0000" stop="20261231131500 +0000" channel="ANTV.vision">
-<title>Jalan Pulang</title>
-</programme>
-<programme start="20261231131500 +0000" stop="20261231150000 +0000" channel="ANTV.vision">
-<title>Jailangkung</title>
-</programme>
-<programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="ANTV.vision">
-<title>2012</title>
 </programme>
 <programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="ANTV.vision">
 <title>Wiro Sableng: Pendekar Kapak...</title>
@@ -651,12 +630,6 @@
 </programme>
 <programme start="20261231110000 +0000" stop="20261231130000 +0000" channel="TVOne.vision">
 <title>Apa Kabar Indonesia Malam</title>
-</programme>
-<programme start="20261231130000 +0000" stop="20261231143000 +0000" channel="TVOne.vision">
-<title>Indonesia Berdzikir</title>
-</programme>
-<programme start="20261231143000 +0000" stop="20261231170000 +0000" channel="TVOne.vision">
-<title>Indonesia Menyambut 2027</title>
 </programme>
 <programme start="20261231170000 +0000" stop="20261231170500 +0000" channel="TVOne.vision">
 <title>TV One</title>
@@ -879,9 +852,6 @@
 </programme>
 <programme start="20261231133000 +0000" stop="20261231143000 +0000" channel="Kompas TV.vision">
 <title>Breaking News</title>
-</programme>
-<programme start="20261231143000 +0000" stop="20261231170000 +0000" channel="Kompas TV.vision">
-<title>Sapa Tahun Baru 2027</title>
 </programme>
 <programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="Kompas TV.vision">
 <title>Berita Utama</title>
@@ -1161,24 +1131,6 @@
 </programme>
 <programme start="20261231120000 +0000" stop="20261231130000 +0000" channel="BTV.vision">
 <title>Jendela Dunia</title>
-</programme>
-<programme start="20261231130000 +0000" stop="20261231145800 +0000" channel="BTV.vision">
-<title>Semesta Berpesta Spc.</title>
-</programme>
-<programme start="20261231145800 +0000" stop="20261231150800 +0000" channel="BTV.vision">
-<title>Pergantian Tahun WIT</title>
-</programme>
-<programme start="20261231150800 +0000" stop="20261231155800 +0000" channel="BTV.vision">
-<title>Semesta Berpesta Spc.</title>
-</programme>
-<programme start="20261231155800 +0000" stop="20261231160800 +0000" channel="BTV.vision">
-<title>Pergantian Tahun WITA</title>
-</programme>
-<programme start="20261231160800 +0000" stop="20261231165800 +0000" channel="BTV.vision">
-<title>Semesta Berpesta Spc.</title>
-</programme>
-<programme start="20261231165800 +0000" stop="20261231170000 +0000" channel="BTV.vision">
-<title>Pergantian Tahun WIB</title>
 </programme>
 <programme start="20261231171000 +0000" stop="20261231180000 +0000" channel="BTV.vision">
 <title>Asal Usul</title>
@@ -1483,9 +1435,6 @@
 <programme start="20261231134200 +0000" stop="20261231135400 +0000" channel="Originals.vision">
 <title>7 Riverdale Fans Explain Why...</title>
 </programme>
-<programme start="20261231135400 +0000" stop="20261231152800 +0000" channel="Originals.vision">
-<title>Bring Him To Me</title>
-</programme>
 <programme start="20261231152800 +0000" stop="20261231153200 +0000" channel="Originals.vision">
 <title>24 Hours With Katy Perry</title>
 </programme>
@@ -1497,4 +1446,55 @@
 </programme>
 <programme start="20261231172100 +0000" stop="20261231173100 +0000" channel="Originals.vision">
 <title>24 Hours With Sofia Carson</title>
+</programme>
+<programme start="20261231173100 +0000" stop="20261231173800 +0000" channel="Originals.vision">
+<title>24 Hours With Katy Perry</title>
+</programme>
+<programme start="20261231173800 +0000" stop="20261231174200 +0000" channel="Originals.vision">
+<title>4 Celebrities: Serial Cheaters</title>
+</programme>
+<programme start="20261231174200 +0000" stop="20261231174900 +0000" channel="Originals.vision">
+<title>24 Hours With Burna Boy</title>
+</programme>
+<programme start="20261231174900 +0000" stop="20261231192400 +0000" channel="Originals.vision">
+<title>The Railway Children Return</title>
+</programme>
+<programme start="20261231192400 +0000" stop="20261231210000 +0000" channel="Originals.vision">
+<title>Legendary Voyages</title>
+</programme>
+<programme start="20261231210000 +0000" stop="20261231211000 +0000" channel="Originals.vision">
+<title>24 Hours With Ellie Goulding</title>
+</programme>
+<programme start="20261231211000 +0000" stop="20261231212400 +0000" channel="Originals.vision">
+<title>7 Riverdale Fans Explain Why...</title>
+</programme>
+<programme start="20261231212400 +0000" stop="20261231220000 +0000" channel="Originals.vision">
+<title>Playing God</title>
+</programme>
+<programme start="20261231220000 +0000" stop="20261231232300 +0000" channel="Originals.vision">
+<title>Legendary Voyages</title>
+</programme>
+<programme start="20261231232300 +0000" stop="20261231232600 +0000" channel="Originals.vision">
+<title>24 Hours With Katy Perry</title>
+</programme>
+<programme start="20261231232600 +0000" stop="20261231234000 +0000" channel="Originals.vision">
+<title>24 Hours With Ellie Goulding</title>
+</programme>
+<programme start="20261231234000 +0000" stop="20270101011300 +0000" channel="Originals.vision">
+<title>Outlawed</title>
+</programme>
+<programme start="20270101011300 +0000" stop="20270101012100 +0000" channel="Originals.vision">
+<title>73 Questions With Daisy Ridley</title>
+</programme>
+<programme start="20270101012100 +0000" stop="20270101013400 +0000" channel="Originals.vision">
+<title>73 Questions With Gal Gadot</title>
+</programme>
+<programme start="20270101013400 +0000" stop="20270101030400 +0000" channel="Originals.vision">
+<title>Nightmare Alley: Possession</title>
+</programme>
+<programme start="20270101030400 +0000" stop="20270101030800 +0000" channel="Originals.vision">
+<title>24 Hours With A$Ap Ferg</title>
+</programme>
+<programme start="20270101030800 +0000" stop="20270101031200 +0000" channel="Originals.vision">
+<title>4 Celebrities: Serial Cheaters</title>
 </programme>

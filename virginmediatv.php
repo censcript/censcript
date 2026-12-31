@@ -587,10 +587,10 @@
     <title>Jason Manford: A Manford All Seasons</title>
 </programme>
 <programme start="20261231010000 +0000" stop="20261231013000 +0000" channel="SKY_One_HD.virginmediatv">
-    <title>Ted Animated - Cookie Monsters</title>
+    <title>TED: The Animated Series - Cookie Monsters</title>
 </programme>
 <programme start="20261231013000 +0000" stop="20261231020000 +0000" channel="SKY_One_HD.virginmediatv">
-    <title>Ted Animated - Beary Christmas</title>
+    <title>TED: The Animated Series - Beary Christmas</title>
 </programme>
 <programme start="20261231020000 +0000" stop="20261231033000 +0000" channel="SKY_One_HD.virginmediatv">
     <title>Nick Mohammed: Mr Swallow Show Pony</title>
@@ -2681,7 +2681,7 @@
     <title>Leaders&#039; Questions Replay</title>
 </programme>
 <programme start="20261231171000 +0000" stop="20261231174000 +0000" channel="Oireachtas_TV.virginmediatv">
-    <title>Around the Houses - December 2026</title>
+    <title>In Focus</title>
 </programme>
 <programme start="20261231174000 +0000" stop="20261231193000 +0000" channel="Oireachtas_TV.virginmediatv">
     <title>Joint Committee on Children &amp; Equality</title>
@@ -3803,7 +3803,7 @@
     <title>EFL - League One Play-Off Final: Charlton Athletic v Sunderland</title>
 </programme>
 <programme start="20261231021500 +0000" stop="20261231031500 +0000" channel="Sky_Sports_Football_HD.virginmediatv">
-    <title>EFL - The Championship Play-Off Final: Aston Villa v Derby County</title>
+    <title>EFL - 2018/19 The Championship, Play-Off Final: Aston Villa v Derby County</title>
 </programme>
 <programme start="20261231031500 +0000" stop="20261231034500 +0000" channel="Sky_Sports_Football_HD.virginmediatv">
     <title>Scottish Premiership Football - Celtic v Rangers</title>
@@ -4333,20 +4333,11 @@
 <programme start="20261231051500 +0000" stop="20261231071500 +0000" channel="TNT_Sports_1_HD.virginmediatv">
     <title>Live: A-League Women - Central Coast Mariners v Melbourne City FC</title>
 </programme>
-<programme start="20261231111500 +0000" stop="20261231121500 +0000" channel="TNT_Sports_1_HD.virginmediatv">
+<programme start="20261231111500 +0000" stop="20261231124500 +0000" channel="TNT_Sports_1_HD.virginmediatv">
     <title>Live: FIS Four Hills Tournament - Garmisch-Partenkirchen: Women&#039;s HS142 Qualification</title>
 </programme>
-<programme start="20261231121500 +0000" stop="20261231124500 +0000" channel="TNT_Sports_1_HD.virginmediatv">
-    <title>UIM F1H2O World Championship Powerboat Racing - Grand Prix of Sharjah</title>
-</programme>
-<programme start="20261231124500 +0000" stop="20261231144500 +0000" channel="TNT_Sports_1_HD.virginmediatv">
+<programme start="20261231124500 +0000" stop="20261231151500 +0000" channel="TNT_Sports_1_HD.virginmediatv">
     <title>Live: FIS Four Hills Tournament - Garmisch-Partenkirchen: Women&#039;s HS142</title>
-</programme>
-<programme start="20261231144500 +0000" stop="20261231150000 +0000" channel="TNT_Sports_1_HD.virginmediatv">
-    <title>TNT Sports Cricket Reload - India v Sri Lanka: 2nd T20</title>
-</programme>
-<programme start="20261231150000 +0000" stop="20261231151500 +0000" channel="TNT_Sports_1_HD.virginmediatv">
-    <title>TNT Sports Cricket Reload - India v Sri Lanka: 3rd T20</title>
 </programme>
 <programme start="20261231151500 +0000" stop="20261231164500 +0000" channel="TNT_Sports_1_HD.virginmediatv">
     <title>Live: FIS Four Hills Tournament - Garmisch-Partenkirchen: Men&#039;s HS142 Qualification</title>
@@ -4436,7 +4427,7 @@
     <title>Australian Rules - Grand Final</title>
 </programme>
 <programme start="20261231170000 +0000" stop="20261231183000 +0000" channel="TNT_Sports_3_HD.virginmediatv">
-    <title>Women&#039;s Australian Rules - Grand Final: North Melbourne Kangaroos v Melbourne Demons</title>
+    <title>Ultimate Pool Pairs Cup - Finals Night</title>
 </programme>
 <programme start="20261231000000 +0000" stop="20261231010000 +0000" channel="TNT_Sports_4_HD.virginmediatv">
     <title>Premiership Women&#039;s Rugby - Harlequins v Loughborough Lightning</title>
@@ -4688,7 +4679,7 @@
     <title>EFL - League One Play-Off Final: Charlton Athletic v Sunderland</title>
 </programme>
 <programme start="20261231021500 +0000" stop="20261231031500 +0000" channel="Sky_Sports_Football.virginmediatv">
-    <title>EFL - The Championship Play-Off Final: Aston Villa v Derby County</title>
+    <title>EFL - 2018/19 The Championship, Play-Off Final: Aston Villa v Derby County</title>
 </programme>
 <programme start="20261231031500 +0000" stop="20261231034500 +0000" channel="Sky_Sports_Football.virginmediatv">
     <title>Scottish Premiership Football - Celtic v Rangers</title>
@@ -6872,10 +6863,10 @@
     <title>Jason Manford: A Manford All Seasons</title>
 </programme>
 <programme start="20261231010000 +0000" stop="20261231013000 +0000" channel="SKY_One.virginmediatv">
-    <title>Ted Animated - Cookie Monsters</title>
+    <title>TED: The Animated Series - Cookie Monsters</title>
 </programme>
 <programme start="20261231013000 +0000" stop="20261231020000 +0000" channel="SKY_One.virginmediatv">
-    <title>Ted Animated - Beary Christmas</title>
+    <title>TED: The Animated Series - Beary Christmas</title>
 </programme>
 <programme start="20261231020000 +0000" stop="20261231033000 +0000" channel="SKY_One.virginmediatv">
     <title>Nick Mohammed: Mr Swallow Show Pony</title>

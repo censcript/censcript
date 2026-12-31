@@ -169,8 +169,11 @@
   <programme start="20270102201500 +0000" stop="20270102205000 +0000" channel="Dvojka.webtv.sk">
     <title lang="id">Keď zima k riekam prichádza</title>
   </programme>
-  <programme start="20270102205000 +0000" stop="20270102230000 +0000" channel="Dvojka.webtv.sk">
+  <programme start="20270102205000 +0000" stop="20270102223500 +0000" channel="Dvojka.webtv.sk">
     <title lang="id">Žena medzi vlkmi</title>
+  </programme>
+  <programme start="20270102223500 +0000" stop="20270102233700 +0000" channel="Dvojka.webtv.sk">
+    <title lang="id">Noc v archíve</title>
   </programme>
   <programme start="20270101230000 +0000" stop="20270101235500 +0000" channel=":24.webtv.sk">
     <title lang="id">Vesmír - kolíska života (2/3)</title>
@@ -2806,10 +2809,10 @@
   <programme start="20270102050000 +0000" stop="20270102065600 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Dalskabáty, hříšná ves aneb Zapomenutý čert</title>
   </programme>
-  <programme start="20270102065600 +0000" stop="20270102073700 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270102065600 +0000" stop="20270102073600 +0000" channel="ČT1.webtv.sk">
     <title lang="id">O buchtách a milování</title>
   </programme>
-  <programme start="20270102073700 +0000" stop="20270102082500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270102073600 +0000" stop="20270102082500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Bohoušův syn</title>
   </programme>
   <programme start="20270102082500 +0000" stop="20270102093500 +0000" channel="ČT1.webtv.sk">
@@ -2827,10 +2830,10 @@
   <programme start="20270102123100 +0000" stop="20270102135000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Počítání oveček</title>
   </programme>
-  <programme start="20270102135000 +0000" stop="20270102151100 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270102135000 +0000" stop="20270102151000 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Království potoků</title>
   </programme>
-  <programme start="20270102151100 +0000" stop="20270102165500 +0000" channel="ČT1.webtv.sk">
+  <programme start="20270102151000 +0000" stop="20270102165500 +0000" channel="ČT1.webtv.sk">
     <title lang="id">Hodinářův učeň</title>
   </programme>
   <programme start="20270102165500 +0000" stop="20270102172600 +0000" channel="ČT1.webtv.sk">
@@ -16334,10 +16337,10 @@
     <title lang="id">HOME EXPLORERS 3 (1)</title>
   </programme>
   <programme start="20270102060000 +0000" stop="20270102063000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">THE MAKING OF K-POP (9)</title>
+    <title lang="id">THE MAKING OF K-POP (11)</title>
   </programme>
   <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">DIPLOMAT&apos;S ARCHIVE: HIDDEN STORIES (41)</title>
+    <title lang="id">THE MAKING OF K-POP (12)</title>
   </programme>
   <programme start="20270102070000 +0000" stop="20270102073000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">I&apos;M LIVE (451)</title>
@@ -16391,10 +16394,10 @@
     <title lang="id">K-CULTURE MINUTES: K-PEOPLE (35)</title>
   </programme>
   <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">DIPLOMAT&apos;S ARCHIVE: HIDDEN STORIES (41)</title>
+    <title lang="id">THE MAKING OF K-POP (11)</title>
   </programme>
   <programme start="20270102153000 +0000" stop="20270102160000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">THE MAKING OF K-POP (9)</title>
+    <title lang="id">THE MAKING OF K-POP (12)</title>
   </programme>
   <programme start="20270102160000 +0000" stop="20270102163000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">REWIND IT: I&apos;M LIVE (442)</title>
@@ -16432,14 +16435,11 @@
   <programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">I&apos;M LIVE (451)</title>
   </programme>
-  <programme start="20270102213000 +0000" stop="20270102214500 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">K-CULTURE MINUTES: K-PEOPLE (34)</title>
-  </programme>
-  <programme start="20270102214500 +0000" stop="20270102220000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">K-CULTURE MINUTES: K-PEOPLE (35)</title>
+  <programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="Arirang TV.webtv.sk">
+    <title lang="id">THE MAKING OF K-POP (11)</title>
   </programme>
   <programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="Arirang TV.webtv.sk">
-    <title lang="id">THE MAKING OF K-POP (9)</title>
+    <title lang="id">THE MAKING OF K-POP (12)</title>
   </programme>
   <programme start="20270102223000 +0000" stop="20270102233000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">ARIRANG SPECIAL (105)</title>

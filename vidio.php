@@ -270,24 +270,24 @@
     <desc lang="id">Merangkum berbagai peristiwa mengejutkan, kejadian unik, dan momen viral di masyarakat dengan gaya dan sudut pandang netizen Indonesia. Tayang setiap hari, hanya di SCTV.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/K6vvvAuP7aU1Rp_hjjKW26aU0Kk=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/417428/5980a7.jpg"/>
   </programme>
-  <programme channel="204" start="20270101011000 +0000" stop="20270101025000 +0000">
+  <programme channel="204" start="20270101011000 +0000" stop="20270101025300 +0000">
     <title lang="id">FTV Pagi Spesial: Kamu Gak Sayang Aku, Awas Itu Hoax!</title>
     <desc lang="id">Film televisi yang mengangkat kisah romantisme kehidupan dengan konflik yang menarik. Tayang setiap hari.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/atIgr5VYbjzHZDEyCcAhHuTd5NU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5513524/26255c.jpg"/>
   </programme>
-  <programme channel="204" start="20270101025000 +0000" stop="20270101045200 +0000">
+  <programme channel="204" start="20270101025300 +0000" stop="20270101045200 +0000">
     <title lang="id">Film Layar Lebar Spesial Tahun Baru: 1 Imam 2 Makmum</title>
     <icon src="https://thumbor.prod.vidiocdn.com/_QpPFK89IvdEVsULpW8Jrq-jLSI=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5527224/309651.jpg"/>
   </programme>
-  <programme channel="204" start="20270101045200 +0000" stop="20270101060000 +0000">
+  <programme channel="204" start="20270101045700 +0000" stop="20270101053700 +0000">
     <title lang="id">Liputan 6 Siang</title>
     <icon src="https://thumbor.prod.vidiocdn.com/IGI8qDFSLfdIxthSscvzj-ea41s=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/382359/6232e3.jpg"/>
   </programme>
-  <programme channel="204" start="20270101060000 +0000" stop="20270101070100 +0000">
+  <programme channel="204" start="20270101053700 +0000" stop="20270101065500 +0000">
     <title lang="id">FTV Siang: Seblak Empire Hentikan Ledakan Cinta</title>
     <icon src="https://thumbor.prod.vidiocdn.com/P3wOmM3e2SNHaacGcq23zrsVDsc=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5528523/e297b0.jpg"/>
   </programme>
-  <programme channel="204" start="20270101070100 +0000" stop="20270101080800 +0000">
+  <programme channel="204" start="20270101065500 +0000" stop="20270101080800 +0000">
     <title lang="id">FTV Siang: Mas Car Wash Tidak Ramah Bintang 1</title>
     <icon src="https://thumbor.prod.vidiocdn.com/HjAT07lUQoLQCgCYytcs9r0iFP8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5528517/945695.jpg"/>
   </programme>
@@ -310,16 +310,16 @@
     <desc lang="id">Rasa sakit dan cinta di ingatakanku akan terus kekal. Dan Sekarang, cinta itu kembali dengan wajah yang lain..? Wajah Cinta Yang lain dibintangi oleh Dinda Kirana, Ibrahim Risyad, Oka Antara, Aulia Sarah, Andi Anissa, dan Andri Mashadi.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/62MNXKMdQpqbQQ2C05LyzIJuJsM=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/410050/14e87b.jpg"/>
   </programme>
-  <programme channel="204" start="20270101140200 +0000" stop="20270101153200 +0000">
+  <programme channel="204" start="20270101140200 +0000" stop="20270101153100 +0000">
     <title lang="id">Kesetiaan</title>
     <desc lang="id">Nadya (ANGGIKA BOLSTERLI), seorang dosen sukses, telah menikah dengan Pram (OMAR DANIEL). Setelah Pram kehilangan pekerjaan dan berkali-kali gagal membangun bisnis karena insiden kecelakaan di masa lalu, Nadya menjadi tulang punggung keluarga. Merasa rendah diri, Pram berubah menjadi suami toxic yang suka merendahkan, mengontrol, dan selalu cemburu dengan istrinya, apalagi ada Aris (RIONALDO STOCKHORST) mantan pacar Nadya yang juga menjadi dosen di kampus, semakin membuat Pram menjadi insecure sebagai suami Nadya. Namun semua berubah ketika Nadya membawa Citra (KEYSHA ANGELICA), mahasiswinya yang sedang mengalami kesulitan hidup untuk tinggal di kostan milik Pram dan Nadya. Pram yang merasa minder dengan istrinya ternyata menemukan kenyamanan yang ia dambakan ketika bersama Citra??? Saksikan keseruan ceritanya dalam SINETRON TERBARU KESETIAAN</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/KVTJ-RPVh_sMukzpFnuK0Rk8JEo=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/416099/f74fe5.jpg"/>
   </programme>
-  <programme channel="204" start="20270101153200 +0000" stop="20270101174700 +0000">
+  <programme channel="204" start="20270101153100 +0000" stop="20270101174600 +0000">
     <title lang="id">Film Layar Lebar Spesial Tahun Baru: Norma: Antara Mertua Dan Menantu</title>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
-  <programme channel="204" start="20270101153200 +0000" stop="20270101174700 +0000">
+  <programme channel="204" start="20270101153100 +0000" stop="20270101174600 +0000">
     <title lang="id">Film Layar Lebar Spesial Tahun Baru: Norma: Antara Mertua Dan Menantu</title>
     <icon src="https://thumbor.prod.vidiocdn.com/N99E8BD1OJ5vvymwPBj0c-BU5J4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/204/sctv-5ef966.jpg"/>
   </programme>
@@ -650,13 +650,13 @@
     <icon src="https://thumbor.prod.vidiocdn.com/WIl2jiaTLEzHnNAo61AGzfdEXh8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/389747/fc3ce1.jpg"/>
   </programme>
   <programme channel="205" start="20270101130000 +0000" stop="20270101190000 +0000">
-    <title lang="id">Happy New Year 2027 Indonesia</title>
-    <desc lang="id">Happy New Year 2027 Indonesia</desc>
+    <title lang="id">(RERUN) Happy New Year 2027 Indonesia</title>
+    <desc lang="id">Happy New Year 2027 Indonesia is a New Year countdown show starring Indonesia's biggest artists.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/p1O7ZZgJ9awak3AoDdSFEDbdV_E=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5514694/ff8639.jpg"/>
   </programme>
   <programme channel="205" start="20270101130000 +0000" stop="20270101190000 +0000">
-    <title lang="id">Happy New Year 2027 Indonesia</title>
-    <desc lang="id">Happy New Year 2027 Indonesia</desc>
+    <title lang="id">(RERUN) Happy New Year 2027 Indonesia</title>
+    <desc lang="id">Happy New Year 2027 Indonesia is a New Year countdown show starring Indonesia's biggest artists.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/p1O7ZZgJ9awak3AoDdSFEDbdV_E=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5514694/ff8639.jpg"/>
   </programme>
   <programme channel="205" start="20270101190000 +0000" stop="20270101203000 +0000">
@@ -915,22 +915,22 @@
     <desc lang="id">SEA V CUP 2026</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20270103100300 +0000" stop="20270103121100 +0000">
+  <programme channel="206" start="20270103100300 +0000" stop="20270103120000 +0000">
     <title lang="id">International Friendly Match 2026</title>
     <desc lang="id">INTERNATIONAL FRIENDLY MATCH 2026</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20270103121100 +0000" stop="20270103135500 +0000">
-    <title lang="id">Moji Movie Spesial Tahun Baru</title>
-    <desc lang="id">MOJI MOVIE SPESIAL TAHUN BARU</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
+  <programme channel="206" start="20270103120000 +0000" stop="20270103140000 +0000">
+    <title lang="id">Snake Disaster: Snake Island Attack</title>
+    <desc lang="id">Snake Disaster: Snake Island Attack</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/wDzJfVJH1c-VPKs4jDCCt5hsns0=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5527482/b39d74.jpg"/>
   </programme>
-  <programme channel="206" start="20270103135500 +0000" stop="20270103170100 +0000">
+  <programme channel="206" start="20270103140000 +0000" stop="20270103170100 +0000">
     <title lang="id">Asean Cup 2026</title>
     <desc lang="id">ASEAN CUP 2026</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
   </programme>
-  <programme channel="206" start="20270103135500 +0000" stop="20270103170100 +0000">
+  <programme channel="206" start="20270103140000 +0000" stop="20270103170100 +0000">
     <title lang="id">Asean Cup 2026</title>
     <desc lang="id">ASEAN CUP 2026</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/NdmzqkxqnWVnlngtk_ObYNT-wiY=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/206/moji-a5bd3e.jpg"/>
@@ -2375,17 +2375,17 @@
     <desc lang="id">Sinema Spesial Tahun Baru : Jailangkung : Perdana Di Antv</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
-  <programme channel="782" start="20261231150000 +0000" stop="20261231170000 +0000">
+  <programme channel="782" start="20261231150000 +0000" stop="20261231172700 +0000">
     <title lang="id">Mega Hollywood: Spesial Tahun Baru : 2012</title>
     <desc lang="id">Mega Hollywood: Spesial Tahun Baru : 2012</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/ML-0gGviFCuPc1PRa2ACPD8vZp8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5527934/97ee12.jpg"/>
   </programme>
-  <programme channel="782" start="20261231150000 +0000" stop="20261231170000 +0000">
+  <programme channel="782" start="20261231150000 +0000" stop="20261231172700 +0000">
     <title lang="id">Mega Hollywood: Spesial Tahun Baru : 2012</title>
     <desc lang="id">Mega Hollywood: Spesial Tahun Baru : 2012</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/ML-0gGviFCuPc1PRa2ACPD8vZp8=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5527934/97ee12.jpg"/>
   </programme>
-  <programme channel="782" start="20261231170000 +0000" stop="20261231190000 +0000">
+  <programme channel="782" start="20261231172700 +0000" stop="20261231190000 +0000">
     <title lang="id">Sinema Spesial Tahun Baru : 212 Warrior / Wiro Sableng: Pendekar Kapak Maut Naga Geni 212</title>
     <desc lang="id">Sinema Spesial Tahun Baru : 212 Warrior / Wiro Sableng: Pendekar Kapak Maut Naga Geni 212</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
@@ -2548,9 +2548,9 @@
     <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
   </programme>
   <programme channel="782" start="20270103070000 +0000" stop="20270103090000 +0000">
-    <title lang="id">Mega Hollywood Spesial Tahun Baru : Robin Hood Prince Of Thieves</title>
-    <desc lang="id">Mega Hollywood Spesial Tahun Baru : Robin Hood Prince Of Thieves</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/20tRQaK9Gps_wFQL5rY-XgRbrs4=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/782/antv-de8530.jpg"/>
+    <title lang="id">Mega Hollywood: Robin Hood Prince Of Thieves</title>
+    <desc lang="id">Program film layar lebar Barat (Hollywood) yang ditayangkan di stasiun televisi ANTV di Indonesia, menghadirkan deretan film box office bergenre laga, horor, thriller, petualangan, hingga komedi fiksi ilmiah</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/pJXv7pYwMsk2sYhFwiLwqddFOac=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5509761/89faec.jpg"/>
   </programme>
   <programme channel="782" start="20270103090000 +0000" stop="20270103110000 +0000">
     <title lang="id">Sinema Spesial Tahun Baru : Munafik 2 : Perdana Di TV</title>
@@ -4743,6 +4743,122 @@
     <title lang="id">Indonesia Bicara</title>
     <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
   </programme>
+  <programme channel="6441" start="20261231170000 +0000" stop="20261231173000 +0000">
+    <title lang="id">Berita Malam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261231173000 +0000" stop="20261231210000 +0000">
+    <title lang="id">TVRI Program</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261231210000 +0000" stop="20261231213000 +0000">
+    <title lang="id">Jejak Islam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261231213000 +0000" stop="20261231230000 +0000">
+    <title lang="id">Serambi Islami</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20261231230000 +0000" stop="20270101000000 +0000">
+    <title lang="id">Berita Pagi</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101000000 +0000" stop="20270101010000 +0000">
+    <title lang="id">Jendela Negeri</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101010000 +0000" stop="20270101020000 +0000">
+    <title lang="id">Woman Insight</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101020000 +0000" stop="20270101023000 +0000">
+    <title lang="id">Mimbar Agama Kong Hu Chu</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101023000 +0000" stop="20270101030300 +0000">
+    <title lang="id">Mari Menggambar</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101030300 +0000" stop="20270101033000 +0000">
+    <title lang="id">Pesona Indonesia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101033000 +0000" stop="20270101040300 +0000">
+    <title lang="id">Inspirasi Indonesia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101040300 +0000" stop="20270101043000 +0000">
+    <title lang="id">Masjid Dunia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101043000 +0000" stop="20270101050000 +0000">
+    <title lang="id">Dapur Devina</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101050000 +0000" stop="20270101060000 +0000">
+    <title lang="id">Salat Jumat</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101060000 +0000" stop="20270101070300 +0000">
+    <title lang="id">Berita Siang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101070300 +0000" stop="20270101080000 +0000">
+    <title lang="id">Jejak Langkah</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101080000 +0000" stop="20270101090300 +0000">
+    <title lang="id">Rest Area</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101090300 +0000" stop="20270101093000 +0000">
+    <title lang="id">Masakan Khas Indonesia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101093000 +0000" stop="20270101100000 +0000">
+    <title lang="id">Jendela Negeri</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101100000 +0000" stop="20270101103000 +0000">
+    <title lang="id">Ayo Bertani</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101103000 +0000" stop="20270101110000 +0000">
+    <title lang="id">Teras Istana</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101110000 +0000" stop="20270101120000 +0000">
+    <title lang="id">Berita Petang</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101120000 +0000" stop="20270101130000 +0000">
+    <title lang="id">Indonesia Bicara</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101130000 +0000" stop="20270101133000 +0000">
+    <title lang="id">Pesona Indonesia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101133000 +0000" stop="20270101140000 +0000">
+    <title lang="id">Inspirasi Indonesia</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101140000 +0000" stop="20270101143000 +0000">
+    <title lang="id">Dunia Dalam Berita</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101143000 +0000" stop="20270101163000 +0000">
+    <title lang="id">Film: Silent Dance</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101163000 +0000" stop="20270101173000 +0000">
+    <title lang="id">Berita Malam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
+  <programme channel="6441" start="20270101163000 +0000" stop="20270101173000 +0000">
+    <title lang="id">Berita Malam</title>
+    <icon src="https://thumbor.prod.vidiocdn.com/evEGE66rxb4154kDlbbZLziXPow=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6441/tvri-tv-stream-f6cbb3.jpg"/>
+  </programme>
   <programme channel="6165" start="20261230170000 +0000" stop="20261230173000 +0000">
     <title lang="id">The Outdoor Sports Show</title>
     <desc lang="id">Program Yang Menampilkan Beragam Jangkauan Dunia Dari Di Luar Ruangan Olahraga Di Alam Dengan Memicu Andrenalin</desc>
@@ -6089,1372 +6205,1372 @@
   <programme channel="5415" start="20261231020000 +0000" stop="20261231023000 +0000">
     <title lang="id">Chess Player</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231023000 +0000" stop="20261231030000 +0000">
     <title lang="id">Cona Blue</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231030000 +0000" stop="20261231033000 +0000">
     <title lang="id">Everyday Chinese</title>
     <desc lang="id">Education</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231033000 +0000" stop="20261231040000 +0000">
     <title lang="id">Animal Action</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231040000 +0000" stop="20261231043000 +0000">
     <title lang="id">Cave And Cavern</title>
     <desc lang="id">Documentary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231043000 +0000" stop="20261231050000 +0000">
     <title lang="id">Ninjao</title>
     <desc lang="id">Documentary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231050000 +0000" stop="20261231053000 +0000">
     <title lang="id">Inovator</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231053000 +0000" stop="20261231060000 +0000">
     <title lang="id">Rezeki Api</title>
     <desc lang="id">Documentary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231060000 +0000" stop="20261231063000 +0000">
     <title lang="id">Kiddies World</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231063000 +0000" stop="20261231070000 +0000">
     <title lang="id">Kara Dan Mayi</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231070000 +0000" stop="20261231073000 +0000">
     <title lang="id">Chess Player</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231073000 +0000" stop="20261231080000 +0000">
     <title lang="id">Dunia Kita</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231080000 +0000" stop="20261231090000 +0000">
     <title lang="id">Like A Flowing River</title>
     <desc lang="id">Drama</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231090000 +0000" stop="20261231093000 +0000">
     <title lang="id">Cooking Time</title>
     <desc lang="id">Cooking</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231093000 +0000" stop="20261231100000 +0000">
     <title lang="id">My Health My Choice</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231100000 +0000" stop="20261231110000 +0000">
     <title lang="id">Jendela Tiongkok</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231110000 +0000" stop="20261231113000 +0000">
     <title lang="id">Muslimpedia</title>
     <desc lang="id">Religion</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231113000 +0000" stop="20261231120000 +0000">
     <title lang="id">The Cloth Story</title>
     <desc lang="id">Documentary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231120000 +0000" stop="20261231123000 +0000">
     <title lang="id">Ninjao</title>
     <desc lang="id">Documentary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231123000 +0000" stop="20261231130000 +0000">
     <title lang="id">Dunia Kita</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231130000 +0000" stop="20261231140000 +0000">
     <title lang="id">Be Together</title>
     <desc lang="id">Drama</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231140000 +0000" stop="20261231143000 +0000">
     <title lang="id">Cave And Cavern</title>
     <desc lang="id">Documentary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231143000 +0000" stop="20261231150000 +0000">
     <title lang="id">Animal Action</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231150000 +0000" stop="20261231153000 +0000">
     <title lang="id">Skakmat</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231170000 +0000" stop="20261231180000 +0000">
     <title lang="id">Extratime</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231180000 +0000" stop="20261231183000 +0000">
     <title lang="id">Pangeran Naga</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231183000 +0000" stop="20261231190000 +0000">
     <title lang="id">In Good Shape</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231190000 +0000" stop="20261231193000 +0000">
     <title lang="id">Animal Action</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231193000 +0000" stop="20261231203000 +0000">
     <title lang="id">Three Queens</title>
     <desc lang="id">Drama</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231203000 +0000" stop="20261231210000 +0000">
     <title lang="id">Tongkrongin</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231210000 +0000" stop="20261231213000 +0000">
     <title lang="id">Logo Story</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231213000 +0000" stop="20261231220000 +0000">
     <title lang="id">Kfood Gyeongbuk</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231220000 +0000" stop="20261231230000 +0000">
     <title lang="id">Like A Flowing River</title>
     <desc lang="id">Drama</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231230000 +0000" stop="20261231233000 +0000">
     <title lang="id">Cerita Alif</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20261231233000 +0000" stop="20270101000000 +0000">
     <title lang="id">Cave And Cavern</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101000000 +0000" stop="20270101003000 +0000">
     <title lang="id">Jalan Jalan Jakarta</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101003000 +0000" stop="20270101010000 +0000">
     <title lang="id">Cooking Time</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101010000 +0000" stop="20270101013000 +0000">
     <title lang="id">Cerita Gue</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101013000 +0000" stop="20270101020000 +0000">
     <title lang="id">Korean Cook Off</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101020000 +0000" stop="20270101023000 +0000">
     <title lang="id">Ibl Best Shoot</title>
     <desc lang="id">Sport</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101023000 +0000" stop="20270101030000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101030000 +0000" stop="20270101033000 +0000">
     <title lang="id">Everyday Chinese</title>
     <desc lang="id">Education</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101033000 +0000" stop="20270101040000 +0000">
     <title lang="id">Animal Action</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101040000 +0000" stop="20270101043000 +0000">
     <title lang="id">Cave And Cavern</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101043000 +0000" stop="20270101050000 +0000">
     <title lang="id">Ninjao</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101050000 +0000" stop="20270101053000 +0000">
     <title lang="id">Tongkrongin</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101053000 +0000" stop="20270101060000 +0000">
     <title lang="id">Rezeki Api</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101060000 +0000" stop="20270101063000 +0000">
     <title lang="id">Kiddies World</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101063000 +0000" stop="20270101070000 +0000">
     <title lang="id">Pangeran Naga</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101070000 +0000" stop="20270101073000 +0000">
     <title lang="id">Chess Player</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101073000 +0000" stop="20270101080000 +0000">
     <title lang="id">Dunia Kita</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101080000 +0000" stop="20270101090000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101090000 +0000" stop="20270101093000 +0000">
     <title lang="id">Logo Story</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101093000 +0000" stop="20270101100000 +0000">
     <title lang="id">My Health My Choice</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101100000 +0000" stop="20270101110000 +0000">
     <title lang="id">Jendela Tiongkok</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101110000 +0000" stop="20270101113000 +0000">
     <title lang="id">Muslimpedia</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101113000 +0000" stop="20270101120000 +0000">
     <title lang="id">The Cloth Story</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101120000 +0000" stop="20270101123000 +0000">
     <title lang="id">Cerita Gue</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101123000 +0000" stop="20270101130000 +0000">
     <title lang="id">Jalan Jalan Jakarta</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101130000 +0000" stop="20270101140000 +0000">
     <title lang="id">Extratime</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101140000 +0000" stop="20270101143000 +0000">
     <title lang="id">Korean Cook Off</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101143000 +0000" stop="20270101150000 +0000">
     <title lang="id">Kfood Gyeongbuk</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101150000 +0000" stop="20270101153000 +0000">
     <title lang="id">Inovator</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101153000 +0000" stop="20270101160000 +0000">
     <title lang="id">Cooking Time</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101160000 +0000" stop="20270101163000 +0000">
     <title lang="id">Global US</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101163000 +0000" stop="20270101170000 +0000">
     <title lang="id">Everyday Chinese</title>
     <desc lang="id">Education</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101163000 +0000" stop="20270101170000 +0000">
     <title lang="id">Everyday Chinese</title>
     <desc lang="id">Education</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101170000 +0000" stop="20270101173000 +0000">
     <title lang="id">Otomotif Tips</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101173000 +0000" stop="20270101180000 +0000">
     <title lang="id">Vlogger On The Road</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101180000 +0000" stop="20270101183000 +0000">
     <title lang="id">Rev</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101183000 +0000" stop="20270101193000 +0000">
     <title lang="id">Extratime</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101193000 +0000" stop="20270101200000 +0000">
     <title lang="id">Jalan Jalan Jakarta</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101200000 +0000" stop="20270101203000 +0000">
     <title lang="id">Kiddies World</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101203000 +0000" stop="20270101210000 +0000">
     <title lang="id">Global US</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101210000 +0000" stop="20270101213000 +0000">
     <title lang="id">Cerita Gue</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101213000 +0000" stop="20270101220000 +0000">
     <title lang="id">Cerita Alif</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101220000 +0000" stop="20270101223000 +0000">
     <title lang="id">Pangeran Naga</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101223000 +0000" stop="20270101230000 +0000">
     <title lang="id">Rezeki Api</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101230000 +0000" stop="20270101233000 +0000">
     <title lang="id">Kfood Gyeongbuk</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270101233000 +0000" stop="20270102000000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102000000 +0000" stop="20270102003000 +0000">
     <title lang="id">Tongkrongin</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102003000 +0000" stop="20270102010000 +0000">
     <title lang="id">Cooking Time</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102010000 +0000" stop="20270102013000 +0000">
     <title lang="id">Inovator</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102013000 +0000" stop="20270102020000 +0000">
     <title lang="id">Korean Cook Off</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102020000 +0000" stop="20270102023000 +0000">
     <title lang="id">Jalan Jalan Jakarta</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102023000 +0000" stop="20270102030000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102030000 +0000" stop="20270102033000 +0000">
     <title lang="id">Everyday Chinese</title>
     <desc lang="id">Education</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102033000 +0000" stop="20270102040000 +0000">
     <title lang="id">Animal Action</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102040000 +0000" stop="20270102043000 +0000">
     <title lang="id">Cave And Cavern</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102043000 +0000" stop="20270102050000 +0000">
     <title lang="id">Ninjao</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102050000 +0000" stop="20270102053000 +0000">
     <title lang="id">Euromaxx</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102053000 +0000" stop="20270102060000 +0000">
     <title lang="id">Logo Story</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102060000 +0000" stop="20270102063000 +0000">
     <title lang="id">Kiddies World</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102063000 +0000" stop="20270102070000 +0000">
     <title lang="id">Pangeran Naga</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102070000 +0000" stop="20270102073000 +0000">
     <title lang="id">Chess Player</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102073000 +0000" stop="20270102080000 +0000">
     <title lang="id">Dunia Kita</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102080000 +0000" stop="20270102090000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102090000 +0000" stop="20270102093000 +0000">
     <title lang="id">Tongkrongin</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102093000 +0000" stop="20270102100000 +0000">
     <title lang="id">My Health My Choice</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102100000 +0000" stop="20270102110000 +0000">
     <title lang="id">Jendela Tiongkok</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102110000 +0000" stop="20270102113000 +0000">
     <title lang="id">Muslimpedia</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102113000 +0000" stop="20270102120000 +0000">
     <title lang="id">Cerita Gue</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102120000 +0000" stop="20270102130000 +0000">
     <title lang="id">Jaman Om Dulu</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102130000 +0000" stop="20270102140000 +0000">
     <title lang="id">Jamgossip</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102140000 +0000" stop="20270102150000 +0000">
     <title lang="id">Extratime</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102150000 +0000" stop="20270102153000 +0000">
     <title lang="id">Aroma Puncak Borneo</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102153000 +0000" stop="20270102160000 +0000">
     <title lang="id">Pangeran Naga</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102160000 +0000" stop="20270102163000 +0000">
     <title lang="id">Ibl Best Shoot</title>
     <desc lang="id">Sport</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102163000 +0000" stop="20270102170000 +0000">
     <title lang="id">Everyday Chinese</title>
     <desc lang="id">Education</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102163000 +0000" stop="20270102170000 +0000">
     <title lang="id">Everyday Chinese</title>
     <desc lang="id">Education</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102170000 +0000" stop="20270102173000 +0000">
     <title lang="id">Dunia Kita</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102173000 +0000" stop="20270102180000 +0000">
     <title lang="id">Vlogger On The Road</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102180000 +0000" stop="20270102190000 +0000">
     <title lang="id">Extratime</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102190000 +0000" stop="20270102193000 +0000">
     <title lang="id">Kara Dan Mayi</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102193000 +0000" stop="20270102200000 +0000">
     <title lang="id">Cerita Gue</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102200000 +0000" stop="20270102203000 +0000">
     <title lang="id">Inovator</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102203000 +0000" stop="20270102210000 +0000">
     <title lang="id">Euromaxx</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102210000 +0000" stop="20270102213000 +0000">
     <title lang="id">Aroma Puncak Borneo</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102213000 +0000" stop="20270102220000 +0000">
     <title lang="id">Fabyan Ingin Tahu</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102220000 +0000" stop="20270102223000 +0000">
     <title lang="id">Kara Dan Mayi</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102223000 +0000" stop="20270102230000 +0000">
     <title lang="id">Otomotif Tips</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270102230000 +0000" stop="20270103000000 +0000">
     <title lang="id">Jendela Tiongkok</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103000000 +0000" stop="20270103003000 +0000">
     <title lang="id">Cooking Time</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103003000 +0000" stop="20270103010000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103010000 +0000" stop="20270103013000 +0000">
     <title lang="id">Jalan Jalan Jakarta</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103013000 +0000" stop="20270103020000 +0000">
     <title lang="id">Kiddies World</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103020000 +0000" stop="20270103023000 +0000">
     <title lang="id">Cerita Gue</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103023000 +0000" stop="20270103030000 +0000">
     <title lang="id">Tongkrongin</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103030000 +0000" stop="20270103040000 +0000">
     <title lang="id">Mindset</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103040000 +0000" stop="20270103043000 +0000">
     <title lang="id">Cave And Cavern</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103043000 +0000" stop="20270103050000 +0000">
     <title lang="id">Ninjao</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103050000 +0000" stop="20270103060000 +0000">
     <title lang="id">Jamgossip</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103060000 +0000" stop="20270103063000 +0000">
     <title lang="id">Event Mahakarya</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103063000 +0000" stop="20270103070000 +0000">
     <title lang="id">Pangeran Naga</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103070000 +0000" stop="20270103073000 +0000">
     <title lang="id">Chess Player</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103073000 +0000" stop="20270103080000 +0000">
     <title lang="id">Dunia Kita</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103080000 +0000" stop="20270103090000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103090000 +0000" stop="20270103093000 +0000">
     <title lang="id">Jalan Jalan Jakarta</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103093000 +0000" stop="20270103100000 +0000">
     <title lang="id">My Health My Choice</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103100000 +0000" stop="20270103110000 +0000">
     <title lang="id">Three Queens</title>
     <desc lang="id">Drama</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103110000 +0000" stop="20270103113000 +0000">
     <title lang="id">Muslimpedia</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103113000 +0000" stop="20270103120000 +0000">
     <title lang="id">The Cloth Story</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103120000 +0000" stop="20270103130000 +0000">
     <title lang="id">Extratime</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103130000 +0000" stop="20270103140000 +0000">
     <title lang="id">Jaman Om Dulu</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103140000 +0000" stop="20270103143000 +0000">
     <title lang="id">Logo Story</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103143000 +0000" stop="20270103150000 +0000">
     <title lang="id">Animal Action</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103150000 +0000" stop="20270103153000 +0000">
     <title lang="id">Global US</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103153000 +0000" stop="20270103160000 +0000">
     <title lang="id">Pangeran Naga</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103160000 +0000" stop="20270103163000 +0000">
     <title lang="id">Ibl Best Shoot</title>
     <desc lang="id">Sport</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103163000 +0000" stop="20270103170000 +0000">
     <title lang="id">In Good Shape</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103163000 +0000" stop="20270103170000 +0000">
     <title lang="id">In Good Shape</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103170000 +0000" stop="20270103173000 +0000">
     <title lang="id">Dunia Kita</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103173000 +0000" stop="20270103180000 +0000">
     <title lang="id">Tongkrongin</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103180000 +0000" stop="20270103183000 +0000">
     <title lang="id">Jalan Jalan Jakarta</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103183000 +0000" stop="20270103190000 +0000">
     <title lang="id">My Health My Choice</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103190000 +0000" stop="20270103193000 +0000">
     <title lang="id">Cave And Cavern</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103193000 +0000" stop="20270103203000 +0000">
     <title lang="id">Three Queens</title>
     <desc lang="id">Drama</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103203000 +0000" stop="20270103213000 +0000">
     <title lang="id">Like A Flowing River</title>
     <desc lang="id">Drama</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103213000 +0000" stop="20270103220000 +0000">
     <title lang="id">Kiddies World</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103220000 +0000" stop="20270103230000 +0000">
     <title lang="id">Jamgossip</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270103230000 +0000" stop="20270104000000 +0000">
     <title lang="id">Extratime</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104000000 +0000" stop="20270104003000 +0000">
     <title lang="id">Cooking Time</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104003000 +0000" stop="20270104013000 +0000">
     <title lang="id">Jaman Om Dulu</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104013000 +0000" stop="20270104020000 +0000">
     <title lang="id">Cerita Gue</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104020000 +0000" stop="20270104023000 +0000">
     <title lang="id">Chess Player</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104023000 +0000" stop="20270104030000 +0000">
     <title lang="id">Pangeran Naga</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104030000 +0000" stop="20270104033000 +0000">
     <title lang="id">Rev</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104033000 +0000" stop="20270104040000 +0000">
     <title lang="id">Otomotif Tips</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104040000 +0000" stop="20270104043000 +0000">
     <title lang="id">Ibl Best Shoot</title>
     <desc lang="id">Sport</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104043000 +0000" stop="20270104050000 +0000">
     <title lang="id">Ninjao</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104050000 +0000" stop="20270104053000 +0000">
     <title lang="id">Jalan Jalan Jakarta</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104053000 +0000" stop="20270104060000 +0000">
     <title lang="id">Event Mahakarya</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104060000 +0000" stop="20270104063000 +0000">
     <title lang="id">Cerita Alif</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104063000 +0000" stop="20270104070000 +0000">
     <title lang="id">Logo Story</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104070000 +0000" stop="20270104073000 +0000">
     <title lang="id">Chess Player</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104073000 +0000" stop="20270104080000 +0000">
     <title lang="id">Vlogger On The Road</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104080000 +0000" stop="20270104090000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104090000 +0000" stop="20270104093000 +0000">
     <title lang="id">Cooking Time</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104093000 +0000" stop="20270104100000 +0000">
     <title lang="id">My Health My Choice</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104100000 +0000" stop="20270104110000 +0000">
     <title lang="id">Mindset</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104110000 +0000" stop="20270104113000 +0000">
     <title lang="id">Muslimpedia</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104113000 +0000" stop="20270104120000 +0000">
     <title lang="id">The Cloth Story</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104120000 +0000" stop="20270104123000 +0000">
     <title lang="id">Cerita Gue</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104123000 +0000" stop="20270104130000 +0000">
     <title lang="id">Tongkrongin</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104130000 +0000" stop="20270104140000 +0000">
     <title lang="id">Extratime</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104140000 +0000" stop="20270104143000 +0000">
     <title lang="id">Ibl Best Shoot</title>
     <desc lang="id">Sport</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104143000 +0000" stop="20270104150000 +0000">
     <title lang="id">Otomotif Tips</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104150000 +0000" stop="20270104153000 +0000">
     <title lang="id">Aroma Puncak Borneo</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104153000 +0000" stop="20270104160000 +0000">
     <title lang="id">Korean Cook Off</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104160000 +0000" stop="20270104163000 +0000">
     <title lang="id">Kfood Gyeongbuk</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104163000 +0000" stop="20270104170000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104163000 +0000" stop="20270104170000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104170000 +0000" stop="20270104180000 +0000">
     <title lang="id">Three Queens</title>
     <desc lang="id">Drama</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104180000 +0000" stop="20270104190000 +0000">
     <title lang="id">Extratime</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104190000 +0000" stop="20270104193000 +0000">
     <title lang="id">My Health My Choice</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104193000 +0000" stop="20270104203000 +0000">
     <title lang="id">Like A Flowing River</title>
     <desc lang="id">Drama</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104203000 +0000" stop="20270104210000 +0000">
     <title lang="id">Animal Action</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104210000 +0000" stop="20270104213000 +0000">
     <title lang="id">Euromaxx</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104213000 +0000" stop="20270104220000 +0000">
     <title lang="id">Jalan Jalan Jakarta</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104220000 +0000" stop="20270104223000 +0000">
     <title lang="id">Inovator</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104223000 +0000" stop="20270104230000 +0000">
     <title lang="id">Fabyan Ingin Tahu</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104230000 +0000" stop="20270104233000 +0000">
     <title lang="id">Kiddies World</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270104233000 +0000" stop="20270105000000 +0000">
     <title lang="id">Tongkrongin</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105000000 +0000" stop="20270105003000 +0000">
     <title lang="id">Korean Cook Off</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105003000 +0000" stop="20270105010000 +0000">
     <title lang="id">Kfood Gyeongbuk</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105010000 +0000" stop="20270105020000 +0000">
     <title lang="id">Mindset</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105020000 +0000" stop="20270105023000 +0000">
     <title lang="id">Chess Player</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105023000 +0000" stop="20270105030000 +0000">
     <title lang="id">Pangeran Naga</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105030000 +0000" stop="20270105033000 +0000">
     <title lang="id">Rev</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105033000 +0000" stop="20270105040000 +0000">
     <title lang="id">Otomotif Tips</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105040000 +0000" stop="20270105043000 +0000">
     <title lang="id">Ibl Best Shoot</title>
     <desc lang="id">Sport</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105043000 +0000" stop="20270105050000 +0000">
     <title lang="id">Ninjao</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105050000 +0000" stop="20270105053000 +0000">
     <title lang="id">Cerita Gue</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105053000 +0000" stop="20270105060000 +0000">
     <title lang="id">Event Mahakarya</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105060000 +0000" stop="20270105070000 +0000">
     <title lang="id">Jamgossip</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105070000 +0000" stop="20270105073000 +0000">
     <title lang="id">Chess Player</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105073000 +0000" stop="20270105080000 +0000">
     <title lang="id">Vlogger On The Road</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105080000 +0000" stop="20270105090000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105090000 +0000" stop="20270105093000 +0000">
     <title lang="id">Cooking Time</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105093000 +0000" stop="20270105100000 +0000">
     <title lang="id">My Health My Choice</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105100000 +0000" stop="20270105103000 +0000">
     <title lang="id">Logo Story</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105103000 +0000" stop="20270105110000 +0000">
     <title lang="id">Fabyan Ingin Tahu</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105110000 +0000" stop="20270105113000 +0000">
     <title lang="id">Muslimpedia</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105113000 +0000" stop="20270105120000 +0000">
     <title lang="id">The Cloth Story</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105120000 +0000" stop="20270105123000 +0000">
     <title lang="id">Jalan Jalan Jakarta</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105123000 +0000" stop="20270105130000 +0000">
     <title lang="id">Vlogger On The Road</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105130000 +0000" stop="20270105140000 +0000">
     <title lang="id">Extratime</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105140000 +0000" stop="20270105143000 +0000">
     <title lang="id">Ibl Best Shoot</title>
     <desc lang="id">Sport</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105143000 +0000" stop="20270105150000 +0000">
     <title lang="id">Otomotif Tips</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105150000 +0000" stop="20270105153000 +0000">
     <title lang="id">In Good Shape</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105153000 +0000" stop="20270105163000 +0000">
     <title lang="id">Jendela Tiongkok</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105163000 +0000" stop="20270105170000 +0000">
     <title lang="id">Rev</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105163000 +0000" stop="20270105170000 +0000">
     <title lang="id">Rev</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105170000 +0000" stop="20270105180000 +0000">
     <title lang="id">Three Queens</title>
     <desc lang="id">Drama</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105180000 +0000" stop="20270105183000 +0000">
     <title lang="id">Korean Cook Off</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105183000 +0000" stop="20270105190000 +0000">
     <title lang="id">Ibl Best Shoot</title>
     <desc lang="id">Sport</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105190000 +0000" stop="20270105193000 +0000">
     <title lang="id">Global US</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105193000 +0000" stop="20270105203000 +0000">
     <title lang="id">Extratime</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105203000 +0000" stop="20270105213000 +0000">
     <title lang="id">Like A Flowing River</title>
     <desc lang="id">Drama</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105213000 +0000" stop="20270105220000 +0000">
     <title lang="id">Jalan Jalan Jakarta</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105220000 +0000" stop="20270105223000 +0000">
     <title lang="id">Dunia Kita</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105223000 +0000" stop="20270105230000 +0000">
     <title lang="id">Logo Story</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105230000 +0000" stop="20270105233000 +0000">
     <title lang="id">Cerita Gue</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270105233000 +0000" stop="20270106000000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106000000 +0000" stop="20270106003000 +0000">
     <title lang="id">Inovator</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106003000 +0000" stop="20270106010000 +0000">
     <title lang="id">Otomotif Tips</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106010000 +0000" stop="20270106013000 +0000">
     <title lang="id">Euromaxx</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106013000 +0000" stop="20270106020000 +0000">
     <title lang="id">Fabyan Ingin Tahu</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106020000 +0000" stop="20270106023000 +0000">
     <title lang="id">Chess Player</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106023000 +0000" stop="20270106030000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106030000 +0000" stop="20270106033000 +0000">
     <title lang="id">Everyday Chinese</title>
     <desc lang="id">Education</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106033000 +0000" stop="20270106040000 +0000">
     <title lang="id">Animal Action</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106040000 +0000" stop="20270106043000 +0000">
     <title lang="id">Cave And Cavern</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106043000 +0000" stop="20270106050000 +0000">
     <title lang="id">Ninjao</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106050000 +0000" stop="20270106053000 +0000">
     <title lang="id">Jalan Jalan Jakarta</title>
     <desc lang="id">Traveling</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106053000 +0000" stop="20270106060000 +0000">
     <title lang="id">Rezeki Api</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106060000 +0000" stop="20270106063000 +0000">
     <title lang="id">Kiddies World</title>
     <desc lang="id">Comedy</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106063000 +0000" stop="20270106070000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106070000 +0000" stop="20270106073000 +0000">
     <title lang="id">Chess Player</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106073000 +0000" stop="20270106080000 +0000">
     <title lang="id">Dunia Kita</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106080000 +0000" stop="20270106090000 +0000">
     <title lang="id">Jamgossip</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106090000 +0000" stop="20270106093000 +0000">
     <title lang="id">Cooking Time</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106093000 +0000" stop="20270106100000 +0000">
     <title lang="id">My Health My Choice</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106100000 +0000" stop="20270106110000 +0000">
     <title lang="id">Jendela Tiongkok</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106110000 +0000" stop="20270106113000 +0000">
     <title lang="id">Muslimpedia</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106113000 +0000" stop="20270106120000 +0000">
     <title lang="id">Logo Story</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106120000 +0000" stop="20270106123000 +0000">
     <title lang="id">Cerita Gue</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106123000 +0000" stop="20270106130000 +0000">
     <title lang="id">Tongkrongin</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106130000 +0000" stop="20270106140000 +0000">
     <title lang="id">Extratime</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106140000 +0000" stop="20270106150000 +0000">
     <title lang="id">Jaman Om Dulu</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106150000 +0000" stop="20270106153000 +0000">
     <title lang="id">Euromaxx</title>
     <desc lang="id">Information</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106153000 +0000" stop="20270106160000 +0000">
     <title lang="id">Penghormatan Burung Kepada Foniks</title>
     <desc lang="id">Animation</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106160000 +0000" stop="20270106163000 +0000">
     <title lang="id">Korean Cook Off</title>
     <desc lang="id">Culinary</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="5415" start="20270106163000 +0000" stop="20270106170000 +0000">
     <title lang="id">Everyday Chinese</title>
     <desc lang="id">Education</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/XYE7ec9aMdHOonlewtlP3Yrb3Ks=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-72a5da.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/_-3M_sjNrgxTasMtCd6vrtqdql8=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/5415/jaktv-aa9848.png"/>
   </programme>
   <programme channel="6482" start="20261230160000 +0000" stop="20261230170000 +0000">
     <title lang="id">Halo Indonesia</title>
@@ -17116,91 +17232,6 @@
     <title lang="id">Signal Ep1</title>
     <desc lang="id">A mysterious walkie-talkie connects a detective living in 1989 with another detective from 2015. With the power of fore and hindsight, the two solve crimes together and even prevent them from ever taking place.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/PT0LQo0qQ7O_RDowPb8Uvz6Dtdg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6362/tvn-40a16d.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261230164000 +0000" stop="20261230183500 +0000">
-    <title lang="id">The Chronicles Of Riddick</title>
-    <desc lang="id">In *The Chronicles of Riddick*, Vin Diesel returns as Riddick, now a fugitive exiled to a brutal prison. With Kyra by his side, he must escape and defeat the Necromongers to save the galaxy.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261230183500 +0000" stop="20261230200500 +0000">
-    <title lang="id">The Replacement Killers</title>
-    <desc lang="id">In exchange for his family's safety in Beijing, an assassin takes a job with a powerful underworld figure to settle a deadly vendetta against a police officer.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261230200500 +0000" stop="20261230215000 +0000">
-    <title lang="id">Death Race</title>
-    <desc lang="id">Buckle up! In a post-industrial wasteland, ruthless guards turn a high-security prison into a lucrative, televised spectacle. Adrenalized inmates face off in a brutal, high-octane arena where victory means freedom-and losing is lethal!</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261230215000 +0000" stop="20261230232500 +0000">
-    <title lang="id">The Dark Tower</title>
-    <desc lang="id">The ultimate battle for existence begins! Armed with deadly aim, Roland the Last Gunslinger crosses realities to defend the mythical Dark Tower from the sinister Man in Black. If the tower falls, the universe crumbles into absolute darkness!</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261230232500 +0000" stop="20261231013000 +0000">
-    <title lang="id">Ronin</title>
-    <desc lang="id">In the post-Cold War era, covert mercenaries offer their lethal skills to the highest bidder. Hired by a mysterious client, this elite team faces an explosive battle against rival underworld syndicates to secure a top-secret briefcase.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261231013000 +0000" stop="20261231032500 +0000">
-    <title lang="id">The Hunger Games: Mockingjay Part 1</title>
-    <desc lang="id">The worldwide phenomenon continues. Katniss (Jennifer Lawrence) has survived and destroyed the Hunger Games, and now rises with District 13 to fight against President Snow (Donald Sutherland).</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261231032500 +0000" stop="20261231053500 +0000">
-    <title lang="id">The Hunger Games: Mockingjay Part 2</title>
-    <desc lang="id">With the nation of Panem in a full scale war, Katniss confronts President Snow in the final showdown.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261231053500 +0000" stop="20261231073500 +0000">
-    <title lang="id">Oblivion</title>
-    <desc lang="id">In *Oblivion*, Tom Cruise stars as a man on a journey of redemption in a future Earth. Directed by the creator of *TRON: Legacy*, it's a visually stunning sci-fi adventure about confronting the past to save humanity.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261231073500 +0000" stop="20261231093500 +0000">
-    <title lang="id">Tomb Raider</title>
-    <desc lang="id">Refusing to inherit her missing father's empire, 21-year-old Lara Croft (Alicia Vikander) embarks on a dangerous quest to a mythical island to solve his mysterious death. Armed only with her sharp mind and fierce resolve, she must fight to survive.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261231093500 +0000" stop="20261231113000 +0000">
-    <title lang="id">Hellboy II: The Golden Army</title>
-    <desc lang="id">In Hellboy 2: The Golden Army, Hellboy faces a deadly army of creatures unleashed by a sinister villain. Directed by Guillermo del Toro, this action-packed sequel blends humor, heroism, and epic battles.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261231113000 +0000" stop="20261231125500 +0000">
-    <title lang="id">Jumper</title>
-    <desc lang="id">The epic adventures of a man who discovers that he possesses the exhilarating ability to instantly teleport anywhere in the world he can imagine.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261231125500 +0000" stop="20261231143500 +0000">
-    <title lang="id">John Wick</title>
-    <desc lang="id">When thugs attack ex-assassin John Wick (Keanu Reeves), they have no idea they've unleashed an underworld legend. Turning NYC into a bullet-riddled playground, Wick embarks on a merciless rampage to hunt down his adversaries.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261231143500 +0000" stop="20261231163000 +0000">
-    <title lang="id">Jumanji: Welcome To The Jungle</title>
-    <desc lang="id">Sucked into a vintage video game, four high schoolers are transformed into mismatched avatars. To survive relentless beasts, lethal traps, and escape back to reality, they must master their new body quirks and conquer the ultimate wild quest!</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261231163000 +0000" stop="20261231183500 +0000">
-    <title lang="id">Twelve Monkeys</title>
-    <desc lang="id">In *12 Monkeys*, Bruce Willis plays a time-traveling convict trying to prevent a deadly virus, while Brad Pitt shines as a manic asylum inmate. Directed by Terry Gilliam, it's a mind-bending sci-fi thriller.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261231163000 +0000" stop="20261231183500 +0000">
-    <title lang="id">Twelve Monkeys</title>
-    <desc lang="id">In *12 Monkeys*, Bruce Willis plays a time-traveling convict trying to prevent a deadly virus, while Brad Pitt shines as a manic asylum inmate. Directed by Terry Gilliam, it's a mind-bending sci-fi thriller.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261231183500 +0000" stop="20261231210500 +0000">
-    <title lang="id">The Revenant</title>
-    <desc lang="id">Leonardo DiCaprio and Tom Hardy star in Alejandro Gonzalez Inarritu's visceral, epic tale of survival and betrayal inspired by true events that's set in America's uncharted wilderness.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
-  </programme>
-  <programme channel="8121" start="20261231210500 +0000" stop="20261231231000 +0000">
-    <title lang="id">Battleship</title>
-    <desc lang="id">In Battleship, Earth battles a powerful alien force across sea, sky, and land. Directed by Peter Berg and starring Liam Neeson, Taylor Kitsch, and Rihanna, it's explosive action at sea.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/oAPRNCCItb9chPxHY8pd0yBgCEg=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8121/rock-action-3cc936.jpg"/>
   </programme>
   <programme channel="17278" start="20261230145900 +0000" stop="20261230172000 +0000">
     <title lang="id">L'Anneau</title>
