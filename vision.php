@@ -22,6 +22,30 @@
 <programme start="20261231150000 +0000" stop="20261231170000 +0000" channel="RCTI.vision">
 <title>Rumah Dinas Bapak</title>
 </programme>
+<programme start="20261231170000 +0000" stop="20261231190000 +0000" channel="RCTI.vision">
+<title>Jangan Bercerai Bunda</title>
+</programme>
+<programme start="20261231190000 +0000" stop="20261231210000 +0000" channel="RCTI.vision">
+<title>Roman Picisan</title>
+</programme>
+<programme start="20261231210000 +0000" stop="20261231221500 +0000" channel="RCTI.vision">
+<title>Roman Picisan</title>
+</programme>
+<programme start="20261231221500 +0000" stop="20261231224500 +0000" channel="RCTI.vision">
+<title>Seputar iNews</title>
+</programme>
+<programme start="20261231224500 +0000" stop="20270101031500 +0000" channel="RCTI.vision">
+<title>Preman Pensiun Deui</title>
+</programme>
+<programme start="20270101031500 +0000" stop="20270101034500 +0000" channel="RCTI.vision">
+<title>Go Spot Ekslusif (RCTI)</title>
+</programme>
+<programme start="20270101034500 +0000" stop="20270101050000 +0000" channel="RCTI.vision">
+<title>Terikat Janji Selamanya</title>
+</programme>
+<programme start="20270101050000 +0000" stop="20270101120000 +0000" channel="RCTI.vision">
+<title>Ikatan Cinta Aldebaran &amp; Andin</title>
+</programme>
 <programme start="20261230234500 +0000" stop="20261231004500 +0000" channel="MNCTV.vision">
 <title>Pada Zaman Dahulu</title>
 </programme>
@@ -55,6 +79,36 @@
 <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="MNCTV.vision">
 <title>Panggil Aku Suparman</title>
 </programme>
+<programme start="20261231190000 +0000" stop="20261231230000 +0000" channel="MNCTV.vision">
+<title>Suparman Reborn</title>
+</programme>
+<programme start="20261231230000 +0000" stop="20261231231500 +0000" channel="MNCTV.vision">
+<title>CoComelon</title>
+</programme>
+<programme start="20261231231500 +0000" stop="20261231234500 +0000" channel="MNCTV.vision">
+<title>Upin &amp; Ipin</title>
+</programme>
+<programme start="20261231234500 +0000" stop="20270101004500 +0000" channel="MNCTV.vision">
+<title>Pada Zaman Dahulu</title>
+</programme>
+<programme start="20270101004500 +0000" stop="20270101033000 +0000" channel="MNCTV.vision">
+<title>Upin dan Ipin (MNCTV)</title>
+</programme>
+<programme start="20270101033000 +0000" stop="20270101051500 +0000" channel="MNCTV.vision">
+<title>Kiko</title>
+</programme>
+<programme start="20270101051500 +0000" stop="20270101090000 +0000" channel="MNCTV.vision">
+<title>Upin &amp; Ipin</title>
+</programme>
+<programme start="20270101090000 +0000" stop="20270101103000 +0000" channel="MNCTV.vision">
+<title>Upin dan Ipin (MNCTV)</title>
+</programme>
+<programme start="20270101103000 +0000" stop="20270101113000 +0000" channel="MNCTV.vision">
+<title>Entong (MNCTV)</title>
+</programme>
+<programme start="20270101113000 +0000" stop="20270101133000 +0000" channel="MNCTV.vision">
+<title>Upin dan Ipin (MNCTV)</title>
+</programme>
 <programme start="20261230233000 +0000" stop="20261231004500 +0000" channel="GTV.vision">
 <title>Kiko (GTV)</title>
 </programme>
@@ -81,6 +135,36 @@
 </programme>
 <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="GTV.vision">
 <title>Yang Hilang Akan Kembali</title>
+</programme>
+<programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="GTV.vision">
+<title>1001 Kisah</title>
+</programme>
+<programme start="20261231180000 +0000" stop="20261231190000 +0000" channel="GTV.vision">
+<title>1001 Kisah</title>
+</programme>
+<programme start="20261231190000 +0000" stop="20261231210000 +0000" channel="GTV.vision">
+<title>Ragam Cerita</title>
+</programme>
+<programme start="20261231210000 +0000" stop="20261231220000 +0000" channel="GTV.vision">
+<title>Petualangan Fantasi</title>
+</programme>
+<programme start="20261231220000 +0000" stop="20261231224500 +0000" channel="GTV.vision">
+<title>Dongeng Nusantara</title>
+</programme>
+<programme start="20261231224500 +0000" stop="20270101004500 +0000" channel="GTV.vision">
+<title>Kiko (GTV)</title>
+</programme>
+<programme start="20270101004500 +0000" stop="20270101050000 +0000" channel="GTV.vision">
+<title>Pada Zaman Dahulu (GTV)</title>
+</programme>
+<programme start="20270101050000 +0000" stop="20270101103000 +0000" channel="GTV.vision">
+<title>Kiko (GTV)</title>
+</programme>
+<programme start="20270101103000 +0000" stop="20270101113000 +0000" channel="GTV.vision">
+<title>Film Keluarga</title>
+</programme>
+<programme start="20270101113000 +0000" stop="20270101120000 +0000" channel="GTV.vision">
+<title>Kiko The Movie</title>
 </programme>
 <programme start="20261231000000 +0000" stop="20261231011500 +0000" channel="iNews.vision">
 <title>iNews Room Pagi (L)</title>
@@ -142,6 +226,60 @@
 <programme start="20261231164500 +0000" stop="20261231173000 +0000" channel="iNews.vision">
 <title>Tahun Baru 2027 WIB (L)</title>
 </programme>
+<programme start="20261231173000 +0000" stop="20261231181500 +0000" channel="iNews.vision">
+<title>iNews Sore</title>
+</programme>
+<programme start="20261231181500 +0000" stop="20261231190000 +0000" channel="iNews.vision">
+<title>iNews Room</title>
+</programme>
+<programme start="20261231190000 +0000" stop="20261231194500 +0000" channel="iNews.vision">
+<title>Breaking News</title>
+</programme>
+<programme start="20261231194500 +0000" stop="20261231203000 +0000" channel="iNews.vision">
+<title>Special Report</title>
+</programme>
+<programme start="20261231203000 +0000" stop="20261231210000 +0000" channel="iNews.vision">
+<title>Realita</title>
+</programme>
+<programme start="20261231210000 +0000" stop="20261231211500 +0000" channel="iNews.vision">
+<title>Realita</title>
+</programme>
+<programme start="20261231211500 +0000" stop="20261231230000 +0000" channel="iNews.vision">
+<title>Inews Pagi (Live)</title>
+</programme>
+<programme start="20261231230000 +0000" stop="20261231231500 +0000" channel="iNews.vision">
+<title>iNews Sport Pagi (L)</title>
+</programme>
+<programme start="20261231231500 +0000" stop="20270101000000 +0000" channel="iNews.vision">
+<title>Special Report</title>
+</programme>
+<programme start="20270101000000 +0000" stop="20270101011500 +0000" channel="iNews.vision">
+<title>iNews Room Pagi (L)</title>
+</programme>
+<programme start="20270101011500 +0000" stop="20270101020000 +0000" channel="iNews.vision">
+<title>Lapor Polisi (L)</title>
+</programme>
+<programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="iNews.vision">
+<title>Breaking News (Inews)</title>
+</programme>
+<programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="iNews.vision">
+<title>iNews Today (L)</title>
+</programme>
+<programme start="20270101040000 +0000" stop="20270101060000 +0000" channel="iNews.vision">
+<title>iNews Siang (L)</title>
+</programme>
+<programme start="20270101060000 +0000" stop="20270101063000 +0000" channel="iNews.vision">
+<title>Pemimpin Rakyat (L)</title>
+</programme>
+<programme start="20270101063000 +0000" stop="20270101074500 +0000" channel="iNews.vision">
+<title>Breaking News (Inews)</title>
+</programme>
+<programme start="20270101074500 +0000" stop="20270101091500 +0000" channel="iNews.vision">
+<title>Realita (L)</title>
+</programme>
+<programme start="20270101091500 +0000" stop="20270101120000 +0000" channel="iNews.vision">
+<title>Inews Sore (Live)</title>
+</programme>
 <programme start="20261231000000 +0000" stop="20261231003000 +0000" channel="SindoNews.vision">
 <title>The Comment</title>
 </programme>
@@ -199,7 +337,70 @@
 <programme start="20261231165000 +0000" stop="20261231173000 +0000" channel="SindoNews.vision">
 <title>SINDO Breaking News</title>
 </programme>
-<programme start="20261231173000 +0000" stop="20261231220000 +0000" channel="Trans TV.vision">
+<programme start="20261231173000 +0000" stop="20261231180000 +0000" channel="SindoNews.vision">
+<title>iNews Sport</title>
+</programme>
+<programme start="20261231180000 +0000" stop="20261231183000 +0000" channel="SindoNews.vision">
+<title>SINDO Breaking News</title>
+</programme>
+<programme start="20261231183000 +0000" stop="20261231190000 +0000" channel="SindoNews.vision">
+<title>Seputar iNews Pagi</title>
+</programme>
+<programme start="20261231190000 +0000" stop="20261231203000 +0000" channel="SindoNews.vision">
+<title>SINDO Prime</title>
+</programme>
+<programme start="20261231203000 +0000" stop="20261231210000 +0000" channel="SindoNews.vision">
+<title>iNews Malam</title>
+</programme>
+<programme start="20261231210000 +0000" stop="20261231220000 +0000" channel="SindoNews.vision">
+<title>SINDO Sore</title>
+</programme>
+<programme start="20261231220000 +0000" stop="20261231230000 +0000" channel="SindoNews.vision">
+<title>Realita</title>
+</programme>
+<programme start="20261231230000 +0000" stop="20270101000000 +0000" channel="SindoNews.vision">
+<title>SINDO Files</title>
+</programme>
+<programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="SindoNews.vision">
+<title>The Comment</title>
+</programme>
+<programme start="20270101003000 +0000" stop="20270101020000 +0000" channel="SindoNews.vision">
+<title>SINDO Today</title>
+</programme>
+<programme start="20270101020000 +0000" stop="20270101030000 +0000" channel="SindoNews.vision">
+<title>Special Report</title>
+</programme>
+<programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="SindoNews.vision">
+<title>iNews Sport Pagi</title>
+</programme>
+<programme start="20270101033000 +0000" stop="20270101050000 +0000" channel="SindoNews.vision">
+<title>SINDO Siang</title>
+</programme>
+<programme start="20270101050000 +0000" stop="20270101060000 +0000" channel="SindoNews.vision">
+<title>SINDO Today</title>
+</programme>
+<programme start="20270101060000 +0000" stop="20270101063000 +0000" channel="SindoNews.vision">
+<title>Lintas iNews Siang</title>
+</programme>
+<programme start="20270101063000 +0000" stop="20270101073000 +0000" channel="SindoNews.vision">
+<title>SINDO Siang</title>
+</programme>
+<programme start="20270101073000 +0000" stop="20270101083000 +0000" channel="SindoNews.vision">
+<title>Arena Politik</title>
+</programme>
+<programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="SindoNews.vision">
+<title>Special Report</title>
+</programme>
+<programme start="20270101090000 +0000" stop="20270101110000 +0000" channel="SindoNews.vision">
+<title>SINDO Sore</title>
+</programme>
+<programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="SindoNews.vision">
+<title>SINDO Files</title>
+</programme>
+<programme start="20261231173000 +0000" stop="20261231193000 +0000" channel="Trans TV.vision">
+<title>Bioskop Trans TV</title>
+</programme>
+<programme start="20261231193000 +0000" stop="20261231220000 +0000" channel="Trans TV.vision">
 <title>Progam Dini Hari</title>
 </programme>
 <programme start="20261231220000 +0000" stop="20261231233000 +0000" channel="Trans TV.vision">
@@ -246,15 +447,6 @@
 </programme>
 <programme start="20261231013000 +0000" stop="20261231023000 +0000" channel="Trans 7.vision">
 <title>FYP (For Your Pagi)</title>
-</programme>
-<programme start="20261231023000 +0000" stop="20261231043000 +0000" channel="Trans 7.vision">
-<title>Ancika</title>
-</programme>
-<programme start="20261231043000 +0000" stop="20261231070000 +0000" channel="Trans 7.vision">
-<title>Ipar Adalah Maut</title>
-</programme>
-<programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="Trans 7.vision">
-<title>Sekawan Limo</title>
 </programme>
 <programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="Trans 7.vision">
 <title>Gampang Cuan</title>
@@ -307,15 +499,6 @@
 <programme start="20261230230000 +0000" stop="20261231003000 +0000" channel="ANTV.vision">
 <title>Radha Mohan</title>
 </programme>
-<programme start="20261231003000 +0000" stop="20261231033000 +0000" channel="ANTV.vision">
-<title>Yeh Jawaani Hai Deewani</title>
-</programme>
-<programme start="20261231033000 +0000" stop="20261231070000 +0000" channel="ANTV.vision">
-<title>Don 2</title>
-</programme>
-<programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="ANTV.vision">
-<title>Johnny English</title>
-</programme>
 <programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="ANTV.vision">
 <title>Sosok Ketiga</title>
 </programme>
@@ -354,9 +537,6 @@
 </programme>
 <programme start="20270101110000 +0000" stop="20270101131500 +0000" channel="ANTV.vision">
 <title>Jin Khodam</title>
-</programme>
-<programme start="20261230233000 +0000" stop="20261231020000 +0000" channel="RTV.vision">
-<title>SpongeBob SquarePants</title>
 </programme>
 <programme start="20261231020000 +0000" stop="20261231023000 +0000" channel="RTV.vision">
 <title>Lego City No Limits</title>
@@ -702,6 +882,60 @@
 </programme>
 <programme start="20261231143000 +0000" stop="20261231170000 +0000" channel="Kompas TV.vision">
 <title>Sapa Tahun Baru 2027</title>
+</programme>
+<programme start="20261231170000 +0000" stop="20261231180000 +0000" channel="Kompas TV.vision">
+<title>Berita Utama</title>
+</programme>
+<programme start="20261231180000 +0000" stop="20261231193000 +0000" channel="Kompas TV.vision">
+<title>Kompas Petang</title>
+</programme>
+<programme start="20261231193000 +0000" stop="20261231200000 +0000" channel="Kompas TV.vision">
+<title>Jurnal Merah Putih</title>
+</programme>
+<programme start="20261231200000 +0000" stop="20261231210000 +0000" channel="Kompas TV.vision">
+<title>Kalam Hati</title>
+</programme>
+<programme start="20261231210000 +0000" stop="20261231213000 +0000" channel="Kompas TV.vision">
+<title>Borgol</title>
+</programme>
+<programme start="20261231213000 +0000" stop="20261231233000 +0000" channel="Kompas TV.vision">
+<title>Kompas Pagi</title>
+</programme>
+<programme start="20261231233000 +0000" stop="20270101000000 +0000" channel="Kompas TV.vision">
+<title>Jurnal Nusantara</title>
+</programme>
+<programme start="20270101000000 +0000" stop="20270101023000 +0000" channel="Kompas TV.vision">
+<title>Sapa Indonesia Pagi</title>
+</programme>
+<programme start="20270101023000 +0000" stop="20270101030000 +0000" channel="Kompas TV.vision">
+<title>Just For Laughs</title>
+</programme>
+<programme start="20270101030000 +0000" stop="20270101040000 +0000" channel="Kompas TV.vision">
+<title>Berita Utama</title>
+</programme>
+<programme start="20270101040000 +0000" stop="20270101060000 +0000" channel="Kompas TV.vision">
+<title>Kompas Siang</title>
+</programme>
+<programme start="20270101060000 +0000" stop="20270101070000 +0000" channel="Kompas TV.vision">
+<title>Sapa Indonesia Siang</title>
+</programme>
+<programme start="20270101070000 +0000" stop="20270101073000 +0000" channel="Kompas TV.vision">
+<title>Kompas Sport</title>
+</programme>
+<programme start="20270101073000 +0000" stop="20270101080000 +0000" channel="Kompas TV.vision">
+<title>Jurnal Nusantara</title>
+</programme>
+<programme start="20270101080000 +0000" stop="20270101083000 +0000" channel="Kompas TV.vision">
+<title>Jurnal Merah Putih</title>
+</programme>
+<programme start="20270101083000 +0000" stop="20270101090000 +0000" channel="Kompas TV.vision">
+<title>Borgol</title>
+</programme>
+<programme start="20270101090000 +0000" stop="20270101103000 +0000" channel="Kompas TV.vision">
+<title>Kompas Petang</title>
+</programme>
+<programme start="20270101103000 +0000" stop="20270101120000 +0000" channel="Kompas TV.vision">
+<title>Sapa Indonesia Malam</title>
 </programme>
 <programme start="20261231170000 +0000" stop="20261231170500 +0000" channel="Metro TV.vision">
 <title>Metro TV</title>
@@ -1195,9 +1429,6 @@
 <programme start="20261231013000 +0000" stop="20261231013700 +0000" channel="Originals.vision">
 <title>73 Questions With D. Radcliffe</title>
 </programme>
-<programme start="20261231013700 +0000" stop="20261231033100 +0000" channel="Originals.vision">
-<title>Logan Lucky</title>
-</programme>
 <programme start="20261231033100 +0000" stop="20261231033900 +0000" channel="Originals.vision">
 <title>73 Questions With Hailey Bieber</title>
 </programme>
@@ -1221,9 +1452,6 @@
 </programme>
 <programme start="20261231070200 +0000" stop="20261231070900 +0000" channel="Originals.vision">
 <title>4 Celebrities: Serial Cheaters</title>
-</programme>
-<programme start="20261231070900 +0000" stop="20261231082900 +0000" channel="Originals.vision">
-<title>Last Journey Of Paul W.R.</title>
 </programme>
 <programme start="20261231082900 +0000" stop="20261231083300 +0000" channel="Originals.vision">
 <title>4 Celebrities: Serial Cheaters</title>
@@ -1269,232 +1497,4 @@
 </programme>
 <programme start="20261231172100 +0000" stop="20261231173100 +0000" channel="Originals.vision">
 <title>24 Hours With Sofia Carson</title>
-</programme>
-<programme start="20261231173100 +0000" stop="20261231173800 +0000" channel="Originals.vision">
-<title>24 Hours With Katy Perry</title>
-</programme>
-<programme start="20261231173800 +0000" stop="20261231174200 +0000" channel="Originals.vision">
-<title>4 Celebrities: Serial Cheaters</title>
-</programme>
-<programme start="20261231174200 +0000" stop="20261231174900 +0000" channel="Originals.vision">
-<title>24 Hours With Burna Boy</title>
-</programme>
-<programme start="20261231174900 +0000" stop="20261231192400 +0000" channel="Originals.vision">
-<title>The Railway Children Return</title>
-</programme>
-<programme start="20261231192400 +0000" stop="20261231210000 +0000" channel="Originals.vision">
-<title>Legendary Voyages</title>
-</programme>
-<programme start="20261231210000 +0000" stop="20261231211000 +0000" channel="Originals.vision">
-<title>24 Hours With Ellie Goulding</title>
-</programme>
-<programme start="20261231211000 +0000" stop="20261231212400 +0000" channel="Originals.vision">
-<title>7 Riverdale Fans Explain Why...</title>
-</programme>
-<programme start="20261231212400 +0000" stop="20261231220000 +0000" channel="Originals.vision">
-<title>Playing God</title>
-</programme>
-<programme start="20261231220000 +0000" stop="20261231232300 +0000" channel="Originals.vision">
-<title>Legendary Voyages</title>
-</programme>
-<programme start="20261231232300 +0000" stop="20261231232600 +0000" channel="Originals.vision">
-<title>24 Hours With Katy Perry</title>
-</programme>
-<programme start="20261231232600 +0000" stop="20261231234000 +0000" channel="Originals.vision">
-<title>24 Hours With Ellie Goulding</title>
-</programme>
-<programme start="20261231234000 +0000" stop="20270101011300 +0000" channel="Originals.vision">
-<title>Outlawed</title>
-</programme>
-<programme start="20270101011300 +0000" stop="20270101012100 +0000" channel="Originals.vision">
-<title>73 Questions With Daisy Ridley</title>
-</programme>
-<programme start="20270101012100 +0000" stop="20270101013400 +0000" channel="Originals.vision">
-<title>73 Questions With Gal Gadot</title>
-</programme>
-<programme start="20270101013400 +0000" stop="20270101030400 +0000" channel="Originals.vision">
-<title>Nightmare Alley: Possession</title>
-</programme>
-<programme start="20270101030400 +0000" stop="20270101030800 +0000" channel="Originals.vision">
-<title>24 Hours With A$Ap Ferg</title>
-</programme>
-<programme start="20270101030800 +0000" stop="20270101031200 +0000" channel="Originals.vision">
-<title>4 Celebrities: Serial Cheaters</title>
-</programme>
-<programme start="20270101031200 +0000" stop="20270101043700 +0000" channel="Originals.vision">
-<title>High Rise Life The Movie</title>
-</programme>
-<programme start="20270101043700 +0000" stop="20270101044100 +0000" channel="Originals.vision">
-<title>24 Hours With Katy Perry</title>
-</programme>
-<programme start="20270101044100 +0000" stop="20270101044900 +0000" channel="Originals.vision">
-<title>73 Questions With Hailey Bieber</title>
-</programme>
-<programme start="20270101044900 +0000" stop="20270101063800 +0000" channel="Originals.vision">
-<title>Peter Bell</title>
-</programme>
-<programme start="20270101063800 +0000" stop="20270101064800 +0000" channel="Originals.vision">
-<title>24 Hours With Ellie Goulding</title>
-</programme>
-<programme start="20270101064800 +0000" stop="20270101065800 +0000" channel="Originals.vision">
-<title>24 Hours With Sofia Carson</title>
-</programme>
-<programme start="20270101065800 +0000" stop="20270101080700 +0000" channel="Originals.vision">
-<title>An Imperfect Murder</title>
-</programme>
-<programme start="20270101080700 +0000" stop="20270101081100 +0000" channel="Originals.vision">
-<title>4 Celebrities: Serial Cheaters</title>
-</programme>
-<programme start="20270101081100 +0000" stop="20270101081800 +0000" channel="Originals.vision">
-<title>24 Hours With Burna Boy</title>
-</programme>
-<programme start="20270101081800 +0000" stop="20270101100000 +0000" channel="Originals.vision">
-<title>Love Is A Story</title>
-</programme>
-<programme start="20270101100000 +0000" stop="20270101100700 +0000" channel="Originals.vision">
-<title>73 Questions With G. Rodriguez</title>
-</programme>
-<programme start="20270101100700 +0000" stop="20270101101800 +0000" channel="Originals.vision">
-<title>73 Questions With G. Rodriguez</title>
-</programme>
-<programme start="20270101101800 +0000" stop="20270101102600 +0000" channel="Originals.vision">
-<title>73 Questions With Hailey Bieber</title>
-</programme>
-<programme start="20270101102600 +0000" stop="20270101103700 +0000" channel="Originals.vision">
-<title>24 Hours With Ellie Goulding</title>
-</programme>
-<programme start="20270101103700 +0000" stop="20270101121200 +0000" channel="Originals.vision">
-<title>The Railway Children Return</title>
-</programme>
-<programme start="20261230235000 +0000" stop="20261231014100 +0000" channel="Buddy Star.vision">
-<title>House Of Wonder</title>
-</programme>
-<programme start="20261231014100 +0000" stop="20261231031700 +0000" channel="Buddy Star.vision">
-<title>The Christmas Project Reunion</title>
-</programme>
-<programme start="20261231031700 +0000" stop="20261231050600 +0000" channel="Buddy Star.vision">
-<title>Space Racers</title>
-</programme>
-<programme start="20261231050600 +0000" stop="20261231071200 +0000" channel="Buddy Star.vision">
-<title>Skellig: The Owl Man</title>
-</programme>
-<programme start="20261231071200 +0000" stop="20261231085800 +0000" channel="Buddy Star.vision">
-<title>The Terrible Adventure (Buddy Star)</title>
-</programme>
-<programme start="20261231085800 +0000" stop="20261231104600 +0000" channel="Buddy Star.vision">
-<title>Karla &amp; Katrine (Buddy Star)</title>
-</programme>
-<programme start="20261231104600 +0000" stop="20261231121800 +0000" channel="Buddy Star.vision">
-<title>A Family Matters Christmas</title>
-</programme>
-<programme start="20261231121800 +0000" stop="20261231134000 +0000" channel="Buddy Star.vision">
-<title>Pretty Outrageous</title>
-</programme>
-<programme start="20261231134000 +0000" stop="20261231153000 +0000" channel="Buddy Star.vision">
-<title>Paws To The Rescue (Buddy Star)</title>
-</programme>
-<programme start="20261231172200 +0000" stop="20261231191500 +0000" channel="Buddy Star.vision">
-<title>The Terrible Adventure</title>
-</programme>
-<programme start="20261231191500 +0000" stop="20261231210500 +0000" channel="Buddy Star.vision">
-<title>Space Racers</title>
-</programme>
-<programme start="20261231210500 +0000" stop="20261231220000 +0000" channel="Buddy Star.vision">
-<title>Dance Rivals</title>
-</programme>
-<programme start="20261231220000 +0000" stop="20261231234100 +0000" channel="Buddy Star.vision">
-<title>The Stream</title>
-</programme>
-<programme start="20261231234100 +0000" stop="20270101013000 +0000" channel="Buddy Star.vision">
-<title>Space Racers</title>
-</programme>
-<programme start="20270101013000 +0000" stop="20270101030700 +0000" channel="Buddy Star.vision">
-<title>Adventure Of The Treasure Boys</title>
-</programme>
-<programme start="20270101030700 +0000" stop="20270101044500 +0000" channel="Buddy Star.vision">
-<title>House Of Wonder</title>
-</programme>
-<programme start="20270101044500 +0000" stop="20270101062100 +0000" channel="Buddy Star.vision">
-<title>Legends Of Oz: Dorothy&#039;s Return (Buddy Star)</title>
-</programme>
-<programme start="20270101062100 +0000" stop="20270101082200 +0000" channel="Buddy Star.vision">
-<title>Little Angels</title>
-</programme>
-<programme start="20270101082200 +0000" stop="20270101102300 +0000" channel="Buddy Star.vision">
-<title>Mr. Frog (Buddy Star)</title>
-</programme>
-<programme start="20270101102300 +0000" stop="20270101115500 +0000" channel="Buddy Star.vision">
-<title>Andy The Talking Hedgehog</title>
-</programme>
-<programme start="20270101115500 +0000" stop="20270101132900 +0000" channel="Buddy Star.vision">
-<title>Cadia: The World Within (Buddy Star)</title>
-</programme>
-<programme start="20261230223600 +0000" stop="20261231002300 +0000" channel="Uniques.vision">
-<title>The Rebound</title>
-</programme>
-<programme start="20261231020900 +0000" stop="20261231035400 +0000" channel="Uniques.vision">
-<title>Hope Gap</title>
-</programme>
-<programme start="20261231035400 +0000" stop="20261231051200 +0000" channel="Uniques.vision">
-<title>Code Of A Killer, Pt 1</title>
-</programme>
-<programme start="20261231070300 +0000" stop="20261231084000 +0000" channel="Uniques.vision">
-<title>Finding Love In Saint Lucia</title>
-</programme>
-<programme start="20261231103000 +0000" stop="20261231121200 +0000" channel="Uniques.vision">
-<title>Instakiller</title>
-</programme>
-<programme start="20261231121200 +0000" stop="20261231133500 +0000" channel="Uniques.vision">
-<title>The Gardener</title>
-</programme>
-<programme start="20261231150200 +0000" stop="20261231163000 +0000" channel="Uniques.vision">
-<title>Short History Of The Long Road</title>
-</programme>
-<programme start="20261231163000 +0000" stop="20261231180500 +0000" channel="Uniques.vision">
-<title>Mother May I?</title>
-</programme>
-<programme start="20261231180500 +0000" stop="20261231192900 +0000" channel="Uniques.vision">
-<title>Sinister Tales: The Haunting</title>
-</programme>
-<programme start="20261231192900 +0000" stop="20261231210000 +0000" channel="Uniques.vision">
-<title>A-X-L</title>
-</programme>
-<programme start="20261231210000 +0000" stop="20261231220000 +0000" channel="Uniques.vision">
-<title>Haven</title>
-</programme>
-<programme start="20261231220000 +0000" stop="20261231233700 +0000" channel="Uniques.vision">
-<title>9 Bullets</title>
-</programme>
-<programme start="20261231233700 +0000" stop="20270101013200 +0000" channel="Uniques.vision">
-<title>Iron Fist: Rebellion</title>
-</programme>
-<programme start="20270101013200 +0000" stop="20270101033300 +0000" channel="Uniques.vision">
-<title>No Man&#039;s Land</title>
-</programme>
-<programme start="20270101033300 +0000" stop="20270101051300 +0000" channel="Uniques.vision">
-<title>Crazy Kind Of Love</title>
-</programme>
-<programme start="20270101051300 +0000" stop="20270101064400 +0000" channel="Uniques.vision">
-<title>Sinister Tales: The Haunting</title>
-</programme>
-<programme start="20270101064400 +0000" stop="20270101083600 +0000" channel="Uniques.vision">
-<title>Treasure Lies</title>
-</programme>
-<programme start="20270101083600 +0000" stop="20270101101400 +0000" channel="Uniques.vision">
-<title>Laugh Riot: The Misadventure</title>
-</programme>
-<programme start="20270101101400 +0000" stop="20270101115800 +0000" channel="Uniques.vision">
-<title>Cosmic Dawn</title>
-</programme>
-<programme start="20270101115800 +0000" stop="20270101132500 +0000" channel="Uniques.vision">
-<title>Breach</title>
-</programme>
-<programme start="20261230235700 +0000" stop="20261231014800 +0000" channel="Superrix.vision">
-<title>Little Joe</title>
-</programme>
-<programme start="20261231014800 +0000" stop="20261231033100 +0000" channel="Superrix.vision">
-<title>The Wedding In The Hamptons</title>
-</programme>
-<programme start="20261231033100 +0000" stop="20261231051000 +0000" channel="Superrix.vision">
-<title>It&#039;s A Disaster</title>
 </programme>

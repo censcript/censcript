@@ -1487,7 +1487,7 @@
     <title lang="id">Na dobrú náladu: Pátek není svátek</title>
   </programme>
   <programme start="20270102111000 +0000" stop="20270102115000 +0000" channel="Kanal1.webtv.sk">
-    <title lang="id">Na jednej vlne s Lenkou a Romanom</title>
+    <title lang="id">Na jednej vlne s Lenkou a Romanom - Zuzana Smatanová</title>
   </programme>
   <programme start="20270102115000 +0000" stop="20270102132500 +0000" channel="Kanal1.webtv.sk">
     <title lang="id">Šiesta veta</title>
@@ -1505,7 +1505,7 @@
     <title lang="id">Poklady z povaly (1)</title>
   </programme>
   <programme start="20270102173000 +0000" stop="20270102180500 +0000" channel="Kanal1.webtv.sk">
-    <title lang="id">Na vlastné oči</title>
+    <title lang="id">Na vlastné oči - Útulok tuláčik (4)</title>
   </programme>
   <programme start="20270102180500 +0000" stop="20270102190000 +0000" channel="Kanal1.webtv.sk">
     <title lang="id">Kukačky (17)</title>
@@ -2491,11 +2491,8 @@
   <programme start="20270102130000 +0000" stop="20270102160000 +0000" channel="Šláger Originál.webtv.sk">
     <title lang="id">Sázka na hit iii</title>
   </programme>
-  <programme start="20270102160000 +0000" stop="20270102173000 +0000" channel="Šláger Originál.webtv.sk">
+  <programme start="20270102160000 +0000" stop="20270102192000 +0000" channel="Šláger Originál.webtv.sk">
     <title lang="id">Zábava na Šlágru</title>
-  </programme>
-  <programme start="20270102173000 +0000" stop="20270102192000 +0000" channel="Šláger Originál.webtv.sk">
-    <title lang="id">Písničky na přání</title>
   </programme>
   <programme start="20270102192000 +0000" stop="20270102230000 +0000" channel="Šláger Originál.webtv.sk">
     <title lang="id">Večerní pořad</title>
@@ -2506,14 +2503,26 @@
   <programme start="20270102050000 +0000" stop="20270102060000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Z dechovky do dechovky</title>
   </programme>
-  <programme start="20270102060000 +0000" stop="20270102070000 +0000" channel="Šláger Muzika.webtv.sk">
+  <programme start="20270102060000 +0000" stop="20270102063000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Harmoniky</title>
   </programme>
-  <programme start="20270102070000 +0000" stop="20270102093000 +0000" channel="Šláger Muzika.webtv.sk">
-    <title lang="id">Zábava na dvojce</title>
+  <programme start="20270102063000 +0000" stop="20270102070000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Večer s písničkou</title>
   </programme>
-  <programme start="20270102093000 +0000" stop="20270102103000 +0000" channel="Šláger Muzika.webtv.sk">
+  <programme start="20270102070000 +0000" stop="20270102083000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Abeceda písniček</title>
+  </programme>
+  <programme start="20270102083000 +0000" stop="20270102090000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Vzpomínky v písničkách</title>
+  </programme>
+  <programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Slovensko nás baví</title>
+  </programme>
+  <programme start="20270102093000 +0000" stop="20270102100000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Nákupy z pohodlí domova</title>
+  </programme>
+  <programme start="20270102100000 +0000" stop="20270102103000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Trampské melodie</title>
   </programme>
   <programme start="20270102103000 +0000" stop="20270102110000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Chvilka s...</title>
@@ -2524,28 +2533,40 @@
   <programme start="20270102111500 +0000" stop="20270102113000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Chvilka s...</title>
   </programme>
-  <programme start="20270102113000 +0000" stop="20270102133000 +0000" channel="Šláger Muzika.webtv.sk">
+  <programme start="20270102113000 +0000" stop="20270102123000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Písničky na přání</title>
   </programme>
+  <programme start="20270102123000 +0000" stop="20270102130000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Z písničky do písničky</title>
+  </programme>
+  <programme start="20270102130000 +0000" stop="20270102133000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Hrajeme z našich usb</title>
+  </programme>
   <programme start="20270102133000 +0000" stop="20270102150000 +0000" channel="Šláger Muzika.webtv.sk">
-    <title lang="id">Zábava na dvojce</title>
+    <title lang="id">Hitparáda podle interpreta</title>
   </programme>
   <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Chvilka s...</title>
   </programme>
-  <programme start="20270102153000 +0000" stop="20270102173000 +0000" channel="Šláger Muzika.webtv.sk">
+  <programme start="20270102153000 +0000" stop="20270102163000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Nákupy z pohodlí domova</title>
   </programme>
-  <programme start="20270102173000 +0000" stop="20270102183000 +0000" channel="Šláger Muzika.webtv.sk">
-    <title lang="id">Písničky na přání</title>
+  <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Z písničky do písničky</title>
   </programme>
-  <programme start="20270102183000 +0000" stop="20270102193000 +0000" channel="Šláger Muzika.webtv.sk">
-    <title lang="id">Zábava na dvojce</title>
+  <programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Lidovky</title>
+  </programme>
+  <programme start="20270102173000 +0000" stop="20270102193000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Grilovačka</title>
   </programme>
   <programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Nákupy z pohodlí domova</title>
   </programme>
-  <programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Šláger Muzika.webtv.sk">
+  <programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="Šláger Muzika.webtv.sk">
+    <title lang="id">Dechovka</title>
+  </programme>
+  <programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="Šláger Muzika.webtv.sk">
     <title lang="id">Harmoniky</title>
   </programme>
   <programme start="20270102210000 +0000" stop="20270102230000 +0000" channel="Šláger Muzika.webtv.sk">
@@ -2896,19 +2917,19 @@
   <programme start="20270102081500 +0000" stop="20270102090500 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Tichomořské ostrovy s Martinem Clunesem (2/3)</title>
   </programme>
-  <programme start="20270102090500 +0000" stop="20270102104500 +0000" channel="ČT2.webtv.sk">
+  <programme start="20270102090500 +0000" stop="20270102104600 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Tři mušketýři (1/2)</title>
   </programme>
-  <programme start="20270102104500 +0000" stop="20270102114000 +0000" channel="ČT2.webtv.sk">
+  <programme start="20270102104600 +0000" stop="20270102114000 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Nástrahy divočiny</title>
   </programme>
   <programme start="20270102114000 +0000" stop="20270102134000 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Velký flám</title>
   </programme>
-  <programme start="20270102134000 +0000" stop="20270102143000 +0000" channel="ČT2.webtv.sk">
+  <programme start="20270102134000 +0000" stop="20270102143100 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Planeta Země III (5/8)</title>
   </programme>
-  <programme start="20270102143000 +0000" stop="20270102152500 +0000" channel="ČT2.webtv.sk">
+  <programme start="20270102143100 +0000" stop="20270102152500 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Rozmary evoluce: Tak stejné, a tak jiné!</title>
   </programme>
   <programme start="20270102152500 +0000" stop="20270102170100 +0000" channel="ČT2.webtv.sk">
@@ -2929,10 +2950,10 @@
   <programme start="20270102190000 +0000" stop="20270102205500 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Angelika</title>
   </programme>
-  <programme start="20270102205500 +0000" stop="20270102224100 +0000" channel="ČT2.webtv.sk">
+  <programme start="20270102205500 +0000" stop="20270102224000 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Kašpárek</title>
   </programme>
-  <programme start="20270102224100 +0000" stop="20270103004500 +0000" channel="ČT2.webtv.sk">
+  <programme start="20270102224000 +0000" stop="20270103004500 +0000" channel="ČT2.webtv.sk">
     <title lang="id">Roztržená opona</title>
   </programme>
   <programme start="20270101230000 +0000" stop="20270101231000 +0000" channel="ČT24.webtv.sk">
@@ -3304,10 +3325,10 @@
   <programme start="20270102035500 +0000" stop="20270102050000 +0000" channel="Prima SK.webtv.sk">
     <title lang="id">Nikdo není dokonalý - Speciál</title>
   </programme>
-  <programme start="20270102050000 +0000" stop="20270102052000 +0000" channel="Prima SK.webtv.sk">
+  <programme start="20270102050000 +0000" stop="20270102051500 +0000" channel="Prima SK.webtv.sk">
     <title lang="id">Lodí přes Kornati</title>
   </programme>
-  <programme start="20270102052000 +0000" stop="20270102061000 +0000" channel="Prima SK.webtv.sk">
+  <programme start="20270102051500 +0000" stop="20270102061000 +0000" channel="Prima SK.webtv.sk">
     <title lang="id">Inkognito</title>
   </programme>
   <programme start="20270102061000 +0000" stop="20270102070000 +0000" channel="Prima SK.webtv.sk">
@@ -3343,28 +3364,28 @@
   <programme start="20270102131500 +0000" stop="20270102142500 +0000" channel="Prima SK.webtv.sk">
     <title lang="id">Ohnivý kuře I (17)</title>
   </programme>
-  <programme start="20270102142500 +0000" stop="20270102161000 +0000" channel="Prima SK.webtv.sk">
+  <programme start="20270102142500 +0000" stop="20270102161500 +0000" channel="Prima SK.webtv.sk">
     <title lang="id">Máme rádi Česko</title>
   </programme>
-  <programme start="20270102161000 +0000" stop="20270102165000 +0000" channel="Prima SK.webtv.sk">
+  <programme start="20270102161500 +0000" stop="20270102165500 +0000" channel="Prima SK.webtv.sk">
     <title lang="id">Rozpal to ve Španělsku, šéfe!</title>
   </programme>
-  <programme start="20270102165000 +0000" stop="20270102191500 +0000" channel="Prima SK.webtv.sk">
+  <programme start="20270102165500 +0000" stop="20270102191500 +0000" channel="Prima SK.webtv.sk">
     <title lang="id">Účastníci zájezdu</title>
   </programme>
   <programme start="20270102191500 +0000" stop="20270102202500 +0000" channel="Prima SK.webtv.sk">
     <title lang="id">Polda (7)</title>
   </programme>
-  <programme start="20270102202500 +0000" stop="20270102213000 +0000" channel="Prima SK.webtv.sk">
+  <programme start="20270102202500 +0000" stop="20270102213500 +0000" channel="Prima SK.webtv.sk">
     <title lang="id">Polda (8)</title>
   </programme>
-  <programme start="20270102213000 +0000" stop="20270102222000 +0000" channel="Prima SK.webtv.sk">
+  <programme start="20270102213500 +0000" stop="20270102222500 +0000" channel="Prima SK.webtv.sk">
     <title lang="id">Receptář prima nápadů</title>
   </programme>
-  <programme start="20270102222000 +0000" stop="20270102225000 +0000" channel="Prima SK.webtv.sk">
+  <programme start="20270102222500 +0000" stop="20270102225500 +0000" channel="Prima SK.webtv.sk">
     <title lang="id">Libovky Pepy Libického</title>
   </programme>
-  <programme start="20270102225000 +0000" stop="20270102231500 +0000" channel="Prima SK.webtv.sk">
+  <programme start="20270102225500 +0000" stop="20270102232000 +0000" channel="Prima SK.webtv.sk">
     <title lang="id">Zahradnice po ruce</title>
   </programme>
   <programme start="20270101221000 +0000" stop="20270101234500 +0000" channel="CNN Prima News.webtv.sk">
@@ -3400,10 +3421,10 @@
   <programme start="20270102050000 +0000" stop="20270102054500 +0000" channel="CNN Prima News.webtv.sk">
     <title lang="id">Hlasy zločinu</title>
   </programme>
-  <programme start="20270102054500 +0000" stop="20270102060000 +0000" channel="CNN Prima News.webtv.sk">
-    <title lang="id">Prima ZIMA</title>
+  <programme start="20270102054500 +0000" stop="20270102055500 +0000" channel="CNN Prima News.webtv.sk">
+    <title lang="id">Prima ROK</title>
   </programme>
-  <programme start="20270102060000 +0000" stop="20270102090000 +0000" channel="CNN Prima News.webtv.sk">
+  <programme start="20270102055500 +0000" stop="20270102090000 +0000" channel="CNN Prima News.webtv.sk">
     <title lang="id">Nový den</title>
   </programme>
   <programme start="20270102090000 +0000" stop="20270102093000 +0000" channel="CNN Prima News.webtv.sk">
@@ -3424,10 +3445,10 @@
   <programme start="20270102113000 +0000" stop="20270102120000 +0000" channel="CNN Prima News.webtv.sk">
     <title lang="id">Prima ČESKO: Vánoční speciál</title>
   </programme>
-  <programme start="20270102120000 +0000" stop="20270102122500 +0000" channel="CNN Prima News.webtv.sk">
+  <programme start="20270102120000 +0000" stop="20270102123000 +0000" channel="CNN Prima News.webtv.sk">
     <title lang="id">Zprávy</title>
   </programme>
-  <programme start="20270102122500 +0000" stop="20270102130000 +0000" channel="CNN Prima News.webtv.sk">
+  <programme start="20270102123000 +0000" stop="20270102130000 +0000" channel="CNN Prima News.webtv.sk">
     <title lang="id">Sport: Vánoční speciál</title>
   </programme>
   <programme start="20270102130000 +0000" stop="20270102132000 +0000" channel="CNN Prima News.webtv.sk">
@@ -3439,10 +3460,10 @@
   <programme start="20270102140000 +0000" stop="20270102141500 +0000" channel="CNN Prima News.webtv.sk">
     <title lang="id">Zprávy</title>
   </programme>
-  <programme start="20270102141500 +0000" stop="20270102144500 +0000" channel="CNN Prima News.webtv.sk">
+  <programme start="20270102141500 +0000" stop="20270102144000 +0000" channel="CNN Prima News.webtv.sk">
     <title lang="id">Hlasy zločinu</title>
   </programme>
-  <programme start="20270102144500 +0000" stop="20270102150000 +0000" channel="CNN Prima News.webtv.sk">
+  <programme start="20270102144000 +0000" stop="20270102150000 +0000" channel="CNN Prima News.webtv.sk">
     <title lang="id">Prima ZIMA</title>
   </programme>
   <programme start="20270102150000 +0000" stop="20270102153000 +0000" channel="CNN Prima News.webtv.sk">
@@ -3454,10 +3475,10 @@
   <programme start="20270102155500 +0000" stop="20270102162500 +0000" channel="CNN Prima News.webtv.sk">
     <title lang="id">Zprávy z regionů</title>
   </programme>
-  <programme start="20270102162500 +0000" stop="20270102164000 +0000" channel="CNN Prima News.webtv.sk">
-    <title lang="id">Prima ZIMA</title>
+  <programme start="20270102162500 +0000" stop="20270102163500 +0000" channel="CNN Prima News.webtv.sk">
+    <title lang="id">Prima ROK</title>
   </programme>
-  <programme start="20270102164000 +0000" stop="20270102165500 +0000" channel="CNN Prima News.webtv.sk">
+  <programme start="20270102163500 +0000" stop="20270102165500 +0000" channel="CNN Prima News.webtv.sk">
     <title lang="id">Bezba města</title>
   </programme>
   <programme start="20270102165500 +0000" stop="20270102171500 +0000" channel="CNN Prima News.webtv.sk">
@@ -3475,13 +3496,13 @@
   <programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="CNN Prima News.webtv.sk">
     <title lang="id">Speciál: Rok v ČESKU</title>
   </programme>
-  <programme start="20270102210000 +0000" stop="20270102214000 +0000" channel="CNN Prima News.webtv.sk">
+  <programme start="20270102210000 +0000" stop="20270102214500 +0000" channel="CNN Prima News.webtv.sk">
     <title lang="id">Zprávy</title>
   </programme>
-  <programme start="20270102214000 +0000" stop="20270102220500 +0000" channel="CNN Prima News.webtv.sk">
+  <programme start="20270102214500 +0000" stop="20270102221500 +0000" channel="CNN Prima News.webtv.sk">
     <title lang="id">Speciál: Rok ve SVĚTĚ</title>
   </programme>
-  <programme start="20270102220500 +0000" stop="20270102234500 +0000" channel="CNN Prima News.webtv.sk">
+  <programme start="20270102221500 +0000" stop="20270102234500 +0000" channel="CNN Prima News.webtv.sk">
     <title lang="id">Zpravodajské centrum</title>
   </programme>
   <programme start="20270101220500 +0000" stop="20270101230500 +0000" channel="Prima Cool SK.webtv.sk">
@@ -3514,55 +3535,55 @@
   <programme start="20270102044000 +0000" stop="20270102044600 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Vlakem přes Labské údolí</title>
   </programme>
-  <programme start="20270102044600 +0000" stop="20270102050000 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102044600 +0000" stop="20270102050500 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Vysielacia prestávka</title>
   </programme>
-  <programme start="20270102050000 +0000" stop="20270102052500 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102050500 +0000" stop="20270102053000 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">RE-PLAY</title>
   </programme>
-  <programme start="20270102052500 +0000" stop="20270102062000 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102053000 +0000" stop="20270102062500 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Top Gear XVI (8)</title>
   </programme>
-  <programme start="20270102062000 +0000" stop="20270102071000 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102062500 +0000" stop="20270102071500 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Prima Partička</title>
   </programme>
-  <programme start="20270102071000 +0000" stop="20270102080500 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102071500 +0000" stop="20270102081000 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Policie v akci</title>
   </programme>
-  <programme start="20270102080500 +0000" stop="20270102090000 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102081000 +0000" stop="20270102090500 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Policie v akci</title>
   </programme>
-  <programme start="20270102090000 +0000" stop="20270102100000 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102090500 +0000" stop="20270102100500 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Autosalon</title>
   </programme>
-  <programme start="20270102100000 +0000" stop="20270102110000 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102100500 +0000" stop="20270102110500 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">James May: Náš člověk v... Japonsku (3)</title>
   </programme>
-  <programme start="20270102110000 +0000" stop="20270102115500 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102110500 +0000" stop="20270102120000 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Prima Partička</title>
   </programme>
-  <programme start="20270102115500 +0000" stop="20270102124500 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102120000 +0000" stop="20270102124500 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Partička</title>
   </programme>
-  <programme start="20270102124500 +0000" stop="20270102131000 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102124500 +0000" stop="20270102131500 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Simpsonovi XXII (5)</title>
   </programme>
-  <programme start="20270102131000 +0000" stop="20270102133000 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102131500 +0000" stop="20270102133500 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Simpsonovi XXII (6)</title>
   </programme>
-  <programme start="20270102133000 +0000" stop="20270102142500 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102133500 +0000" stop="20270102142500 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Policie v akci</title>
   </programme>
-  <programme start="20270102142500 +0000" stop="20270102151500 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102142500 +0000" stop="20270102152000 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Policie v akci</title>
   </programme>
-  <programme start="20270102151500 +0000" stop="20270102162000 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102152000 +0000" stop="20270102162000 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Autosalon</title>
   </programme>
-  <programme start="20270102162000 +0000" stop="20270102172000 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102162000 +0000" stop="20270102172500 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Top Gear XVI (9)</title>
   </programme>
-  <programme start="20270102172000 +0000" stop="20270102175000 +0000" channel="Prima Cool SK.webtv.sk">
+  <programme start="20270102172500 +0000" stop="20270102175000 +0000" channel="Prima Cool SK.webtv.sk">
     <title lang="id">Simpsonovi XXII (7)</title>
   </programme>
   <programme start="20270102175000 +0000" stop="20270102181500 +0000" channel="Prima Cool SK.webtv.sk">
@@ -3616,16 +3637,16 @@
   <programme start="20270102044500 +0000" stop="20270102050000 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">Vysielacia prestávka</title>
   </programme>
-  <programme start="20270102050000 +0000" stop="20270102050500 +0000" channel="Prima Love SK.webtv.sk">
+  <programme start="20270102050000 +0000" stop="20270102051000 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">Relaxační podívaná</title>
   </programme>
-  <programme start="20270102050500 +0000" stop="20270102054500 +0000" channel="Prima Love SK.webtv.sk">
+  <programme start="20270102051000 +0000" stop="20270102055000 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">Koko ve varu</title>
   </programme>
-  <programme start="20270102054500 +0000" stop="20270102073500 +0000" channel="Prima Love SK.webtv.sk">
+  <programme start="20270102055000 +0000" stop="20270102074000 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">Inga Lindström XXII (1)</title>
   </programme>
-  <programme start="20270102073500 +0000" stop="20270102084000 +0000" channel="Prima Love SK.webtv.sk">
+  <programme start="20270102074000 +0000" stop="20270102084000 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">Ano, šéfe!</title>
   </programme>
   <programme start="20270102084000 +0000" stop="20270102093500 +0000" channel="Prima Love SK.webtv.sk">
@@ -3640,16 +3661,16 @@
   <programme start="20270102113500 +0000" stop="20270102124000 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">Velmi křehké vztahy III (54)</title>
   </programme>
-  <programme start="20270102124000 +0000" stop="20270102143000 +0000" channel="Prima Love SK.webtv.sk">
+  <programme start="20270102124000 +0000" stop="20270102143500 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">Inga Lindström V (3)</title>
   </programme>
-  <programme start="20270102143000 +0000" stop="20270102152500 +0000" channel="Prima Love SK.webtv.sk">
+  <programme start="20270102143500 +0000" stop="20270102152500 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">V hre je láska I (145)</title>
   </programme>
-  <programme start="20270102152500 +0000" stop="20270102162000 +0000" channel="Prima Love SK.webtv.sk">
+  <programme start="20270102152500 +0000" stop="20270102162500 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">V hre je láska I (146)</title>
   </programme>
-  <programme start="20270102162000 +0000" stop="20270102172500 +0000" channel="Prima Love SK.webtv.sk">
+  <programme start="20270102162500 +0000" stop="20270102172500 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">Ano, šéfe!</title>
   </programme>
   <programme start="20270102172500 +0000" stop="20270102182000 +0000" channel="Prima Love SK.webtv.sk">
@@ -3664,7 +3685,7 @@
   <programme start="20270102210500 +0000" stop="20270102220500 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">Ano, šéfe!</title>
   </programme>
-  <programme start="20270102220500 +0000" stop="20270102231000 +0000" channel="Prima Love SK.webtv.sk">
+  <programme start="20270102220500 +0000" stop="20270102231500 +0000" channel="Prima Love SK.webtv.sk">
     <title lang="id">Velmi křehké vztahy III (53)</title>
   </programme>
   <programme start="20270101225000 +0000" stop="20270101233000 +0000" channel="Prima Krimi SK.webtv.sk">
@@ -5959,11 +5980,14 @@
   <programme start="20270102172500 +0000" stop="20270102175000 +0000" channel="Crime & Investigation.webtv.sk">
     <title lang="id">Squatteři</title>
   </programme>
-  <programme start="20270102175000 +0000" stop="20270102183000 +0000" channel="Crime & Investigation.webtv.sk">
+  <programme start="20270102175000 +0000" stop="20270102181000 +0000" channel="Crime & Investigation.webtv.sk">
     <title lang="id">Soudní kamera (218)</title>
   </programme>
-  <programme start="20270102183000 +0000" stop="20270102191500 +0000" channel="Crime & Investigation.webtv.sk">
+  <programme start="20270102181000 +0000" stop="20270102183000 +0000" channel="Crime & Investigation.webtv.sk">
     <title lang="id">Soudní kamera (221)</title>
+  </programme>
+  <programme start="20270102183000 +0000" stop="20270102191500 +0000" channel="Crime & Investigation.webtv.sk">
+    <title lang="id">Moje podivné zatčení</title>
   </programme>
   <programme start="20270102191500 +0000" stop="20270102200000 +0000" channel="Crime & Investigation.webtv.sk">
     <title lang="id">Poslední noc venku</title>
@@ -17548,7 +17572,10 @@
   <programme start="20270102141000 +0000" stop="20270102151000 +0000" channel="Rai Uno.webtv.sk">
     <title lang="id">Passaggio a Nord Ovest</title>
   </programme>
-  <programme start="20270102151000 +0000" stop="20270102155300 +0000" channel="Rai Uno.webtv.sk">
+  <programme start="20270102151000 +0000" stop="20270102154800 +0000" channel="Rai Uno.webtv.sk">
+    <title lang="id">A Sua immagine</title>
+  </programme>
+  <programme start="20270102154800 +0000" stop="20270102155300 +0000" channel="Rai Uno.webtv.sk">
     <title lang="id">A Sua immagine</title>
   </programme>
   <programme start="20270102155300 +0000" stop="20270102155500 +0000" channel="Rai Uno.webtv.sk">

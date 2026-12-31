@@ -223,15 +223,6 @@
     <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="Channel 8.mewatch">
         <title>Legend of the Female General - EP 13</title>
     </programme>
-    <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="Channel 8.mewatch">
-        <title>Legend of the Female General - EP 13</title>
-    </programme>
-    <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="Channel 8.mewatch">
-        <title>Legend of the Female General - EP 13</title>
-    </programme>
-    <programme start="20261231160000 +0000" stop="20261231170000 +0000" channel="Channel 8.mewatch">
-        <title>Legend of the Female General - EP 13</title>
-    </programme>
     <programme start="20261230153000 +0000" stop="20261230163000 +0000" channel="Channel U.mewatch">
         <title>Inside the Great ATM Heist - EP 2</title>
     </programme>

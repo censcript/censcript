@@ -751,19 +751,14 @@
     <desc lang="en">Dengarlah Dulu... ialah program bual bicara yang mengupas pelbagai isu kehidupan, kekeluargaan dan kemasyarakatan dari perspektif Islam. Dengan pendekatan santai dan penuh hikmah, program ini mengajak penonton memahami sesuatu perkara sebelum membuat penilaian atau keputusan.</desc>
     <category lang="en">Drama</category>
   </programme>
-  <programme start="20261231104500 +0000" stop="20261231114400 +0000" channel="tv1.unifitv">
+  <programme start="20261231104500 +0000" stop="20261231115000 +0000" channel="tv1.unifitv">
     <title lang="en">Buang Segala Tentang Dia (Ulangan)</title>
     <desc lang="en">Alisa yang terpaksa menghadapi penderitaan rumah tangga apabila suaminya, Zaid, berubah sikap dan bertindak kasar sehingga meninggalkan trauma mendalam. Kehadiran Via, bekas kekasih Zaid, serta Ibra yang kembali meluahkan perasaan menambahkan konflik dalam hidup Alisa. Namun, trauma masa lalu membuatkan Alisa sukar untuk membuka kembali pintu hatinya.</desc>
     <category lang="en">Drama</category>
   </programme>
-  <programme start="20261231114400 +0000" stop="20261231120000 +0000" channel="tv1.unifitv">
-    <title lang="en">LIVE : KANTA 744</title>
-    <desc lang="en">Membawakan perkembangan terkini, isu-isu semasa dalam negara serta peristiwa yang berlaku di seluruh dunia.</desc>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261231120000 +0000" stop="20261231123000 +0000" channel="tv1.unifitv">
-    <title lang="en">BERITA PERDANA</title>
-    <desc lang="en">Membawakan perkembangan terkini dari seluruh negara.</desc>
+  <programme start="20261231115000 +0000" stop="20261231123000 +0000" channel="tv1.unifitv">
+    <title lang="en">Siaran Langsung: Ucapan Amanat Tahun Baharu 2027</title>
+    <desc lang="en">Saksikan Siaran Langsung Ucapan Amanat Tahun Baharu 2027</desc>
     <category lang="en">Drama</category>
   </programme>
   <programme start="20261231123000 +0000" stop="20261231130000 +0000" channel="tv1.unifitv">
@@ -791,14 +786,9 @@
     <desc lang="en">Sebuah program travelog yang membawa penonton menjelajah destinasi menarik di Tasik Kenyir sambil mencuba nasib memancing di lubuk rahsia. Turut menampilkan perkongsian pengalaman memancing, sajian ikan hasil tangkapan serta persembahan akustik di penghujung setiap episod.</desc>
     <category lang="en">Drama</category>
   </programme>
-  <programme start="20261231150000 +0000" stop="20261231153000 +0000" channel="tv1.unifitv">
-    <title lang="en">Lisanul Haq 2026 (Ulangan)</title>
-    <desc lang="en">Saksikan Lisanul Haq Dakwah dengan gaya jalanan secara santai kepada orang awam.</desc>
-    <category lang="en">Drama</category>
-  </programme>
-  <programme start="20261231153000 +0000" stop="20261231160000 +0000" channel="tv1.unifitv">
-    <title lang="en">Renovation Nation</title>
-    <desc lang="en">Sebuah majalah yang memaparkan pengubahsuaian semula hartanah yang hampir runtuh.</desc>
+  <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="tv1.unifitv">
+    <title lang="en">Siaran Langsung: Ambang Tahun Baharu 2027</title>
+    <desc lang="en">Saksikan Siaran Langsung Ambang Tahun Baharu 2027</desc>
     <category lang="en">Drama</category>
   </programme>
   <programme start="20261231160000 +0000" stop="20261231163000 +0000" channel="tv1.unifitv">
@@ -2073,28 +2063,38 @@
     <episode-num system="onscreen">S1E5</episode-num>
   </programme>
   <programme start="20261231113000 +0000" stop="20261231114500 +0000" channel="unknown.unifitv">
-    <title lang="en">KAPSUL RTM SPORTS</title>
-    <desc lang="en">Himpunan kapsul,promo dan selingan.</desc>
-    <category lang="en">sports</category>
-  </programme>
-  <programme start="20261231114500 +0000" stop="20261231120000 +0000" channel="unknown.unifitv">
     <title lang="en">SPORT SHOOT</title>
     <desc lang="en">Di sebalik tabir dunia sukan tanah air melalui keindahan seni fotografi dan visual aksi sukan.</desc>
     <category lang="en">sports</category>
     <episode-num system="xmltv_ns">0.3.</episode-num>
     <episode-num system="onscreen">S1E4</episode-num>
   </programme>
-  <programme start="20261231120000 +0000" stop="20261231143000 +0000" channel="unknown.unifitv">
+  <programme start="20261231114500 +0000" stop="20261231115000 +0000" channel="unknown.unifitv">
+    <title lang="en">KAPSUL RTM SPORTS</title>
+    <desc lang="en">Himpunan kapsul,promo dan selingan.</desc>
+    <category lang="en">sports</category>
+  </programme>
+  <programme start="20261231115000 +0000" stop="20261231122000 +0000" channel="unknown.unifitv">
+    <title lang="en">(L): AMANAT PM TAHUN BAHARU 2027</title>
+    <desc lang="en">Ikuti Siaran Langsung Amanat Tahun Baharu 2027 oleh Perdana Menteri Malaysia.</desc>
+    <category lang="en">sports</category>
+  </programme>
+  <programme start="20261231122000 +0000" stop="20261231123000 +0000" channel="unknown.unifitv">
+    <title lang="en">KAPSUL RTM SPORTS</title>
+    <desc lang="en">Himpunan kapsul,promo dan selingan.</desc>
+    <category lang="en">sports</category>
+  </programme>
+  <programme start="20261231123000 +0000" stop="20261231144700 +0000" channel="unknown.unifitv">
     <title lang="en">FIFA WORLD CUP 2026</title>
     <desc lang="en">Saksikan siaran ulangan Perlawanan Bola Sepak Piala Dunia FIFA 2026 .</desc>
     <category lang="en">sports</category>
-  </programme>
-  <programme start="20261231143000 +0000" stop="20261231150000 +0000" channel="unknown.unifitv">
-    <title lang="en">FIFA WORLD CUP 2026 PREVIEW SERIES</title>
-    <desc lang="en">Ikuti siaran ulangan siri rangkuman kejohanan perlawanan bola sepak Piala Dunia (FIFA) 2026.</desc>
-    <category lang="en">sports</category>
     <episode-num system="xmltv_ns">0.10.</episode-num>
     <episode-num system="onscreen">S1E11</episode-num>
+  </programme>
+  <programme start="20261231144700 +0000" stop="20261231150000 +0000" channel="unknown.unifitv">
+    <title lang="en">KAPSUL RTM SPORTS</title>
+    <desc lang="en">Himpunan kapsul,promo dan selingan.</desc>
+    <category lang="en">sports</category>
   </programme>
   <programme start="20261231150000 +0000" stop="20261231153000 +0000" channel="unknown.unifitv">
     <title lang="en">FIFA STORIES FROM THE CITIES</title>
@@ -2998,23 +2998,14 @@
     <category lang="en">News</category>
   </programme>
   <programme start="20261231080500 +0000" stop="20261231081500 +0000" channel="tvs.unifitv">
-    <title lang="en">TVS Music</title>
-    <desc lang="en">TVS Music is a compilation of songs that celebrates the rich and diverse musical talents of the region, featuring a mix of contemporary hits and culturally inspired tracks from local artists.</desc>
-    <category lang="en">Pop Culture</category>
+    <title lang="en">TVS Fillers</title>
+    <desc lang="en">TVS Fillers delivers quick, engaging segments on Sarawakian culture, local trends, and more, keeping viewers entertained between programs.</desc>
+    <category lang="en">Culture</category>
   </programme>
-  <programme start="20261231081500 +0000" stop="20261231083000 +0000" channel="tvs.unifitv">
-    <title lang="en">Adventure of The Lens</title>
-    <desc lang="en">What does it take to capture the perfect shot in the wild? In every episode of Kembara Kanta, take an intimate journey with our local wildlife photographers as they search for their own perfect wildlife photo.</desc>
-    <category lang="en">Wildlife</category>
-    <episode-num system="xmltv_ns">0.5.</episode-num>
-    <episode-num system="onscreen">S1E6</episode-num>
-  </programme>
-  <programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="tvs.unifitv">
-    <title lang="en">Silat: Warisan Gerak Seni Sarawak</title>
-    <desc lang="en">“Silat: Warisan Gerak Seni Sarawak” menonjolkan keunikan dan kekayaan seni silat yang diwarisi turun-temurun di bumi Sarawak.</desc>
-    <category lang="en">Documentary</category>
-    <episode-num system="xmltv_ns">0.1.</episode-num>
-    <episode-num system="onscreen">S1E2</episode-num>
+  <programme start="20261231081500 +0000" stop="20261231090000 +0000" channel="tvs.unifitv">
+    <title lang="en">(L) Sarawak Countdown 2027</title>
+    <desc lang="en">Siaran langsung Sarawak Countdown 2027, di Waterfront Kuching, Sarawak.</desc>
+    <category lang="en">Entertainment</category>
   </programme>
   <programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="tvs.unifitv">
     <title lang="en">(L) Berita Wilayah TVS</title>
@@ -3773,8 +3764,8 @@
     <category lang="en">News</category>
   </programme>
   <programme start="20261231153000 +0000" stop="20261231163500 +0000" channel="tvbjade.unifitv">
-    <title lang="en">TBC</title>
-    <desc lang="en">tbc</desc>
+    <title lang="en">BOCHK Hong Kong New Year Countdown Celebrations 2027</title>
+    <desc lang="en">On New Year's Eve leading into 2027, the Hong Kong Cultural Centre Observation Deck will come alive with performances by various singers and dancers. The festivities will kick off with an opening act by Julian Cheung (???), followed by a unique "human-machine" lion dance featuring Chinese dancer Wu Yufei. Additionally, Yau Shuk-ching and Cheng Ka-sing will perform covers of classic hits. Pop diva Kelly Chen (???) will also join the celebration, performing her dance hits "Hua Hua Yu Zhou" (????) and "Da Ri Zi" (???) to ring in the New Year with the audience! The countdown will be integrated into a 15-minute pyrotechnic musical display—the largest and longest-running show of its kind in Hong Kong to date. Set to a score rearranged by veteran musician Chiu Tsang-hei (???), the spectacle will feature a diverse array of distinctive patterns and innovative fireworks effects, creating a rich and dynamic visual experience to welcome the New Year.</desc>
     <category lang="en">Entertainment</category>
   </programme>
   <programme start="20261230150500 +0000" stop="20261230160500 +0000" channel="unknown.unifitv">
@@ -15358,9 +15349,44 @@
     <desc lang="en">A towering presence at the back and a potent attacking force upfront. Complete domination by Barcelona club captain Gerard Pique.</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme start="20261231060000 +0000" stop="20261231153000 +0000" channel="unifisports1.unifitv">
+  <programme start="20261231060000 +0000" stop="20261231083000 +0000" channel="unifisports1.unifitv">
     <title lang="en">UFC Reloaded - UFC 324: Gaethje vs Pimblett</title>
     <desc lang="en">UFC ushers in the Paramount Plus era with a pair of potentially combustible battles. In the main event, fan favorites Justin “The Highlight” Gaethje and Paddy “The Baddy” Pimblett square off for the interim lightweight title and a place at the front of the line to eventually welcome reigning lightweight titleholder Ilia Topuria back to the Octagon. And in the co-main, former bantamweight champ "Suga" Sean O'Malley faces off against "The Kung Fu Kid" Song Yadong. Plus a whole lot more on UFC 324 Reloaded.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261231083000 +0000" stop="20261231090000 +0000" channel="unifisports1.unifitv">
+    <title lang="en">Mencari Ramli Musim Ke - 3 - 10</title>
+    <desc lang="en">Mencari Ramli adalah program pencarian bakat bola sepak yang hebat. Program ini memberi peluang kepada bakat muda untuk merealisasikan impian mereka menjadi pemain bola sepak terbaik di peringkat kebangsaan dan antarabangsa. Program ini mencungkil bakat bola sepak anak-anak muda berusia bawah 14 tahun dan bawah 16 tahun.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261231090000 +0000" stop="20261231093000 +0000" channel="unifisports1.unifitv">
+    <title lang="en">Sensasi Bola - 10</title>
+    <desc lang="en">Sensasi Bola merupakan satu program bual bicara berdurasi setengah jam bersama pemain bola sepak, selebriti, jurulatih dan peminat sebagai tetamu undangan setiap minggu. Antara topik menarik yang akan dikupas adalah isu mengenai bola sepak tempatan dan antarabangsa, temubual ekslusif bersama lagenda bola sepak, tips kesihatan serta isu semasa yang menjadi perbualan masa kini.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261231093000 +0000" stop="20261231100000 +0000" channel="unifisports1.unifitv">
+    <title lang="en">UFC Fight Flashback - Usman vs. Edwards 2</title>
+    <desc lang="en">UFC 278 was headlined by a rematch between long reigning middleweight king Kamaru “The Nigerian Nightmare” Usman and UFC vet Leon “Rocky” Edwards. See their fight like never before with enhanced replays and angles, new footage, and exclusive audio.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261231100000 +0000" stop="20261231123000 +0000" channel="unifisports1.unifitv">
+    <title lang="en">UFC Reloaded - UFC 313: Pereira vs Ankalaev</title>
+    <desc lang="en">After a historic 2024 that saw him defend his UFC light heavyweight title three times with three knockouts, Brazilian superstar Alex Pereira begins the new year in Las Vegas with a main event clash against number one contender Magomed Ankalaev. Plus former interim lightweight champion Justin Gaithje battles Rafael Fiziev for the second time, and much much more on UFC Reloaded.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261231123000 +0000" stop="20261231130000 +0000" channel="unifisports1.unifitv">
+    <title lang="en">UFC Ultimate Knockouts - Dana White's Contender Series Alum</title>
+    <desc lang="en">UFC Ultimate Knockouts delivers jaw-dropping finishes from fighters who earned their spots through Dana White's Contender Series. See rising stars and future champions like Jack Della Maddalena, Carlos Prates, Sean O'Malley, and more.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="unifisports1.unifitv">
+    <title lang="en">UFC Countdown - UFC 324: Gaethje vs Pimblett</title>
+    <desc lang="en">UFC 324 Countdown previews the promotion's new era on Paramount+, where lightweights Justin Gaethje and Paddy Pimblett battle for the interim title.</desc>
+    <category lang="en">Sports</category>
+  </programme>
+  <programme start="20261231140000 +0000" stop="20261231200000 +0000" channel="unifisports1.unifitv">
+    <title lang="en">UFC Fight Night: Procházka vs. Stirling - Main</title>
+    <desc lang="en">On Saturday, November 21, UFC returns to ABHA Arena in Doha, Qatar for a second consecutive year, bringing with it +I1067:I1115a UFC Fight Night event headlined by a crucial light heavyweight clash between former champion Jiri Prochazka and unbeaten rising star Navajo Stirling. The 34-year-old Prochazka has been a mainstay in the title picture since arriving in the promotion in 2021, having won the title at UFC 275 and since registered stoppage wins over former champ Jamahal Hill and title challenger Khalil Rountree Jr.</desc>
     <category lang="en">Sports</category>
   </programme>
   <programme start="20261230134700 +0000" stop="20261230170200 +0000" channel="unknown.unifitv">
@@ -15437,14 +15463,14 @@
     <category lang="en">Golf</category>
   </programme>
   <programme start="20261230210000 +0000" stop="20261230213000 +0000" channel="spotv.unifitv">
-    <title lang="en">2026/27 ALM Mini Match MW 10 - Brisbane Roar FC vs Perth Glory</title>
-    <desc lang="en">Australia and New Zealand's top clubs battle for A-League Men glory, with star players, fierce rivalries and a season of competitive football culminating in the Finals Series.</desc>
-    <category lang="en">Football</category>
+    <title lang="en">2026 Qatar T100 Final - Women's Highlights</title>
+    <desc lang="en">40 of the world's best female and male professional triathletes battle over 8 breakneck 100km races in iconic locations around the globe in a bid to be crowned the T100 World Champions.</desc>
+    <category lang="en">Triathlon</category>
   </programme>
   <programme start="20261230213000 +0000" stop="20261230220000 +0000" channel="spotv.unifitv">
-    <title lang="en">2026/27 ALM Weekly Highlights - MW 10</title>
-    <desc lang="en">Catch the best of the A-League Men action each week, featuring the top goals, standout performances and key moments from Australia's premier men's football competition.</desc>
-    <category lang="en">Football</category>
+    <title lang="en">2026 Qatar T100 Final - Men's Highlights</title>
+    <desc lang="en">40 of the world's best female and male professional triathletes battle over 8 breakneck 100km races in iconic locations around the globe in a bid to be crowned the T100 World Champions.</desc>
+    <category lang="en">Triathlon</category>
   </programme>
   <programme start="20261230220000 +0000" stop="20261230233000 +0000" channel="spotv.unifitv">
     <title lang="en">2026 Supercars: bp Adelaide Grand Final - Race 35</title>
@@ -15472,7 +15498,7 @@
     <category lang="en">Golf</category>
   </programme>
   <programme start="20261231073000 +0000" stop="20261231075500 +0000" channel="spotv.unifitv">
-    <title lang="en">2026/27 ALM Mini Match MW 10 - Brisbane Roar FC vs Perth Glory</title>
+    <title lang="en">2026/27 ALM Mini Match MW 10 - Sydney FC vs Macarthur FC</title>
     <desc lang="en">Australia and New Zealand's top clubs battle for A-League Men glory, with star players, fierce rivalries and a season of competitive football culminating in the Finals Series.</desc>
     <category lang="en">Football</category>
   </programme>
@@ -15486,12 +15512,12 @@
     <desc lang="en">Top flight men's soccer returns in the A-League Men's new season. Catch every moment on SPOTV NOW as 12 teams compete in the regular season with top 4 advancing to a single-game knockout.</desc>
     <category lang="en">Football</category>
   </programme>
-  <programme start="20261231120000 +0000" stop="20261231140000 +0000" channel="spotv.unifitv">
+  <programme start="20261231120000 +0000" stop="20261231135000 +0000" channel="spotv.unifitv">
     <title lang="en">2026 Supercars: Season Highlights</title>
     <desc lang="en">Relive the best moments of the 2026 Supercars Championship, featuring spectacular overtakes, intense on-track battles and dramatic finishes as the drivers fight for the title.</desc>
     <category lang="en">Motorsports</category>
   </programme>
-  <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="spotv.unifitv">
+  <programme start="20261231135000 +0000" stop="20261231160000 +0000" channel="spotv.unifitv">
     <title lang="en">Team Golf League S3 - Boston vs Detroit</title>
     <desc lang="en">Featuring top PGA Tour stars, seven teams compete in a technology-driven indoor golf league, combining team and individual match play in the battle for the TGL Season 3 title.</desc>
     <category lang="en">Golf</category>

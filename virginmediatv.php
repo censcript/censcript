@@ -4514,7 +4514,7 @@
     <title>Sporting Countdowns - Episode 1</title>
 </programme>
 <programme start="20261231150000 +0000" stop="20261231153000 +0000" channel="Premier_Sports_1_HD.virginmediatv">
-    <title>NHL On The Fly - Episode 247</title>
+    <title>NHL On The Fly - Episode 248</title>
 </programme>
 <programme start="20261231153000 +0000" stop="20261231160000 +0000" channel="Premier_Sports_1_HD.virginmediatv">
     <title>This is Hockey - Jamaica</title>

@@ -185,7 +185,7 @@
     <title>Witness: Golden Land</title>
 </programme>
 <programme start="20261231130000 +0000" stop="20261231140000 +0000" channel="Al Jazeera English.mncvision">
-    <title>NewsHour: The World Now</title>
+    <title>NewsHour</title>
 </programme>
 <programme start="20261231140000 +0000" stop="20261231143000 +0000" channel="Al Jazeera English.mncvision">
     <title>News (L)</title>
@@ -194,7 +194,7 @@
     <title>Al Jazeera Explains</title>
 </programme>
 <programme start="20261231150000 +0000" stop="20261231160000 +0000" channel="Al Jazeera English.mncvision">
-    <title>NewsHour: The Wider Story</title>
+    <title>NewsHour</title>
 </programme>
 <programme start="20261231160000 +0000" stop="20261231163000 +0000" channel="Al Jazeera English.mncvision">
     <title>News (L)</title>
@@ -397,28 +397,31 @@
 <programme start="20261230213000 +0000" stop="20261230230000 +0000" channel="ANTV.mncvision">
     <title>Hati Ke Hati Bersama Mamah...</title>
 </programme>
-<programme start="20261230230000 +0000" stop="20261231003000 +0000" channel="ANTV.mncvision">
+<programme start="20261230230000 +0000" stop="20261231000000 +0000" channel="ANTV.mncvision">
     <title>Radha Mohan</title>
 </programme>
-<programme start="20261231003000 +0000" stop="20261231033000 +0000" channel="ANTV.mncvision">
-    <title>Yeh Jawaani Hai Deewani</title>
+<programme start="20261231000000 +0000" stop="20261231013000 +0000" channel="ANTV.mncvision">
+    <title>Senggol-Senggolan</title>
 </programme>
-<programme start="20261231033000 +0000" stop="20261231070000 +0000" channel="ANTV.mncvision">
+<programme start="20261231013000 +0000" stop="20261231043000 +0000" channel="ANTV.mncvision">
+    <title>Bang Bang</title>
+</programme>
+<programme start="20261231043000 +0000" stop="20261231073000 +0000" channel="ANTV.mncvision">
     <title>Don 2</title>
 </programme>
-<programme start="20261231070000 +0000" stop="20261231090000 +0000" channel="ANTV.mncvision">
+<programme start="20261231073000 +0000" stop="20261231090000 +0000" channel="ANTV.mncvision">
     <title>Johnny English</title>
 </programme>
 <programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="ANTV.mncvision">
     <title>Sosok Ketiga</title>
 </programme>
-<programme start="20261231110000 +0000" stop="20261231131500 +0000" channel="ANTV.mncvision">
+<programme start="20261231110000 +0000" stop="20261231124500 +0000" channel="ANTV.mncvision">
     <title>Jalan Pulang</title>
 </programme>
-<programme start="20261231131500 +0000" stop="20261231150000 +0000" channel="ANTV.mncvision">
+<programme start="20261231124500 +0000" stop="20261231143000 +0000" channel="ANTV.mncvision">
     <title>Jailangkung</title>
 </programme>
-<programme start="20261231150000 +0000" stop="20261231153000 +0000" channel="ANTV.mncvision">
+<programme start="20261231143000 +0000" stop="20261231150000 +0000" channel="ANTV.mncvision">
     <title>2012</title>
 </programme>
 <programme start="20261230170000 +0000" stop="20261230173000 +0000" channel="Arirang.mncvision">
@@ -1699,11 +1702,8 @@
 <programme start="20261231080000 +0000" stop="20261231090000 +0000" channel="BTV.mncvision">
     <title>Ruang Tengah</title>
 </programme>
-<programme start="20261231090000 +0000" stop="20261231110000 +0000" channel="BTV.mncvision">
-    <title>Berita Satu Utama</title>
-</programme>
-<programme start="20261231110000 +0000" stop="20261231120000 +0000" channel="BTV.mncvision">
-    <title>Berita Satu Malam</title>
+<programme start="20261231090000 +0000" stop="20261231120000 +0000" channel="BTV.mncvision">
+    <title>Breaking News</title>
 </programme>
 <programme start="20261231120000 +0000" stop="20261231123000 +0000" channel="BTV.mncvision">
     <title>Jendela Dunia</title>
@@ -8351,7 +8351,7 @@
     <title>2026 U.S. Women&#039;s Open Film</title>
 </programme>
 <programme start="20261231073000 +0000" stop="20261231075500 +0000" channel="SPOTV.mncvision">
-    <title>ALM Mini Match: BRI Vs PER</title>
+    <title>ALM Mini Match: SYD Vs MAC</title>
 </programme>
 <programme start="20261231075500 +0000" stop="20261231100000 +0000" channel="SPOTV.mncvision">
     <title>A-League Men: CCM Vs MCY (L)</title>
@@ -8363,7 +8363,7 @@
     <title>2026 Supercars Season HL</title>
 </programme>
 <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="SPOTV.mncvision">
-    <title>Team Golf League S3</title>
+    <title>A-League Men: BRI Vs PER</title>
 </programme>
 <programme start="20261231160000 +0000" stop="20261231165500 +0000" channel="SPOTV.mncvision">
     <title>2026 U.S. Women&#039;s Open Film</title>
@@ -8453,7 +8453,7 @@
     <title>2026 U.S. Women&#039;s Open Film</title>
 </programme>
 <programme start="20261231073000 +0000" stop="20261231075500 +0000" channel="SPOTV HD.mncvision">
-    <title>ALM Mini Match: BRI Vs PER</title>
+    <title>ALM Mini Match: SYD Vs MAC</title>
 </programme>
 <programme start="20261231075500 +0000" stop="20261231100000 +0000" channel="SPOTV HD.mncvision">
     <title>A-League Men: CCM Vs MCY (L)</title>
@@ -8465,7 +8465,7 @@
     <title>2026 Supercars Season HL</title>
 </programme>
 <programme start="20261231140000 +0000" stop="20261231160000 +0000" channel="SPOTV HD.mncvision">
-    <title>Team Golf League S3</title>
+    <title>A-League Men: BRI Vs PER</title>
 </programme>
 <programme start="20261231160000 +0000" stop="20261231165500 +0000" channel="SPOTV HD.mncvision">
     <title>2026 U.S. Women&#039;s Open Film</title>
