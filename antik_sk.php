@@ -601,7 +601,7 @@
   <programme start="20270103203000 +0000" stop="20270103231500 +0000" channel="Markíza +1.webtv.sk">
     <title lang="id">Vykúpenie z väznice Shawshank</title>
   </programme>
-  <programme start="20270102214500 +0000" stop="20270103000000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20270102215000 +0000" stop="20270103000000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Blízke stretnutia tretieho druhu</title>
   </programme>
   <programme start="20270103000000 +0000" stop="20270103024500 +0000" channel="Markíza Klasik.webtv.sk">
@@ -634,25 +634,25 @@
   <programme start="20270103114000 +0000" stop="20270103124000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Stratený svet II (8)</title>
   </programme>
-  <programme start="20270103124000 +0000" stop="20270103133000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20270103124000 +0000" stop="20270103133500 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Zmija III (12)</title>
   </programme>
-  <programme start="20270103133000 +0000" stop="20270103142000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20270103133500 +0000" stop="20270103142000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Zmija III (13)</title>
   </programme>
-  <programme start="20270103142000 +0000" stop="20270103151000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20270103142000 +0000" stop="20270103151500 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">A-Tím II (9)</title>
   </programme>
-  <programme start="20270103151000 +0000" stop="20270103161000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20270103151500 +0000" stop="20270103161000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">A-Tím II (10)</title>
   </programme>
-  <programme start="20270103161000 +0000" stop="20270103170000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20270103161000 +0000" stop="20270103170500 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Čarodejnice IV (19)</title>
   </programme>
-  <programme start="20270103170000 +0000" stop="20270103175000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20270103170500 +0000" stop="20270103175500 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Čarodejnice IV (20)</title>
   </programme>
-  <programme start="20270103175000 +0000" stop="20270103184000 +0000" channel="Markíza Klasik.webtv.sk">
+  <programme start="20270103175500 +0000" stop="20270103184000 +0000" channel="Markíza Klasik.webtv.sk">
     <title lang="id">Beverly Hills 90210 VIII (12)</title>
   </programme>
   <programme start="20270103184000 +0000" stop="20270103193000 +0000" channel="Markíza Klasik.webtv.sk">
@@ -3220,16 +3220,16 @@
   <programme start="20270103030500 +0000" stop="20270103033000 +0000" channel="Nova International.webtv.sk">
     <title lang="id">Kolotoč (180)</title>
   </programme>
-  <programme start="20270103033000 +0000" stop="20270103042000 +0000" channel="Nova International.webtv.sk">
+  <programme start="20270103033000 +0000" stop="20270103041500 +0000" channel="Nova International.webtv.sk">
     <title lang="id">DO-RE-MI (67)</title>
   </programme>
-  <programme start="20270103042000 +0000" stop="20270103050000 +0000" channel="Nova International.webtv.sk">
+  <programme start="20270103041500 +0000" stop="20270103050000 +0000" channel="Nova International.webtv.sk">
     <title lang="id">Televizní noviny</title>
   </programme>
-  <programme start="20270103050000 +0000" stop="20270103065500 +0000" channel="Nova International.webtv.sk">
+  <programme start="20270103050000 +0000" stop="20270103065000 +0000" channel="Nova International.webtv.sk">
     <title lang="id">To nejlepší z Tvoje tvář má známý hlas (3)</title>
   </programme>
-  <programme start="20270103065500 +0000" stop="20270103081000 +0000" channel="Nova International.webtv.sk">
+  <programme start="20270103065000 +0000" stop="20270103081000 +0000" channel="Nova International.webtv.sk">
     <title lang="id">Na lovu: Hvězdný speciál V (29)</title>
   </programme>
   <programme start="20270103081000 +0000" stop="20270103092500 +0000" channel="Nova International.webtv.sk">
@@ -4411,10 +4411,10 @@
   <programme start="20270103174500 +0000" stop="20270103180000 +0000" channel="Nova Sport 1.webtv.sk">
     <title lang="id">NHL News</title>
   </programme>
-  <programme start="20270103180000 +0000" stop="20270103200000 +0000" channel="Nova Sport 1.webtv.sk">
+  <programme start="20270103180000 +0000" stop="20270103195500 +0000" channel="Nova Sport 1.webtv.sk">
     <title lang="id">Řepka: Hříšník</title>
   </programme>
-  <programme start="20270103200000 +0000" stop="20270103200500 +0000" channel="Nova Sport 1.webtv.sk">
+  <programme start="20270103195500 +0000" stop="20270103200500 +0000" channel="Nova Sport 1.webtv.sk">
     <title lang="id">Sportovní noviny</title>
   </programme>
   <programme start="20270103200500 +0000" stop="20270103230500 +0000" channel="Nova Sport 1.webtv.sk">
@@ -14164,7 +14164,7 @@
   <programme start="20270103213900 +0000" stop="20270103224600 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">NA VÝCHODE - Sebastian Karp</title>
   </programme>
-  <programme start="20270103224600 +0000" stop="20270104014600 +0000" channel="TV Zemplín.webtv.sk">
+  <programme start="20270103224600 +0000" stop="20270103230000 +0000" channel="TV Zemplín.webtv.sk">
     <title lang="id">Hutorime i bisidujeme - Poruba pod Vihorlatom</title>
   </programme>
   <programme start="20270102230000 +0000" stop="20270103000000 +0000" channel="TV Poprad.webtv.sk">
@@ -16417,6 +16417,324 @@
   <programme start="20270103224900 +0000" stop="20270103230000 +0000" channel="Euronews.webtv.sk">
     <title lang="id">Made in europe</title>
   </programme>
+  <programme start="20270102230000 +0000" stop="20270102231000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270102231000 +0000" stop="20270102235400 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Train Cruise</title>
+  </programme>
+  <programme start="20270102235400 +0000" stop="20270102235500 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270102235500 +0000" stop="20270103000000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Japanology Plus mini</title>
+  </programme>
+  <programme start="20270103000000 +0000" stop="20270103001000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103001000 +0000" stop="20270103003800 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">SAMURAI WISDOM</title>
+  </programme>
+  <programme start="20270103003800 +0000" stop="20270103004000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103004000 +0000" stop="20270103010000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">My Street Piano</title>
+  </programme>
+  <programme start="20270103010000 +0000" stop="20270103011000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103011000 +0000" stop="20270103012500 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">BOSAI: Science that Can Save Your Life</title>
+  </programme>
+  <programme start="20270103012500 +0000" stop="20270103013000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">DESIGN MUSEUM JAPAN</title>
+  </programme>
+  <programme start="20270103013000 +0000" stop="20270103015800 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">KABUKI KOOL</title>
+  </programme>
+  <programme start="20270103015800 +0000" stop="20270103020000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103020000 +0000" stop="20270103021000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103021000 +0000" stop="20270103025900 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Unsolved Cases</title>
+  </programme>
+  <programme start="20270103025900 +0000" stop="20270103030000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103030000 +0000" stop="20270103031000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103031000 +0000" stop="20270103035400 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Daitokuji: Japan&apos;s Heart of Zen</title>
+  </programme>
+  <programme start="20270103035400 +0000" stop="20270103035500 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103035500 +0000" stop="20270103040000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Trails to Oishii Tokyo mini 5min.</title>
+  </programme>
+  <programme start="20270103040000 +0000" stop="20270103041000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103041000 +0000" stop="20270103043500 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Darwin&apos;s Amazing Animals</title>
+  </programme>
+  <programme start="20270103043500 +0000" stop="20270103043800 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Time-lapse Journey</title>
+  </programme>
+  <programme start="20270103043800 +0000" stop="20270103043900 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103043900 +0000" stop="20270103044000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103044000 +0000" stop="20270103045000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Story Land in Classical Japanese</title>
+  </programme>
+  <programme start="20270103045000 +0000" stop="20270103050000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Mitateru-phose: Let&apos;s Change Perspectives</title>
+  </programme>
+  <programme start="20270103050000 +0000" stop="20270103051000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103051000 +0000" stop="20270103055400 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Train Cruise</title>
+  </programme>
+  <programme start="20270103055400 +0000" stop="20270103055500 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103055500 +0000" stop="20270103060000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Japanology Plus mini</title>
+  </programme>
+  <programme start="20270103060000 +0000" stop="20270103061000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103061000 +0000" stop="20270103063800 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">SAMURAI WISDOM</title>
+  </programme>
+  <programme start="20270103063800 +0000" stop="20270103064000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103064000 +0000" stop="20270103070000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">My Street Piano</title>
+  </programme>
+  <programme start="20270103070000 +0000" stop="20270103071000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103071000 +0000" stop="20270103072500 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">BOSAI: Science that Can Save Your Life</title>
+  </programme>
+  <programme start="20270103072500 +0000" stop="20270103073000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">DESIGN MUSEUM JAPAN</title>
+  </programme>
+  <programme start="20270103073000 +0000" stop="20270103075800 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">KABUKI KOOL</title>
+  </programme>
+  <programme start="20270103075800 +0000" stop="20270103080000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103080000 +0000" stop="20270103085900 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Documentary 360</title>
+  </programme>
+  <programme start="20270103085900 +0000" stop="20270103090000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103090000 +0000" stop="20270103091000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103091000 +0000" stop="20270103095900 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Masterpieces Performed by NHK Symphony Orchestra 12</title>
+  </programme>
+  <programme start="20270103095900 +0000" stop="20270103100000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103100000 +0000" stop="20270103101000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103101000 +0000" stop="20270103103800 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">J-MELO</title>
+  </programme>
+  <programme start="20270103103800 +0000" stop="20270103104000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103104000 +0000" stop="20270103105000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Little Charo</title>
+  </programme>
+  <programme start="20270103105000 +0000" stop="20270103105500 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Japanology Plus mini</title>
+  </programme>
+  <programme start="20270103105500 +0000" stop="20270103110000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">A Cat&apos;s-Eye View of Japan</title>
+  </programme>
+  <programme start="20270103110000 +0000" stop="20270103111000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103111000 +0000" stop="20270103113700 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">CYCLE AROUND JAPAN Highlights</title>
+  </programme>
+  <programme start="20270103113700 +0000" stop="20270103113800 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103113800 +0000" stop="20270103113900 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103113900 +0000" stop="20270103114000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103114000 +0000" stop="20270103120000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">The Wakey Show</title>
+  </programme>
+  <programme start="20270103120000 +0000" stop="20270103121000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103121000 +0000" stop="20270103125900 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Somewhere Street</title>
+  </programme>
+  <programme start="20270103125900 +0000" stop="20270103130000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103130000 +0000" stop="20270103131000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103131000 +0000" stop="20270103132500 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Through the Kitchen Window</title>
+  </programme>
+  <programme start="20270103132500 +0000" stop="20270103133000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Core Kyoto mini</title>
+  </programme>
+  <programme start="20270103133000 +0000" stop="20270103134500 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Easy Japanese for Work</title>
+  </programme>
+  <programme start="20270103134500 +0000" stop="20270103140000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Zero Waste Life</title>
+  </programme>
+  <programme start="20270103140000 +0000" stop="20270103141000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103141000 +0000" stop="20270103145800 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Steve Jobs and Japan</title>
+  </programme>
+  <programme start="20270103145800 +0000" stop="20270103145900 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103145900 +0000" stop="20270103150000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103150000 +0000" stop="20270103151000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103151000 +0000" stop="20270103155900 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Masterpieces Performed by NHK Symphony Orchestra 12</title>
+  </programme>
+  <programme start="20270103155900 +0000" stop="20270103160000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103160000 +0000" stop="20270103161000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103161000 +0000" stop="20270103165900 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Somewhere Street</title>
+  </programme>
+  <programme start="20270103165900 +0000" stop="20270103170000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103170000 +0000" stop="20270103171000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103171000 +0000" stop="20270103173700 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">CYCLE AROUND JAPAN Highlights</title>
+  </programme>
+  <programme start="20270103173700 +0000" stop="20270103173800 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103173800 +0000" stop="20270103173900 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103173900 +0000" stop="20270103174000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103174000 +0000" stop="20270103180000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">The Wakey Show</title>
+  </programme>
+  <programme start="20270103180000 +0000" stop="20270103181000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103181000 +0000" stop="20270103183800 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">J-MELO</title>
+  </programme>
+  <programme start="20270103183800 +0000" stop="20270103183900 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103183900 +0000" stop="20270103184000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103184000 +0000" stop="20270103185000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Little Charo</title>
+  </programme>
+  <programme start="20270103185000 +0000" stop="20270103185500 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Japanology Plus mini</title>
+  </programme>
+  <programme start="20270103185500 +0000" stop="20270103190000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">A Cat&apos;s-Eye View of Japan</title>
+  </programme>
+  <programme start="20270103190000 +0000" stop="20270103191000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103191000 +0000" stop="20270103192500 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Through the Kitchen Window</title>
+  </programme>
+  <programme start="20270103192500 +0000" stop="20270103193000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Core Kyoto mini</title>
+  </programme>
+  <programme start="20270103193000 +0000" stop="20270103194500 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Easy Japanese for Work</title>
+  </programme>
+  <programme start="20270103194500 +0000" stop="20270103200000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Zero Waste Life</title>
+  </programme>
+  <programme start="20270103200000 +0000" stop="20270103201000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103201000 +0000" stop="20270103205800 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Steve Jobs and Japan</title>
+  </programme>
+  <programme start="20270103205800 +0000" stop="20270103205900 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103205900 +0000" stop="20270103210000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103210000 +0000" stop="20270103211000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103211000 +0000" stop="20270103215900 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">Masterpieces Performed by NHK Symphony Orchestra 12</title>
+  </programme>
+  <programme start="20270103215900 +0000" stop="20270103220000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103220000 +0000" stop="20270103221000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">NHK NEWSLINE</title>
+  </programme>
+  <programme start="20270103221000 +0000" stop="20270103223700 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">CYCLE AROUND JAPAN Highlights</title>
+  </programme>
+  <programme start="20270103223700 +0000" stop="20270103223800 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103223800 +0000" stop="20270103223900 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103223900 +0000" stop="20270103224000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">INFO</title>
+  </programme>
+  <programme start="20270103224000 +0000" stop="20270103230000 +0000" channel="NHK World Japan.webtv.sk">
+    <title lang="id">The Wakey Show</title>
+  </programme>
   <programme start="20270102223000 +0000" stop="20270102233000 +0000" channel="Arirang TV.webtv.sk">
     <title lang="id">ARIRANG SPECIAL (105)</title>
   </programme>
@@ -17714,7 +18032,7 @@
     <title lang="id">Aladdin (2019)</title>
   </programme>
   <programme start="20270103225000 +0000" stop="20270103225500 +0000" channel="Rai Uno.webtv.sk">
-    <title lang="id">TG1 Sera</title>
+    <title lang="id">Tg1</title>
   </programme>
   <programme start="20270103225500 +0000" stop="20270104000500 +0000" channel="Rai Uno.webtv.sk">
     <title lang="id">Speciale Tg1</title>

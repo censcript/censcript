@@ -70,10 +70,10 @@
     <programme start="20270101080000 +0000" stop="20270101093000 +0000" channel="Channel 5.mewatch">
         <title>Miracles</title>
     </programme>
-    <programme start="20270101093000 +0000" stop="20270101104500 +0000" channel="Channel 5.mewatch">
+    <programme start="20270101093000 +0000" stop="20270101105300 +0000" channel="Channel 5.mewatch">
         <title>Let&#039;s Celebrate 2027 - EP 2</title>
     </programme>
-    <programme start="20270101104500 +0000" stop="20270101130000 +0000" channel="Channel 5.mewatch">
+    <programme start="20270101105300 +0000" stop="20270101130000 +0000" channel="Channel 5.mewatch">
         <title>Breaking Point</title>
     </programme>
     <programme start="20270101130000 +0000" stop="20270101133000 +0000" channel="Channel 5.mewatch">

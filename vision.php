@@ -460,12 +460,6 @@
 <programme start="20270101013000 +0000" stop="20270101023000 +0000" channel="Trans 7.vision">
 <title>FYP (For Your Pagi)</title>
 </programme>
-<programme start="20270101023000 +0000" stop="20270101043000 +0000" channel="Trans 7.vision">
-<title>Layangan Putus The Movie</title>
-</programme>
-<programme start="20270101043000 +0000" stop="20270101070000 +0000" channel="Trans 7.vision">
-<title>La Tahzan: Cinta, Dosa, Luka</title>
-</programme>
 <programme start="20270101070000 +0000" stop="20270101090000 +0000" channel="Trans 7.vision">
 <title>Dasim</title>
 </programme>
@@ -534,9 +528,6 @@
 </programme>
 <programme start="20270101003000 +0000" stop="20270101033000 +0000" channel="ANTV.vision">
 <title>Cirkus</title>
-</programme>
-<programme start="20270101033000 +0000" stop="20270101070000 +0000" channel="ANTV.vision">
-<title>Fighter</title>
 </programme>
 <programme start="20270101070000 +0000" stop="20270101090000 +0000" channel="ANTV.vision">
 <title>Johnny English Strikes Again</title>
@@ -1497,4 +1488,13 @@
 </programme>
 <programme start="20270101033000 +0000" stop="20270101040000 +0000" channel="BTV.vision">
 <title>Indonesia Update: Ekspos</title>
+</programme>
+<programme start="20270101040000 +0000" stop="20270101050000 +0000" channel="BTV.vision">
+<title>Jendela Dunia</title>
+</programme>
+<programme start="20270101050000 +0000" stop="20270101070000 +0000" channel="BTV.vision">
+<title>Berita Satu Siang (L)</title>
+</programme>
+<programme start="20270101070000 +0000" stop="20270101073000 +0000" channel="BTV.vision">
+<title>Jalan Dakwah</title>
 </programme>
