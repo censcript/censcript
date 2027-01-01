@@ -13740,7 +13740,7 @@
   <programme channel="9182" start="20270101193000 +0000" stop="20270101220000 +0000">
     <title lang="id">Leeds United vs Everton - Premier League</title>
     <desc lang="id">Akankah Calvert-Lewin menjadi momok bagi Everton?</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/igiu7J18gWAl9QJgvqgEx5CajyY=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5518262/3d0114.jpg"/>
+    <icon src="https://thumbor.prod.vidiocdn.com/7KfOiZIA2ZbW-r-30UTUFINpy14=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5518262/5ced2e.jpg"/>
   </programme>
   <programme channel="9182" start="20270101220000 +0000" stop="20270101223000 +0000">
     <title lang="id">Show - Matchday 15 : Ligue 1 Prancis 2026/27</title>
@@ -14975,17 +14975,17 @@
     <desc lang="id">Nonton streaming pertandingan seru United Cup 2027 - Day 1 (Day Session). Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/OhMk3y-Gib7Thb1Z7LFEo26zFEg=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5526901/1ab760.png"/>
   </programme>
-  <programme channel="17875" start="20270101090000 +0000" stop="20270101170000 +0000">
+  <programme channel="17875" start="20270101090000 +0000" stop="20270101163600 +0000">
     <title lang="id">United Cup 2027 - Day 1 (Night Session)</title>
     <desc lang="id">Nonton streaming pertandingan seru United Cup 2027 - Day 1 (Night Session). Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/nxp6KFs7Hb51CNG0UhrTKG1rGvw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5526902/727785.png"/>
   </programme>
-  <programme channel="17875" start="20270101090000 +0000" stop="20270101170000 +0000">
-    <title lang="id">United Cup 2027 - Day 1 (Night Session)</title>
-    <desc lang="id">Nonton streaming pertandingan seru United Cup 2027 - Day 1 (Night Session). Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
-    <icon src="https://thumbor.prod.vidiocdn.com/nxp6KFs7Hb51CNG0UhrTKG1rGvw=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5526902/727785.png"/>
+  <programme channel="17875" start="20270101163600 +0000" stop="20270101193000 +0000">
+    <title lang="id">Day 1 Croatia v Kazakhstan : United Cup 2027</title>
+    <desc lang="id">Day 1 Croatia v Kazakhstan</desc>
+    <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>
   </programme>
-  <programme channel="17875" start="20270101170000 +0000" stop="20270101193000 +0000">
+  <programme channel="17875" start="20270101163600 +0000" stop="20270101193000 +0000">
     <title lang="id">Day 1 Croatia v Kazakhstan : United Cup 2027</title>
     <desc lang="id">Day 1 Croatia v Kazakhstan</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/VmoYokSeKr_3SubUXC-rMC-EtQM=/287x162/filters:strip_icc():quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/17875/bein-2-25a5f9.jpg"/>

@@ -1,18 +1,3 @@
-<programme start="20270101163000 +0000" stop="20270101172000 +0000" channel="TV3.cgates">
-    <title>TV3 žinios</title>
-</programme>
-<programme start="20270101172000 +0000" stop="20270101172700 +0000" channel="TV3.cgates">
-    <title>TV3 sportas</title>
-</programme>
-<programme start="20270101172700 +0000" stop="20270101173000 +0000" channel="TV3.cgates">
-    <title>TV3 orai</title>
-</programme>
-<programme start="20270101173000 +0000" stop="20270101191500 +0000" channel="TV3.cgates">
-    <title>Super Mario broliai</title>
-</programme>
-<programme start="20270101191500 +0000" stop="20270101211000 +0000" channel="TV3.cgates">
-    <title>Pasiutusios pamergės</title>
-</programme>
 <programme start="20270101211000 +0000" stop="20270101225000 +0000" channel="TV3.cgates">
     <title>Medžioklė</title>
 </programme>
@@ -79,14 +64,20 @@
 <programme start="20270102163000 +0000" stop="20270102172000 +0000" channel="TV3.cgates">
     <title>TV3 žinios</title>
 </programme>
-<programme start="20270101153500 +0000" stop="20270101172000 +0000" channel="BTV.cgates">
-    <title>Futbolo asas</title>
+<programme start="20270102172000 +0000" stop="20270102172700 +0000" channel="TV3.cgates">
+    <title>TV3 sportas</title>
 </programme>
-<programme start="20270101172000 +0000" stop="20270101190000 +0000" channel="BTV.cgates">
-    <title>Tikras vyras</title>
+<programme start="20270102172700 +0000" stop="20270102173000 +0000" channel="TV3.cgates">
+    <title>TV3 orai</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101220000 +0000" channel="BTV.cgates">
-    <title>Bėgantis skustuvo ašmenimis 2049</title>
+<programme start="20270102173000 +0000" stop="20270102200000 +0000" channel="TV3.cgates">
+    <title>galvOK</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102221000 +0000" channel="TV3.cgates">
+    <title>Džentelmenai</title>
+</programme>
+<programme start="20270102221000 +0000" stop="20270102234500 +0000" channel="TV3.cgates">
+    <title>Nežabota paauglystė</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270102000000 +0000" channel="BTV.cgates">
     <title>Aš - robotas</title>
@@ -151,17 +142,14 @@
 <programme start="20270102161000 +0000" stop="20270102170500 +0000" channel="BTV.cgates">
     <title>Važiuojam užsidirbti</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101180000 +0000" channel="Lietuvos ryto TV.cgates">
-    <title>Senis</title>
+<programme start="20270102170500 +0000" stop="20270102190000 +0000" channel="BTV.cgates">
+    <title>Į žvejybą</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="Lietuvos ryto TV.cgates">
-    <title>Reporteris</title>
+<programme start="20270102190000 +0000" stop="20270102215000 +0000" channel="BTV.cgates">
+    <title>Infiltruoti</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101210000 +0000" channel="Lietuvos ryto TV.cgates">
-    <title>Jubiliejinis Valdemaro Frankonio Žvaigždžių kvarteto 30-mečio koncertas</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="Lietuvos ryto TV.cgates">
-    <title>Būsto anatomija</title>
+<programme start="20270102215000 +0000" stop="20270103004000 +0000" channel="BTV.cgates">
+    <title>Bėgantis skustuvo ašmenimis 2049</title>
 </programme>
 <programme start="20270101213000 +0000" stop="20270102000000 +0000" channel="Lietuvos ryto TV.cgates">
     <title>Moteris meilėje. B. Petrikytės koncertas</title>
@@ -229,20 +217,17 @@
 <programme start="20270102163000 +0000" stop="20270102180000 +0000" channel="Lietuvos ryto TV.cgates">
     <title>Grupės HIT Paradas koncertas</title>
 </programme>
-<programme start="20270101161000 +0000" stop="20270101180000 +0000" channel="TV8.cgates">
-    <title>Karališki Naujieji metai</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="Lietuvos ryto TV.cgates">
+    <title>Žinios</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="TV8.cgates">
-    <title>Meškiukai Gamiai</title>
+<programme start="20270102183000 +0000" stop="20270102193000 +0000" channel="Lietuvos ryto TV.cgates">
+    <title>Estrados legendos. Birutė Dambrauskaitė</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="TV8.cgates">
-    <title>Ančiukų istorijos</title>
+<programme start="20270102193000 +0000" stop="20270102220000 +0000" channel="Lietuvos ryto TV.cgates">
+    <title>The Maestro &amp; The European Pop Orchestra</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101203500 +0000" channel="TV8.cgates">
-    <title>Kalėdų lobis</title>
-</programme>
-<programme start="20270101203500 +0000" stop="20270101222000 +0000" channel="TV8.cgates">
-    <title>Namai Šiaurėje</title>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="Lietuvos ryto TV.cgates">
+    <title>Lietuvos miestai</title>
 </programme>
 <programme start="20270101222000 +0000" stop="20270101235500 +0000" channel="TV8.cgates">
     <title>Po Kalėdų dangumi</title>
@@ -307,23 +292,20 @@
 <programme start="20270102160000 +0000" stop="20270102180000 +0000" channel="TV8.cgates">
     <title>Midsomerio žmogžudystės</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="TV6.cgates">
-    <title>Kobra 11</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="TV8.cgates">
+    <title>Meškiukai Gamiai</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="TV6.cgates">
-    <title>Prakeikti</title>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="TV8.cgates">
+    <title>Ančiukų istorijos</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="TV6.cgates">
-    <title>Prakeikti</title>
+<programme start="20270102190000 +0000" stop="20270102204500 +0000" channel="TV8.cgates">
+    <title>Bolcano bylos</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="TV6.cgates">
-    <title>Farai</title>
+<programme start="20270102204500 +0000" stop="20270102222500 +0000" channel="TV8.cgates">
+    <title>Kalėdų pamaina</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="TV6.cgates">
-    <title>Farai</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101213000 +0000" channel="TV6.cgates">
-    <title>Morta Smit. Didysis burleskos šou</title>
+<programme start="20270102222500 +0000" stop="20270103001000 +0000" channel="TV8.cgates">
+    <title>Midsomerio žmogžudystės</title>
 </programme>
 <programme start="20270101213000 +0000" stop="20270101234000 +0000" channel="TV6.cgates">
     <title>galvOK</title>
@@ -391,20 +373,20 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="TV6.cgates">
     <title>Lombardų žvaigždės</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="TV1.cgates">
-    <title>Pirmieji pasimatymai</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="TV6.cgates">
+    <title>Lombardų žvaigždės</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="TV1.cgates">
-    <title>Meno detektyvai</title>
+<programme start="20270102173000 +0000" stop="20270102183000 +0000" channel="TV6.cgates">
+    <title>Pagundų sala</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="TV1.cgates">
-    <title>Įstatymas ir tvarka. Specialiųjų tyrimų skyrius</title>
+<programme start="20270102183000 +0000" stop="20270102193000 +0000" channel="TV6.cgates">
+    <title>Pagundų sala</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101204500 +0000" channel="TV1.cgates">
-    <title>Midsomerio žmogžudystės</title>
+<programme start="20270102193000 +0000" stop="20270102221000 +0000" channel="TV6.cgates">
+    <title>Auksiniai svogūnai</title>
 </programme>
-<programme start="20270101204500 +0000" stop="20270101223500 +0000" channel="TV1.cgates">
-    <title>Nežudyk!</title>
+<programme start="20270102221000 +0000" stop="20270102230000 +0000" channel="TV6.cgates">
+    <title>Gero vakaro šou</title>
 </programme>
 <programme start="20270101223500 +0000" stop="20270102001000 +0000" channel="TV1.cgates">
     <title>Sinjora Volpė</title>
@@ -451,17 +433,17 @@
 <programme start="20270102160500 +0000" stop="20270102175500 +0000" channel="TV1.cgates">
     <title>Somerdalio bylos</title>
 </programme>
-<programme start="20270101145000 +0000" stop="20270101165000 +0000" channel="Kanal 7.cgates">
-    <title>Особенности национальной рыбалки</title>
+<programme start="20270102175500 +0000" stop="20270102190000 +0000" channel="TV1.cgates">
+    <title>Panelė Šarli Holms</title>
 </programme>
-<programme start="20270101165000 +0000" stop="20270101180000 +0000" channel="Kanal 7.cgates">
-    <title>Балтия</title>
+<programme start="20270102190000 +0000" stop="20270102204000 +0000" channel="TV1.cgates">
+    <title>Neįprasta vieta mirti</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101194500 +0000" channel="Kanal 7.cgates">
-    <title>Домовёнок Кузя</title>
+<programme start="20270102204000 +0000" stop="20270102223000 +0000" channel="TV1.cgates">
+    <title>Rokas Skjavonė</title>
 </programme>
-<programme start="20270101194500 +0000" stop="20270101211500 +0000" channel="Kanal 7.cgates">
-    <title>Батя</title>
+<programme start="20270102223000 +0000" stop="20270103005500 +0000" channel="TV1.cgates">
+    <title>Karalius Ričardas</title>
 </programme>
 <programme start="20270101211500 +0000" stop="20270101233000 +0000" channel="Kanal 7.cgates">
     <title>Мужчина и Женщина</title>
@@ -499,74 +481,14 @@
 <programme start="20270102161500 +0000" stop="20270102180000 +0000" channel="Kanal 7.cgates">
     <title>Деревенский детектив</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101164200 +0000" channel="Euronews HD.cgates">
-    <title>The European Debrief</title>
+<programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="Kanal 7.cgates">
+    <title>Танцуй, Селедка!</title>
 </programme>
-<programme start="20270101164200 +0000" stop="20270101170000 +0000" channel="Euronews HD.cgates">
-    <title>News</title>
+<programme start="20270102200000 +0000" stop="20270102221000 +0000" channel="Kanal 7.cgates">
+    <title>Подельники</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="Euronews HD.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101173000 +0000" stop="20270101174200 +0000" channel="Euronews HD.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101174200 +0000" stop="20270101180000 +0000" channel="Euronews HD.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="Euronews HD.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101183000 +0000" stop="20270101184200 +0000" channel="Euronews HD.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101184200 +0000" stop="20270101190000 +0000" channel="Euronews HD.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="Euronews HD.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101193000 +0000" stop="20270101194200 +0000" channel="Euronews HD.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101194200 +0000" stop="20270101200000 +0000" channel="Euronews HD.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101201200 +0000" channel="Euronews HD.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101201200 +0000" stop="20270101202200 +0000" channel="Euronews HD.cgates">
-    <title>Made in Europe</title>
-</programme>
-<programme start="20270101202200 +0000" stop="20270101203000 +0000" channel="Euronews HD.cgates">
-    <title>Made in Europe</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101203500 +0000" channel="Euronews HD.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101203500 +0000" stop="20270101210000 +0000" channel="Euronews HD.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101211200 +0000" channel="Euronews HD.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101211200 +0000" stop="20270101213000 +0000" channel="Euronews HD.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101213500 +0000" channel="Euronews HD.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101213500 +0000" stop="20270101214500 +0000" channel="Euronews HD.cgates">
-    <title>Made in Europe</title>
-</programme>
-<programme start="20270101214500 +0000" stop="20270101220000 +0000" channel="Euronews HD.cgates">
-    <title>Made in Europe</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101221500 +0000" channel="Euronews HD.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101221500 +0000" stop="20270101223000 +0000" channel="Euronews HD.cgates">
-    <title>News</title>
+<programme start="20270102221000 +0000" stop="20270102230000 +0000" channel="Kanal 7.cgates">
+    <title>Холивар. История Рунета</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101224200 +0000" channel="Euronews HD.cgates">
     <title>The European Debrief</title>
@@ -793,23 +715,89 @@
 <programme start="20270102163000 +0000" stop="20270102164100 +0000" channel="Euronews HD.cgates">
     <title>5 Minutes</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="LRT HD.cgates">
-    <title>Žinios. Sportas. Orai</title>
+<programme start="20270102164100 +0000" stop="20270102164800 +0000" channel="Euronews HD.cgates">
+    <title>News</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101183000 +0000" channel="LRT HD.cgates">
-    <title>Edgaras Montvidas ir LVSO: Kalėdų žvaigždė</title>
+<programme start="20270102164800 +0000" stop="20270102170000 +0000" channel="Euronews HD.cgates">
+    <title>Made in Europe</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="LRT HD.cgates">
-    <title>Panorama</title>
+<programme start="20270102170000 +0000" stop="20270102171100 +0000" channel="Euronews HD.cgates">
+    <title>5 Minutes</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101201500 +0000" channel="LRT HD.cgates">
-    <title>Auksinis protas</title>
+<programme start="20270102171100 +0000" stop="20270102173000 +0000" channel="Euronews HD.cgates">
+    <title>News</title>
 </programme>
-<programme start="20270101201500 +0000" stop="20270101201800 +0000" channel="LRT HD.cgates">
-    <title>3 minutės iki kino</title>
+<programme start="20270102173000 +0000" stop="20270102174200 +0000" channel="Euronews HD.cgates">
+    <title>5 Minutes</title>
 </programme>
-<programme start="20270101201800 +0000" stop="20270101214500 +0000" channel="LRT HD.cgates">
-    <title>Badautojų namelis</title>
+<programme start="20270102174200 +0000" stop="20270102180000 +0000" channel="Euronews HD.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102180000 +0000" stop="20270102181200 +0000" channel="Euronews HD.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102181200 +0000" stop="20270102183000 +0000" channel="Euronews HD.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102183000 +0000" stop="20270102184500 +0000" channel="Euronews HD.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102184500 +0000" stop="20270102190000 +0000" channel="Euronews HD.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102190000 +0000" stop="20270102191200 +0000" channel="Euronews HD.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102191200 +0000" stop="20270102193000 +0000" channel="Euronews HD.cgates">
+    <title>The Ring</title>
+</programme>
+<programme start="20270102193000 +0000" stop="20270102193500 +0000" channel="Euronews HD.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102193500 +0000" stop="20270102200000 +0000" channel="Euronews HD.cgates">
+    <title>The Ring</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102201200 +0000" channel="Euronews HD.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102201200 +0000" stop="20270102203000 +0000" channel="Euronews HD.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102203000 +0000" stop="20270102203700 +0000" channel="Euronews HD.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102203700 +0000" stop="20270102204900 +0000" channel="Euronews HD.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102204900 +0000" stop="20270102210000 +0000" channel="Euronews HD.cgates">
+    <title>Made in Europe</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102211200 +0000" channel="Euronews HD.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102211200 +0000" stop="20270102213000 +0000" channel="Euronews HD.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102213700 +0000" channel="Euronews HD.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102213700 +0000" stop="20270102214500 +0000" channel="Euronews HD.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102214500 +0000" stop="20270102220000 +0000" channel="Euronews HD.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102221200 +0000" channel="Euronews HD.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102221200 +0000" stop="20270102223000 +0000" channel="Euronews HD.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102223900 +0000" channel="Euronews HD.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102223900 +0000" stop="20270102224900 +0000" channel="Euronews HD.cgates">
+    <title>News</title>
 </programme>
 <programme start="20270101214500 +0000" stop="20270101231500 +0000" channel="LRT HD.cgates">
     <title>Elžbieta. Įvairialypis portretas</title>
@@ -868,32 +856,23 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="LRT HD.cgates">
     <title>Žinios. Sportas. Orai</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="Delfi TV.cgates">
-    <title>Orijaus kelionių archyvai</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="LRT HD.cgates">
+    <title>Euromaxx</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="Delfi TV.cgates">
-    <title>Orijaus kelionės</title>
+<programme start="20270102173000 +0000" stop="20270102183000 +0000" channel="LRT HD.cgates">
+    <title>Stilius</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="Delfi TV.cgates">
-    <title>Pas Editą</title>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="LRT HD.cgates">
+    <title>Panorama</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="Delfi TV.cgates">
-    <title>Jūs rimtai?</title>
+<programme start="20270102190000 +0000" stop="20270102204000 +0000" channel="LRT HD.cgates">
+    <title>Myliu Lietuvą</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="Delfi TV.cgates">
-    <title>Baidare per Ameriką</title>
+<programme start="20270102204000 +0000" stop="20270102222500 +0000" channel="LRT HD.cgates">
+    <title>Nemiegantys Sietle</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101203500 +0000" channel="Delfi TV.cgates">
-    <title>Kenoloto. Jėga</title>
-</programme>
-<programme start="20270101203500 +0000" stop="20270101210500 +0000" channel="Delfi TV.cgates">
-    <title>Dviračiu aplink pasaulį</title>
-</programme>
-<programme start="20270101210500 +0000" stop="20270101220500 +0000" channel="Delfi TV.cgates">
-    <title>Orijaus atostogos Lietuvoje</title>
-</programme>
-<programme start="20270101220500 +0000" stop="20270101223500 +0000" channel="Delfi TV.cgates">
-    <title>Pauliaus Samoškos nuotykiai. 7 pasaulio stebuklai</title>
+<programme start="20270102222500 +0000" stop="20270103001500 +0000" channel="LRT HD.cgates">
+    <title>Ne ji</title>
 </programme>
 <programme start="20270101223500 +0000" stop="20270101230000 +0000" channel="Delfi TV.cgates">
     <title>Pauliaus Samoškos nuotykiai. 7 pasaulio stebuklai</title>
@@ -970,26 +949,38 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Delfi TV.cgates">
     <title>Egzotiniai keliai</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="Balticum TV.cgates">
-    <title>Amžiaus skirtumas</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="Delfi TV.cgates">
+    <title>Egzotiniai keliai</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="Balticum TV.cgates">
-    <title>Amžiaus skirtumas</title>
+<programme start="20270102173000 +0000" stop="20270102175500 +0000" channel="Delfi TV.cgates">
+    <title>Egzotiniai keliai</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="Balticum TV.cgates">
-    <title>Karas ir taika</title>
+<programme start="20270102175500 +0000" stop="20270102180000 +0000" channel="Delfi TV.cgates">
+    <title>Eurojackpot</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101181500 +0000" channel="Balticum TV.cgates">
-    <title>Tiek žinių</title>
+<programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="Delfi TV.cgates">
+    <title>TAPK GERESNIU su Artur Lebedenko</title>
 </programme>
-<programme start="20270101181500 +0000" stop="20270101191500 +0000" channel="Balticum TV.cgates">
-    <title>Puolęs angelas</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="Delfi TV.cgates">
+    <title>Baidare per Ameriką</title>
 </programme>
-<programme start="20270101191500 +0000" stop="20270101212500 +0000" channel="Balticum TV.cgates">
-    <title>Karalienės žaidimas</title>
+<programme start="20270102203000 +0000" stop="20270102203500 +0000" channel="Delfi TV.cgates">
+    <title>Kenoloto. Jėga</title>
 </programme>
-<programme start="20270101212500 +0000" stop="20270101214000 +0000" channel="Balticum TV.cgates">
-    <title>Tiek žinių</title>
+<programme start="20270102203500 +0000" stop="20270102210500 +0000" channel="Delfi TV.cgates">
+    <title>Pauliaus Samoškos nuotykiai. 7 pasaulio stebuklai</title>
+</programme>
+<programme start="20270102210500 +0000" stop="20270102213500 +0000" channel="Delfi TV.cgates">
+    <title>Pauliaus Samoškos nuotykiai. 7 pasaulio stebuklai</title>
+</programme>
+<programme start="20270102213500 +0000" stop="20270102220500 +0000" channel="Delfi TV.cgates">
+    <title>Pauliaus Samoškos nuotykiai. 7 pasaulio stebuklai</title>
+</programme>
+<programme start="20270102220500 +0000" stop="20270102223500 +0000" channel="Delfi TV.cgates">
+    <title>Pauliaus Samoškos nuotykiai. 7 pasaulio stebuklai</title>
+</programme>
+<programme start="20270102223500 +0000" stop="20270102233500 +0000" channel="Delfi TV.cgates">
+    <title>Orijaus atostogos Lietuvoje</title>
 </programme>
 <programme start="20270101214000 +0000" stop="20270101234000 +0000" channel="Balticum TV.cgates">
     <title>Chaoso planeta</title>
@@ -1007,7 +998,7 @@
     <title>Esu vietinis</title>
 </programme>
 <programme start="20270102080000 +0000" stop="20270102083000 +0000" channel="Balticum TV.cgates">
-    <title>Lietuva. Asmeniškai. Mes</title>
+    <title>Lietuva. Asmeniškai</title>
 </programme>
 <programme start="20270102083000 +0000" stop="20270102093000 +0000" channel="Balticum TV.cgates">
     <title>Kapitonas Šerifas</title>
@@ -1039,11 +1030,20 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Balticum TV.cgates">
     <title>Amžiaus skirtumas</title>
 </programme>
-<programme start="20270101150000 +0000" stop="20270101200000 +0000" channel="2TV.cgates">
-    <title>Pa2kim</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Balticum TV.cgates">
+    <title>Ligoninė</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101220000 +0000" channel="2TV.cgates">
-    <title>2LT</title>
+<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="Balticum TV.cgates">
+    <title>Raktas į tiesą</title>
+</programme>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="Balticum TV.cgates">
+    <title>Kraujo broliai</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102221500 +0000" channel="Balticum TV.cgates">
+    <title>Mūsų draugas</title>
+</programme>
+<programme start="20270102221500 +0000" stop="20270103003000 +0000" channel="Balticum TV.cgates">
+    <title>Tvirtas užnugaris</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270102000000 +0000" channel="2TV.cgates">
     <title>2zgės</title>
@@ -1069,26 +1069,11 @@
 <programme start="20270102150000 +0000" stop="20270102200000 +0000" channel="2TV.cgates">
     <title>Pa2kim</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101173000 +0000" channel="LRT Plius.cgates">
-    <title>Stonkus tiesiogiai</title>
+<programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="2TV.cgates">
+    <title>2LT</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101183000 +0000" channel="LRT Plius.cgates">
-    <title>Kultūros rentgenas</title>
-</programme>
-<programme start="20270101183000 +0000" stop="20270101185200 +0000" channel="LRT Plius.cgates">
-    <title>Panorama</title>
-</programme>
-<programme start="20270101185200 +0000" stop="20270101190000 +0000" channel="LRT Plius.cgates">
-    <title>Sportas. Orai</title>
-</programme>
-<programme start="20270101190000 +0000" stop="20270101205000 +0000" channel="LRT Plius.cgates">
-    <title>Ne ji</title>
-</programme>
-<programme start="20270101205000 +0000" stop="20270101214000 +0000" channel="LRT Plius.cgates">
-    <title>Laisvės kaina. Savanoriai</title>
-</programme>
-<programme start="20270101214000 +0000" stop="20270101223000 +0000" channel="LRT Plius.cgates">
-    <title>Daktaras Martinas</title>
+<programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="2TV.cgates">
+    <title>2zgės</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101233000 +0000" channel="LRT Plius.cgates">
     <title>Pažadas</title>
@@ -1177,29 +1162,26 @@
 <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="LRT Plius.cgates">
     <title>Lietuvos Laisvės varpas</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="Info TV HD.cgates">
-    <title>Policija 24/7</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="LRT Plius.cgates">
+    <title>Legendos. Šiandien ir visados</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="Info TV HD.cgates">
-    <title>Afrika</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="LRT Plius.cgates">
+    <title>Čia kinas</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="Info TV HD.cgates">
-    <title>Bus visko</title>
+<programme start="20270102183000 +0000" stop="20270102185200 +0000" channel="LRT Plius.cgates">
+    <title>Panorama</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="Info TV HD.cgates">
-    <title>Nuo... Iki...</title>
+<programme start="20270102185200 +0000" stop="20270102190000 +0000" channel="LRT Plius.cgates">
+    <title>Sportas. Orai</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="Info TV HD.cgates">
-    <title>Slaptosios draugijos. Šešėlyje</title>
+<programme start="20270102190000 +0000" stop="20270102212500 +0000" channel="LRT Plius.cgates">
+    <title>Fabelmanai</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Info TV HD.cgates">
-    <title>Už ar prieš?</title>
+<programme start="20270102212500 +0000" stop="20270102220500 +0000" channel="LRT Plius.cgates">
+    <title>Hanibalas</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101214500 +0000" channel="Info TV HD.cgates">
-    <title>Žinios</title>
-</programme>
-<programme start="20270101214500 +0000" stop="20270101222000 +0000" channel="Info TV HD.cgates">
-    <title>Dabar pasaulyje</title>
+<programme start="20270102220500 +0000" stop="20270102225000 +0000" channel="LRT Plius.cgates">
+    <title>Hanibalas</title>
 </programme>
 <programme start="20270101222000 +0000" stop="20270101224500 +0000" channel="Info TV HD.cgates">
     <title>Bus visko</title>
@@ -1276,6 +1258,27 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Info TV HD.cgates">
     <title>KK2</title>
 </programme>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Info TV HD.cgates">
+    <title>Nuo... Iki...</title>
+</programme>
+<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="Info TV HD.cgates">
+    <title>Žinios</title>
+</programme>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="Info TV HD.cgates">
+    <title>Muzikos detektyvai</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Info TV HD.cgates">
+    <title>Lietuvos galiūnų čempionatas. II etapas. Mažeikiai</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Info TV HD.cgates">
+    <title>Senovės atradimai</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="Info TV HD.cgates">
+    <title>Tauro ragas</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="Info TV HD.cgates">
+    <title>Gamtoje nėra pasakų</title>
+</programme>
 <programme start="20270101154000 +0000" stop="20270102050000 +0000" channel="Pūkas TV.cgates">
     <title>Muzika</title>
 </programme>
@@ -1315,14 +1318,20 @@
 <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="Pūkas TV.cgates">
     <title>Kitokia Lietuva</title>
 </programme>
-<programme start="20270101150000 +0000" stop="20270101170000 +0000" channel="Sport 1 HD.cgates">
-    <title>Graikijos krepšinio lyga. Olympiacos - Mykonos</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Pūkas TV.cgates">
+    <title>Muzikinė vaivorykštė</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101190000 +0000" channel="Sport 1 HD.cgates">
-    <title>Portugalijos &quot;Primeira&quot; futbolo lyga. FC Porto - Nacional</title>
+<programme start="20270102180000 +0000" stop="20270102181000 +0000" channel="Pūkas TV.cgates">
+    <title>Sportas</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="Sport 1 HD.cgates">
-    <title>Graikijos krepšinio lyga. AEK Athens - Olympiacos</title>
+<programme start="20270102181000 +0000" stop="20270102190000 +0000" channel="Pūkas TV.cgates">
+    <title>Muzika</title>
+</programme>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="Pūkas TV.cgates">
+    <title>Subatos vakarėlis</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270103050000 +0000" channel="Pūkas TV.cgates">
+    <title>Muzika</title>
 </programme>
 <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="Sport 1 HD.cgates">
     <title>Portugalijos &quot;Primeira&quot; futbolo lyga. Maritimo - SC Braga</title>
@@ -1354,56 +1363,11 @@
 <programme start="20270102160000 +0000" stop="20270102200000 +0000" channel="Sport 1 HD.cgates">
     <title>Prancūzijos LNB krepšinio lyga. Visų žvaigždžių diena</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="Deutsche Welle.cgates">
-    <title>Eco India</title>
+<programme start="20270102200000 +0000" stop="20270102221000 +0000" channel="Sport 1 HD.cgates">
+    <title>Vokietijos BBL lyga. Trier Gladiators - Syntainics MBC</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101171500 +0000" channel="Deutsche Welle.cgates">
-    <title>DW News</title>
-</programme>
-<programme start="20270101171500 +0000" stop="20270101173000 +0000" channel="Deutsche Welle.cgates">
-    <title>Best of DW-online Content</title>
-</programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="Deutsche Welle.cgates">
-    <title>Afrimaxx</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="Deutsche Welle.cgates">
-    <title>DW News</title>
-</programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="Deutsche Welle.cgates">
-    <title>Best of DW Podcasts</title>
-</programme>
-<programme start="20270101190000 +0000" stop="20270101190200 +0000" channel="Deutsche Welle.cgates">
-    <title>DW News</title>
-</programme>
-<programme start="20270101190200 +0000" stop="20270101191500 +0000" channel="Deutsche Welle.cgates">
-    <title>DW News Focus</title>
-</programme>
-<programme start="20270101191500 +0000" stop="20270101193000 +0000" channel="Deutsche Welle.cgates">
-    <title>Best of DW-online Content</title>
-</programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="Deutsche Welle.cgates">
-    <title>Eco Africa</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="Deutsche Welle.cgates">
-    <title>DW News</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="Deutsche Welle.cgates">
-    <title>The Day</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101210200 +0000" channel="Deutsche Welle.cgates">
-    <title>DW News</title>
-</programme>
-<programme start="20270101210200 +0000" stop="20270101211500 +0000" channel="Deutsche Welle.cgates">
-    <title>DW News Focus</title>
-</programme>
-<programme start="20270101211500 +0000" stop="20270101220000 +0000" channel="Deutsche Welle.cgates">
-    <title>The Secret World of the Nobility</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101220200 +0000" channel="Deutsche Welle.cgates">
-    <title>DW News</title>
-</programme>
-<programme start="20270101220200 +0000" stop="20270101223000 +0000" channel="Deutsche Welle.cgates">
-    <title>The Day</title>
+<programme start="20270102221000 +0000" stop="20270102235000 +0000" channel="Sport 1 HD.cgates">
+    <title>ONE Championship</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="Deutsche Welle.cgates">
     <title>Eco India</title>
@@ -1588,38 +1552,47 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Deutsche Welle.cgates">
     <title>REV</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101164000 +0000" channel="FREEDOM TV.cgates">
-    <title>Up to Date</title>
+<programme start="20270102170000 +0000" stop="20270102171500 +0000" channel="Deutsche Welle.cgates">
+    <title>DW News</title>
 </programme>
-<programme start="20270101164000 +0000" stop="20270101174000 +0000" channel="FREEDOM TV.cgates">
-    <title>FreeDOM</title>
+<programme start="20270102171500 +0000" stop="20270102173000 +0000" channel="Deutsche Welle.cgates">
+    <title>Shift</title>
 </programme>
-<programme start="20270101174000 +0000" stop="20270101180000 +0000" channel="FREEDOM TV.cgates">
-    <title>Civil Defense</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="Deutsche Welle.cgates">
+    <title>The 77 Percent</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="FREEDOM TV.cgates">
-    <title>FreeDOM</title>
+<programme start="20270102180000 +0000" stop="20270102181500 +0000" channel="Deutsche Welle.cgates">
+    <title>DW News</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="FREEDOM TV.cgates">
-    <title>Up to Date</title>
+<programme start="20270102181500 +0000" stop="20270102183000 +0000" channel="Deutsche Welle.cgates">
+    <title>Reporter: On Location</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101203000 +0000" channel="FREEDOM TV.cgates">
-    <title>FreeDOM</title>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="Deutsche Welle.cgates">
+    <title>In Good Shape</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101204000 +0000" channel="FREEDOM TV.cgates">
-    <title>Up to Date</title>
+<programme start="20270102190000 +0000" stop="20270102191500 +0000" channel="Deutsche Welle.cgates">
+    <title>DW News</title>
 </programme>
-<programme start="20270101204000 +0000" stop="20270101213000 +0000" channel="FREEDOM TV.cgates">
-    <title>Ukraine of the Future. Defeat the Aggressor</title>
+<programme start="20270102191500 +0000" stop="20270102200000 +0000" channel="Deutsche Welle.cgates">
+    <title>The Secret World of the Nobility</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101213500 +0000" channel="FREEDOM TV.cgates">
-    <title>News reports</title>
+<programme start="20270102200000 +0000" stop="20270102201500 +0000" channel="Deutsche Welle.cgates">
+    <title>DW News</title>
 </programme>
-<programme start="20270101213500 +0000" stop="20270101220000 +0000" channel="FREEDOM TV.cgates">
-    <title>By the Kremlin&#039;s Law</title>
+<programme start="20270102201500 +0000" stop="20270102203000 +0000" channel="Deutsche Welle.cgates">
+    <title>DW News Focus</title>
 </programme>
-<programme start="20270101220000 +0000" stop="20270101223500 +0000" channel="FREEDOM TV.cgates">
-    <title>News reports</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="Deutsche Welle.cgates">
+    <title>Afrimaxx</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102210200 +0000" channel="Deutsche Welle.cgates">
+    <title>DW News</title>
+</programme>
+<programme start="20270102210200 +0000" stop="20270102213000 +0000" channel="Deutsche Welle.cgates">
+    <title>Global Us</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102230000 +0000" channel="Deutsche Welle.cgates">
+    <title>Left Behind</title>
 </programme>
 <programme start="20270101223500 +0000" stop="20270101225000 +0000" channel="FREEDOM TV.cgates">
     <title>Confined within Russia</title>
@@ -1768,26 +1741,35 @@
 <programme start="20270102163000 +0000" stop="20270102164000 +0000" channel="FREEDOM TV.cgates">
     <title>Up to Date</title>
 </programme>
-<programme start="20270101155000 +0000" stop="20270101164500 +0000" channel="PV+.cgates">
-    <title>Что? Где? Когда? Лига Звезд. Первая полуфинальная дуэль</title>
+<programme start="20270102164000 +0000" stop="20270102174000 +0000" channel="FREEDOM TV.cgates">
+    <title>FreeDOM</title>
 </programme>
-<programme start="20270101164500 +0000" stop="20270101174000 +0000" channel="PV+.cgates">
-    <title>Что? Где? Когда? Лига Звезд. Групповой этап</title>
+<programme start="20270102174000 +0000" stop="20270102180000 +0000" channel="FREEDOM TV.cgates">
+    <title>The Culprits of the War</title>
 </programme>
-<programme start="20270101174000 +0000" stop="20270101182500 +0000" channel="PV+.cgates">
-    <title>Что? Где? Когда? Лига Звезд. Отборочная серия. Первый этап</title>
+<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="FREEDOM TV.cgates">
+    <title>FreeDOM</title>
 </programme>
-<programme start="20270101182500 +0000" stop="20270101191500 +0000" channel="PV+.cgates">
-    <title>Что? Где? Когда? Лига Звезд. Отборочная серия. Первый этап</title>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="FREEDOM TV.cgates">
+    <title>Up to Date</title>
 </programme>
-<programme start="20270101191500 +0000" stop="20270101201000 +0000" channel="PV+.cgates">
-    <title>Что? Где? Когда? Лига Звезд. Отборочная серия. Первый этап</title>
+<programme start="20270102193000 +0000" stop="20270102203000 +0000" channel="FREEDOM TV.cgates">
+    <title>FreeDOM</title>
 </programme>
-<programme start="20270101201000 +0000" stop="20270101205000 +0000" channel="PV+.cgates">
-    <title>Первая леди</title>
+<programme start="20270102203000 +0000" stop="20270102204000 +0000" channel="FREEDOM TV.cgates">
+    <title>Up to Date</title>
 </programme>
-<programme start="20270101205000 +0000" stop="20270101214000 +0000" channel="PV+.cgates">
-    <title>Что? Где? Когда? Апрельская серия</title>
+<programme start="20270102204000 +0000" stop="20270102220000 +0000" channel="FREEDOM TV.cgates">
+    <title>No Right To Mistake</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102221000 +0000" channel="FREEDOM TV.cgates">
+    <title>Captivating History</title>
+</programme>
+<programme start="20270102221000 +0000" stop="20270102223500 +0000" channel="FREEDOM TV.cgates">
+    <title>Special Report</title>
+</programme>
+<programme start="20270102223500 +0000" stop="20270102230500 +0000" channel="FREEDOM TV.cgates">
+    <title>News reports</title>
 </programme>
 <programme start="20270101214000 +0000" stop="20270101224000 +0000" channel="PV+.cgates">
     <title>Что? Где? Когда? Февральская серия</title>
@@ -1849,29 +1831,26 @@
 <programme start="20270102160000 +0000" stop="20270102164000 +0000" channel="PV+.cgates">
     <title>Первая леди</title>
 </programme>
-<programme start="20270101162000 +0000" stop="20270101171500 +0000" channel="TVP Polonia.cgates">
-    <title>Jak minął dzień - 80. Urodziny Krzysztofa Krawczyka</title>
+<programme start="20270102164000 +0000" stop="20270102173000 +0000" channel="PV+.cgates">
+    <title>Что? Где? Когда? Лига Звезд. Групповой этап</title>
 </programme>
-<programme start="20270101171500 +0000" stop="20270101181500 +0000" channel="TVP Polonia.cgates">
-    <title>Jak minął dzień - 80. Urodziny Krzysztofa Krawczyka</title>
+<programme start="20270102173000 +0000" stop="20270102182000 +0000" channel="PV+.cgates">
+    <title>Что? Где? Когда? Лига Звезд. Первая полуфинальная дуэль</title>
 </programme>
-<programme start="20270101181500 +0000" stop="20270101183000 +0000" channel="TVP Polonia.cgates">
-    <title>Dobry żart</title>
+<programme start="20270102182000 +0000" stop="20270102191500 +0000" channel="PV+.cgates">
+    <title>Что? Где? Когда? Лига Звезд. Групповой этап</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101185500 +0000" channel="TVP Polonia.cgates">
-    <title>19.30</title>
+<programme start="20270102191500 +0000" stop="20270102200500 +0000" channel="PV+.cgates">
+    <title>Первая леди</title>
 </programme>
-<programme start="20270101185500 +0000" stop="20270101191000 +0000" channel="TVP Polonia.cgates">
-    <title>Pytanie dnia</title>
+<programme start="20270102200500 +0000" stop="20270102205500 +0000" channel="PV+.cgates">
+    <title>Что? Где? Когда? Лига Звезд. Отборочная серия. Первый этап</title>
 </programme>
-<programme start="20270101191000 +0000" stop="20270101191500 +0000" channel="TVP Polonia.cgates">
-    <title>Sport</title>
+<programme start="20270102205500 +0000" stop="20270102215500 +0000" channel="PV+.cgates">
+    <title>Что? Где? Когда? Лига Звезд. Отборочная серия. Первый этап</title>
 </programme>
-<programme start="20270101191500 +0000" stop="20270101192500 +0000" channel="TVP Polonia.cgates">
-    <title>Pogoda</title>
-</programme>
-<programme start="20270101192500 +0000" stop="20270101213000 +0000" channel="TVP Polonia.cgates">
-    <title>Złoto dezerterów</title>
+<programme start="20270102215500 +0000" stop="20270102225500 +0000" channel="PV+.cgates">
+    <title>Что? Где? Когда? Лига Звезд. Отборочная серия. Второй этап</title>
 </programme>
 <programme start="20270101213000 +0000" stop="20270101230500 +0000" channel="TVP Polonia.cgates">
     <title>Sylwester z Dwójką</title>
@@ -1948,26 +1927,35 @@
 <programme start="20270102162500 +0000" stop="20270102172000 +0000" channel="TVP Polonia.cgates">
     <title>M jak miłość</title>
 </programme>
-<programme start="20270101161000 +0000" stop="20270101170000 +0000" channel="Nastojashcheje Vremya.cgates">
-    <title>Special Project. Dock</title>
+<programme start="20270102172000 +0000" stop="20270102181000 +0000" channel="TVP Polonia.cgates">
+    <title>Czterdziestolatek</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="Nastojashcheje Vremya.cgates">
-    <title>Documentary Hour. America</title>
+<programme start="20270102181000 +0000" stop="20270102183000 +0000" channel="TVP Polonia.cgates">
+    <title>Kabaretowe naj</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101200000 +0000" channel="Nastojashcheje Vremya.cgates">
-    <title>Stalin Returns</title>
+<programme start="20270102183000 +0000" stop="20270102185500 +0000" channel="TVP Polonia.cgates">
+    <title>19.30</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Nastojashcheje Vremya.cgates">
-    <title>Archeology</title>
+<programme start="20270102185500 +0000" stop="20270102190500 +0000" channel="TVP Polonia.cgates">
+    <title>Pytanie dnia</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="Nastojashcheje Vremya.cgates">
-    <title>Come Visit Us!</title>
+<programme start="20270102190500 +0000" stop="20270102191000 +0000" channel="TVP Polonia.cgates">
+    <title>Sport</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="Nastojashcheje Vremya.cgates">
-    <title>News Day</title>
+<programme start="20270102191000 +0000" stop="20270102192000 +0000" channel="TVP Polonia.cgates">
+    <title>Pogoda</title>
 </programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="Nastojashcheje Vremya.cgates">
-    <title>Face the Event</title>
+<programme start="20270102192000 +0000" stop="20270102201000 +0000" channel="TVP Polonia.cgates">
+    <title>Gra z Cieniem</title>
+</programme>
+<programme start="20270102201000 +0000" stop="20270102210500 +0000" channel="TVP Polonia.cgates">
+    <title>Gra z Cieniem</title>
+</programme>
+<programme start="20270102210500 +0000" stop="20270102220000 +0000" channel="TVP Polonia.cgates">
+    <title>Jak minął dzień - 80. Urodziny Krzysztofa Krawczyka</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="TVP Polonia.cgates">
+    <title>Stawka większa niż życie</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="Nastojashcheje Vremya.cgates">
     <title>Crossroad</title>
@@ -2041,29 +2029,26 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Nastojashcheje Vremya.cgates">
     <title>Special Project. Dock</title>
 </programme>
-<programme start="20270101163500 +0000" stop="20270101171500 +0000" channel="Duo3 HD.cgates">
-    <title>Lie to Me</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Nastojashcheje Vremya.cgates">
+    <title>VotVot</title>
 </programme>
-<programme start="20270101171500 +0000" stop="20270101180000 +0000" channel="Duo3 HD.cgates">
-    <title>Tracker</title>
+<programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="Nastojashcheje Vremya.cgates">
+    <title>Stalin Returns</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101184000 +0000" channel="Duo3 HD.cgates">
-    <title>Person of Interest</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="Nastojashcheje Vremya.cgates">
+    <title>Baltic Way</title>
 </programme>
-<programme start="20270101184000 +0000" stop="20270101193000 +0000" channel="Duo3 HD.cgates">
-    <title>Homeland</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="Nastojashcheje Vremya.cgates">
+    <title>Reporter</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101201000 +0000" channel="Duo3 HD.cgates">
-    <title>High Potential</title>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="Nastojashcheje Vremya.cgates">
+    <title>America. Big Road Trip Program</title>
 </programme>
-<programme start="20270101201000 +0000" stop="20270101205500 +0000" channel="Duo3 HD.cgates">
-    <title>The Killing</title>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="Nastojashcheje Vremya.cgates">
+    <title>News Day</title>
 </programme>
-<programme start="20270101205500 +0000" stop="20270101214000 +0000" channel="Duo3 HD.cgates">
-    <title>Lie to Me</title>
-</programme>
-<programme start="20270101214000 +0000" stop="20270101222500 +0000" channel="Duo3 HD.cgates">
-    <title>Person of Interest</title>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="Nastojashcheje Vremya.cgates">
+    <title>Facets of Time</title>
 </programme>
 <programme start="20270101222500 +0000" stop="20270101230500 +0000" channel="Duo3 HD.cgates">
     <title>Tracker</title>
@@ -2125,23 +2110,29 @@
 <programme start="20270102163500 +0000" stop="20270102171500 +0000" channel="Duo3 HD.cgates">
     <title>Major Crimes</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="Animal Planet HD.cgates">
-    <title>Crikey! It&#039;s the Irwins</title>
+<programme start="20270102171500 +0000" stop="20270102180000 +0000" channel="Duo3 HD.cgates">
+    <title>Major Crimes</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="Animal Planet HD.cgates">
-    <title>Dr. Jeff: Rocky Mountain Vet</title>
+<programme start="20270102180000 +0000" stop="20270102184000 +0000" channel="Duo3 HD.cgates">
+    <title>Tracker</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="Animal Planet HD.cgates">
-    <title>Insane Pools Off the Deep End</title>
+<programme start="20270102184000 +0000" stop="20270102192000 +0000" channel="Duo3 HD.cgates">
+    <title>Tracker</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="Animal Planet HD.cgates">
-    <title>The Last Alaskans</title>
+<programme start="20270102192000 +0000" stop="20270102200000 +0000" channel="Duo3 HD.cgates">
+    <title>Tracker</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Animal Planet HD.cgates">
-    <title>Alaskan Bush People</title>
+<programme start="20270102200000 +0000" stop="20270102204500 +0000" channel="Duo3 HD.cgates">
+    <title>Devil in Disguise: John Wayne Gacy</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Animal Planet HD.cgates">
-    <title>Lone Star Law</title>
+<programme start="20270102204500 +0000" stop="20270102214500 +0000" channel="Duo3 HD.cgates">
+    <title>Devil in Disguise: John Wayne Gacy</title>
+</programme>
+<programme start="20270102214500 +0000" stop="20270102223000 +0000" channel="Duo3 HD.cgates">
+    <title>Person of Interest</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102231500 +0000" channel="Duo3 HD.cgates">
+    <title>Person of Interest</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Animal Planet HD.cgates">
     <title>I&#039;m Alive</title>
@@ -2209,29 +2200,26 @@
 <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="Animal Planet HD.cgates">
     <title>Insane Pools Off the Deep End</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101164500 +0000" channel="National Geographic HD.cgates">
-    <title>Černobylis: Katastrofos viduje</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Animal Planet HD.cgates">
+    <title>Insane Pools Off the Deep End</title>
 </programme>
-<programme start="20270101164500 +0000" stop="20270101172000 +0000" channel="National Geographic HD.cgates">
-    <title>Čilės kasyklos gelbėjimas: lenktynės su laiku</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="Animal Planet HD.cgates">
+    <title>How Do Animals Do That?</title>
 </programme>
-<programme start="20270101172000 +0000" stop="20270101180000 +0000" channel="National Geographic HD.cgates">
-    <title>Šventės iš viršaus</title>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="Animal Planet HD.cgates">
+    <title>How Do Animals Do That?</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101185500 +0000" channel="National Geographic HD.cgates">
-    <title>Ledo kelias</title>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="Animal Planet HD.cgates">
+    <title>The Zoo</title>
 </programme>
-<programme start="20270101185500 +0000" stop="20270101195500 +0000" channel="National Geographic HD.cgates">
-    <title>Ledo kelias</title>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Animal Planet HD.cgates">
+    <title>Tanked</title>
 </programme>
-<programme start="20270101195500 +0000" stop="20270101205000 +0000" channel="National Geographic HD.cgates">
-    <title>Monstrai: tiesa už mitų</title>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Animal Planet HD.cgates">
+    <title>Tanked</title>
 </programme>
-<programme start="20270101205000 +0000" stop="20270101214500 +0000" channel="National Geographic HD.cgates">
-    <title>Monstrai: tiesa už mitų</title>
-</programme>
-<programme start="20270101214500 +0000" stop="20270101221500 +0000" channel="National Geographic HD.cgates">
-    <title>Monstrai: tiesa už mitų</title>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="Animal Planet HD.cgates">
+    <title>Expedition Bigfoot</title>
 </programme>
 <programme start="20270101221500 +0000" stop="20270101224000 +0000" channel="National Geographic HD.cgates">
     <title>Monstrai: tiesa už mitų</title>
@@ -2299,23 +2287,26 @@
 <programme start="20270102163000 +0000" stop="20270102164500 +0000" channel="National Geographic HD.cgates">
     <title>Amžinasis pasivaikščiojimas: Kinija</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101173000 +0000" channel="Marijampolės TV.cgates">
-    <title>Mes Lietuva. I. Simonaitytė lietuvių raštijos kelio vingiais</title>
+<programme start="20270102164500 +0000" stop="20270102172000 +0000" channel="National Geographic HD.cgates">
+    <title>Prarasti Egipto lobiai</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="Marijampolės TV.cgates">
-    <title>Lietuva asmeniškai</title>
+<programme start="20270102172000 +0000" stop="20270102180000 +0000" channel="National Geographic HD.cgates">
+    <title>Prarasti Egipto lobiai</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="Marijampolės TV.cgates">
-    <title>Etnokūrybos pašaukti</title>
+<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="National Geographic HD.cgates">
+    <title>Mėlynųjų zonų evoliucija</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="Marijampolės TV.cgates">
-    <title>Perlai Šiaurės Lietuvoje</title>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="National Geographic HD.cgates">
+    <title>Chrisas Hemsworthas: nepamirštama kelionė automobiliu</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="Marijampolės TV.cgates">
-    <title>Ten kur gyvena atmintis</title>
+<programme start="20270102200000 +0000" stop="20270102205500 +0000" channel="National Geographic HD.cgates">
+    <title>Inžinerija katastrofos būdu</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="Marijampolės TV.cgates">
-    <title>Etnokūrybos pašaukti</title>
+<programme start="20270102205500 +0000" stop="20270102214500 +0000" channel="National Geographic HD.cgates">
+    <title>Lėktuvų katastrofų rekonstrukcija</title>
+</programme>
+<programme start="20270102214500 +0000" stop="20270102224000 +0000" channel="National Geographic HD.cgates">
+    <title>Lėktuvų katastrofų rekonstrukcija</title>
 </programme>
 <programme start="20270101203000 +0000" stop="20270102060000 +0000" channel="Marijampolės TV.cgates">
     <title>Pertrauka</title>
@@ -2368,92 +2359,20 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Marijampolės TV.cgates">
     <title>Grožio principai</title>
 </programme>
-<programme start="20270101163500 +0000" stop="20270101164500 +0000" channel="Cartoon Network.cgates">
-    <title>The Amazing World of Gumball</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="Marijampolės TV.cgates">
+    <title>Laiko pjūvis</title>
 </programme>
-<programme start="20270101164500 +0000" stop="20270101165500 +0000" channel="Cartoon Network.cgates">
-    <title>Adventure Time: Side Quests</title>
+<programme start="20270102173000 +0000" stop="20270102183000 +0000" channel="Marijampolės TV.cgates">
+    <title>Įvykiai ir komentarai</title>
 </programme>
-<programme start="20270101165500 +0000" stop="20270101171000 +0000" channel="Cartoon Network.cgates">
-    <title>Adventure Time: Side Quests</title>
+<programme start="20270102183000 +0000" stop="20270102193000 +0000" channel="Marijampolės TV.cgates">
+    <title>Mokslo dvikova</title>
 </programme>
-<programme start="20270101171000 +0000" stop="20270101172000 +0000" channel="Cartoon Network.cgates">
-    <title>Total DramaRama</title>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="Marijampolės TV.cgates">
+    <title>Savaitgalis su muzika</title>
 </programme>
-<programme start="20270101172000 +0000" stop="20270101173000 +0000" channel="Cartoon Network.cgates">
-    <title>Total DramaRama</title>
-</programme>
-<programme start="20270101173000 +0000" stop="20270101174000 +0000" channel="Cartoon Network.cgates">
-    <title>The Wonderfully Weird World of Gumball‌</title>
-</programme>
-<programme start="20270101174000 +0000" stop="20270101175500 +0000" channel="Cartoon Network.cgates">
-    <title>The Wonderfully Weird World of Gumball‌</title>
-</programme>
-<programme start="20270101175500 +0000" stop="20270101180500 +0000" channel="Cartoon Network.cgates">
-    <title>The Amazing World of Gumball</title>
-</programme>
-<programme start="20270101180500 +0000" stop="20270101182000 +0000" channel="Cartoon Network.cgates">
-    <title>The Amazing World of Gumball</title>
-</programme>
-<programme start="20270101182000 +0000" stop="20270101183500 +0000" channel="Cartoon Network.cgates">
-    <title>The Amazing World of Gumball</title>
-</programme>
-<programme start="20270101183500 +0000" stop="20270101185000 +0000" channel="Cartoon Network.cgates">
-    <title>The Amazing World of Gumball</title>
-</programme>
-<programme start="20270101185000 +0000" stop="20270101190000 +0000" channel="Cartoon Network.cgates">
-    <title>The Amazing World of Gumball</title>
-</programme>
-<programme start="20270101190000 +0000" stop="20270101191500 +0000" channel="Cartoon Network.cgates">
-    <title>The Amazing World of Gumball</title>
-</programme>
-<programme start="20270101191500 +0000" stop="20270101192500 +0000" channel="Cartoon Network.cgates">
-    <title>The Wonderfully Weird World of Gumball‌</title>
-</programme>
-<programme start="20270101192500 +0000" stop="20270101193500 +0000" channel="Cartoon Network.cgates">
-    <title>The Wonderfully Weird World of Gumball‌</title>
-</programme>
-<programme start="20270101193500 +0000" stop="20270101195000 +0000" channel="Cartoon Network.cgates">
-    <title>The Wonderfully Weird World of Gumball‌</title>
-</programme>
-<programme start="20270101195000 +0000" stop="20270101200000 +0000" channel="Cartoon Network.cgates">
-    <title>The Amazing World of Gumball</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101201500 +0000" channel="Cartoon Network.cgates">
-    <title>The Amazing World of Gumball</title>
-</programme>
-<programme start="20270101201500 +0000" stop="20270101203000 +0000" channel="Cartoon Network.cgates">
-    <title>The Amazing World of Gumball</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101204000 +0000" channel="Cartoon Network.cgates">
-    <title>Total DramaRama</title>
-</programme>
-<programme start="20270101204000 +0000" stop="20270101205500 +0000" channel="Cartoon Network.cgates">
-    <title>Total DramaRama</title>
-</programme>
-<programme start="20270101205500 +0000" stop="20270101210500 +0000" channel="Cartoon Network.cgates">
-    <title>Adventure Time: Side Quests</title>
-</programme>
-<programme start="20270101210500 +0000" stop="20270101211500 +0000" channel="Cartoon Network.cgates">
-    <title>Adventure Time: Side Quests</title>
-</programme>
-<programme start="20270101211500 +0000" stop="20270101213000 +0000" channel="Cartoon Network.cgates">
-    <title>Teen Titans Go!</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101214000 +0000" channel="Cartoon Network.cgates">
-    <title>Teen Titans Go!</title>
-</programme>
-<programme start="20270101214000 +0000" stop="20270101215000 +0000" channel="Cartoon Network.cgates">
-    <title>Regular Show</title>
-</programme>
-<programme start="20270101215000 +0000" stop="20270101220500 +0000" channel="Cartoon Network.cgates">
-    <title>Regular Show</title>
-</programme>
-<programme start="20270101220500 +0000" stop="20270101222000 +0000" channel="Cartoon Network.cgates">
-    <title>The Amazing World of Gumball</title>
-</programme>
-<programme start="20270101222000 +0000" stop="20270101223000 +0000" channel="Cartoon Network.cgates">
-    <title>The Amazing World of Gumball</title>
+<programme start="20270102200000 +0000" stop="20270103060000 +0000" channel="Marijampolės TV.cgates">
+    <title>Pertrauka</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101224000 +0000" channel="Cartoon Network.cgates">
     <title>The Amazing World of Gumball</title>
@@ -2734,17 +2653,92 @@
 <programme start="20270102163500 +0000" stop="20270102164500 +0000" channel="Cartoon Network.cgates">
     <title>The Amazing World of Gumball</title>
 </programme>
-<programme start="20270101161000 +0000" stop="20270101174500 +0000" channel="RTL.cgates">
-    <title>The Minions</title>
+<programme start="20270102164500 +0000" stop="20270102165500 +0000" channel="Cartoon Network.cgates">
+    <title>Adventure Time: Side Quests</title>
 </programme>
-<programme start="20270101174500 +0000" stop="20270101180500 +0000" channel="RTL.cgates">
-    <title>RTL Aktuell</title>
+<programme start="20270102165500 +0000" stop="20270102171000 +0000" channel="Cartoon Network.cgates">
+    <title>Adventure Time: Side Quests</title>
 </programme>
-<programme start="20270101180500 +0000" stop="20270101191500 +0000" channel="RTL.cgates">
-    <title>Dumm gelaufen! Die lustigsten Schlamassel des Jahres</title>
+<programme start="20270102171000 +0000" stop="20270102172000 +0000" channel="Cartoon Network.cgates">
+    <title>Total DramaRama</title>
 </programme>
-<programme start="20270101191500 +0000" stop="20270101211500 +0000" channel="RTL.cgates">
-    <title>Operation Fortune</title>
+<programme start="20270102172000 +0000" stop="20270102173000 +0000" channel="Cartoon Network.cgates">
+    <title>Total DramaRama</title>
+</programme>
+<programme start="20270102173000 +0000" stop="20270102174000 +0000" channel="Cartoon Network.cgates">
+    <title>The Wonderfully Weird World of Gumball‌</title>
+</programme>
+<programme start="20270102174000 +0000" stop="20270102175500 +0000" channel="Cartoon Network.cgates">
+    <title>The Wonderfully Weird World of Gumball‌</title>
+</programme>
+<programme start="20270102175500 +0000" stop="20270102181000 +0000" channel="Cartoon Network.cgates">
+    <title>The Amazing World of Gumball</title>
+</programme>
+<programme start="20270102181000 +0000" stop="20270102182500 +0000" channel="Cartoon Network.cgates">
+    <title>The Amazing World of Gumball</title>
+</programme>
+<programme start="20270102182500 +0000" stop="20270102183500 +0000" channel="Cartoon Network.cgates">
+    <title>The Amazing World of Gumball</title>
+</programme>
+<programme start="20270102183500 +0000" stop="20270102185000 +0000" channel="Cartoon Network.cgates">
+    <title>The Amazing World of Gumball</title>
+</programme>
+<programme start="20270102185000 +0000" stop="20270102190000 +0000" channel="Cartoon Network.cgates">
+    <title>The Amazing World of Gumball</title>
+</programme>
+<programme start="20270102190000 +0000" stop="20270102191500 +0000" channel="Cartoon Network.cgates">
+    <title>The Amazing World of Gumball</title>
+</programme>
+<programme start="20270102191500 +0000" stop="20270102192500 +0000" channel="Cartoon Network.cgates">
+    <title>The Wonderfully Weird World of Gumball‌</title>
+</programme>
+<programme start="20270102192500 +0000" stop="20270102193500 +0000" channel="Cartoon Network.cgates">
+    <title>The Wonderfully Weird World of Gumball‌</title>
+</programme>
+<programme start="20270102193500 +0000" stop="20270102195000 +0000" channel="Cartoon Network.cgates">
+    <title>The Wonderfully Weird World of Gumball‌</title>
+</programme>
+<programme start="20270102195000 +0000" stop="20270102200500 +0000" channel="Cartoon Network.cgates">
+    <title>The Amazing World of Gumball</title>
+</programme>
+<programme start="20270102200500 +0000" stop="20270102201500 +0000" channel="Cartoon Network.cgates">
+    <title>The Amazing World of Gumball</title>
+</programme>
+<programme start="20270102201500 +0000" stop="20270102203000 +0000" channel="Cartoon Network.cgates">
+    <title>The Amazing World of Gumball</title>
+</programme>
+<programme start="20270102203000 +0000" stop="20270102204000 +0000" channel="Cartoon Network.cgates">
+    <title>Total DramaRama</title>
+</programme>
+<programme start="20270102204000 +0000" stop="20270102205500 +0000" channel="Cartoon Network.cgates">
+    <title>Total DramaRama</title>
+</programme>
+<programme start="20270102205500 +0000" stop="20270102210500 +0000" channel="Cartoon Network.cgates">
+    <title>Adventure Time: Side Quests</title>
+</programme>
+<programme start="20270102210500 +0000" stop="20270102211500 +0000" channel="Cartoon Network.cgates">
+    <title>Adventure Time: Side Quests</title>
+</programme>
+<programme start="20270102211500 +0000" stop="20270102213000 +0000" channel="Cartoon Network.cgates">
+    <title>Teen Titans Go!</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102214000 +0000" channel="Cartoon Network.cgates">
+    <title>Teen Titans Go!</title>
+</programme>
+<programme start="20270102214000 +0000" stop="20270102215500 +0000" channel="Cartoon Network.cgates">
+    <title>Regular Show</title>
+</programme>
+<programme start="20270102215500 +0000" stop="20270102220500 +0000" channel="Cartoon Network.cgates">
+    <title>Regular Show</title>
+</programme>
+<programme start="20270102220500 +0000" stop="20270102222000 +0000" channel="Cartoon Network.cgates">
+    <title>The Amazing World of Gumball</title>
+</programme>
+<programme start="20270102222000 +0000" stop="20270102223000 +0000" channel="Cartoon Network.cgates">
+    <title>The Amazing World of Gumball</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102224500 +0000" channel="Cartoon Network.cgates">
+    <title>The Amazing World of Gumball</title>
 </programme>
 <programme start="20270101211500 +0000" stop="20270101232000 +0000" channel="RTL.cgates">
     <title>A Working Man</title>
@@ -2788,32 +2782,17 @@
 <programme start="20270102155500 +0000" stop="20270102174500 +0000" channel="RTL.cgates">
     <title>Vaiana 2</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="CNN International.cgates">
-    <title>The Link</title>
+<programme start="20270102174500 +0000" stop="20270102180500 +0000" channel="RTL.cgates">
+    <title>RTL Aktuell</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="CNN International.cgates">
-    <title>The Whole Story with Anderson Cooper</title>
+<programme start="20270102180500 +0000" stop="20270102191500 +0000" channel="RTL.cgates">
+    <title>Life - Menschen, Momente, Geschichten</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="CNN International.cgates">
-    <title>Amanpour</title>
+<programme start="20270102191500 +0000" stop="20270102211500 +0000" channel="RTL.cgates">
+    <title>Beetlejuice Beetlejuice</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="CNN International.cgates">
-    <title>Isa Soares Tonight</title>
-</programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="CNN International.cgates">
-    <title>Seasons</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="CNN International.cgates">
-    <title>The Whole Story with Anderson Cooper</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="CNN International.cgates">
-    <title>Quest Means Business</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="CNN International.cgates">
-    <title>Answering Tomorrow</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="CNN International.cgates">
-    <title>The Lead with Jake Tapper</title>
+<programme start="20270102211500 +0000" stop="20270102231500 +0000" channel="RTL.cgates">
+    <title>Operation Fortune</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="CNN International.cgates">
     <title>World Sport</title>
@@ -2884,41 +2863,29 @@
 <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="CNN International.cgates">
     <title>The Amanpour Hour</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="BBC News.cgates">
-    <title>Talking Movies</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="CNN International.cgates">
+    <title>World Sport</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="BBC News.cgates">
-    <title>BBC News</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="CNN International.cgates">
+    <title>Generation Next</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="BBC News.cgates">
-    <title>Focus on Africa</title>
+<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="CNN International.cgates">
+    <title>CNN Newsroom</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="BBC News.cgates">
-    <title>BBC News</title>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="CNN International.cgates">
+    <title>CNN Newsroom</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="BBC News.cgates">
-    <title>Review</title>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="CNN International.cgates">
+    <title>CNN Newsroom</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="BBC News.cgates">
-    <title>BBC News</title>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="CNN International.cgates">
+    <title>CNN Newsroom</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="BBC News.cgates">
-    <title>Review</title>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="CNN International.cgates">
+    <title>World Sport</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="BBC News.cgates">
-    <title>BBC News</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="BBC News.cgates">
-    <title>Baby Brain: What&#039;s Really Going On?</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="BBC News.cgates">
-    <title>BBC News</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="BBC News.cgates">
-    <title>BBC News</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="BBC News.cgates">
-    <title>BBC News</title>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="CNN International.cgates">
+    <title>Inside Africa</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="BBC News.cgates">
     <title>Talking Business</title>
@@ -3028,71 +2995,32 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="BBC News.cgates">
     <title>The Engineers</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101164500 +0000" channel="France 24.cgates">
-    <title>News</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="BBC News.cgates">
+    <title>BBC News</title>
 </programme>
-<programme start="20270101164500 +0000" stop="20270101165200 +0000" channel="France 24.cgates">
-    <title>Focus</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="BBC News.cgates">
+    <title>BBC News</title>
 </programme>
-<programme start="20270101165200 +0000" stop="20270101170000 +0000" channel="France 24.cgates">
-    <title>French Connections</title>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="BBC News.cgates">
+    <title>Tech Now</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="France 24.cgates">
-    <title>News</title>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="BBC News.cgates">
+    <title>BBC News</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="France 24.cgates">
-    <title>News</title>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="BBC News.cgates">
+    <title>The Travel Show</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101181200 +0000" channel="France 24.cgates">
-    <title>News</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="BBC News.cgates">
+    <title>BBC News</title>
 </programme>
-<programme start="20270101181200 +0000" stop="20270101183000 +0000" channel="France 24.cgates">
-    <title>Reporters Plus</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="BBC News.cgates">
+    <title>The Climate Question</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101184300 +0000" channel="France 24.cgates">
-    <title>News</title>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="BBC News.cgates">
+    <title>BBC News</title>
 </programme>
-<programme start="20270101184300 +0000" stop="20270101190000 +0000" channel="France 24.cgates">
-    <title>Revisited</title>
-</programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="France 24.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="France 24.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101201100 +0000" channel="France 24.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101201100 +0000" stop="20270101203000 +0000" channel="France 24.cgates">
-    <title>ENTR</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101204100 +0000" channel="France 24.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101204100 +0000" stop="20270101210000 +0000" channel="France 24.cgates">
-    <title>Eye on Africa</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101211500 +0000" channel="France 24.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101211500 +0000" stop="20270101212100 +0000" channel="France 24.cgates">
-    <title>Entre Nous</title>
-</programme>
-<programme start="20270101212100 +0000" stop="20270101213000 +0000" channel="France 24.cgates">
-    <title>Focus</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101214500 +0000" channel="France 24.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101214500 +0000" stop="20270101220000 +0000" channel="France 24.cgates">
-    <title>Eye on Africa</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101221500 +0000" channel="France 24.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101221500 +0000" stop="20270101223000 +0000" channel="France 24.cgates">
-    <title>France In Focus</title>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="BBC News.cgates">
+    <title>BBC News</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101224500 +0000" channel="France 24.cgates">
     <title>News</title>
@@ -3319,11 +3247,68 @@
 <programme start="20270102163000 +0000" stop="20270102164500 +0000" channel="France 24.cgates">
     <title>News</title>
 </programme>
-<programme start="20270101133400 +0000" stop="20270101174600 +0000" channel="Seimas tiesiogiai.cgates">
-    <title>Teisminė mediacija Lietuvoje: kartu kuriant veiksmingą su(si)taikymo kultūrą</title>
+<programme start="20270102164500 +0000" stop="20270102170000 +0000" channel="France 24.cgates">
+    <title>Tête à tête</title>
 </programme>
-<programme start="20270101174600 +0000" stop="20270101211100 +0000" channel="Seimas tiesiogiai.cgates">
-    <title>Rėzos dialogai. Martynui Liudvikui Rėzai - 250</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="France 24.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="France 24.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102180000 +0000" stop="20270102181400 +0000" channel="France 24.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102181400 +0000" stop="20270102183000 +0000" channel="France 24.cgates">
+    <title>Talking Europe</title>
+</programme>
+<programme start="20270102183000 +0000" stop="20270102184400 +0000" channel="France 24.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102184400 +0000" stop="20270102190000 +0000" channel="France 24.cgates">
+    <title>Talking Europe</title>
+</programme>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="France 24.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="France 24.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102201400 +0000" channel="France 24.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102201400 +0000" stop="20270102203000 +0000" channel="France 24.cgates">
+    <title>The 51 Percent</title>
+</programme>
+<programme start="20270102203000 +0000" stop="20270102204500 +0000" channel="France 24.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102204500 +0000" stop="20270102205200 +0000" channel="France 24.cgates">
+    <title>Entre Nous</title>
+</programme>
+<programme start="20270102205200 +0000" stop="20270102210000 +0000" channel="France 24.cgates">
+    <title>French Connections</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102211500 +0000" channel="France 24.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102211500 +0000" stop="20270102213000 +0000" channel="France 24.cgates">
+    <title>Reporters</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102214500 +0000" channel="France 24.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102214500 +0000" stop="20270102220000 +0000" channel="France 24.cgates">
+    <title>People And Profit</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102221500 +0000" channel="France 24.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102221500 +0000" stop="20270102223000 +0000" channel="France 24.cgates">
+    <title>France In Focus</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102224600 +0000" channel="France 24.cgates">
+    <title>News</title>
 </programme>
 <programme start="20270101211100 +0000" stop="20270102070000 +0000" channel="Seimas tiesiogiai.cgates">
     <title>Pertrauka</title>
@@ -3337,14 +3322,14 @@
 <programme start="20270102141100 +0000" stop="20270102172200 +0000" channel="Seimas tiesiogiai.cgates">
     <title>Saugumas, ekonominis augimas ir tvarūs viešieji finansai: ar galime turėti viską?</title>
 </programme>
-<programme start="20270101143000 +0000" stop="20270101165000 +0000" channel="Go3 Sport Open HD.cgates">
-    <title>BASKET: NBA. Rockets - Lakers</title>
+<programme start="20270102172200 +0000" stop="20270102192800 +0000" channel="Seimas tiesiogiai.cgates">
+    <title>Iš anos Lietuvos bylojantis</title>
 </programme>
-<programme start="20270101165000 +0000" stop="20270101190500 +0000" channel="Go3 Sport Open HD.cgates">
-    <title>BASKET: NBA. 76ers - Suns</title>
+<programme start="20270102192800 +0000" stop="20270102202800 +0000" channel="Seimas tiesiogiai.cgates">
+    <title>Pasikalbėkime</title>
 </programme>
-<programme start="20270101190500 +0000" stop="20270101220000 +0000" channel="Go3 Sport Open HD.cgates">
-    <title>Ice Hockey: NHL. Panthers - Predators</title>
+<programme start="20270102202800 +0000" stop="20270103070000 +0000" channel="Seimas tiesiogiai.cgates">
+    <title>Pertrauka</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270102000000 +0000" channel="Go3 Sport Open HD.cgates">
     <title>Ice Hockey: U20 World Championship. Latvia - Switzerland</title>
@@ -3379,65 +3364,11 @@
 <programme start="20270102160500 +0000" stop="20270102180000 +0000" channel="Go3 Sport Open HD.cgates">
     <title>Basketball: Eurocup. Rīgas Zeļļi - Recoletas Salud San Pablo Burgos</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101165200 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Fashion Collections</title>
+<programme start="20270102180000 +0000" stop="20270102203000 +0000" channel="Go3 Sport Open HD.cgates">
+    <title>Ice Hockey: U20 World Championship. 1/4 finals Finland - Switzerland</title>
 </programme>
-<programme start="20270101165200 +0000" stop="20270101170700 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Biggest Fashion Events</title>
-</programme>
-<programme start="20270101170700 +0000" stop="20270101171700 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Biggest Fashion Events</title>
-</programme>
-<programme start="20270101171700 +0000" stop="20270101173200 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Biggest Fashion Events</title>
-</programme>
-<programme start="20270101173200 +0000" stop="20270101174900 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Biggest Fashion Events</title>
-</programme>
-<programme start="20270101174900 +0000" stop="20270101180000 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Biggest Fashion Events</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101184700 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Bridal Fashion</title>
-</programme>
-<programme start="20270101184700 +0000" stop="20270101190800 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Biggest Fashion Events</title>
-</programme>
-<programme start="20270101190800 +0000" stop="20270101192500 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Biggest Fashion Events</title>
-</programme>
-<programme start="20270101192500 +0000" stop="20270101194100 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Swimwear Fashion</title>
-</programme>
-<programme start="20270101194100 +0000" stop="20270101195300 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Biggest Fashion Events</title>
-</programme>
-<programme start="20270101195300 +0000" stop="20270101201600 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Swimwear Fashion</title>
-</programme>
-<programme start="20270101201600 +0000" stop="20270101203300 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Biggest Fashion Events</title>
-</programme>
-<programme start="20270101203300 +0000" stop="20270101204600 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Biggest Fashion Events</title>
-</programme>
-<programme start="20270101204600 +0000" stop="20270101210100 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Biggest Fashion Events</title>
-</programme>
-<programme start="20270101210100 +0000" stop="20270101211300 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Biggest Fashion Events</title>
-</programme>
-<programme start="20270101211300 +0000" stop="20270101213800 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Bridal Fashion</title>
-</programme>
-<programme start="20270101213800 +0000" stop="20270101215700 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Biggest Fashion Events</title>
-</programme>
-<programme start="20270101215700 +0000" stop="20270101221100 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Extravagant Fashion</title>
-</programme>
-<programme start="20270101221100 +0000" stop="20270101223200 +0000" channel="Fashion &amp; Style 4K.cgates">
-    <title>Biggest Fashion Events</title>
+<programme start="20270102203000 +0000" stop="20270102224000 +0000" channel="Go3 Sport Open HD.cgates">
+    <title>Football: LaLiga. Levante - Valencia</title>
 </programme>
 <programme start="20270101223200 +0000" stop="20270101225200 +0000" channel="Fashion &amp; Style 4K.cgates">
     <title>Biggest Fashion Events</title>
@@ -3631,23 +3562,71 @@
 <programme start="20270102160700 +0000" stop="20270102165700 +0000" channel="Fashion &amp; Style 4K.cgates">
     <title>Bridal Fashion</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="MTV 00s.cgates">
-    <title>Must Hits</title>
+<programme start="20270102165700 +0000" stop="20270102171400 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Biggest Fashion Events</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="MTV 00s.cgates">
-    <title>Must Hits</title>
+<programme start="20270102171400 +0000" stop="20270102173100 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Biggest Fashion Events</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="MTV 00s.cgates">
-    <title>Must Hits</title>
+<programme start="20270102173100 +0000" stop="20270102175400 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Swimwear Fashion</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="MTV 00s.cgates">
-    <title>Must artiste</title>
+<programme start="20270102175400 +0000" stop="20270102180700 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Biggest Fashion Events</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="MTV 00s.cgates">
-    <title>Must Hits</title>
+<programme start="20270102180700 +0000" stop="20270102181300 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Bridal Fashion</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101220000 +0000" channel="MTV 00s.cgates">
-    <title>Party Hits</title>
+<programme start="20270102181300 +0000" stop="20270102182900 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Extravagant Fashion</title>
+</programme>
+<programme start="20270102182900 +0000" stop="20270102183800 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Biggest Fashion Events</title>
+</programme>
+<programme start="20270102183800 +0000" stop="20270102184600 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Biggest Fashion Events</title>
+</programme>
+<programme start="20270102184600 +0000" stop="20270102190500 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Bridal Fashion</title>
+</programme>
+<programme start="20270102190500 +0000" stop="20270102192000 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Biggest Fashion Events</title>
+</programme>
+<programme start="20270102192000 +0000" stop="20270102193800 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Swimwear Fashion</title>
+</programme>
+<programme start="20270102193800 +0000" stop="20270102200400 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Biggest Fashion Events</title>
+</programme>
+<programme start="20270102200400 +0000" stop="20270102202500 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Biggest Fashion Events</title>
+</programme>
+<programme start="20270102202500 +0000" stop="20270102203900 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Biggest Fashion Events</title>
+</programme>
+<programme start="20270102203900 +0000" stop="20270102210100 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Biggest Fashion Events</title>
+</programme>
+<programme start="20270102210100 +0000" stop="20270102211700 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>MEN Fashion Week</title>
+</programme>
+<programme start="20270102211700 +0000" stop="20270102212200 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Biggest Fashion Events</title>
+</programme>
+<programme start="20270102212200 +0000" stop="20270102213600 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Biggest Fashion Events</title>
+</programme>
+<programme start="20270102213600 +0000" stop="20270102215000 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Fashion Collections</title>
+</programme>
+<programme start="20270102215000 +0000" stop="20270102220600 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Biggest Fashion Events</title>
+</programme>
+<programme start="20270102220600 +0000" stop="20270102223000 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>Bridal Fashion</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102224100 +0000" channel="Fashion &amp; Style 4K.cgates">
+    <title>MEN Fashion Week</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270102010000 +0000" channel="MTV 00s.cgates">
     <title>Latino hits</title>
@@ -3664,53 +3643,11 @@
 <programme start="20270102050000 +0000" stop="20270102200000 +0000" channel="MTV 00s.cgates">
     <title>Hits</title>
 </programme>
-<programme start="20270101163500 +0000" stop="20270101164200 +0000" channel="TVP Info HD.cgates">
-    <title>Panorama</title>
+<programme start="20270102200000 +0000" stop="20270102223000 +0000" channel="MTV 00s.cgates">
+    <title>Party Hits</title>
 </programme>
-<programme start="20270101164200 +0000" stop="20270101170000 +0000" channel="TVP Info HD.cgates">
-    <title>Serwis info wieczór</title>
-</programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="TVP Info HD.cgates">
-    <title>Panorama</title>
-</programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="TVP Info HD.cgates">
-    <title>Serwis info wieczór</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101181500 +0000" channel="TVP Info HD.cgates">
-    <title>Serwis info wieczór</title>
-</programme>
-<programme start="20270101181500 +0000" stop="20270101183000 +0000" channel="TVP Info HD.cgates">
-    <title>Trochę kultury</title>
-</programme>
-<programme start="20270101183000 +0000" stop="20270101185800 +0000" channel="TVP Info HD.cgates">
-    <title>19.30</title>
-</programme>
-<programme start="20270101185800 +0000" stop="20270101191800 +0000" channel="TVP Info HD.cgates">
-    <title>Pytanie dnia</title>
-</programme>
-<programme start="20270101191800 +0000" stop="20270101200000 +0000" channel="TVP Info HD.cgates">
-    <title>Serwis info wieczór</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101204500 +0000" channel="TVP Info HD.cgates">
-    <title>Kwiatki polskie</title>
-</programme>
-<programme start="20270101204500 +0000" stop="20270101211000 +0000" channel="TVP Info HD.cgates">
-    <title>Panorama</title>
-</programme>
-<programme start="20270101211000 +0000" stop="20270101213000 +0000" channel="TVP Info HD.cgates">
-    <title>Oko na świat</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101214500 +0000" channel="TVP Info HD.cgates">
-    <title>Serwis info wieczór</title>
-</programme>
-<programme start="20270101214500 +0000" stop="20270101220000 +0000" channel="TVP Info HD.cgates">
-    <title>112. Magazyn kryminalny</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101221500 +0000" channel="TVP Info HD.cgates">
-    <title>Wydarzy się jutro</title>
-</programme>
-<programme start="20270101221500 +0000" stop="20270101223000 +0000" channel="TVP Info HD.cgates">
-    <title>Rewers - ciekawostki dnia</title>
+<programme start="20270102223000 +0000" stop="20270102230500 +0000" channel="MTV 00s.cgates">
+    <title>Hits club 10</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101224500 +0000" channel="TVP Info HD.cgates">
     <title>Wydarzy się w pogodzie</title>
@@ -3913,38 +3850,53 @@
 <programme start="20270102163500 +0000" stop="20270102164200 +0000" channel="TVP Info HD.cgates">
     <title>Panorama</title>
 </programme>
-<programme start="20270101162500 +0000" stop="20270101172500 +0000" channel="Game Toon HD.cgates">
-    <title>Stream Nation</title>
+<programme start="20270102164200 +0000" stop="20270102165900 +0000" channel="TVP Info HD.cgates">
+    <title>Sprawdzamy</title>
 </programme>
-<programme start="20270101172500 +0000" stop="20270101182500 +0000" channel="Game Toon HD.cgates">
-    <title>Stream Nation</title>
+<programme start="20270102165900 +0000" stop="20270102170000 +0000" channel="TVP Info HD.cgates">
+    <title>Sprawdzam to Extra</title>
 </programme>
-<programme start="20270101182500 +0000" stop="20270101184500 +0000" channel="Game Toon HD.cgates">
-    <title>Wild Spirit</title>
+<programme start="20270102170000 +0000" stop="20270102172000 +0000" channel="TVP Info HD.cgates">
+    <title>Panorama</title>
 </programme>
-<programme start="20270101184500 +0000" stop="20270101191000 +0000" channel="Game Toon HD.cgates">
-    <title>Wild Spirit</title>
+<programme start="20270102172000 +0000" stop="20270102173000 +0000" channel="TVP Info HD.cgates">
+    <title>Teleplotki</title>
 </programme>
-<programme start="20270101191000 +0000" stop="20270101193500 +0000" channel="Game Toon HD.cgates">
-    <title>Wild Spirit</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="TVP Info HD.cgates">
+    <title>Kiedyś to było</title>
 </programme>
-<programme start="20270101193500 +0000" stop="20270101202500 +0000" channel="Game Toon HD.cgates">
-    <title>Stream Nation</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="TVP Info HD.cgates">
+    <title>Kolegium</title>
 </programme>
-<programme start="20270101202500 +0000" stop="20270101205000 +0000" channel="Game Toon HD.cgates">
-    <title>Autospeed</title>
+<programme start="20270102183000 +0000" stop="20270102185800 +0000" channel="TVP Info HD.cgates">
+    <title>19.30</title>
 </programme>
-<programme start="20270101205000 +0000" stop="20270101211000 +0000" channel="Game Toon HD.cgates">
-    <title>Autospeed</title>
+<programme start="20270102185800 +0000" stop="20270102191500 +0000" channel="TVP Info HD.cgates">
+    <title>Pytanie dnia</title>
 </programme>
-<programme start="20270101211000 +0000" stop="20270101213500 +0000" channel="Game Toon HD.cgates">
-    <title>Autospeed</title>
+<programme start="20270102191500 +0000" stop="20270102200000 +0000" channel="TVP Info HD.cgates">
+    <title>Co ludzie powiedzą?</title>
 </programme>
-<programme start="20270101213500 +0000" stop="20270101220000 +0000" channel="Game Toon HD.cgates">
-    <title>Zoomin</title>
+<programme start="20270102200000 +0000" stop="20270102204500 +0000" channel="TVP Info HD.cgates">
+    <title>100 pytań do...</title>
 </programme>
-<programme start="20270101220000 +0000" stop="20270101222000 +0000" channel="Game Toon HD.cgates">
-    <title>Zoomin</title>
+<programme start="20270102204500 +0000" stop="20270102211000 +0000" channel="TVP Info HD.cgates">
+    <title>Panorama</title>
+</programme>
+<programme start="20270102211000 +0000" stop="20270102213000 +0000" channel="TVP Info HD.cgates">
+    <title>Oko na Wschód</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="TVP Info HD.cgates">
+    <title>Serwis info wieczór</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102221500 +0000" channel="TVP Info HD.cgates">
+    <title>Wydarzy się jutro</title>
+</programme>
+<programme start="20270102221500 +0000" stop="20270102223000 +0000" channel="TVP Info HD.cgates">
+    <title>Rewers - ciekawostki dnia</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102224500 +0000" channel="TVP Info HD.cgates">
+    <title>Wydarzy się w pogodzie</title>
 </programme>
 <programme start="20270101222000 +0000" stop="20270101225000 +0000" channel="Game Toon HD.cgates">
     <title>Gamanoid World. 100 Tank</title>
@@ -4027,14 +3979,38 @@
 <programme start="20270102162000 +0000" stop="20270102172000 +0000" channel="Game Toon HD.cgates">
     <title>Stream Nation</title>
 </programme>
-<programme start="20270101150000 +0000" stop="20270101170000 +0000" channel="Balticum Auksinis.cgates">
-    <title>Čarlis nuostabusis</title>
+<programme start="20270102172000 +0000" stop="20270102182000 +0000" channel="Game Toon HD.cgates">
+    <title>Stream Nation</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101190000 +0000" channel="Balticum Auksinis.cgates">
-    <title>Piteris Penas ir Alisa stebuklų šalyje</title>
+<programme start="20270102182000 +0000" stop="20270102184000 +0000" channel="Game Toon HD.cgates">
+    <title>Wild Spirit</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="Balticum Auksinis.cgates">
-    <title>Garbės reikalas</title>
+<programme start="20270102184000 +0000" stop="20270102190500 +0000" channel="Game Toon HD.cgates">
+    <title>Wild Spirit</title>
+</programme>
+<programme start="20270102190500 +0000" stop="20270102192500 +0000" channel="Game Toon HD.cgates">
+    <title>Wild Spirit</title>
+</programme>
+<programme start="20270102192500 +0000" stop="20270102203000 +0000" channel="Game Toon HD.cgates">
+    <title>Stream Nation</title>
+</programme>
+<programme start="20270102203000 +0000" stop="20270102205500 +0000" channel="Game Toon HD.cgates">
+    <title>Autospeed</title>
+</programme>
+<programme start="20270102205500 +0000" stop="20270102212000 +0000" channel="Game Toon HD.cgates">
+    <title>Autospeed</title>
+</programme>
+<programme start="20270102212000 +0000" stop="20270102214000 +0000" channel="Game Toon HD.cgates">
+    <title>Autospeed</title>
+</programme>
+<programme start="20270102214000 +0000" stop="20270102220500 +0000" channel="Game Toon HD.cgates">
+    <title>Zoomin</title>
+</programme>
+<programme start="20270102220500 +0000" stop="20270102223000 +0000" channel="Game Toon HD.cgates">
+    <title>Zoomin</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="Game Toon HD.cgates">
+    <title>Gamanoid World. Comiccon</title>
 </programme>
 <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="Balticum Auksinis.cgates">
     <title>Laisvai samdomas</title>
@@ -4063,44 +4039,14 @@
 <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="Balticum Auksinis.cgates">
     <title>Legenda apie Očį</title>
 </programme>
-<programme start="20270101161900 +0000" stop="20270101173900 +0000" channel="Blue Hustler.cgates">
-    <title>MILFs Spread For Guys &amp; Gals</title>
+<programme start="20270102170000 +0000" stop="20270102190000 +0000" channel="Balticum Auksinis.cgates">
+    <title>Tiesiog sėkmė</title>
 </programme>
-<programme start="20270101173900 +0000" stop="20270101184300 +0000" channel="Blue Hustler.cgates">
-    <title>2 Asians, 1 MILF &amp; 1 Redhead</title>
+<programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="Balticum Auksinis.cgates">
+    <title>Palm Springsas</title>
 </programme>
-<programme start="20270101184300 +0000" stop="20270101200000 +0000" channel="Blue Hustler.cgates">
-    <title>Barely Legal</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101201400 +0000" channel="Blue Hustler.cgates">
-    <title>The Naked Truth</title>
-</programme>
-<programme start="20270101201400 +0000" stop="20270101203000 +0000" channel="Blue Hustler.cgates">
-    <title>Kate Legend &amp; Will Pounder</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101204500 +0000" channel="Blue Hustler.cgates">
-    <title>When Romantic Dates End In DP</title>
-</programme>
-<programme start="20270101204500 +0000" stop="20270101210000 +0000" channel="Blue Hustler.cgates">
-    <title>Maddie Wren &amp; Jovan Jordan</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101211400 +0000" channel="Blue Hustler.cgates">
-    <title>Scray Encounters</title>
-</programme>
-<programme start="20270101211400 +0000" stop="20270101212900 +0000" channel="Blue Hustler.cgates">
-    <title>Daddy Daughter Swap</title>
-</programme>
-<programme start="20270101212900 +0000" stop="20270101214500 +0000" channel="Blue Hustler.cgates">
-    <title>Clinic</title>
-</programme>
-<programme start="20270101214500 +0000" stop="20270101220000 +0000" channel="Blue Hustler.cgates">
-    <title>Petites Like It Big</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101221500 +0000" channel="Blue Hustler.cgates">
-    <title>Unfaithful Sex Scene</title>
-</programme>
-<programme start="20270101221500 +0000" stop="20270101223000 +0000" channel="Blue Hustler.cgates">
-    <title>Alyssa Bounty Scene</title>
+<programme start="20270102210000 +0000" stop="20270102230000 +0000" channel="Balticum Auksinis.cgates">
+    <title>Koletė</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101224500 +0000" channel="Blue Hustler.cgates">
     <title>Lindsay Lee &amp; Juan Loco</title>
@@ -4153,29 +4099,44 @@
 <programme start="20270102161700 +0000" stop="20270102173300 +0000" channel="Blue Hustler.cgates">
     <title>5-Star Stepmoms Lavish Legal Shafts</title>
 </programme>
-<programme start="20270101160500 +0000" stop="20270101165000 +0000" channel="Kino 2.cgates">
-    <title>Голос свободы. Эленита Варгас</title>
+<programme start="20270102173300 +0000" stop="20270102184000 +0000" channel="Blue Hustler.cgates">
+    <title>Lesbo Affairs: Naturally Busty Babes</title>
 </programme>
-<programme start="20270101165000 +0000" stop="20270101173000 +0000" channel="Kino 2.cgates">
-    <title>Голос свободы. Эленита Варгас</title>
+<programme start="20270102184000 +0000" stop="20270102200000 +0000" channel="Blue Hustler.cgates">
+    <title>Huge Juicy Juggs</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101181500 +0000" channel="Kino 2.cgates">
-    <title>Королева и завоеватель</title>
+<programme start="20270102200000 +0000" stop="20270102201500 +0000" channel="Blue Hustler.cgates">
+    <title>BOX 3</title>
 </programme>
-<programme start="20270101181500 +0000" stop="20270101190000 +0000" channel="Kino 2.cgates">
-    <title>Королева и завоеватель</title>
+<programme start="20270102201500 +0000" stop="20270102203100 +0000" channel="Blue Hustler.cgates">
+    <title>Stepfamily Facials</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101194500 +0000" channel="Kino 2.cgates">
-    <title>Королева и завоеватель</title>
+<programme start="20270102203100 +0000" stop="20270102204500 +0000" channel="Blue Hustler.cgates">
+    <title>Tiffany And Erik Final</title>
 </programme>
-<programme start="20270101194500 +0000" stop="20270101203000 +0000" channel="Kino 2.cgates">
-    <title>Ведьма</title>
+<programme start="20270102204500 +0000" stop="20270102210000 +0000" channel="Blue Hustler.cgates">
+    <title>Barely Legal</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101211000 +0000" channel="Kino 2.cgates">
-    <title>Ведьма</title>
+<programme start="20270102210000 +0000" stop="20270102211500 +0000" channel="Blue Hustler.cgates">
+    <title>Sex Academy</title>
 </programme>
-<programme start="20270101211000 +0000" stop="20270101215500 +0000" channel="Kino 2.cgates">
-    <title>Ведьма</title>
+<programme start="20270102211500 +0000" stop="20270102213000 +0000" channel="Blue Hustler.cgates">
+    <title>Hustler&#039;s Horny Swingers 2: Seducing Young Couples</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102214500 +0000" channel="Blue Hustler.cgates">
+    <title>First Date</title>
+</programme>
+<programme start="20270102214500 +0000" stop="20270102220000 +0000" channel="Blue Hustler.cgates">
+    <title>Annie King &amp; Nick Strokes Teens Swing</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102221500 +0000" channel="Blue Hustler.cgates">
+    <title>GYM 1</title>
+</programme>
+<programme start="20270102221500 +0000" stop="20270102223000 +0000" channel="Blue Hustler.cgates">
+    <title>College Butts 101</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102224500 +0000" channel="Blue Hustler.cgates">
+    <title>Shy Guys</title>
 </programme>
 <programme start="20270101215500 +0000" stop="20270101224000 +0000" channel="Kino 2.cgates">
     <title>Голос свободы. Эленита Варгас</title>
@@ -4252,11 +4213,29 @@
 <programme start="20270102160500 +0000" stop="20270102165000 +0000" channel="Kino 2.cgates">
     <title>Любовь и ненависть</title>
 </programme>
-<programme start="20270101150500 +0000" stop="20270101180000 +0000" channel="FilmZone.cgates">
-    <title>Žiedų valdovas. Žiedo brolija</title>
+<programme start="20270102165000 +0000" stop="20270102174000 +0000" channel="Kino 2.cgates">
+    <title>Любовь и ненависть</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101204000 +0000" channel="FilmZone.cgates">
-    <title>Gelbstint eilinį Rajaną</title>
+<programme start="20270102174000 +0000" stop="20270102182000 +0000" channel="Kino 2.cgates">
+    <title>Королева и завоеватель</title>
+</programme>
+<programme start="20270102182000 +0000" stop="20270102190500 +0000" channel="Kino 2.cgates">
+    <title>Королева и завоеватель</title>
+</programme>
+<programme start="20270102190500 +0000" stop="20270102195000 +0000" channel="Kino 2.cgates">
+    <title>Королева и завоеватель</title>
+</programme>
+<programme start="20270102195000 +0000" stop="20270102203500 +0000" channel="Kino 2.cgates">
+    <title>Королева и завоеватель</title>
+</programme>
+<programme start="20270102203500 +0000" stop="20270102212000 +0000" channel="Kino 2.cgates">
+    <title>Королева и завоеватель</title>
+</programme>
+<programme start="20270102212000 +0000" stop="20270102220500 +0000" channel="Kino 2.cgates">
+    <title>Королева и завоеватель</title>
+</programme>
+<programme start="20270102220500 +0000" stop="20270102224500 +0000" channel="Kino 2.cgates">
+    <title>Королева и завоеватель</title>
 </programme>
 <programme start="20270101204000 +0000" stop="20270101224000 +0000" channel="FilmZone.cgates">
     <title>Džokeris</title>
@@ -4285,14 +4264,14 @@
 <programme start="20270102150500 +0000" stop="20270102180000 +0000" channel="FilmZone.cgates">
     <title>Žiedų valdovas. Dvi tvirtovės</title>
 </programme>
-<programme start="20270101163500 +0000" stop="20270101180000 +0000" channel="FilmZone Plus HD.cgates">
-    <title>Laikas išeiti</title>
+<programme start="20270102180000 +0000" stop="20270102193000 +0000" channel="FilmZone.cgates">
+    <title>Pačiūžomis į šlovę</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101200000 +0000" channel="FilmZone Plus HD.cgates">
-    <title>Gyvenimas</title>
+<programme start="20270102193000 +0000" stop="20270102205000 +0000" channel="FilmZone.cgates">
+    <title>Pats baisiausias filmas 4</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101214500 +0000" channel="FilmZone Plus HD.cgates">
-    <title>Provokuojantys užrašai</title>
+<programme start="20270102205000 +0000" stop="20270102234000 +0000" channel="FilmZone.cgates">
+    <title>Žiedų valdovas. Dvi tvirtovės</title>
 </programme>
 <programme start="20270101214500 +0000" stop="20270101230500 +0000" channel="FilmZone Plus HD.cgates">
     <title>Laikas išeiti</title>
@@ -4321,50 +4300,14 @@
 <programme start="20270102161000 +0000" stop="20270102180000 +0000" channel="FilmZone Plus HD.cgates">
     <title>Mūsų tėtis</title>
 </programme>
-<programme start="20270101163500 +0000" stop="20270101165500 +0000" channel="Duo6 HD.cgates">
-    <title>Friends</title>
+<programme start="20270102180000 +0000" stop="20270102193500 +0000" channel="FilmZone Plus HD.cgates">
+    <title>Aš nužudžiau savo mamą</title>
 </programme>
-<programme start="20270101165500 +0000" stop="20270101172000 +0000" channel="Duo6 HD.cgates">
-    <title>Friends</title>
+<programme start="20270102193500 +0000" stop="20270102213500 +0000" channel="FilmZone Plus HD.cgates">
+    <title>Geriausias egzotiškas Marigold viešbutis</title>
 </programme>
-<programme start="20270101172000 +0000" stop="20270101174000 +0000" channel="Duo6 HD.cgates">
-    <title>Two and a Half Men</title>
-</programme>
-<programme start="20270101174000 +0000" stop="20270101180000 +0000" channel="Duo6 HD.cgates">
-    <title>Two and a Half Men</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101182500 +0000" channel="Duo6 HD.cgates">
-    <title>The Office</title>
-</programme>
-<programme start="20270101182500 +0000" stop="20270101185000 +0000" channel="Duo6 HD.cgates">
-    <title>The Office</title>
-</programme>
-<programme start="20270101185000 +0000" stop="20270101191000 +0000" channel="Duo6 HD.cgates">
-    <title>Shifting Gears</title>
-</programme>
-<programme start="20270101191000 +0000" stop="20270101193000 +0000" channel="Duo6 HD.cgates">
-    <title>Shifting Gears</title>
-</programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="Duo6 HD.cgates">
-    <title>Amandaland</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101203500 +0000" channel="Duo6 HD.cgates">
-    <title>Amandaland</title>
-</programme>
-<programme start="20270101203500 +0000" stop="20270101210000 +0000" channel="Duo6 HD.cgates">
-    <title>Married ... with Children</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101212500 +0000" channel="Duo6 HD.cgates">
-    <title>Married ... with Children</title>
-</programme>
-<programme start="20270101212500 +0000" stop="20270101214500 +0000" channel="Duo6 HD.cgates">
-    <title>Two and a Half Men</title>
-</programme>
-<programme start="20270101214500 +0000" stop="20270101220500 +0000" channel="Duo6 HD.cgates">
-    <title>Two and a Half Men</title>
-</programme>
-<programme start="20270101220500 +0000" stop="20270101222500 +0000" channel="Duo6 HD.cgates">
-    <title>Friends</title>
+<programme start="20270102213500 +0000" stop="20270102232500 +0000" channel="FilmZone Plus HD.cgates">
+    <title>Mūsų tėtis</title>
 </programme>
 <programme start="20270101222500 +0000" stop="20270101225000 +0000" channel="Duo6 HD.cgates">
     <title>Friends</title>
@@ -4492,50 +4435,50 @@
 <programme start="20270102163000 +0000" stop="20270102165000 +0000" channel="Duo6 HD.cgates">
     <title>The Office</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101165500 +0000" channel="Nickelodeon.cgates">
-    <title>Triukšmingi namai</title>
+<programme start="20270102165000 +0000" stop="20270102171500 +0000" channel="Duo6 HD.cgates">
+    <title>The Office</title>
 </programme>
-<programme start="20270101165500 +0000" stop="20270101171500 +0000" channel="Nickelodeon.cgates">
-    <title>Triukšmingi namai</title>
+<programme start="20270102171500 +0000" stop="20270102173500 +0000" channel="Duo6 HD.cgates">
+    <title>The Office</title>
 </programme>
-<programme start="20270101171500 +0000" stop="20270101174000 +0000" channel="Nickelodeon.cgates">
-    <title>Triukšmingi namai</title>
+<programme start="20270102173500 +0000" stop="20270102180000 +0000" channel="Duo6 HD.cgates">
+    <title>The Office</title>
 </programme>
-<programme start="20270101174000 +0000" stop="20270101180000 +0000" channel="Nickelodeon.cgates">
-    <title>Triukšmingi namai</title>
+<programme start="20270102180000 +0000" stop="20270102182500 +0000" channel="Duo6 HD.cgates">
+    <title>What We Do in the Shadows</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101182500 +0000" channel="Nickelodeon.cgates">
-    <title>Pavojingos pajėgos</title>
+<programme start="20270102182500 +0000" stop="20270102185500 +0000" channel="Duo6 HD.cgates">
+    <title>What We Do in the Shadows</title>
 </programme>
-<programme start="20270101182500 +0000" stop="20270101185000 +0000" channel="Nickelodeon.cgates">
-    <title>Pavojingos pajėgos</title>
+<programme start="20270102185500 +0000" stop="20270102192000 +0000" channel="Duo6 HD.cgates">
+    <title>What We Do in the Shadows</title>
 </programme>
-<programme start="20270101185000 +0000" stop="20270101191000 +0000" channel="Nickelodeon.cgates">
-    <title>Pavojingos pajėgos</title>
+<programme start="20270102192000 +0000" stop="20270102195000 +0000" channel="Duo6 HD.cgates">
+    <title>Amandaland</title>
 </programme>
-<programme start="20270101191000 +0000" stop="20270101193500 +0000" channel="Nickelodeon.cgates">
-    <title>Pavojingos pajėgos</title>
+<programme start="20270102195000 +0000" stop="20270102202000 +0000" channel="Duo6 HD.cgates">
+    <title>Amandaland</title>
 </programme>
-<programme start="20270101193500 +0000" stop="20270101200000 +0000" channel="Nickelodeon.cgates">
-    <title>Aš Karlė</title>
+<programme start="20270102202000 +0000" stop="20270102204500 +0000" channel="Duo6 HD.cgates">
+    <title>Shifting Gears</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101202500 +0000" channel="Nickelodeon.cgates">
-    <title>Aš Karlė</title>
+<programme start="20270102204500 +0000" stop="20270102210500 +0000" channel="Duo6 HD.cgates">
+    <title>Shifting Gears</title>
 </programme>
-<programme start="20270101202500 +0000" stop="20270101205000 +0000" channel="Nickelodeon.cgates">
-    <title>Aš Karlė</title>
+<programme start="20270102210500 +0000" stop="20270102212500 +0000" channel="Duo6 HD.cgates">
+    <title>Shifting Gears</title>
 </programme>
-<programme start="20270101205000 +0000" stop="20270101211500 +0000" channel="Nickelodeon.cgates">
-    <title>Aš Karlė</title>
+<programme start="20270102212500 +0000" stop="20270102215000 +0000" channel="Duo6 HD.cgates">
+    <title>Shifting Gears</title>
 </programme>
-<programme start="20270101211500 +0000" stop="20270101214000 +0000" channel="Nickelodeon.cgates">
-    <title>Aš Karlė</title>
+<programme start="20270102215000 +0000" stop="20270102221000 +0000" channel="Duo6 HD.cgates">
+    <title>Shifting Gears</title>
 </programme>
-<programme start="20270101214000 +0000" stop="20270101220000 +0000" channel="Nickelodeon.cgates">
-    <title>Kempiniukas Plačiakelnis</title>
+<programme start="20270102221000 +0000" stop="20270102223500 +0000" channel="Duo6 HD.cgates">
+    <title>Married ... with Children</title>
 </programme>
-<programme start="20270101220000 +0000" stop="20270101222500 +0000" channel="Nickelodeon.cgates">
-    <title>Kempiniukas Plačiakelnis</title>
+<programme start="20270102223500 +0000" stop="20270102230000 +0000" channel="Duo6 HD.cgates">
+    <title>Married ... with Children</title>
 </programme>
 <programme start="20270101222500 +0000" stop="20270101225000 +0000" channel="Nickelodeon.cgates">
     <title>Kempiniukas Plačiakelnis</title>
@@ -4684,107 +4627,53 @@
 <programme start="20270102162500 +0000" stop="20270102165000 +0000" channel="Nickelodeon.cgates">
     <title>Kempiniukas Plačiakelnis</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101164500 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
+<programme start="20270102165000 +0000" stop="20270102170000 +0000" channel="Nickelodeon.cgates">
+    <title>Kempiniukas Plačiakelnis</title>
 </programme>
-<programme start="20270101164500 +0000" stop="20270101165500 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
+<programme start="20270102170000 +0000" stop="20270102171500 +0000" channel="Nickelodeon.cgates">
+    <title>Triukšmingi namai</title>
 </programme>
-<programme start="20270101165500 +0000" stop="20270101170000 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
+<programme start="20270102171500 +0000" stop="20270102173500 +0000" channel="Nickelodeon.cgates">
+    <title>Triukšmingi namai</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101171500 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
+<programme start="20270102173500 +0000" stop="20270102180000 +0000" channel="Nickelodeon.cgates">
+    <title>Triukšmingi namai</title>
 </programme>
-<programme start="20270101171500 +0000" stop="20270101172000 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
+<programme start="20270102180000 +0000" stop="20270102182500 +0000" channel="Nickelodeon.cgates">
+    <title>Griausmingieji: Po priedanga</title>
 </programme>
-<programme start="20270101172000 +0000" stop="20270101172500 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
+<programme start="20270102182500 +0000" stop="20270102185000 +0000" channel="Nickelodeon.cgates">
+    <title>Griausmingieji: Po priedanga</title>
 </programme>
-<programme start="20270101172500 +0000" stop="20270101174000 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
+<programme start="20270102185000 +0000" stop="20270102191500 +0000" channel="Nickelodeon.cgates">
+    <title>Pavojingasis Henris</title>
 </programme>
-<programme start="20270101174000 +0000" stop="20270101175000 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
+<programme start="20270102191500 +0000" stop="20270102193500 +0000" channel="Nickelodeon.cgates">
+    <title>Pavojingasis Henris</title>
 </programme>
-<programme start="20270101175000 +0000" stop="20270101175500 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
+<programme start="20270102193500 +0000" stop="20270102200000 +0000" channel="Nickelodeon.cgates">
+    <title>Pavojingos pajėgos</title>
 </programme>
-<programme start="20270101175500 +0000" stop="20270101180000 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
+<programme start="20270102200000 +0000" stop="20270102202500 +0000" channel="Nickelodeon.cgates">
+    <title>Pavojingos pajėgos</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101181500 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
+<programme start="20270102202500 +0000" stop="20270102205000 +0000" channel="Nickelodeon.cgates">
+    <title>Triukšmingi namai</title>
 </programme>
-<programme start="20270101181500 +0000" stop="20270101182000 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
+<programme start="20270102205000 +0000" stop="20270102211000 +0000" channel="Nickelodeon.cgates">
+    <title>Triukšmingi namai</title>
 </programme>
-<programme start="20270101182000 +0000" stop="20270101183000 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
+<programme start="20270102211000 +0000" stop="20270102213500 +0000" channel="Nickelodeon.cgates">
+    <title>Triukšmingi namai</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101184500 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
+<programme start="20270102213500 +0000" stop="20270102220000 +0000" channel="Nickelodeon.cgates">
+    <title>Vėžliukai nindzės: mutantų siautėjimas</title>
 </programme>
-<programme start="20270101184500 +0000" stop="20270101185500 +0000" channel="Cartoonito.cgates">
-    <title>Mr. Bean: The Animated Series</title>
+<programme start="20270102220000 +0000" stop="20270102222000 +0000" channel="Nickelodeon.cgates">
+    <title>Vėžliukai nindzės: mutantų siautėjimas</title>
 </programme>
-<programme start="20270101185500 +0000" stop="20270101190500 +0000" channel="Cartoonito.cgates">
-    <title>Mr. Bean: The Animated Series</title>
-</programme>
-<programme start="20270101190500 +0000" stop="20270101191500 +0000" channel="Cartoonito.cgates">
-    <title>Lamput</title>
-</programme>
-<programme start="20270101191500 +0000" stop="20270101192500 +0000" channel="Cartoonito.cgates">
-    <title>The Tom and Jerry Show</title>
-</programme>
-<programme start="20270101192500 +0000" stop="20270101194500 +0000" channel="Cartoonito.cgates">
-    <title>The Tom and Jerry Show</title>
-</programme>
-<programme start="20270101194500 +0000" stop="20270101195000 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
-</programme>
-<programme start="20270101195000 +0000" stop="20270101195500 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
-</programme>
-<programme start="20270101195500 +0000" stop="20270101201000 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
-</programme>
-<programme start="20270101201000 +0000" stop="20270101201500 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
-</programme>
-<programme start="20270101201500 +0000" stop="20270101202500 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
-</programme>
-<programme start="20270101202500 +0000" stop="20270101203000 +0000" channel="Cartoonito.cgates">
-    <title>Grizzy and the Lemmings</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101204500 +0000" channel="Cartoonito.cgates">
-    <title>Superthings Rivals of Kaboom, Kazoom Power</title>
-</programme>
-<programme start="20270101204500 +0000" stop="20270101205500 +0000" channel="Cartoonito.cgates">
-    <title>Batwheels</title>
-</programme>
-<programme start="20270101205500 +0000" stop="20270101211500 +0000" channel="Cartoonito.cgates">
-    <title>Batwheels</title>
-</programme>
-<programme start="20270101211500 +0000" stop="20270101212500 +0000" channel="Cartoonito.cgates">
-    <title>Batwheels</title>
-</programme>
-<programme start="20270101212500 +0000" stop="20270101214000 +0000" channel="Cartoonito.cgates">
-    <title>Batwheels</title>
-</programme>
-<programme start="20270101214000 +0000" stop="20270101215000 +0000" channel="Cartoonito.cgates">
-    <title>Bugs Bunny Builders</title>
-</programme>
-<programme start="20270101215000 +0000" stop="20270101221000 +0000" channel="Cartoonito.cgates">
-    <title>Bugs Bunny Builders</title>
-</programme>
-<programme start="20270101221000 +0000" stop="20270101222000 +0000" channel="Cartoonito.cgates">
-    <title>Bugs Bunny Builders</title>
-</programme>
-<programme start="20270101222000 +0000" stop="20270101223000 +0000" channel="Cartoonito.cgates">
-    <title>Bugs Bunny Builders</title>
+<programme start="20270102222000 +0000" stop="20270102224500 +0000" channel="Nickelodeon.cgates">
+    <title>Kempiniukas Plačiakelnis</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101224000 +0000" channel="Cartoonito.cgates">
     <title>Lamput</title>
@@ -5065,11 +4954,107 @@
 <programme start="20270102163500 +0000" stop="20270102165000 +0000" channel="Cartoonito.cgates">
     <title>The Tom and Jerry Show</title>
 </programme>
-<programme start="20270101145000 +0000" stop="20270101170000 +0000" channel="1 Plus 1.cgates">
-    <title>Ночь в музее</title>
+<programme start="20270102165000 +0000" stop="20270102165500 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101214500 +0000" channel="1 Plus 1.cgates">
-    <title>Дизель-шоу</title>
+<programme start="20270102165500 +0000" stop="20270102170000 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
+</programme>
+<programme start="20270102170000 +0000" stop="20270102171500 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
+</programme>
+<programme start="20270102171500 +0000" stop="20270102172500 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
+</programme>
+<programme start="20270102172500 +0000" stop="20270102173000 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
+</programme>
+<programme start="20270102173000 +0000" stop="20270102174500 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
+</programme>
+<programme start="20270102174500 +0000" stop="20270102175000 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
+</programme>
+<programme start="20270102175000 +0000" stop="20270102180000 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
+</programme>
+<programme start="20270102180000 +0000" stop="20270102181000 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
+</programme>
+<programme start="20270102181000 +0000" stop="20270102182000 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
+</programme>
+<programme start="20270102182000 +0000" stop="20270102182500 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
+</programme>
+<programme start="20270102182500 +0000" stop="20270102183500 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
+</programme>
+<programme start="20270102183500 +0000" stop="20270102184500 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
+</programme>
+<programme start="20270102184500 +0000" stop="20270102185500 +0000" channel="Cartoonito.cgates">
+    <title>Mr. Bean: The Animated Series</title>
+</programme>
+<programme start="20270102185500 +0000" stop="20270102191500 +0000" channel="Cartoonito.cgates">
+    <title>Mr. Bean: The Animated Series</title>
+</programme>
+<programme start="20270102191500 +0000" stop="20270102192500 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
+</programme>
+<programme start="20270102192500 +0000" stop="20270102193500 +0000" channel="Cartoonito.cgates">
+    <title>The Tom and Jerry Show</title>
+</programme>
+<programme start="20270102193500 +0000" stop="20270102194500 +0000" channel="Cartoonito.cgates">
+    <title>Tom and Jerry Gokko</title>
+</programme>
+<programme start="20270102194500 +0000" stop="20270102195000 +0000" channel="Cartoonito.cgates">
+    <title>Grizzy and the Lemmings</title>
+</programme>
+<programme start="20270102195000 +0000" stop="20270102195500 +0000" channel="Cartoonito.cgates">
+    <title>Grizzy and the Lemmings</title>
+</programme>
+<programme start="20270102195500 +0000" stop="20270102201000 +0000" channel="Cartoonito.cgates">
+    <title>Grizzy and the Lemmings</title>
+</programme>
+<programme start="20270102201000 +0000" stop="20270102201500 +0000" channel="Cartoonito.cgates">
+    <title>Grizzy and the Lemmings</title>
+</programme>
+<programme start="20270102201500 +0000" stop="20270102202500 +0000" channel="Cartoonito.cgates">
+    <title>Grizzy and the Lemmings</title>
+</programme>
+<programme start="20270102202500 +0000" stop="20270102203000 +0000" channel="Cartoonito.cgates">
+    <title>Grizzy and the Lemmings</title>
+</programme>
+<programme start="20270102203000 +0000" stop="20270102204500 +0000" channel="Cartoonito.cgates">
+    <title>Superthings Rivals of Kaboom, Kazoom Power</title>
+</programme>
+<programme start="20270102204500 +0000" stop="20270102205500 +0000" channel="Cartoonito.cgates">
+    <title>Batwheels</title>
+</programme>
+<programme start="20270102205500 +0000" stop="20270102211500 +0000" channel="Cartoonito.cgates">
+    <title>Batwheels</title>
+</programme>
+<programme start="20270102211500 +0000" stop="20270102212500 +0000" channel="Cartoonito.cgates">
+    <title>Batwheels</title>
+</programme>
+<programme start="20270102212500 +0000" stop="20270102214000 +0000" channel="Cartoonito.cgates">
+    <title>Batwheels</title>
+</programme>
+<programme start="20270102214000 +0000" stop="20270102215000 +0000" channel="Cartoonito.cgates">
+    <title>Bugs Bunny Builders</title>
+</programme>
+<programme start="20270102215000 +0000" stop="20270102221000 +0000" channel="Cartoonito.cgates">
+    <title>Bugs Bunny Builders</title>
+</programme>
+<programme start="20270102221000 +0000" stop="20270102222000 +0000" channel="Cartoonito.cgates">
+    <title>Bugs Bunny Builders</title>
+</programme>
+<programme start="20270102222000 +0000" stop="20270102223000 +0000" channel="Cartoonito.cgates">
+    <title>Bugs Bunny Builders</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102224000 +0000" channel="Cartoonito.cgates">
+    <title>Lamput</title>
 </programme>
 <programme start="20270101214500 +0000" stop="20270101230500 +0000" channel="1 Plus 1.cgates">
     <title>Музыкальная платформа</title>
@@ -5107,74 +5092,14 @@
 <programme start="20270102131000 +0000" stop="20270102170000 +0000" channel="1 Plus 1.cgates">
     <title>раша гудбай</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101164200 +0000" channel="Euronews RU.cgates">
-    <title>The European Debrief</title>
+<programme start="20270102170000 +0000" stop="20270102190000 +0000" channel="1 Plus 1.cgates">
+    <title>Вечерний квартал</title>
 </programme>
-<programme start="20270101164200 +0000" stop="20270101170000 +0000" channel="Euronews RU.cgates">
-    <title>News</title>
+<programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="1 Plus 1.cgates">
+    <title>Вечерний квартал</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="Euronews RU.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101173000 +0000" stop="20270101174200 +0000" channel="Euronews RU.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101174200 +0000" stop="20270101180000 +0000" channel="Euronews RU.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="Euronews RU.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101183000 +0000" stop="20270101184200 +0000" channel="Euronews RU.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101184200 +0000" stop="20270101190000 +0000" channel="Euronews RU.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="Euronews RU.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101193000 +0000" stop="20270101194200 +0000" channel="Euronews RU.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101194200 +0000" stop="20270101200000 +0000" channel="Euronews RU.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101201200 +0000" channel="Euronews RU.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101201200 +0000" stop="20270101202200 +0000" channel="Euronews RU.cgates">
-    <title>Made in Europe</title>
-</programme>
-<programme start="20270101202200 +0000" stop="20270101203000 +0000" channel="Euronews RU.cgates">
-    <title>Made in Europe</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101203500 +0000" channel="Euronews RU.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101203500 +0000" stop="20270101210000 +0000" channel="Euronews RU.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101211200 +0000" channel="Euronews RU.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101211200 +0000" stop="20270101213000 +0000" channel="Euronews RU.cgates">
-    <title>News</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101213500 +0000" channel="Euronews RU.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101213500 +0000" stop="20270101214500 +0000" channel="Euronews RU.cgates">
-    <title>Made in Europe</title>
-</programme>
-<programme start="20270101214500 +0000" stop="20270101220000 +0000" channel="Euronews RU.cgates">
-    <title>Made in Europe</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101221500 +0000" channel="Euronews RU.cgates">
-    <title>The European Debrief</title>
-</programme>
-<programme start="20270101221500 +0000" stop="20270101223000 +0000" channel="Euronews RU.cgates">
-    <title>News</title>
+<programme start="20270102210000 +0000" stop="20270102230000 +0000" channel="1 Plus 1.cgates">
+    <title>Jerry Heil. Источник</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101224200 +0000" channel="Euronews RU.cgates">
     <title>The European Debrief</title>
@@ -5401,20 +5326,89 @@
 <programme start="20270102163000 +0000" stop="20270102164100 +0000" channel="Euronews RU.cgates">
     <title>5 Minutes</title>
 </programme>
-<programme start="20270101150300 +0000" stop="20270101165000 +0000" channel="Mezzo.cgates">
-    <title>Berliner Philharmoniker, Gustavo Dudamel: Waldbühne</title>
+<programme start="20270102164100 +0000" stop="20270102164800 +0000" channel="Euronews RU.cgates">
+    <title>News</title>
 </programme>
-<programme start="20270101165000 +0000" stop="20270101172600 +0000" channel="Mezzo.cgates">
-    <title>Miles Davis, 100 Years Ahead of His Time</title>
+<programme start="20270102164800 +0000" stop="20270102170000 +0000" channel="Euronews RU.cgates">
+    <title>Made in Europe</title>
 </programme>
-<programme start="20270101172600 +0000" stop="20270101185600 +0000" channel="Mezzo.cgates">
-    <title>Chucho Valdés Royal Quartet 2025</title>
+<programme start="20270102170000 +0000" stop="20270102171100 +0000" channel="Euronews RU.cgates">
+    <title>5 Minutes</title>
 </programme>
-<programme start="20270101185600 +0000" stop="20270101193000 +0000" channel="Mezzo.cgates">
-    <title>InterMezzo</title>
+<programme start="20270102171100 +0000" stop="20270102173000 +0000" channel="Euronews RU.cgates">
+    <title>News</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101210300 +0000" channel="Mezzo.cgates">
-    <title>Fantasymphony - A Concert of Magic and Fire</title>
+<programme start="20270102173000 +0000" stop="20270102174200 +0000" channel="Euronews RU.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102174200 +0000" stop="20270102180000 +0000" channel="Euronews RU.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102180000 +0000" stop="20270102181200 +0000" channel="Euronews RU.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102181200 +0000" stop="20270102183000 +0000" channel="Euronews RU.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102183000 +0000" stop="20270102184500 +0000" channel="Euronews RU.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102184500 +0000" stop="20270102190000 +0000" channel="Euronews RU.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102190000 +0000" stop="20270102191200 +0000" channel="Euronews RU.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102191200 +0000" stop="20270102193000 +0000" channel="Euronews RU.cgates">
+    <title>The Ring</title>
+</programme>
+<programme start="20270102193000 +0000" stop="20270102193500 +0000" channel="Euronews RU.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102193500 +0000" stop="20270102200000 +0000" channel="Euronews RU.cgates">
+    <title>The Ring</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102201200 +0000" channel="Euronews RU.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102201200 +0000" stop="20270102203000 +0000" channel="Euronews RU.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102203000 +0000" stop="20270102203700 +0000" channel="Euronews RU.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102203700 +0000" stop="20270102204900 +0000" channel="Euronews RU.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102204900 +0000" stop="20270102210000 +0000" channel="Euronews RU.cgates">
+    <title>Made in Europe</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102211200 +0000" channel="Euronews RU.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102211200 +0000" stop="20270102213000 +0000" channel="Euronews RU.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102213700 +0000" channel="Euronews RU.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102213700 +0000" stop="20270102214500 +0000" channel="Euronews RU.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102214500 +0000" stop="20270102220000 +0000" channel="Euronews RU.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102221200 +0000" channel="Euronews RU.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102221200 +0000" stop="20270102223000 +0000" channel="Euronews RU.cgates">
+    <title>News</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102223900 +0000" channel="Euronews RU.cgates">
+    <title>5 Minutes</title>
+</programme>
+<programme start="20270102223900 +0000" stop="20270102224900 +0000" channel="Euronews RU.cgates">
+    <title>News</title>
 </programme>
 <programme start="20270101210300 +0000" stop="20270101224600 +0000" channel="Mezzo.cgates">
     <title>Monteverdi - Vespro della Beata Vergine</title>
@@ -5473,14 +5467,14 @@
 <programme start="20270102155000 +0000" stop="20270102172900 +0000" channel="Mezzo.cgates">
     <title>Morricone conducts Morricone</title>
 </programme>
-<programme start="20270101050000 +0000" stop="20270101200000 +0000" channel="MTV Hits.cgates">
-    <title>Top Mix</title>
+<programme start="20270102172900 +0000" stop="20270102193000 +0000" channel="Mezzo.cgates">
+    <title>John Eliot Gardiner conducts Bach&#039; Mass in B minor</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101213000 +0000" channel="MTV Hits.cgates">
-    <title>Top Mix</title>
+<programme start="20270102193000 +0000" stop="20270102220000 +0000" channel="Mezzo.cgates">
+    <title>Strauss: Ariadne auf Naxos - Salzburg Festival</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101223000 +0000" channel="MTV Hits.cgates">
-    <title>Top Gold</title>
+<programme start="20270102220000 +0000" stop="20270102232900 +0000" channel="Mezzo.cgates">
+    <title>Benjamin Bernheim, Berliner Philharmoniker, Kirill Petrenko: New Year&#039;s Eve Concert 2025</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270102050000 +0000" channel="MTV Hits.cgates">
     <title>Top Night</title>
@@ -5488,29 +5482,17 @@
 <programme start="20270102050000 +0000" stop="20270102170000 +0000" channel="MTV Hits.cgates">
     <title>Top Mix</title>
 </programme>
-<programme start="20270101161900 +0000" stop="20270101175500 +0000" channel="TLC.cgates">
-    <title>90 Day Fiancé: Happily Ever After?</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="MTV Hits.cgates">
+    <title>#StreamHit</title>
 </programme>
-<programme start="20270101175500 +0000" stop="20270101184500 +0000" channel="TLC.cgates">
-    <title>Say Yes to the Dress</title>
+<programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="MTV Hits.cgates">
+    <title>Top Mix</title>
 </programme>
-<programme start="20270101184500 +0000" stop="20270101191000 +0000" channel="TLC.cgates">
-    <title>Kitchen Boss</title>
+<programme start="20270102200000 +0000" stop="20270102213000 +0000" channel="MTV Hits.cgates">
+    <title>Top Mix</title>
 </programme>
-<programme start="20270101191000 +0000" stop="20270101193500 +0000" channel="TLC.cgates">
-    <title>Cake Boss</title>
-</programme>
-<programme start="20270101193500 +0000" stop="20270101200000 +0000" channel="TLC.cgates">
-    <title>Cake Boss</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101205000 +0000" channel="TLC.cgates">
-    <title>90 Day Florida</title>
-</programme>
-<programme start="20270101205000 +0000" stop="20270101214000 +0000" channel="TLC.cgates">
-    <title>Crown of Deceit: Inside the Miss Universe Scandal</title>
-</programme>
-<programme start="20270101214000 +0000" stop="20270101223000 +0000" channel="TLC.cgates">
-    <title>Coming From America</title>
+<programme start="20270102213000 +0000" stop="20270103050000 +0000" channel="MTV Hits.cgates">
+    <title>Top Night</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101231500 +0000" channel="TLC.cgates">
     <title>Body Bizarre</title>
@@ -5590,23 +5572,29 @@
 <programme start="20270102161900 +0000" stop="20270102170600 +0000" channel="TLC.cgates">
     <title>Say Yes to the Dress America</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="Investigation Discovery HD.cgates">
-    <title>Diabolical: Deadly Love</title>
+<programme start="20270102170600 +0000" stop="20270102175500 +0000" channel="TLC.cgates">
+    <title>7 Little Johnstons</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="Investigation Discovery HD.cgates">
-    <title>Web of Lies</title>
+<programme start="20270102175500 +0000" stop="20270102184500 +0000" channel="TLC.cgates">
+    <title>7 Little Johnstons</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="Investigation Discovery HD.cgates">
-    <title>Web of Lies</title>
+<programme start="20270102184500 +0000" stop="20270102191000 +0000" channel="TLC.cgates">
+    <title>Kitchen Boss</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="Investigation Discovery HD.cgates">
-    <title>Body Cam</title>
+<programme start="20270102191000 +0000" stop="20270102193500 +0000" channel="TLC.cgates">
+    <title>Cake Boss</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Investigation Discovery HD.cgates">
-    <title>Diabolical: Deadly Love</title>
+<programme start="20270102193500 +0000" stop="20270102200000 +0000" channel="TLC.cgates">
+    <title>Cake Boss</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Investigation Discovery HD.cgates">
-    <title>I Want To Kill My Boss</title>
+<programme start="20270102200000 +0000" stop="20270102205000 +0000" channel="TLC.cgates">
+    <title>Welcome To Plathville</title>
+</programme>
+<programme start="20270102205000 +0000" stop="20270102223000 +0000" channel="TLC.cgates">
+    <title>90 Day Fiance: The Other Way</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102231500 +0000" channel="TLC.cgates">
+    <title>Body Bizarre</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Investigation Discovery HD.cgates">
     <title>Fatal Affairs</title>
@@ -5668,26 +5656,23 @@
 <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="Investigation Discovery HD.cgates">
     <title>Web of Lies</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="Food Network.cgates">
-    <title>Dinner: Impossible</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Investigation Discovery HD.cgates">
+    <title>The Lies That Bind</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="Food Network.cgates">
-    <title>Kids Baking Championship</title>
+<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="Investigation Discovery HD.cgates">
+    <title>The Lies That Bind</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="Food Network.cgates">
-    <title>Bizarre Foods</title>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="Investigation Discovery HD.cgates">
+    <title>The Dead Files</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="Food Network.cgates">
-    <title>Bizarre Foods</title>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Investigation Discovery HD.cgates">
+    <title>Ghost Asylum</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="Food Network.cgates">
-    <title>Dinner: Impossible</title>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Investigation Discovery HD.cgates">
+    <title>Ghost Asylum</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Food Network.cgates">
-    <title>Dinner: Impossible</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Food Network.cgates">
-    <title>Dinner: Impossible</title>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="Investigation Discovery HD.cgates">
+    <title>Alaska Haunting</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Food Network.cgates">
     <title>100 Cooks</title>
@@ -5770,65 +5755,17 @@
 <programme start="20270102150000 +0000" stop="20270102170000 +0000" channel="Food Network.cgates">
     <title>Tournament Of Champions: All-Star Christmas</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101165500 +0000" channel="KidZone Max.cgates">
-    <title>LEGO DreamZzz</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Food Network.cgates">
+    <title>Holiday Baking Championship</title>
 </programme>
-<programme start="20270101165500 +0000" stop="20270101170000 +0000" channel="KidZone Max.cgates">
-    <title>Angry Birds. Mėlyni piktieji paukščiai</title>
+<programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="Food Network.cgates">
+    <title>Holiday Baking Championship</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101171500 +0000" channel="KidZone Max.cgates">
-    <title>Berniukas, mergaitė ir draugai</title>
+<programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="Food Network.cgates">
+    <title>Tournament Of Champions: All-Star Christmas</title>
 </programme>
-<programme start="20270101171500 +0000" stop="20270101173000 +0000" channel="KidZone Max.cgates">
-    <title>Berniukas, mergaitė ir draugai</title>
-</programme>
-<programme start="20270101173000 +0000" stop="20270101175500 +0000" channel="KidZone Max.cgates">
-    <title>Galiūnas ir visatos valdovai</title>
-</programme>
-<programme start="20270101175500 +0000" stop="20270101180000 +0000" channel="KidZone Max.cgates">
-    <title>Angry Birds. Mėlyni piktieji paukščiai</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101182500 +0000" channel="KidZone Max.cgates">
-    <title>Slaptoji agentė Keisė</title>
-</programme>
-<programme start="20270101182500 +0000" stop="20270101185000 +0000" channel="KidZone Max.cgates">
-    <title>Reiven namai</title>
-</programme>
-<programme start="20270101185000 +0000" stop="20270101191500 +0000" channel="KidZone Max.cgates">
-    <title>Stovyklautojai</title>
-</programme>
-<programme start="20270101191500 +0000" stop="20270101194000 +0000" channel="KidZone Max.cgates">
-    <title>Holė Hobi</title>
-</programme>
-<programme start="20270101194000 +0000" stop="20270101194500 +0000" channel="KidZone Max.cgates">
-    <title>Barbė ir Barbė filmavimo aikštelėje</title>
-</programme>
-<programme start="20270101194500 +0000" stop="20270101200000 +0000" channel="KidZone Max.cgates">
-    <title>Medžioklės sezonas atidarytas: Gamtos šauksmas</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101201500 +0000" channel="KidZone Max.cgates">
-    <title>Medžioklės sezonas atidarytas: Gamtos šauksmas</title>
-</programme>
-<programme start="20270101201500 +0000" stop="20270101203000 +0000" channel="KidZone Max.cgates">
-    <title>Medžioklės sezonas atidarytas: Gamtos šauksmas</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101204500 +0000" channel="KidZone Max.cgates">
-    <title>Zoom, baltasis delfinas</title>
-</programme>
-<programme start="20270101204500 +0000" stop="20270101210000 +0000" channel="KidZone Max.cgates">
-    <title>Zoom, baltasis delfinas</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101212500 +0000" channel="KidZone Max.cgates">
-    <title>Barbė. Nuotykiai svajonių name</title>
-</programme>
-<programme start="20270101212500 +0000" stop="20270101213000 +0000" channel="KidZone Max.cgates">
-    <title>Angry Birds. Mėlyni piktieji paukščiai</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101214500 +0000" channel="KidZone Max.cgates">
-    <title>Polė Poket</title>
-</programme>
-<programme start="20270101214500 +0000" stop="20270101220000 +0000" channel="KidZone Max.cgates">
-    <title>Polė Poket</title>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="Food Network.cgates">
+    <title>Restaurant Impossible: Last Call</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270102040000 +0000" channel="KidZone Max.cgates">
     <title>MyHits Dance</title>
@@ -5959,23 +5896,56 @@
 <programme start="20270102163000 +0000" stop="20270102174000 +0000" channel="KidZone Max.cgates">
     <title>Tomas ir draugai: Didžiosios lenktynės</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="Travel Channel HD.cgates">
-    <title>Barnwood Builders</title>
+<programme start="20270102174000 +0000" stop="20270102175500 +0000" channel="KidZone Max.cgates">
+    <title>Berniukas, mergaitė ir draugai</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="Travel Channel HD.cgates">
-    <title>Kindred Spirits</title>
+<programme start="20270102175500 +0000" stop="20270102180000 +0000" channel="KidZone Max.cgates">
+    <title>Angry Birds. Mėlyni piktieji paukščiai</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="Travel Channel HD.cgates">
-    <title>Kindred Spirits</title>
+<programme start="20270102180000 +0000" stop="20270102182500 +0000" channel="KidZone Max.cgates">
+    <title>Slaptoji agentė Keisė</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="Travel Channel HD.cgates">
-    <title>Mountain Monsters</title>
+<programme start="20270102182500 +0000" stop="20270102185000 +0000" channel="KidZone Max.cgates">
+    <title>Reiven namai</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Travel Channel HD.cgates">
-    <title>NASA&#039;s Unexplained Files</title>
+<programme start="20270102185000 +0000" stop="20270102191500 +0000" channel="KidZone Max.cgates">
+    <title>Stovyklautojai</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Travel Channel HD.cgates">
-    <title>Expedition Unknown</title>
+<programme start="20270102191500 +0000" stop="20270102194000 +0000" channel="KidZone Max.cgates">
+    <title>Vaiduoklio žinutės</title>
+</programme>
+<programme start="20270102194000 +0000" stop="20270102194500 +0000" channel="KidZone Max.cgates">
+    <title>Barbė ir Barbė filmavimo aikštelėje</title>
+</programme>
+<programme start="20270102194500 +0000" stop="20270102200000 +0000" channel="KidZone Max.cgates">
+    <title>Medžioklės sezonas atidarytas: Gamtos šauksmas</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102201500 +0000" channel="KidZone Max.cgates">
+    <title>Medžioklės sezonas atidarytas: Gamtos šauksmas</title>
+</programme>
+<programme start="20270102201500 +0000" stop="20270102203000 +0000" channel="KidZone Max.cgates">
+    <title>Medžioklės sezonas atidarytas: Gamtos šauksmas</title>
+</programme>
+<programme start="20270102203000 +0000" stop="20270102204500 +0000" channel="KidZone Max.cgates">
+    <title>Zoom, baltasis delfinas</title>
+</programme>
+<programme start="20270102204500 +0000" stop="20270102210000 +0000" channel="KidZone Max.cgates">
+    <title>Zoom, baltasis delfinas</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102212500 +0000" channel="KidZone Max.cgates">
+    <title>Barbė. Nuotykiai svajonių name</title>
+</programme>
+<programme start="20270102212500 +0000" stop="20270102213000 +0000" channel="KidZone Max.cgates">
+    <title>Angry Birds. Mėlyni piktieji paukščiai</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102214500 +0000" channel="KidZone Max.cgates">
+    <title>Polė Poket</title>
+</programme>
+<programme start="20270102214500 +0000" stop="20270102220000 +0000" channel="KidZone Max.cgates">
+    <title>Polė Poket</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270103040000 +0000" channel="KidZone Max.cgates">
+    <title>MyHits Dance</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Travel Channel HD.cgates">
     <title>Mountain Monsters</title>
@@ -6034,32 +6004,23 @@
 <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="Travel Channel HD.cgates">
     <title>Alaska Monsters</title>
 </programme>
-<programme start="20270101161600 +0000" stop="20270101170800 +0000" channel="Insight TV.cgates">
-    <title>Luxe Travels</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Travel Channel HD.cgates">
+    <title>Expedition Bigfoot</title>
 </programme>
-<programme start="20270101170800 +0000" stop="20270101173400 +0000" channel="Insight TV.cgates">
-    <title>Lee Chan&#039;s World Food Tour</title>
+<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="Travel Channel HD.cgates">
+    <title>Expedition Bigfoot</title>
 </programme>
-<programme start="20270101173400 +0000" stop="20270101180000 +0000" channel="Insight TV.cgates">
-    <title>Lee Chan&#039;s World Food Tour</title>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="Travel Channel HD.cgates">
+    <title>Expedition Unknown</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101182600 +0000" channel="Insight TV.cgates">
-    <title>Lee Chan&#039;s World Food Tour</title>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Travel Channel HD.cgates">
+    <title>The Dead Files</title>
 </programme>
-<programme start="20270101182600 +0000" stop="20270101185200 +0000" channel="Insight TV.cgates">
-    <title>Lee Chan&#039;s World Food Tour</title>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Travel Channel HD.cgates">
+    <title>The Dead Files</title>
 </programme>
-<programme start="20270101185200 +0000" stop="20270101195100 +0000" channel="Insight TV.cgates">
-    <title>Love of the Wild</title>
-</programme>
-<programme start="20270101195100 +0000" stop="20270101205000 +0000" channel="Insight TV.cgates">
-    <title>Love of the Wild</title>
-</programme>
-<programme start="20270101205000 +0000" stop="20270101212400 +0000" channel="Insight TV.cgates">
-    <title>Foodwise</title>
-</programme>
-<programme start="20270101212400 +0000" stop="20270101215700 +0000" channel="Insight TV.cgates">
-    <title>Foodwise</title>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="Travel Channel HD.cgates">
+    <title>Expedition Unknown</title>
 </programme>
 <programme start="20270101215700 +0000" stop="20270101224700 +0000" channel="Insight TV.cgates">
     <title>Rhys Darby: Big In Japan</title>
@@ -6148,29 +6109,29 @@
 <programme start="20270102162300 +0000" stop="20270102171800 +0000" channel="Insight TV.cgates">
     <title>Close Proximity</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="Bloomberg Television.cgates">
-    <title>Bloomberg Chief Future Officer</title>
+<programme start="20270102171800 +0000" stop="20270102174400 +0000" channel="Insight TV.cgates">
+    <title>Inside Moto</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="Bloomberg Television.cgates">
-    <title>Bloomberg Investigates</title>
+<programme start="20270102174400 +0000" stop="20270102181000 +0000" channel="Insight TV.cgates">
+    <title>Inside Moto</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="Bloomberg Television.cgates">
-    <title>Bloomberg Primer</title>
+<programme start="20270102181000 +0000" stop="20270102190100 +0000" channel="Insight TV.cgates">
+    <title>The Ride Life with Sung Kang</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="Bloomberg Television.cgates">
-    <title>Bloomberg Primer</title>
+<programme start="20270102190100 +0000" stop="20270102195200 +0000" channel="Insight TV.cgates">
+    <title>The Ride Life with Sung Kang</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="Bloomberg Television.cgates">
-    <title>How Larry Ellison Built His Empire</title>
+<programme start="20270102195200 +0000" stop="20270102200500 +0000" channel="Insight TV.cgates">
+    <title>FMX Nomads</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="Bloomberg Television.cgates">
-    <title>Bloomberg Tech: Decoding the Future</title>
+<programme start="20270102200500 +0000" stop="20270102210000 +0000" channel="Insight TV.cgates">
+    <title>Graveyard Carz</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Bloomberg Television.cgates">
-    <title>The Circuit</title>
+<programme start="20270102210000 +0000" stop="20270102215400 +0000" channel="Insight TV.cgates">
+    <title>Graveyard Carz</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Bloomberg Television.cgates">
-    <title>Bloomberg Primer</title>
+<programme start="20270102215400 +0000" stop="20270102224900 +0000" channel="Insight TV.cgates">
+    <title>King of the Hammers: The Ultra4 Saga</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Bloomberg Television.cgates">
     <title>Bloomberg Primer</title>
@@ -6247,23 +6208,29 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Bloomberg Television.cgates">
     <title>The David Rubenstein Show</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="Luxe.TV HD.cgates">
-    <title>Luxe.ThisYear</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Bloomberg Television.cgates">
+    <title>Bloomberg Primer</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="Luxe.TV HD.cgates">
-    <title>Luxe.ThisYear</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="Bloomberg Television.cgates">
+    <title>Best of Bloomberg Women, Money &amp; Power Event</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="Luxe.TV HD.cgates">
-    <title>Luxe.ThisYear</title>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="Bloomberg Television.cgates">
+    <title>The David Rubenstein Show</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="Luxe.TV HD.cgates">
-    <title>Luxe.ThisYear</title>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="Bloomberg Television.cgates">
+    <title>Bloomberg Investigates</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Luxe.TV HD.cgates">
-    <title>Luxe.ThisYear</title>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Bloomberg Television.cgates">
+    <title>Post Credits</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Luxe.TV HD.cgates">
-    <title>Luxe.ThisYear</title>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Bloomberg Television.cgates">
+    <title>Post Credits</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="Bloomberg Television.cgates">
+    <title>The Circuit</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="Bloomberg Television.cgates">
+    <title>The Circuit</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Luxe.TV HD.cgates">
     <title>Luxe.ThisYear</title>
@@ -6322,44 +6289,23 @@
 <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="Luxe.TV HD.cgates">
     <title>Luxe.thisyear Best Of</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101165000 +0000" channel="Arirang TV.cgates">
-    <title>Drawing Diary</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Luxe.TV HD.cgates">
+    <title>Special Feature</title>
 </programme>
-<programme start="20270101165000 +0000" stop="20270101170000 +0000" channel="Arirang TV.cgates">
-    <title>Fishing in the Museum</title>
+<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="Luxe.TV HD.cgates">
+    <title>Luxe.thisyear Spotlight</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="Arirang TV.cgates">
-    <title>SmartBiz Accelerators</title>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="Luxe.TV HD.cgates">
+    <title>Luxe.thisyear Best Of</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="Arirang TV.cgates">
-    <title>I&#039;m Live</title>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Luxe.TV HD.cgates">
+    <title>Luxe.ThisYear</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="Arirang TV.cgates">
-    <title>Arirang Special</title>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Luxe.TV HD.cgates">
+    <title>Luxe.thisyear \&quot; Hip, Chic And Trendy \&quot;</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="Arirang TV.cgates">
-    <title>The Making of K-Pop</title>
-</programme>
-<programme start="20270101193000 +0000" stop="20270101195000 +0000" channel="Arirang TV.cgates">
-    <title>K-CULTURE MINUTES</title>
-</programme>
-<programme start="20270101195000 +0000" stop="20270101200000 +0000" channel="Arirang TV.cgates">
-    <title>Hello, K-Heritage</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101202000 +0000" channel="Arirang TV.cgates">
-    <title>Korea Travelogue</title>
-</programme>
-<programme start="20270101202000 +0000" stop="20270101203000 +0000" channel="Arirang TV.cgates">
-    <title>Exploring Korean Literature</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="Arirang TV.cgates">
-    <title>Arirang Special</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Arirang TV.cgates">
-    <title>K-POPCON</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="Arirang TV.cgates">
-    <title>Pocket Soundtrack</title>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="Luxe.TV HD.cgates">
+    <title>Luxe.thisyear Best Of</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="Arirang TV.cgates">
     <title>The Making of K-Pop</title>
@@ -6469,26 +6415,44 @@
 <programme start="20270102163000 +0000" stop="20270102165000 +0000" channel="Arirang TV.cgates">
     <title>The GRAND HERITAGE K-ASMR(20)</title>
 </programme>
-<programme start="20270101162000 +0000" stop="20270101170000 +0000" channel="Ukraine 24.cgates">
-    <title>Марафон 24 канала</title>
+<programme start="20270102165000 +0000" stop="20270102170000 +0000" channel="Arirang TV.cgates">
+    <title>Fishing in the Museum</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101172000 +0000" channel="Ukraine 24.cgates">
-    <title>Реалии. Все о войне</title>
+<programme start="20270102170000 +0000" stop="20270102171500 +0000" channel="Arirang TV.cgates">
+    <title>K-CULTURE MINUTES</title>
 </programme>
-<programme start="20270101172000 +0000" stop="20270101180000 +0000" channel="Ukraine 24.cgates">
-    <title>Марафон 24 канала</title>
+<programme start="20270102171500 +0000" stop="20270102173000 +0000" channel="Arirang TV.cgates">
+    <title>K-CULTURE MINUTES</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101182000 +0000" channel="Ukraine 24.cgates">
-    <title>Реалии. Все о войне</title>
+<programme start="20270102173000 +0000" stop="20270102174500 +0000" channel="Arirang TV.cgates">
+    <title>K-CULTURE MINUTES</title>
 </programme>
-<programme start="20270101182000 +0000" stop="20270101190000 +0000" channel="Ukraine 24.cgates">
-    <title>Марафон 24 канала</title>
+<programme start="20270102174500 +0000" stop="20270102180000 +0000" channel="Arirang TV.cgates">
+    <title>K-CULTURE MINUTES</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="Ukraine 24.cgates">
-    <title>Реалии. Все о войне</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="Arirang TV.cgates">
+    <title>Arirang Special</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Ukraine 24.cgates">
-    <title>Реалии. Все о войне</title>
+<programme start="20270102183000 +0000" stop="20270102193000 +0000" channel="Arirang TV.cgates">
+    <title>K-POPCON</title>
+</programme>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="Arirang TV.cgates">
+    <title>Pocket Soundtrack</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Arirang TV.cgates">
+    <title>PerformArts Reload</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="Arirang TV.cgates">
+    <title>I&#039;m Live</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="Arirang TV.cgates">
+    <title>The Making of K-Pop</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="Arirang TV.cgates">
+    <title>The Making of K-Pop</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102233000 +0000" channel="Arirang TV.cgates">
+    <title>Arirang Special</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270102000000 +0000" channel="Ukraine 24.cgates">
     <title>Ночной эфир</title>
@@ -6568,17 +6532,26 @@
 <programme start="20270102162000 +0000" stop="20270102170000 +0000" channel="Ukraine 24.cgates">
     <title>Марафон 24 канала</title>
 </programme>
-<programme start="20270101162500 +0000" stop="20270101175500 +0000" channel="RTV International.cgates">
-    <title>Встретимся вчера</title>
+<programme start="20270102170000 +0000" stop="20270102172000 +0000" channel="Ukraine 24.cgates">
+    <title>Реалии. Все о войне</title>
 </programme>
-<programme start="20270101175500 +0000" stop="20270101193000 +0000" channel="RTV International.cgates">
-    <title>Любовь зла</title>
+<programme start="20270102172000 +0000" stop="20270102180000 +0000" channel="Ukraine 24.cgates">
+    <title>Марафон 24 канала</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101212500 +0000" channel="RTV International.cgates">
-    <title>Мумий Тролль. С Новым годом, Крошка!</title>
+<programme start="20270102180000 +0000" stop="20270102182000 +0000" channel="Ukraine 24.cgates">
+    <title>Реалии. Все о войне</title>
 </programme>
-<programme start="20270101212500 +0000" stop="20270101223000 +0000" channel="RTV International.cgates">
-    <title>Голден Хитс</title>
+<programme start="20270102182000 +0000" stop="20270102190000 +0000" channel="Ukraine 24.cgates">
+    <title>Марафон 24 канала</title>
+</programme>
+<programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="Ukraine 24.cgates">
+    <title>Реалии. Все о войне</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Ukraine 24.cgates">
+    <title>Реалии. Все о войне</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="Ukraine 24.cgates">
+    <title>Ночной эфир</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101233000 +0000" channel="RTV International.cgates">
     <title>Голден Хитс</title>
@@ -6616,14 +6589,14 @@
 <programme start="20270102161500 +0000" stop="20270102181500 +0000" channel="RTV International.cgates">
     <title>Тайны дворцовых переворотов. Россия, век XVIII</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="Etaplius TV.cgates">
-    <title>Akmenės krašto naujienos</title>
+<programme start="20270102181500 +0000" stop="20270102205500 +0000" channel="RTV International.cgates">
+    <title>Тайны дворцовых переворотов. Россия, век XVIII</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101200000 +0000" channel="Etaplius TV.cgates">
-    <title>Ant Rubežiaus</title>
+<programme start="20270102205500 +0000" stop="20270102222500 +0000" channel="RTV International.cgates">
+    <title>Тайны дворцовых переворотов. Россия, век XVIII</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="Etaplius TV.cgates">
-    <title>O tai kaip?</title>
+<programme start="20270102222500 +0000" stop="20270102234500 +0000" channel="RTV International.cgates">
+    <title>Тайны дворцовых переворотов. Россия, век XVIII</title>
 </programme>
 <programme start="20270101203000 +0000" stop="20270102060000 +0000" channel="Etaplius TV.cgates">
     <title>Pertrauka</title>
@@ -6676,35 +6649,23 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Etaplius TV.cgates">
     <title>Perlai Šiaurės Lietuvoje</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101164000 +0000" channel="TV7.cgates">
-    <title>Stereotipų laužytojos</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="Etaplius TV.cgates">
+    <title>Lietuva. Asmeniškai</title>
 </programme>
-<programme start="20270101164000 +0000" stop="20270101170000 +0000" channel="TV7.cgates">
-    <title>Muzika</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="Etaplius TV.cgates">
+    <title>Savaitės aktualijos</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173500 +0000" channel="TV7.cgates">
-    <title>Apie tave</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="Etaplius TV.cgates">
+    <title>Ekspertai pataria</title>
 </programme>
-<programme start="20270101173500 +0000" stop="20270101174500 +0000" channel="TV7.cgates">
-    <title>Muzika</title>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="Etaplius TV.cgates">
+    <title>Proto mankšta</title>
 </programme>
-<programme start="20270101174500 +0000" stop="20270101175000 +0000" channel="TV7.cgates">
-    <title>Renkuosi knygą</title>
+<programme start="20270102190000 +0000" stop="20270102203000 +0000" channel="Etaplius TV.cgates">
+    <title>Rinkis muziką</title>
 </programme>
-<programme start="20270101175000 +0000" stop="20270101183000 +0000" channel="TV7.cgates">
-    <title>Muzika</title>
-</programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="TV7.cgates">
-    <title>Kelionė Biblijos puslapiais</title>
-</programme>
-<programme start="20270101190000 +0000" stop="20270101192000 +0000" channel="TV7.cgates">
-    <title>Žalia rodyklė</title>
-</programme>
-<programme start="20270101192000 +0000" stop="20270101200000 +0000" channel="TV7.cgates">
-    <title>Muzika</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101220000 +0000" channel="TV7.cgates">
-    <title>Laisvės radijas (Svoboda)</title>
+<programme start="20270102203000 +0000" stop="20270103060000 +0000" channel="Etaplius TV.cgates">
+    <title>Pertrauka</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270102030000 +0000" channel="TV7.cgates">
     <title>Laisvės radijas (Svoboda)</title>
@@ -6817,26 +6778,35 @@
 <programme start="20270102163500 +0000" stop="20270102170000 +0000" channel="TV7.cgates">
     <title>Muzika</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101164500 +0000" channel="JPTV.cgates">
-    <title>Mokysiu</title>
+<programme start="20270102170000 +0000" stop="20270102173500 +0000" channel="TV7.cgates">
+    <title>Apie tave</title>
 </programme>
-<programme start="20270101164500 +0000" stop="20270101170000 +0000" channel="JPTV.cgates">
-    <title>Pokalbis</title>
+<programme start="20270102173500 +0000" stop="20270102180000 +0000" channel="TV7.cgates">
+    <title>Muzika</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="JPTV.cgates">
-    <title>ELTA pulsas</title>
+<programme start="20270102180000 +0000" stop="20270102182500 +0000" channel="TV7.cgates">
+    <title>Mokslas suprantamai</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="JPTV.cgates">
-    <title>Žinios</title>
+<programme start="20270102182500 +0000" stop="20270102183000 +0000" channel="TV7.cgates">
+    <title>Muzika</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="JPTV.cgates">
-    <title>Regionų balsas</title>
+<programme start="20270102183000 +0000" stop="20270102185000 +0000" channel="TV7.cgates">
+    <title>Verslo užkulisiai</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="JPTV.cgates">
-    <title>Gera muzika</title>
+<programme start="20270102185000 +0000" stop="20270102190000 +0000" channel="TV7.cgates">
+    <title>Muzika</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101192000 +0000" channel="JPTV.cgates">
-    <title>Žinios</title>
+<programme start="20270102190000 +0000" stop="20270102194500 +0000" channel="TV7.cgates">
+    <title>Tylus nuovargis</title>
+</programme>
+<programme start="20270102194500 +0000" stop="20270102200000 +0000" channel="TV7.cgates">
+    <title>Muzika</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="TV7.cgates">
+    <title>Laisvės radijas (Svoboda)</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270103030000 +0000" channel="TV7.cgates">
+    <title>Lekiam į...</title>
 </programme>
 <programme start="20270101192000 +0000" stop="20270102033500 +0000" channel="JPTV.cgates">
     <title>Deep House premjera</title>
@@ -6919,14 +6889,20 @@
 <programme start="20270102160000 +0000" stop="20270102173000 +0000" channel="JPTV.cgates">
     <title>Kupiškėnų laida</title>
 </programme>
-<programme start="20270101152000 +0000" stop="20270101170000 +0000" channel="Viasat Kino Comedy.cgates">
-    <title>Pašėlę Tornberiai</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="JPTV.cgates">
+    <title>Žinios</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101190000 +0000" channel="Viasat Kino Comedy.cgates">
-    <title>Diagnozė: paauglystė</title>
+<programme start="20270102180000 +0000" stop="20270102183500 +0000" channel="JPTV.cgates">
+    <title>Regionų balsas</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101205500 +0000" channel="Viasat Kino Comedy.cgates">
-    <title>Amerikietiškas pyragas 3. Vestuvės</title>
+<programme start="20270102183500 +0000" stop="20270102190000 +0000" channel="JPTV.cgates">
+    <title>ELTA pulsas</title>
+</programme>
+<programme start="20270102190000 +0000" stop="20270102192000 +0000" channel="JPTV.cgates">
+    <title>Žinios</title>
+</programme>
+<programme start="20270102192000 +0000" stop="20270103034000 +0000" channel="JPTV.cgates">
+    <title>Gera muzika</title>
 </programme>
 <programme start="20270101205500 +0000" stop="20270101224000 +0000" channel="Viasat Kino Comedy.cgates">
     <title>Pats baisiausias filmas</title>
@@ -6958,17 +6934,14 @@
 <programme start="20270102145500 +0000" stop="20270102164500 +0000" channel="Viasat Kino Comedy.cgates">
     <title>Vaikinams tai patinka</title>
 </programme>
-<programme start="20270101161500 +0000" stop="20270101175000 +0000" channel="FilmBox ArtHouse.cgates">
-    <title>And Then There Were None</title>
+<programme start="20270102164500 +0000" stop="20270102190000 +0000" channel="Viasat Kino Comedy.cgates">
+    <title>Pušnys</title>
 </programme>
-<programme start="20270101175000 +0000" stop="20270101195000 +0000" channel="FilmBox ArtHouse.cgates">
-    <title>A Woman&#039;s Life</title>
+<programme start="20270102190000 +0000" stop="20270102213500 +0000" channel="Viasat Kino Comedy.cgates">
+    <title>Amsterdamas</title>
 </programme>
-<programme start="20270101195000 +0000" stop="20270101200000 +0000" channel="FilmBox ArtHouse.cgates">
-    <title>Blue.</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101213000 +0000" channel="FilmBox ArtHouse.cgates">
-    <title>Roaring Abyss</title>
+<programme start="20270102213500 +0000" stop="20270102231500 +0000" channel="Viasat Kino Comedy.cgates">
+    <title>Pats baisiausias filmas 2</title>
 </programme>
 <programme start="20270101213000 +0000" stop="20270101224000 +0000" channel="FilmBox ArtHouse.cgates">
     <title>The Little Shop of Horrors</title>
@@ -7015,17 +6988,17 @@
 <programme start="20270102160000 +0000" stop="20270102171500 +0000" channel="FilmBox ArtHouse.cgates">
     <title>One Body Too Many</title>
 </programme>
-<programme start="20270101163500 +0000" stop="20270101183500 +0000" channel="AMC.cgates">
-    <title>Dinotopia</title>
+<programme start="20270102171500 +0000" stop="20270102184500 +0000" channel="FilmBox ArtHouse.cgates">
+    <title>Outpost in Morocco</title>
 </programme>
-<programme start="20270101183500 +0000" stop="20270101200000 +0000" channel="AMC.cgates">
-    <title>Icon</title>
+<programme start="20270102184500 +0000" stop="20270102200000 +0000" channel="FilmBox ArtHouse.cgates">
+    <title>Bela Lugosi Meets a Brooklyn Gorilla</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101212000 +0000" channel="AMC.cgates">
-    <title>Icon</title>
+<programme start="20270102200000 +0000" stop="20270102215000 +0000" channel="FilmBox ArtHouse.cgates">
+    <title>Baba</title>
 </programme>
-<programme start="20270101212000 +0000" stop="20270101221500 +0000" channel="AMC.cgates">
-    <title>The Walking Dead: Daryl Dixon</title>
+<programme start="20270102215000 +0000" stop="20270102225000 +0000" channel="FilmBox ArtHouse.cgates">
+    <title>Sherlock Holmes: Terror by Night</title>
 </programme>
 <programme start="20270101221500 +0000" stop="20270101234500 +0000" channel="AMC.cgates">
     <title>Blackout</title>
@@ -7084,14 +7057,17 @@
 <programme start="20270102154500 +0000" stop="20270102170500 +0000" channel="AMC.cgates">
     <title>All I Want for Christmas</title>
 </programme>
-<programme start="20270101161500 +0000" stop="20270101180500 +0000" channel="Eurochannel.cgates">
-    <title>Undercurrent</title>
+<programme start="20270102170500 +0000" stop="20270102183500 +0000" channel="AMC.cgates">
+    <title>Dinotopia</title>
 </programme>
-<programme start="20270101180500 +0000" stop="20270101194000 +0000" channel="Eurochannel.cgates">
-    <title>Fraternity</title>
+<programme start="20270102183500 +0000" stop="20270102200000 +0000" channel="AMC.cgates">
+    <title>The Last Cowboy</title>
 </programme>
-<programme start="20270101194000 +0000" stop="20270101213500 +0000" channel="Eurochannel.cgates">
-    <title>Love in Paradise</title>
+<programme start="20270102200000 +0000" stop="20270102212000 +0000" channel="AMC.cgates">
+    <title>Frankenstein</title>
+</programme>
+<programme start="20270102212000 +0000" stop="20270102224500 +0000" channel="AMC.cgates">
+    <title>Frankenstein</title>
 </programme>
 <programme start="20270101213500 +0000" stop="20270101231000 +0000" channel="Eurochannel.cgates">
     <title>Firstborn</title>
@@ -7132,56 +7108,14 @@
 <programme start="20270102161000 +0000" stop="20270102174500 +0000" channel="Eurochannel.cgates">
     <title>Trafficked</title>
 </programme>
-<programme start="20270101163300 +0000" stop="20270101170000 +0000" channel="Playboy TV.cgates">
-    <title>One Day With</title>
+<programme start="20270102174500 +0000" stop="20270102192000 +0000" channel="Eurochannel.cgates">
+    <title>Medusa&#039;s Mystery</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101170600 +0000" channel="Playboy TV.cgates">
-    <title>Katherine Sofia Path To Paradise</title>
+<programme start="20270102192000 +0000" stop="20270102210500 +0000" channel="Eurochannel.cgates">
+    <title>Enterrados</title>
 </programme>
-<programme start="20270101170600 +0000" stop="20270101173200 +0000" channel="Playboy TV.cgates">
-    <title>Toyride</title>
-</programme>
-<programme start="20270101173200 +0000" stop="20270101173700 +0000" channel="Playboy TV.cgates">
-    <title>Playboy Plus</title>
-</programme>
-<programme start="20270101173700 +0000" stop="20270101180500 +0000" channel="Playboy TV.cgates">
-    <title>Vagabond Girls</title>
-</programme>
-<programme start="20270101180500 +0000" stop="20270101181200 +0000" channel="Playboy TV.cgates">
-    <title>Playboy Plus</title>
-</programme>
-<programme start="20270101181200 +0000" stop="20270101183800 +0000" channel="Playboy TV.cgates">
-    <title>Playboy Shootout</title>
-</programme>
-<programme start="20270101183800 +0000" stop="20270101190000 +0000" channel="Playboy TV.cgates">
-    <title>Naked Happy Girls</title>
-</programme>
-<programme start="20270101190000 +0000" stop="20270101190400 +0000" channel="Playboy TV.cgates">
-    <title>Playboy Plus</title>
-</programme>
-<programme start="20270101190400 +0000" stop="20270101193200 +0000" channel="Playboy TV.cgates">
-    <title>Adult Film School</title>
-</programme>
-<programme start="20270101193200 +0000" stop="20270101193700 +0000" channel="Playboy TV.cgates">
-    <title>Milena a Day in the Life</title>
-</programme>
-<programme start="20270101193700 +0000" stop="20270101200100 +0000" channel="Playboy TV.cgates">
-    <title>World Of Playboy</title>
-</programme>
-<programme start="20270101200100 +0000" stop="20270101201400 +0000" channel="Playboy TV.cgates">
-    <title>SeeSons</title>
-</programme>
-<programme start="20270101201400 +0000" stop="20270101210000 +0000" channel="Playboy TV.cgates">
-    <title>Swing</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101212800 +0000" channel="Playboy TV.cgates">
-    <title>Female Gaze</title>
-</programme>
-<programme start="20270101212800 +0000" stop="20270101213100 +0000" channel="Playboy TV.cgates">
-    <title>Normal Magazine</title>
-</programme>
-<programme start="20270101213100 +0000" stop="20270101220400 +0000" channel="Playboy TV.cgates">
-    <title>Workshop Vagabond Vacations</title>
+<programme start="20270102210500 +0000" stop="20270102224500 +0000" channel="Eurochannel.cgates">
+    <title>The Skin of Sorrow</title>
 </programme>
 <programme start="20270101220400 +0000" stop="20270101224700 +0000" channel="Playboy TV.cgates">
     <title>Xbiz 2025</title>
@@ -7372,17 +7306,80 @@
 <programme start="20270102163400 +0000" stop="20270102165900 +0000" channel="Playboy TV.cgates">
     <title>Playboy Muses</title>
 </programme>
-<programme start="20270101151000 +0000" stop="20270101170000 +0000" channel="4Y.cgates">
-    <title>Didysis paslaptingas cirkas</title>
+<programme start="20270102165900 +0000" stop="20270102170600 +0000" channel="Playboy TV.cgates">
+    <title>CARMEN NIKOLE JUMP START</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101190000 +0000" channel="4Y.cgates">
-    <title>Slėpkit pamerges</title>
+<programme start="20270102170600 +0000" stop="20270102172900 +0000" channel="Playboy TV.cgates">
+    <title>Silk and Satin</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101205000 +0000" channel="4Y.cgates">
-    <title>Vieną gražią dieną</title>
+<programme start="20270102172900 +0000" stop="20270102173300 +0000" channel="Playboy TV.cgates">
+    <title>Chloe Rose Breezy Paradise</title>
 </programme>
-<programme start="20270101205000 +0000" stop="20270101223500 +0000" channel="4Y.cgates">
-    <title>Naktinis pasimatymas</title>
+<programme start="20270102173300 +0000" stop="20270102180000 +0000" channel="Playboy TV.cgates">
+    <title>Playboy Au Naturel</title>
+</programme>
+<programme start="20270102180000 +0000" stop="20270102180600 +0000" channel="Playboy TV.cgates">
+    <title>Diana Lark Pure Innocence</title>
+</programme>
+<programme start="20270102180600 +0000" stop="20270102183300 +0000" channel="Playboy TV.cgates">
+    <title>One Day With</title>
+</programme>
+<programme start="20270102183300 +0000" stop="20270102184000 +0000" channel="Playboy TV.cgates">
+    <title>Playboy Plus</title>
+</programme>
+<programme start="20270102184000 +0000" stop="20270102185100 +0000" channel="Playboy TV.cgates">
+    <title>Pink Kiss</title>
+</programme>
+<programme start="20270102185100 +0000" stop="20270102191500 +0000" channel="Playboy TV.cgates">
+    <title>Femme Fit</title>
+</programme>
+<programme start="20270102191500 +0000" stop="20270102192200 +0000" channel="Playboy TV.cgates">
+    <title>Playboy Plus</title>
+</programme>
+<programme start="20270102192200 +0000" stop="20270102194500 +0000" channel="Playboy TV.cgates">
+    <title>Unfiltered</title>
+</programme>
+<programme start="20270102194500 +0000" stop="20270102195300 +0000" channel="Playboy TV.cgates">
+    <title>Playboy Plus</title>
+</programme>
+<programme start="20270102195300 +0000" stop="20270102200500 +0000" channel="Playboy TV.cgates">
+    <title>Identity</title>
+</programme>
+<programme start="20270102200500 +0000" stop="20270102202600 +0000" channel="Playboy TV.cgates">
+    <title>Playboy Girlfriends</title>
+</programme>
+<programme start="20270102202600 +0000" stop="20270102203100 +0000" channel="Playboy TV.cgates">
+    <title>Playboy Plus</title>
+</programme>
+<programme start="20270102203100 +0000" stop="20270102204100 +0000" channel="Playboy TV.cgates">
+    <title>World&#039;s Sexiest Girls Band</title>
+</programme>
+<programme start="20270102204100 +0000" stop="20270102210000 +0000" channel="Playboy TV.cgates">
+    <title>Undercover</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102212500 +0000" channel="Playboy TV.cgates">
+    <title>Vagabond Girls</title>
+</programme>
+<programme start="20270102212500 +0000" stop="20270102212900 +0000" channel="Playboy TV.cgates">
+    <title>Arthur Justine Nikolaiev</title>
+</programme>
+<programme start="20270102212900 +0000" stop="20270102213300 +0000" channel="Playboy TV.cgates">
+    <title>Erotic Clip by Tatyana Garnysheva 2</title>
+</programme>
+<programme start="20270102213300 +0000" stop="20270102214300 +0000" channel="Playboy TV.cgates">
+    <title>Eurythmy</title>
+</programme>
+<programme start="20270102214300 +0000" stop="20270102214700 +0000" channel="Playboy TV.cgates">
+    <title>Laurent Hini Sergeant Ice</title>
+</programme>
+<programme start="20270102214700 +0000" stop="20270102220400 +0000" channel="Playboy TV.cgates">
+    <title>Shooting in Abidjan</title>
+</programme>
+<programme start="20270102220400 +0000" stop="20270102221600 +0000" channel="Playboy TV.cgates">
+    <title>From Behind</title>
+</programme>
+<programme start="20270102221600 +0000" stop="20270102231400 +0000" channel="Playboy TV.cgates">
+    <title>The Heart of the Dominatrix - Inanna Justice</title>
 </programme>
 <programme start="20270101223500 +0000" stop="20270101235000 +0000" channel="4Y.cgates">
     <title>Didieji Ambersonai</title>
@@ -7414,14 +7411,14 @@
 <programme start="20270102151500 +0000" stop="20270102170000 +0000" channel="4Y.cgates">
     <title>Briusterio milijonai</title>
 </programme>
-<programme start="20270101150000 +0000" stop="20270101173000 +0000" channel="Setanta Sports 1.cgates">
-    <title>Football: Serie A. Inter - Torino</title>
+<programme start="20270102170000 +0000" stop="20270102190000 +0000" channel="4Y.cgates">
+    <title>Kvailiai herojai</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101193000 +0000" channel="Setanta Sports 1.cgates">
-    <title>English Football League Championship. Burnley - Sheffield United</title>
+<programme start="20270102190000 +0000" stop="20270102210500 +0000" channel="4Y.cgates">
+    <title>Aukso dulkes</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101210000 +0000" channel="Setanta Sports 1.cgates">
-    <title>Football: LaLiga. Malaga - Barcelona</title>
+<programme start="20270102210500 +0000" stop="20270102230000 +0000" channel="4Y.cgates">
+    <title>Mergaitė ir vilkai</title>
 </programme>
 <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="Setanta Sports 1.cgates">
     <title>Football: French Ligue 1. PSG - Paris FC</title>
@@ -7456,23 +7453,14 @@
 <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="Setanta Sports 1.cgates">
     <title>Football: French Ligue 1. Classic</title>
 </programme>
-<programme start="20270101161000 +0000" stop="20270101170000 +0000" channel="Epic Drama HD.cgates">
-    <title>Žmogžudystė mažame miestelyje</title>
+<programme start="20270102170000 +0000" stop="20270102190000 +0000" channel="Setanta Sports 1.cgates">
+    <title>Football: Serie A. Roma - Frosinone</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="Epic Drama HD.cgates">
-    <title>Žmogžudystė mažame miestelyje</title>
+<programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="Setanta Sports 1.cgates">
+    <title>Football: LaLiga. Classic</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="Epic Drama HD.cgates">
-    <title>Žmogžudystė mažame miestelyje</title>
-</programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="Epic Drama HD.cgates">
-    <title>Skarlet ir Kunigaikštis</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Epic Drama HD.cgates">
-    <title>Titanikas</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Epic Drama HD.cgates">
-    <title>Marlou žmogžudysčių klubas</title>
+<programme start="20270102210000 +0000" stop="20270102230000 +0000" channel="Setanta Sports 1.cgates">
+    <title>Football: LaLiga. Espanyol - Barcelona</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101231500 +0000" channel="Epic Drama HD.cgates">
     <title>Ispanijos princesė</title>
@@ -7522,17 +7510,23 @@
 <programme start="20270102153500 +0000" stop="20270102164000 +0000" channel="Epic Drama HD.cgates">
     <title>Džeinė Eir</title>
 </programme>
-<programme start="20270101151500 +0000" stop="20270101171000 +0000" channel="FilmBox.cgates">
-    <title>Cookies Fortune</title>
+<programme start="20270102164000 +0000" stop="20270102175000 +0000" channel="Epic Drama HD.cgates">
+    <title>Džeinė Eir</title>
 </programme>
-<programme start="20270101171000 +0000" stop="20270101190000 +0000" channel="FilmBox.cgates">
-    <title>Rat Race</title>
+<programme start="20270102175000 +0000" stop="20270102190000 +0000" channel="Epic Drama HD.cgates">
+    <title>Džeinė Eir</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101205000 +0000" channel="FilmBox.cgates">
-    <title>I Love Your Work</title>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="Epic Drama HD.cgates">
+    <title>Skarlet ir Kunigaikštis</title>
 </programme>
-<programme start="20270101205000 +0000" stop="20270101222500 +0000" channel="FilmBox.cgates">
-    <title>The Humanity Bureau</title>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Epic Drama HD.cgates">
+    <title>Titanikas</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Epic Drama HD.cgates">
+    <title>Marlou žmogžudysčių klubas</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102231500 +0000" channel="Epic Drama HD.cgates">
+    <title>Ispanijos princesė</title>
 </programme>
 <programme start="20270101222500 +0000" stop="20270102000000 +0000" channel="FilmBox.cgates">
     <title>Cell</title>
@@ -7573,20 +7567,17 @@
 <programme start="20270102154000 +0000" stop="20270102172500 +0000" channel="FilmBox.cgates">
     <title>Unexpected</title>
 </programme>
-<programme start="20270101153800 +0000" stop="20270101163900 +0000" channel="iConcerts HD.cgates">
-    <title>Jamie Cullum at Jazz à Vienne</title>
+<programme start="20270102172500 +0000" stop="20270102190000 +0000" channel="FilmBox.cgates">
+    <title>Answer Me</title>
 </programme>
-<programme start="20270101163900 +0000" stop="20270101172400 +0000" channel="iConcerts HD.cgates">
-    <title>Charli XCX - Reading &amp; Leeds Festival</title>
+<programme start="20270102190000 +0000" stop="20270102205000 +0000" channel="FilmBox.cgates">
+    <title>Remembrance</title>
 </programme>
-<programme start="20270101172400 +0000" stop="20270101193900 +0000" channel="iConcerts HD.cgates">
-    <title>George Michael - Live in London</title>
+<programme start="20270102205000 +0000" stop="20270102223000 +0000" channel="FilmBox.cgates">
+    <title>Falcon Rising</title>
 </programme>
-<programme start="20270101193900 +0000" stop="20270101201900 +0000" channel="iConcerts HD.cgates">
-    <title>Pet Shop Boys - Live at Roskilde</title>
-</programme>
-<programme start="20270101201900 +0000" stop="20270101212100 +0000" channel="iConcerts HD.cgates">
-    <title>Strat Pack - 50 Years of the Fender Stratocaster</title>
+<programme start="20270102223000 +0000" stop="20270103001500 +0000" channel="FilmBox.cgates">
+    <title>The Flock</title>
 </programme>
 <programme start="20270101212100 +0000" stop="20270101230000 +0000" channel="iConcerts HD.cgates">
     <title>Lenny Kravitz - Live at the iTunes Festival</title>
@@ -7642,23 +7633,17 @@
 <programme start="20270102160600 +0000" stop="20270102170300 +0000" channel="iConcerts HD.cgates">
     <title>Santana - Plays The Blues: Live at Montreux</title>
 </programme>
-<programme start="20270101161000 +0000" stop="20270101170500 +0000" channel="Viasat Explore HD.cgates">
-    <title>Jukono auksas</title>
+<programme start="20270102170300 +0000" stop="20270102184900 +0000" channel="iConcerts HD.cgates">
+    <title>Jack White - Live at iTunes Festival</title>
 </programme>
-<programme start="20270101170500 +0000" stop="20270101180000 +0000" channel="Viasat Explore HD.cgates">
-    <title>Australijos aukso ieškotojai</title>
+<programme start="20270102184900 +0000" stop="20270102190400 +0000" channel="iConcerts HD.cgates">
+    <title>Various Artists - iConcerts Hits</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="Viasat Explore HD.cgates">
-    <title>Australijos aukso ieškotojai</title>
+<programme start="20270102190400 +0000" stop="20270102212500 +0000" channel="iConcerts HD.cgates">
+    <title>Guns N&#039; Roses - Live From the O2 Arena London</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="Viasat Explore HD.cgates">
-    <title>Aukso karštinė Australijoje</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Viasat Explore HD.cgates">
-    <title>Australijos aukso ieškotojai</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Viasat Explore HD.cgates">
-    <title>Lėktuvų avarijų tyrimai</title>
+<programme start="20270102212500 +0000" stop="20270102230000 +0000" channel="iConcerts HD.cgates">
+    <title>Queens of the Stone Age - Zénith Paris 2013</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Viasat Explore HD.cgates">
     <title>Aukso medžioklė dykynėje</title>
@@ -7720,20 +7705,23 @@
 <programme start="20270102161500 +0000" stop="20270102171000 +0000" channel="Viasat Explore HD.cgates">
     <title>Jukono auksas</title>
 </programme>
-<programme start="20270101163500 +0000" stop="20270101174000 +0000" channel="Viasat History HD.cgates">
-    <title>Senovės Apokalipsė</title>
+<programme start="20270102171000 +0000" stop="20270102181000 +0000" channel="Viasat Explore HD.cgates">
+    <title>Jukono auksas</title>
 </programme>
-<programme start="20270101174000 +0000" stop="20270101185000 +0000" channel="Viasat History HD.cgates">
-    <title>Senovės Apokalipsė</title>
+<programme start="20270102181000 +0000" stop="20270102190000 +0000" channel="Viasat Explore HD.cgates">
+    <title>Jukono auksas</title>
 </programme>
-<programme start="20270101185000 +0000" stop="20270101200000 +0000" channel="Viasat History HD.cgates">
-    <title>Dingęs kalnietis</title>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="Viasat Explore HD.cgates">
+    <title>Jukono auksas</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101205500 +0000" channel="Viasat History HD.cgates">
-    <title>Niurnbergas: šimtmečio teismas</title>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Viasat Explore HD.cgates">
+    <title>Aukso karštinė Australijoje</title>
 </programme>
-<programme start="20270101205500 +0000" stop="20270101215500 +0000" channel="Viasat History HD.cgates">
-    <title>Niurnbergas: šimtmečio teismas</title>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Viasat Explore HD.cgates">
+    <title>Paslėptos sienos: Arabija</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102225500 +0000" channel="Viasat Explore HD.cgates">
+    <title>Rytų uosto didvyriai</title>
 </programme>
 <programme start="20270101215500 +0000" stop="20270101230000 +0000" channel="Viasat History HD.cgates">
     <title>1945 m.: dienos, pakeitusios pasaulį</title>
@@ -7786,23 +7774,23 @@
 <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="Viasat History HD.cgates">
     <title>1945 m.: dienos, pakeitusios pasaulį</title>
 </programme>
-<programme start="20270101154500 +0000" stop="20270101165000 +0000" channel="Viasat Nature HD.cgates">
-    <title>Didysis Lūžių slėnis - laukinė Afrikos širdis</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Viasat History HD.cgates">
+    <title>Hitleris: 18 mėnesių iki karo</title>
 </programme>
-<programme start="20270101165000 +0000" stop="20270101175000 +0000" channel="Viasat Nature HD.cgates">
-    <title>Didysis Lūžių slėnis - laukinė Afrikos širdis</title>
+<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="Viasat History HD.cgates">
+    <title>Hitleris: 18 mėnesių iki karo</title>
 </programme>
-<programme start="20270101175000 +0000" stop="20270101190000 +0000" channel="Viasat Nature HD.cgates">
-    <title>Iltis. Dramblių brolija</title>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="Viasat History HD.cgates">
+    <title>Hitleris: 18 mėnesių iki karo</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200500 +0000" channel="Viasat Nature HD.cgates">
-    <title>Neaprėpiama Afrika</title>
+<programme start="20270102200000 +0000" stop="20270102210500 +0000" channel="Viasat History HD.cgates">
+    <title>Fašistai ir masonai</title>
 </programme>
-<programme start="20270101200500 +0000" stop="20270101210500 +0000" channel="Viasat Nature HD.cgates">
-    <title>Radioaktyvūs vilkai: Černobylio uždraustoji dykynė</title>
+<programme start="20270102210500 +0000" stop="20270102221500 +0000" channel="Viasat History HD.cgates">
+    <title>Fašistai ir masonai</title>
 </programme>
-<programme start="20270101210500 +0000" stop="20270101222000 +0000" channel="Viasat Nature HD.cgates">
-    <title>Hamzos Afrikos plėšrieji paukščiai</title>
+<programme start="20270102221500 +0000" stop="20270102232000 +0000" channel="Viasat History HD.cgates">
+    <title>Hitleris ir Stalinas</title>
 </programme>
 <programme start="20270101222000 +0000" stop="20270101233000 +0000" channel="Viasat Nature HD.cgates">
     <title>Lenkijos laukiniai rytai</title>
@@ -7855,20 +7843,23 @@
 <programme start="20270102153000 +0000" stop="20270102164000 +0000" channel="Viasat Nature HD.cgates">
     <title>Škotija: naujoji laukinė gamta</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101172000 +0000" channel="Dizi.cgates">
-    <title>Relationship Status: It&#039;s Complicated</title>
+<programme start="20270102164000 +0000" stop="20270102175000 +0000" channel="Viasat Nature HD.cgates">
+    <title>Škotija: naujoji laukinė gamta</title>
 </programme>
-<programme start="20270101172000 +0000" stop="20270101180500 +0000" channel="Dizi.cgates">
-    <title>Relationship Status: It&#039;s Complicated</title>
+<programme start="20270102175000 +0000" stop="20270102190000 +0000" channel="Viasat Nature HD.cgates">
+    <title>Škotija: naujoji laukinė gamta</title>
 </programme>
-<programme start="20270101180500 +0000" stop="20270101185500 +0000" channel="Dizi.cgates">
-    <title>That&#039;s My Life</title>
+<programme start="20270102190000 +0000" stop="20270102195500 +0000" channel="Viasat Nature HD.cgates">
+    <title>Ledynmetis: užšalęs pasaulis</title>
 </programme>
-<programme start="20270101185500 +0000" stop="20270101203000 +0000" channel="Dizi.cgates">
-    <title>Lost in Florence</title>
+<programme start="20270102195500 +0000" stop="20270102205500 +0000" channel="Viasat Nature HD.cgates">
+    <title>Ledynmetis: užšalęs pasaulis</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101220000 +0000" channel="Dizi.cgates">
-    <title>My Dad&#039;s Christmas Date</title>
+<programme start="20270102205500 +0000" stop="20270102215500 +0000" channel="Viasat Nature HD.cgates">
+    <title>Ledynmetis: užšalęs pasaulis</title>
+</programme>
+<programme start="20270102215500 +0000" stop="20270102230000 +0000" channel="Viasat Nature HD.cgates">
+    <title>Plėšrūno mąstysena</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101233000 +0000" channel="Dizi.cgates">
     <title>Nothing Too Good for a Cowboy</title>
@@ -7936,41 +7927,20 @@
 <programme start="20270102163500 +0000" stop="20270102172000 +0000" channel="Dizi.cgates">
     <title>Relationship Status: It&#039;s Complicated</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="Travelxp.cgates">
-    <title>Route 66</title>
+<programme start="20270102172000 +0000" stop="20270102181000 +0000" channel="Dizi.cgates">
+    <title>Relationship Status: It&#039;s Complicated</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="Travelxp.cgates">
-    <title>Xplore Israel</title>
+<programme start="20270102181000 +0000" stop="20270102190000 +0000" channel="Dizi.cgates">
+    <title>Relationship Status: It&#039;s Complicated</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="Travelxp.cgates">
-    <title>Quest</title>
+<programme start="20270102190000 +0000" stop="20270102203500 +0000" channel="Dizi.cgates">
+    <title>I Could Never Be Your Woman</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="Travelxp.cgates">
-    <title>See My Home California</title>
+<programme start="20270102203500 +0000" stop="20270102221000 +0000" channel="Dizi.cgates">
+    <title>Lost in Florence</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="Travelxp.cgates">
-    <title>Xplore Israel</title>
-</programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="Travelxp.cgates">
-    <title>72 Hours Unplugged</title>
-</programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="Travelxp.cgates">
-    <title>50 States Alabama</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="Travelxp.cgates">
-    <title>Kissed by the Sea</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="Travelxp.cgates">
-    <title>Route 66</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="Travelxp.cgates">
-    <title>See My Home California</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="Travelxp.cgates">
-    <title>Xplore Israel</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="Travelxp.cgates">
-    <title>72 Hours Unplugged</title>
+<programme start="20270102221000 +0000" stop="20270102234000 +0000" channel="Dizi.cgates">
+    <title>My Dad&#039;s Christmas Date</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="Travelxp.cgates">
     <title>50 States Alabama</title>
@@ -8083,26 +8053,41 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Travelxp.cgates">
     <title>72 Hours Unplugged</title>
 </programme>
-<programme start="20270101161100 +0000" stop="20270101170000 +0000" channel="Nat Geo Wild.cgates">
-    <title>The Incredible Dr. Pol</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="Travelxp.cgates">
+    <title>50 States Alabama</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101174800 +0000" channel="Nat Geo Wild.cgates">
-    <title>Land of the Iberian Lynx</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="Travelxp.cgates">
+    <title>Kissed by the Sea</title>
 </programme>
-<programme start="20270101174800 +0000" stop="20270101183700 +0000" channel="Nat Geo Wild.cgates">
-    <title>Land of the Iberian Lynx</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="Travelxp.cgates">
+    <title>See My Home California</title>
 </programme>
-<programme start="20270101183700 +0000" stop="20270101192600 +0000" channel="Nat Geo Wild.cgates">
-    <title>Baby Animals Down Under</title>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="Travelxp.cgates">
+    <title>Unwind</title>
 </programme>
-<programme start="20270101192600 +0000" stop="20270101201500 +0000" channel="Nat Geo Wild.cgates">
-    <title>Land of the Iberian Lynx</title>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="Travelxp.cgates">
+    <title>72 Hours Unplugged</title>
 </programme>
-<programme start="20270101201500 +0000" stop="20270101210300 +0000" channel="Nat Geo Wild.cgates">
-    <title>The Incredible Dr. Pol</title>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="Travelxp.cgates">
+    <title>50 States Alabama</title>
 </programme>
-<programme start="20270101210300 +0000" stop="20270101215200 +0000" channel="Nat Geo Wild.cgates">
-    <title>The Incredible Dr. Pol</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="Travelxp.cgates">
+    <title>Kissed by the Sea</title>
+</programme>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="Travelxp.cgates">
+    <title>Route 66</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="Travelxp.cgates">
+    <title>See My Home California</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="Travelxp.cgates">
+    <title>Unwind</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="Travelxp.cgates">
+    <title>72 Hours Unplugged</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="Travelxp.cgates">
+    <title>50 States Alabama</title>
 </programme>
 <programme start="20270101215200 +0000" stop="20270101224100 +0000" channel="Nat Geo Wild.cgates">
     <title>Baby Animals Down Under</title>
@@ -8179,38 +8164,26 @@
 <programme start="20270102161100 +0000" stop="20270102170000 +0000" channel="Nat Geo Wild.cgates">
     <title>Lake Tanganyika: Africa&#039;s Blue Heart</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="Fast &amp; Fun Box HD.cgates">
-    <title>Audi Winter Games</title>
+<programme start="20270102170000 +0000" stop="20270102174800 +0000" channel="Nat Geo Wild.cgates">
+    <title>Untamed Philippines</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="Fast &amp; Fun Box HD.cgates">
-    <title>Cape Epic</title>
+<programme start="20270102174800 +0000" stop="20270102183700 +0000" channel="Nat Geo Wild.cgates">
+    <title>Untamed Philippines</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="Fast &amp; Fun Box HD.cgates">
-    <title>Kite Masters</title>
+<programme start="20270102183700 +0000" stop="20270102192600 +0000" channel="Nat Geo Wild.cgates">
+    <title>Indochina&#039;s Wild Heart</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="Fast &amp; Fun Box HD.cgates">
-    <title>Inside Sailing</title>
+<programme start="20270102192600 +0000" stop="20270102201500 +0000" channel="Nat Geo Wild.cgates">
+    <title>Untamed Philippines</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="Fast &amp; Fun Box HD.cgates">
-    <title>Sailing to Tokyo</title>
+<programme start="20270102201500 +0000" stop="20270102210300 +0000" channel="Nat Geo Wild.cgates">
+    <title>The Incredible Dr. Pol</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="Fast &amp; Fun Box HD.cgates">
-    <title>Kite Masters</title>
+<programme start="20270102210300 +0000" stop="20270102215200 +0000" channel="Nat Geo Wild.cgates">
+    <title>The Incredible Dr. Pol</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="Fast &amp; Fun Box HD.cgates">
-    <title>Speed Catamarans GC32</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="Fast &amp; Fun Box HD.cgates">
-    <title>Speed Catamarans GC32</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="Fast &amp; Fun Box HD.cgates">
-    <title>Gearing Up</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="Fast &amp; Fun Box HD.cgates">
-    <title>Gearing Up</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="Fast &amp; Fun Box HD.cgates">
-    <title>The Outdoor Sports Show</title>
+<programme start="20270102215200 +0000" stop="20270102224100 +0000" channel="Nat Geo Wild.cgates">
+    <title>The Incredible Dr. Pol</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101224500 +0000" channel="Fast &amp; Fun Box HD.cgates">
     <title>Sports Max</title>
@@ -8320,26 +8293,38 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="Fast &amp; Fun Box HD.cgates">
     <title>Audi Winter Games</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="Fight Sports HD.cgates">
-    <title>Fight Quest</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="Fast &amp; Fun Box HD.cgates">
+    <title>Cape Epic</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101190000 +0000" channel="Fight Sports HD.cgates">
-    <title>Mega Fights. Amir Khan - Paul Malignaggi</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="Fast &amp; Fun Box HD.cgates">
+    <title>Kite Masters</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="Fight Sports HD.cgates">
-    <title>Fight Quest</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="Fast &amp; Fun Box HD.cgates">
+    <title>Inside Sailing</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="Fight Sports HD.cgates">
-    <title>Knockouts!. Carlos Baldomir - Vernon Forrest</title>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="Fast &amp; Fun Box HD.cgates">
+    <title>Sailing to Tokyo</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="Fight Sports HD.cgates">
-    <title>FS Grand Sumo. Tokyo, Japan: Show 1</title>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="Fast &amp; Fun Box HD.cgates">
+    <title>Kite Masters</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="Fight Sports HD.cgates">
-    <title>BWF Martial Arts. Women&#039;s Weapons Championship</title>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="Fast &amp; Fun Box HD.cgates">
+    <title>Speed Catamarans Gc32 2021</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="Fight Sports HD.cgates">
-    <title>Judo for the World. Abu Dhabi Grand Slam</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="Fast &amp; Fun Box HD.cgates">
+    <title>Speed Catamarans Gc32 2021</title>
+</programme>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="Fast &amp; Fun Box HD.cgates">
+    <title>Gearing Up</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="Fast &amp; Fun Box HD.cgates">
+    <title>Gearing Up</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="Fast &amp; Fun Box HD.cgates">
+    <title>The Outdoor Sports Show</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102224500 +0000" channel="Fast &amp; Fun Box HD.cgates">
+    <title>Sports Max</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Fight Sports HD.cgates">
     <title>FS MMA. Cezariusz Kesik - Damian Janikowski</title>
@@ -8407,20 +8392,26 @@
 <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="Fight Sports HD.cgates">
     <title>WCCB. Dan Azeez - Shakan Pitters</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="Extreme Sports.cgates">
-    <title>EFC Bout Highlights - Fight Night</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Fight Sports HD.cgates">
+    <title>Mega Fights In 60. Edison Miranda - Willie Gibbs</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="Extreme Sports.cgates">
-    <title>DOA Classics</title>
+<programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="Fight Sports HD.cgates">
+    <title>Boxing. K-1 World MAX 2026 -70kg Finals</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101203000 +0000" channel="Extreme Sports.cgates">
-    <title>North Wrestling</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="Fight Sports HD.cgates">
+    <title>Knockouts!. James Kirkland - Eromosele Albert</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="Extreme Sports.cgates">
-    <title>EFC Bout Highlights - Fight Night</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="Fight Sports HD.cgates">
+    <title>FS Grand Sumo. Tokyo, Japan: Show 2</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="Extreme Sports.cgates">
-    <title>EFC Bout Highlights - Fight Night</title>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="Fight Sports HD.cgates">
+    <title>Wide World of Fights</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="Fight Sports HD.cgates">
+    <title>MMA:30</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="Fight Sports HD.cgates">
+    <title>FS MMA. Chris Wilson - Ray Steinbeiss</title>
 </programme>
 <programme start="20270101213000 +0000" stop="20270101231500 +0000" channel="Extreme Sports.cgates">
     <title>VALOR Wrestling</title>
@@ -8479,125 +8470,14 @@
 <programme start="20270102160000 +0000" stop="20270102171500 +0000" channel="Extreme Sports.cgates">
     <title>Between Fjords</title>
 </programme>
-<programme start="20270101162300 +0000" stop="20270101164600 +0000" channel="Nick Jr..cgates">
-    <title>Rubble &amp; Crew</title>
+<programme start="20270102171500 +0000" stop="20270102180000 +0000" channel="Extreme Sports.cgates">
+    <title>Wave of Change</title>
 </programme>
-<programme start="20270101164600 +0000" stop="20270101170900 +0000" channel="Nick Jr..cgates">
-    <title>Rubble &amp; Crew</title>
+<programme start="20270102180000 +0000" stop="20270102220000 +0000" channel="Extreme Sports.cgates">
+    <title>New Japan Pro-Wrestling</title>
 </programme>
-<programme start="20270101170900 +0000" stop="20270101173100 +0000" channel="Nick Jr..cgates">
-    <title>Rubble &amp; Crew</title>
-</programme>
-<programme start="20270101173100 +0000" stop="20270101175400 +0000" channel="Nick Jr..cgates">
-    <title>PAW Patrol</title>
-</programme>
-<programme start="20270101175400 +0000" stop="20270101181600 +0000" channel="Nick Jr..cgates">
-    <title>PAW Patrol</title>
-</programme>
-<programme start="20270101181600 +0000" stop="20270101182800 +0000" channel="Nick Jr..cgates">
-    <title>PAW Patrol</title>
-</programme>
-<programme start="20270101182800 +0000" stop="20270101183200 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101183200 +0000" stop="20270101183700 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101183700 +0000" stop="20270101184100 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101184100 +0000" stop="20270101184700 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101184700 +0000" stop="20270101185200 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101185200 +0000" stop="20270101185700 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101185700 +0000" stop="20270101190100 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101190100 +0000" stop="20270101190700 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101190700 +0000" stop="20270101191200 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101191200 +0000" stop="20270101191600 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101191600 +0000" stop="20270101192100 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101192100 +0000" stop="20270101192700 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101192700 +0000" stop="20270101193200 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101193200 +0000" stop="20270101193600 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101193600 +0000" stop="20270101194100 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101194100 +0000" stop="20270101194600 +0000" channel="Nick Jr..cgates">
-    <title>Peppa Pig</title>
-</programme>
-<programme start="20270101194600 +0000" stop="20270101195300 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101195300 +0000" stop="20270101200000 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101200800 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101200800 +0000" stop="20270101201500 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101201500 +0000" stop="20270101202200 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101202200 +0000" stop="20270101202900 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101202900 +0000" stop="20270101203700 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101203700 +0000" stop="20270101204400 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101204400 +0000" stop="20270101205000 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101205000 +0000" stop="20270101205700 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101205700 +0000" stop="20270101210500 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101210500 +0000" stop="20270101211200 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101211200 +0000" stop="20270101211900 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101211900 +0000" stop="20270101212600 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101212600 +0000" stop="20270101213400 +0000" channel="Nick Jr..cgates">
-    <title>Sharkdog</title>
-</programme>
-<programme start="20270101213400 +0000" stop="20270101214500 +0000" channel="Nick Jr..cgates">
-    <title>Barbapapa - One Big Happy Family!</title>
-</programme>
-<programme start="20270101214500 +0000" stop="20270101220700 +0000" channel="Nick Jr..cgates">
-    <title>Barbapapa - One Big Happy Family!</title>
-</programme>
-<programme start="20270101220700 +0000" stop="20270101223000 +0000" channel="Nick Jr..cgates">
-    <title>Barbapapa - One Big Happy Family!</title>
+<programme start="20270102220000 +0000" stop="20270102233000 +0000" channel="Extreme Sports.cgates">
+    <title>Fight Story</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101225300 +0000" channel="Nick Jr..cgates">
     <title>Barbapapa - One Big Happy Family!</title>
@@ -8776,59 +8656,68 @@
 <programme start="20270102163000 +0000" stop="20270102165200 +0000" channel="Nick Jr..cgates">
     <title>Barbapapa - One Big Happy Family!</title>
 </programme>
-<programme start="20270101162500 +0000" stop="20270101164500 +0000" channel="Nick Toons.cgates">
-    <title>Sonic Prime</title>
+<programme start="20270102165200 +0000" stop="20270102170400 +0000" channel="Nick Jr..cgates">
+    <title>Barbapapa - One Big Happy Family!</title>
 </programme>
-<programme start="20270101164500 +0000" stop="20270101170500 +0000" channel="Nick Toons.cgates">
-    <title>Sonic Prime</title>
+<programme start="20270102170400 +0000" stop="20270102172600 +0000" channel="Nick Jr..cgates">
+    <title>PAW Patrol</title>
 </programme>
-<programme start="20270101170500 +0000" stop="20270101172000 +0000" channel="Nick Toons.cgates">
-    <title>Kempiniukas Plačiakelnis</title>
+<programme start="20270102172600 +0000" stop="20270102173700 +0000" channel="Nick Jr..cgates">
+    <title>PAW Patrol</title>
 </programme>
-<programme start="20270101172000 +0000" stop="20270101174000 +0000" channel="Nick Toons.cgates">
-    <title>Kempiniukas Plačiakelnis</title>
+<programme start="20270102173700 +0000" stop="20270102175800 +0000" channel="Nick Jr..cgates">
+    <title>Rubble &amp; Crew</title>
 </programme>
-<programme start="20270101174000 +0000" stop="20270101175500 +0000" channel="Nick Toons.cgates">
-    <title>SpongeBob SquarePants</title>
+<programme start="20270102175800 +0000" stop="20270102181100 +0000" channel="Nick Jr..cgates">
+    <title>Rubble &amp; Crew</title>
 </programme>
-<programme start="20270101175500 +0000" stop="20270101181500 +0000" channel="Nick Toons.cgates">
-    <title>Kempiniukas Plačiakelnis</title>
+<programme start="20270102181100 +0000" stop="20270102183400 +0000" channel="Nick Jr..cgates">
+    <title>Santiago of the Seas</title>
 </programme>
-<programme start="20270101181500 +0000" stop="20270101183000 +0000" channel="Nick Toons.cgates">
-    <title>Kempiniukas Plačiakelnis</title>
+<programme start="20270102183400 +0000" stop="20270102183800 +0000" channel="Nick Jr..cgates">
+    <title>Peppa Pig</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101185000 +0000" channel="Nick Toons.cgates">
-    <title>Kempiniukas Plačiakelnis</title>
+<programme start="20270102183800 +0000" stop="20270102184300 +0000" channel="Nick Jr..cgates">
+    <title>Peppa Pig</title>
 </programme>
-<programme start="20270101185000 +0000" stop="20270101190500 +0000" channel="Nick Toons.cgates">
-    <title>Kempiniukas Plačiakelnis</title>
+<programme start="20270102184300 +0000" stop="20270102184700 +0000" channel="Nick Jr..cgates">
+    <title>Peppa Pig</title>
 </programme>
-<programme start="20270101190500 +0000" stop="20270101192500 +0000" channel="Nick Toons.cgates">
-    <title>Kempiniukas Plačiakelnis</title>
+<programme start="20270102184700 +0000" stop="20270102185400 +0000" channel="Nick Jr..cgates">
+    <title>Peppa Pig</title>
 </programme>
-<programme start="20270101192500 +0000" stop="20270101195000 +0000" channel="Nick Toons.cgates">
-    <title>Kempiniukas Plačiakelnis</title>
+<programme start="20270102185400 +0000" stop="20270102191500 +0000" channel="Nick Jr..cgates">
+    <title>Barbapapa - One Big Happy Family!</title>
 </programme>
-<programme start="20270101195000 +0000" stop="20270101201000 +0000" channel="Nick Toons.cgates">
-    <title>The Adventures of Kid Danger</title>
+<programme start="20270102191500 +0000" stop="20270102192700 +0000" channel="Nick Jr..cgates">
+    <title>Barbapapa - One Big Happy Family!</title>
 </programme>
-<programme start="20270101201000 +0000" stop="20270101203500 +0000" channel="Nick Toons.cgates">
-    <title>The Adventures of Kid Danger</title>
+<programme start="20270102192700 +0000" stop="20270102194900 +0000" channel="Nick Jr..cgates">
+    <title>PAW Patrol</title>
 </programme>
-<programme start="20270101203500 +0000" stop="20270101205500 +0000" channel="Nick Toons.cgates">
-    <title>The Adventures of Kid Danger</title>
+<programme start="20270102194900 +0000" stop="20270102200100 +0000" channel="Nick Jr..cgates">
+    <title>PAW Patrol</title>
 </programme>
-<programme start="20270101205500 +0000" stop="20270101212000 +0000" channel="Nick Toons.cgates">
-    <title>The Adventures of Kid Danger</title>
+<programme start="20270102200100 +0000" stop="20270102202500 +0000" channel="Nick Jr..cgates">
+    <title>Rubble &amp; Crew</title>
 </programme>
-<programme start="20270101212000 +0000" stop="20270101214000 +0000" channel="Nick Toons.cgates">
-    <title>The Adventures of Kid Danger</title>
+<programme start="20270102202500 +0000" stop="20270102204800 +0000" channel="Nick Jr..cgates">
+    <title>Rubble &amp; Crew</title>
 </programme>
-<programme start="20270101214000 +0000" stop="20270101220500 +0000" channel="Nick Toons.cgates">
-    <title>Kempiniukas Plačiakelnis</title>
+<programme start="20270102204800 +0000" stop="20270102211000 +0000" channel="Nick Jr..cgates">
+    <title>Blaze and the Monster Machines</title>
 </programme>
-<programme start="20270101220500 +0000" stop="20270101223000 +0000" channel="Nick Toons.cgates">
-    <title>SpongeBob SquarePants</title>
+<programme start="20270102211000 +0000" stop="20270102213200 +0000" channel="Nick Jr..cgates">
+    <title>Blaze and the Monster Machines</title>
+</programme>
+<programme start="20270102213200 +0000" stop="20270102215500 +0000" channel="Nick Jr..cgates">
+    <title>Pramuštgalviai</title>
+</programme>
+<programme start="20270102215500 +0000" stop="20270102221800 +0000" channel="Nick Jr..cgates">
+    <title>Barbapapa - One Big Happy Family!</title>
+</programme>
+<programme start="20270102221800 +0000" stop="20270102224200 +0000" channel="Nick Jr..cgates">
+    <title>Barbapapa - One Big Happy Family!</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101225000 +0000" channel="Nick Toons.cgates">
     <title>Vėžliukai nindzės: mutantų siautėjimas</title>
@@ -9004,29 +8893,56 @@
 <programme start="20270102163500 +0000" stop="20270102165000 +0000" channel="Nick Toons.cgates">
     <title>Triukšmingi namai</title>
 </programme>
-<programme start="20270101163500 +0000" stop="20270101172000 +0000" channel="Fx Life.cgates">
-    <title>Rouzvudas</title>
+<programme start="20270102165000 +0000" stop="20270102171500 +0000" channel="Nick Toons.cgates">
+    <title>Triukšmingi namai</title>
 </programme>
-<programme start="20270101172000 +0000" stop="20270101180000 +0000" channel="Fx Life.cgates">
-    <title>Pagrindinis įkaltis</title>
+<programme start="20270102171500 +0000" stop="20270102173500 +0000" channel="Nick Toons.cgates">
+    <title>Wylde Pak</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101184500 +0000" channel="Fx Life.cgates">
-    <title>Dvasių užkalbėtoja</title>
+<programme start="20270102173500 +0000" stop="20270102174500 +0000" channel="Nick Toons.cgates">
+    <title>Wylde Pak</title>
 </programme>
-<programme start="20270101184500 +0000" stop="20270101192500 +0000" channel="Fx Life.cgates">
-    <title>Rouzvudas</title>
+<programme start="20270102174500 +0000" stop="20270102181000 +0000" channel="Nick Toons.cgates">
+    <title>Wylde Pak</title>
 </programme>
-<programme start="20270101192500 +0000" stop="20270101201000 +0000" channel="Fx Life.cgates">
-    <title>Pagrindinis įkaltis</title>
+<programme start="20270102181000 +0000" stop="20270102183000 +0000" channel="Nick Toons.cgates">
+    <title>SpongeBob SquarePants</title>
 </programme>
-<programme start="20270101201000 +0000" stop="20270101205000 +0000" channel="Fx Life.cgates">
-    <title>Nusivylusios namų šeimininkės</title>
+<programme start="20270102183000 +0000" stop="20270102184500 +0000" channel="Nick Toons.cgates">
+    <title>SpongeBob SquarePants</title>
 </programme>
-<programme start="20270101205000 +0000" stop="20270101213500 +0000" channel="Fx Life.cgates">
-    <title>Grei anatomija</title>
+<programme start="20270102184500 +0000" stop="20270102190500 +0000" channel="Nick Toons.cgates">
+    <title>Kempiniukas Plačiakelnis</title>
 </programme>
-<programme start="20270101213500 +0000" stop="20270101221500 +0000" channel="Fx Life.cgates">
-    <title>Nusivylusios namų šeimininkės</title>
+<programme start="20270102190500 +0000" stop="20270102192500 +0000" channel="Nick Toons.cgates">
+    <title>Patriko žvaigždžių šou</title>
+</programme>
+<programme start="20270102192500 +0000" stop="20270102195000 +0000" channel="Nick Toons.cgates">
+    <title>Patriko žvaigždžių šou</title>
+</programme>
+<programme start="20270102195000 +0000" stop="20270102201500 +0000" channel="Nick Toons.cgates">
+    <title>Pinky Malinky</title>
+</programme>
+<programme start="20270102201500 +0000" stop="20270102203500 +0000" channel="Nick Toons.cgates">
+    <title>Pinky Malinky</title>
+</programme>
+<programme start="20270102203500 +0000" stop="20270102205500 +0000" channel="Nick Toons.cgates">
+    <title>Vėžliukai nindzės: mutantų siautėjimas</title>
+</programme>
+<programme start="20270102205500 +0000" stop="20270102212000 +0000" channel="Nick Toons.cgates">
+    <title>Patriko žvaigždžių šou</title>
+</programme>
+<programme start="20270102212000 +0000" stop="20270102214000 +0000" channel="Nick Toons.cgates">
+    <title>Patriko žvaigždžių šou</title>
+</programme>
+<programme start="20270102214000 +0000" stop="20270102220000 +0000" channel="Nick Toons.cgates">
+    <title>Alvinnn!!! and the Chipmunks</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102222500 +0000" channel="Nick Toons.cgates">
+    <title>Alvinnn!!! and the Chipmunks</title>
+</programme>
+<programme start="20270102222500 +0000" stop="20270102224500 +0000" channel="Nick Toons.cgates">
+    <title>Vėžliukai nindzės: mutantų siautėjimas</title>
 </programme>
 <programme start="20270101221500 +0000" stop="20270101230000 +0000" channel="Fx Life.cgates">
     <title>Rezidentas</title>
@@ -9112,107 +9028,32 @@
 <programme start="20270102163500 +0000" stop="20270102171500 +0000" channel="Fx Life.cgates">
     <title>Rouzvudas</title>
 </programme>
-<programme start="20270101162400 +0000" stop="20270101163600 +0000" channel="Gulli Girl.cgates">
-    <title>Сестры</title>
+<programme start="20270102171500 +0000" stop="20270102180000 +0000" channel="Fx Life.cgates">
+    <title>Rouzvudas</title>
 </programme>
-<programme start="20270101163600 +0000" stop="20270101164800 +0000" channel="Gulli Girl.cgates">
-    <title>Сестры</title>
+<programme start="20270102180000 +0000" stop="20270102184500 +0000" channel="Fx Life.cgates">
+    <title>Rouzvudas</title>
 </programme>
-<programme start="20270101164800 +0000" stop="20270101170100 +0000" channel="Gulli Girl.cgates">
-    <title>Сестры</title>
+<programme start="20270102184500 +0000" stop="20270102191500 +0000" channel="Fx Life.cgates">
+    <title>Žmogžudystės tame pačiame pastate</title>
 </programme>
-<programme start="20270101170100 +0000" stop="20270101170500 +0000" channel="Gulli Girl.cgates">
-    <title>Моланг</title>
+<programme start="20270102191500 +0000" stop="20270102194500 +0000" channel="Fx Life.cgates">
+    <title>Žmogžudystės tame pačiame pastate</title>
 </programme>
-<programme start="20270101170500 +0000" stop="20270101170900 +0000" channel="Gulli Girl.cgates">
-    <title>Моланг</title>
+<programme start="20270102194500 +0000" stop="20270102202500 +0000" channel="Fx Life.cgates">
+    <title>Nusivylusios namų šeimininkės</title>
 </programme>
-<programme start="20270101170900 +0000" stop="20270101173300 +0000" channel="Gulli Girl.cgates">
-    <title>Мир Винкс</title>
+<programme start="20270102202500 +0000" stop="20270102211000 +0000" channel="Fx Life.cgates">
+    <title>Nusivylusios namų šeimininkės</title>
 </programme>
-<programme start="20270101173300 +0000" stop="20270101175700 +0000" channel="Gulli Girl.cgates">
-    <title>Мир Винкс</title>
+<programme start="20270102211000 +0000" stop="20270102215000 +0000" channel="Fx Life.cgates">
+    <title>Dvasių užkalbėtoja</title>
 </programme>
-<programme start="20270101175700 +0000" stop="20270101181800 +0000" channel="Gulli Girl.cgates">
-    <title>Барби: Приключения в доме мечты</title>
+<programme start="20270102215000 +0000" stop="20270102223500 +0000" channel="Fx Life.cgates">
+    <title>Rouzvudas</title>
 </programme>
-<programme start="20270101181800 +0000" stop="20270101184000 +0000" channel="Gulli Girl.cgates">
-    <title>Барби: Приключения в доме мечты</title>
-</programme>
-<programme start="20270101184000 +0000" stop="20270101184100 +0000" channel="Gulli Girl.cgates">
-    <title>Влог Барби</title>
-</programme>
-<programme start="20270101184100 +0000" stop="20270101184500 +0000" channel="Gulli Girl.cgates">
-    <title>Влог Барби</title>
-</programme>
-<programme start="20270101184500 +0000" stop="20270101184900 +0000" channel="Gulli Girl.cgates">
-    <title>Моланг</title>
-</programme>
-<programme start="20270101184900 +0000" stop="20270101185200 +0000" channel="Gulli Girl.cgates">
-    <title>Моланг</title>
-</programme>
-<programme start="20270101185200 +0000" stop="20270101185600 +0000" channel="Gulli Girl.cgates">
-    <title>Моланг</title>
-</programme>
-<programme start="20270101185600 +0000" stop="20270101185900 +0000" channel="Gulli Girl.cgates">
-    <title>Моланг</title>
-</programme>
-<programme start="20270101185900 +0000" stop="20270101190400 +0000" channel="Gulli Girl.cgates">
-    <title>Моланг</title>
-</programme>
-<programme start="20270101190400 +0000" stop="20270101200300 +0000" channel="Gulli Girl.cgates">
-    <title>Барби и Челси. Потерянный день рождения</title>
-</programme>
-<programme start="20270101200300 +0000" stop="20270101201000 +0000" channel="Gulli Girl.cgates">
-    <title>Зиг и Шарко</title>
-</programme>
-<programme start="20270101201000 +0000" stop="20270101201800 +0000" channel="Gulli Girl.cgates">
-    <title>Зиг и Шарко</title>
-</programme>
-<programme start="20270101201800 +0000" stop="20270101202600 +0000" channel="Gulli Girl.cgates">
-    <title>Зиг и Шарко</title>
-</programme>
-<programme start="20270101202600 +0000" stop="20270101203500 +0000" channel="Gulli Girl.cgates">
-    <title>Зиг и Шарко</title>
-</programme>
-<programme start="20270101203500 +0000" stop="20270101204600 +0000" channel="Gulli Girl.cgates">
-    <title>Необычная семья</title>
-</programme>
-<programme start="20270101204600 +0000" stop="20270101205700 +0000" channel="Gulli Girl.cgates">
-    <title>Необычная семья</title>
-</programme>
-<programme start="20270101205700 +0000" stop="20270101210800 +0000" channel="Gulli Girl.cgates">
-    <title>Необычная семья</title>
-</programme>
-<programme start="20270101210800 +0000" stop="20270101211900 +0000" channel="Gulli Girl.cgates">
-    <title>Необычная семья</title>
-</programme>
-<programme start="20270101211900 +0000" stop="20270101213000 +0000" channel="Gulli Girl.cgates">
-    <title>Необычная семья</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101214200 +0000" channel="Gulli Girl.cgates">
-    <title>Необычная семья</title>
-</programme>
-<programme start="20270101214200 +0000" stop="20270101215000 +0000" channel="Gulli Girl.cgates">
-    <title>Зиг и Шарко</title>
-</programme>
-<programme start="20270101215000 +0000" stop="20270101215700 +0000" channel="Gulli Girl.cgates">
-    <title>Зиг и Шарко</title>
-</programme>
-<programme start="20270101215700 +0000" stop="20270101220500 +0000" channel="Gulli Girl.cgates">
-    <title>Зиг и Шарко</title>
-</programme>
-<programme start="20270101220500 +0000" stop="20270101221300 +0000" channel="Gulli Girl.cgates">
-    <title>Зиг и Шарко</title>
-</programme>
-<programme start="20270101221300 +0000" stop="20270101222100 +0000" channel="Gulli Girl.cgates">
-    <title>Зиг и Шарко</title>
-</programme>
-<programme start="20270101222100 +0000" stop="20270101222900 +0000" channel="Gulli Girl.cgates">
-    <title>Зиг и Шарко</title>
-</programme>
-<programme start="20270101222900 +0000" stop="20270101223700 +0000" channel="Gulli Girl.cgates">
-    <title>Зиг и Шарко</title>
+<programme start="20270102223500 +0000" stop="20270102231500 +0000" channel="Fx Life.cgates">
+    <title>Rouzvudas</title>
 </programme>
 <programme start="20270101223700 +0000" stop="20270101224400 +0000" channel="Gulli Girl.cgates">
     <title>Зиг и Шарко</title>
@@ -9439,122 +9280,92 @@
 <programme start="20270102161900 +0000" stop="20270102164400 +0000" channel="Gulli Girl.cgates">
     <title>H2O: Остров русалок</title>
 </programme>
-<programme start="20270101163300 +0000" stop="20270101164500 +0000" channel="TiJi.cgates">
-    <title>Диноранчо</title>
+<programme start="20270102164400 +0000" stop="20270102170900 +0000" channel="Gulli Girl.cgates">
+    <title>H2O: Остров русалок</title>
 </programme>
-<programme start="20270101164500 +0000" stop="20270101165700 +0000" channel="TiJi.cgates">
-    <title>Диноранчо</title>
+<programme start="20270102170900 +0000" stop="20270102172100 +0000" channel="Gulli Girl.cgates">
+    <title>Сестры</title>
 </programme>
-<programme start="20270101165700 +0000" stop="20270101170900 +0000" channel="TiJi.cgates">
-    <title>Диноранчо</title>
+<programme start="20270102172100 +0000" stop="20270102173300 +0000" channel="Gulli Girl.cgates">
+    <title>Сестры</title>
 </programme>
-<programme start="20270101170900 +0000" stop="20270101172200 +0000" channel="TiJi.cgates">
-    <title>Диноранчо</title>
+<programme start="20270102173300 +0000" stop="20270102174500 +0000" channel="Gulli Girl.cgates">
+    <title>Сестры</title>
 </programme>
-<programme start="20270101172200 +0000" stop="20270101173600 +0000" channel="TiJi.cgates">
-    <title>Пингвинёнок Пороро</title>
+<programme start="20270102174500 +0000" stop="20270102175700 +0000" channel="Gulli Girl.cgates">
+    <title>Сестры</title>
 </programme>
-<programme start="20270101173600 +0000" stop="20270101175000 +0000" channel="TiJi.cgates">
-    <title>Пингвинёнок Пороро</title>
+<programme start="20270102175700 +0000" stop="20270102181000 +0000" channel="Gulli Girl.cgates">
+    <title>Сестры</title>
 </programme>
-<programme start="20270101175000 +0000" stop="20270101180400 +0000" channel="TiJi.cgates">
-    <title>Пингвинёнок Пороро</title>
+<programme start="20270102181000 +0000" stop="20270102183200 +0000" channel="Gulli Girl.cgates">
+    <title>Академия единорогов</title>
 </programme>
-<programme start="20270101180400 +0000" stop="20270101180900 +0000" channel="TiJi.cgates">
-    <title>Моланг</title>
+<programme start="20270102183200 +0000" stop="20270102185400 +0000" channel="Gulli Girl.cgates">
+    <title>Академия единорогов</title>
 </programme>
-<programme start="20270101180900 +0000" stop="20270101181600 +0000" channel="TiJi.cgates">
-    <title>Бинг</title>
+<programme start="20270102185400 +0000" stop="20270102185700 +0000" channel="Gulli Girl.cgates">
+    <title>Влог Барби</title>
 </programme>
-<programme start="20270101181600 +0000" stop="20270101182300 +0000" channel="TiJi.cgates">
-    <title>Бинг</title>
+<programme start="20270102185700 +0000" stop="20270102190200 +0000" channel="Gulli Girl.cgates">
+    <title>Влог Барби</title>
 </programme>
-<programme start="20270101182300 +0000" stop="20270101183100 +0000" channel="TiJi.cgates">
-    <title>Бинг</title>
+<programme start="20270102190200 +0000" stop="20270102200200 +0000" channel="Gulli Girl.cgates">
+    <title>Барби: Большие мечты большого города</title>
 </programme>
-<programme start="20270101183100 +0000" stop="20270101183800 +0000" channel="TiJi.cgates">
-    <title>Бинг</title>
+<programme start="20270102200200 +0000" stop="20270102201000 +0000" channel="Gulli Girl.cgates">
+    <title>Зиг и Шарко</title>
 </programme>
-<programme start="20270101183800 +0000" stop="20270101184500 +0000" channel="TiJi.cgates">
-    <title>Бинг</title>
+<programme start="20270102201000 +0000" stop="20270102201800 +0000" channel="Gulli Girl.cgates">
+    <title>Зиг и Шарко</title>
 </programme>
-<programme start="20270101184500 +0000" stop="20270101185300 +0000" channel="TiJi.cgates">
-    <title>Бинг</title>
+<programme start="20270102201800 +0000" stop="20270102202600 +0000" channel="Gulli Girl.cgates">
+    <title>Зиг и Шарко</title>
 </programme>
-<programme start="20270101185300 +0000" stop="20270101190100 +0000" channel="TiJi.cgates">
-    <title>Бинг</title>
+<programme start="20270102202600 +0000" stop="20270102203500 +0000" channel="Gulli Girl.cgates">
+    <title>Зиг и Шарко</title>
 </programme>
-<programme start="20270101190100 +0000" stop="20270101190600 +0000" channel="TiJi.cgates">
-    <title>Цветняшки</title>
+<programme start="20270102203500 +0000" stop="20270102204600 +0000" channel="Gulli Girl.cgates">
+    <title>Необычная семья</title>
 </programme>
-<programme start="20270101190600 +0000" stop="20270101191100 +0000" channel="TiJi.cgates">
-    <title>Цветняшки</title>
+<programme start="20270102204600 +0000" stop="20270102205700 +0000" channel="Gulli Girl.cgates">
+    <title>Необычная семья</title>
 </programme>
-<programme start="20270101191100 +0000" stop="20270101191700 +0000" channel="TiJi.cgates">
-    <title>Цветняшки</title>
+<programme start="20270102205700 +0000" stop="20270102210800 +0000" channel="Gulli Girl.cgates">
+    <title>Необычная семья</title>
 </programme>
-<programme start="20270101191700 +0000" stop="20270101192400 +0000" channel="TiJi.cgates">
-    <title>Цветняшки</title>
+<programme start="20270102210800 +0000" stop="20270102211900 +0000" channel="Gulli Girl.cgates">
+    <title>Необычная семья</title>
 </programme>
-<programme start="20270101192400 +0000" stop="20270101193100 +0000" channel="TiJi.cgates">
-    <title>Робокар Поли: Музей песен</title>
+<programme start="20270102211900 +0000" stop="20270102213000 +0000" channel="Gulli Girl.cgates">
+    <title>Необычная семья</title>
 </programme>
-<programme start="20270101193100 +0000" stop="20270101193500 +0000" channel="TiJi.cgates">
-    <title>Моланг</title>
+<programme start="20270102213000 +0000" stop="20270102214100 +0000" channel="Gulli Girl.cgates">
+    <title>Необычная семья</title>
 </programme>
-<programme start="20270101193500 +0000" stop="20270101193800 +0000" channel="TiJi.cgates">
-    <title>Моланг</title>
+<programme start="20270102214100 +0000" stop="20270102214900 +0000" channel="Gulli Girl.cgates">
+    <title>Зиг и Шарко</title>
 </programme>
-<programme start="20270101193800 +0000" stop="20270101194200 +0000" channel="TiJi.cgates">
-    <title>Моланг</title>
+<programme start="20270102214900 +0000" stop="20270102215700 +0000" channel="Gulli Girl.cgates">
+    <title>Зиг и Шарко</title>
 </programme>
-<programme start="20270101194200 +0000" stop="20270101194500 +0000" channel="TiJi.cgates">
-    <title>Моланг</title>
+<programme start="20270102215700 +0000" stop="20270102220500 +0000" channel="Gulli Girl.cgates">
+    <title>Зиг и Шарко</title>
 </programme>
-<programme start="20270101194500 +0000" stop="20270101195000 +0000" channel="TiJi.cgates">
-    <title>Моланг</title>
+<programme start="20270102220500 +0000" stop="20270102221300 +0000" channel="Gulli Girl.cgates">
+    <title>Зиг и Шарко</title>
 </programme>
-<programme start="20270101195000 +0000" stop="20270101200400 +0000" channel="TiJi.cgates">
-    <title>Пингвинёнок Пороро</title>
+<programme start="20270102221300 +0000" stop="20270102222100 +0000" channel="Gulli Girl.cgates">
+    <title>Зиг и Шарко</title>
 </programme>
-<programme start="20270101200400 +0000" stop="20270101201700 +0000" channel="TiJi.cgates">
-    <title>Пингвинёнок Пороро</title>
+<programme start="20270102222100 +0000" stop="20270102222900 +0000" channel="Gulli Girl.cgates">
+    <title>Зиг и Шарко</title>
 </programme>
-<programme start="20270101201700 +0000" stop="20270101203200 +0000" channel="TiJi.cgates">
-    <title>Пингвинёнок Пороро</title>
+<programme start="20270102222900 +0000" stop="20270102223600 +0000" channel="Gulli Girl.cgates">
+    <title>Зиг и Шарко</title>
 </programme>
-<programme start="20270101203200 +0000" stop="20270101204600 +0000" channel="TiJi.cgates">
-    <title>Робокар Поли</title>
-</programme>
-<programme start="20270101204600 +0000" stop="20270101210100 +0000" channel="TiJi.cgates">
-    <title>Робокар Поли</title>
-</programme>
-<programme start="20270101210100 +0000" stop="20270101211300 +0000" channel="TiJi.cgates">
-    <title>Робокар Поли</title>
-</programme>
-<programme start="20270101211300 +0000" stop="20270101212700 +0000" channel="TiJi.cgates">
-    <title>Робокар Поли</title>
-</programme>
-<programme start="20270101212700 +0000" stop="20270101213400 +0000" channel="TiJi.cgates">
-    <title>Чупи в деревне</title>
-</programme>
-<programme start="20270101213400 +0000" stop="20270101214100 +0000" channel="TiJi.cgates">
-    <title>Чупи в деревне</title>
-</programme>
-<programme start="20270101214100 +0000" stop="20270101214900 +0000" channel="TiJi.cgates">
-    <title>Чупи в деревне</title>
-</programme>
-<programme start="20270101214900 +0000" stop="20270101215600 +0000" channel="TiJi.cgates">
-    <title>Чупи в деревне</title>
-</programme>
-<programme start="20270101215600 +0000" stop="20270101220400 +0000" channel="TiJi.cgates">
-    <title>Чупи в деревне</title>
-</programme>
-<programme start="20270101220400 +0000" stop="20270101221600 +0000" channel="TiJi.cgates">
-    <title>Диноранчо</title>
-</programme>
-<programme start="20270101221600 +0000" stop="20270101222800 +0000" channel="TiJi.cgates">
-    <title>Диноранчо</title>
+<programme start="20270102223600 +0000" stop="20270102224400 +0000" channel="Gulli Girl.cgates">
+    <title>Зиг и Шарко</title>
 </programme>
 <programme start="20270101222800 +0000" stop="20270101224000 +0000" channel="TiJi.cgates">
     <title>Диноранчо</title>
@@ -9889,71 +9700,128 @@
 <programme start="20270102162800 +0000" stop="20270102164000 +0000" channel="TiJi.cgates">
     <title>Диноранчо</title>
 </programme>
-<programme start="20270101163500 +0000" stop="20270101164700 +0000" channel="Da Vinci learning.cgates">
-    <title>Critters TV</title>
+<programme start="20270102164000 +0000" stop="20270102165200 +0000" channel="TiJi.cgates">
+    <title>Диноранчо</title>
 </programme>
-<programme start="20270101164700 +0000" stop="20270101171000 +0000" channel="Da Vinci learning.cgates">
-    <title>Awesome Adventures</title>
+<programme start="20270102165200 +0000" stop="20270102170400 +0000" channel="TiJi.cgates">
+    <title>Диноранчо</title>
 </programme>
-<programme start="20270101171000 +0000" stop="20270101173100 +0000" channel="Da Vinci learning.cgates">
-    <title>Awesome Adventures</title>
+<programme start="20270102170400 +0000" stop="20270102171700 +0000" channel="TiJi.cgates">
+    <title>Диноранчо</title>
 </programme>
-<programme start="20270101173100 +0000" stop="20270101173700 +0000" channel="Da Vinci learning.cgates">
-    <title>Fantastic Antics</title>
+<programme start="20270102171700 +0000" stop="20270102173100 +0000" channel="TiJi.cgates">
+    <title>Пингвинёнок Пороро</title>
 </programme>
-<programme start="20270101173700 +0000" stop="20270101174100 +0000" channel="Da Vinci learning.cgates">
-    <title>Fantastic Antics</title>
+<programme start="20270102173100 +0000" stop="20270102174500 +0000" channel="TiJi.cgates">
+    <title>Пингвинёнок Пороро</title>
 </programme>
-<programme start="20270101174100 +0000" stop="20270101180500 +0000" channel="Da Vinci learning.cgates">
-    <title>The Pet Rescuers</title>
+<programme start="20270102174500 +0000" stop="20270102175800 +0000" channel="TiJi.cgates">
+    <title>Пингвинёнок Пороро</title>
 </programme>
-<programme start="20270101180500 +0000" stop="20270101183500 +0000" channel="Da Vinci learning.cgates">
-    <title>Operation Ouch!</title>
+<programme start="20270102175800 +0000" stop="20270102180200 +0000" channel="TiJi.cgates">
+    <title>Моланг</title>
 </programme>
-<programme start="20270101183500 +0000" stop="20270101184800 +0000" channel="Da Vinci learning.cgates">
-    <title>Detention Adventure</title>
+<programme start="20270102180200 +0000" stop="20270102180600 +0000" channel="TiJi.cgates">
+    <title>Моланг</title>
 </programme>
-<programme start="20270101184800 +0000" stop="20270101191000 +0000" channel="Da Vinci learning.cgates">
-    <title>Xploration Outer Space</title>
+<programme start="20270102180600 +0000" stop="20270102181400 +0000" channel="TiJi.cgates">
+    <title>Бинг</title>
 </programme>
-<programme start="20270101191000 +0000" stop="20270101193400 +0000" channel="Da Vinci learning.cgates">
-    <title>Animal Embassy</title>
+<programme start="20270102181400 +0000" stop="20270102182100 +0000" channel="TiJi.cgates">
+    <title>Бинг</title>
 </programme>
-<programme start="20270101193400 +0000" stop="20270101195600 +0000" channel="Da Vinci learning.cgates">
-    <title>Animal Embassy</title>
+<programme start="20270102182100 +0000" stop="20270102182800 +0000" channel="TiJi.cgates">
+    <title>Бинг</title>
 </programme>
-<programme start="20270101195600 +0000" stop="20270101202000 +0000" channel="Da Vinci learning.cgates">
-    <title>Gaming Show (In My Parents Garage)</title>
+<programme start="20270102182800 +0000" stop="20270102183600 +0000" channel="TiJi.cgates">
+    <title>Бинг</title>
 </programme>
-<programme start="20270101202000 +0000" stop="20270101204200 +0000" channel="Da Vinci learning.cgates">
-    <title>Did I Mention Invention</title>
+<programme start="20270102183600 +0000" stop="20270102184300 +0000" channel="TiJi.cgates">
+    <title>Бинг</title>
 </programme>
-<programme start="20270101204200 +0000" stop="20270101204900 +0000" channel="Da Vinci learning.cgates">
-    <title>Futuris</title>
+<programme start="20270102184300 +0000" stop="20270102185000 +0000" channel="TiJi.cgates">
+    <title>Бинг</title>
 </programme>
-<programme start="20270101204900 +0000" stop="20270101205400 +0000" channel="Da Vinci learning.cgates">
-    <title>Futuris</title>
+<programme start="20270102185000 +0000" stop="20270102185800 +0000" channel="TiJi.cgates">
+    <title>Бинг</title>
 </programme>
-<programme start="20270101205400 +0000" stop="20270101211600 +0000" channel="Da Vinci learning.cgates">
-    <title>Xploration Outer Space</title>
+<programme start="20270102185800 +0000" stop="20270102190200 +0000" channel="TiJi.cgates">
+    <title>Моланг</title>
 </programme>
-<programme start="20270101211600 +0000" stop="20270101212400 +0000" channel="Da Vinci learning.cgates">
-    <title>For Our Planet</title>
+<programme start="20270102190200 +0000" stop="20270102190700 +0000" channel="TiJi.cgates">
+    <title>Цветняшки</title>
 </programme>
-<programme start="20270101212400 +0000" stop="20270101214700 +0000" channel="Da Vinci learning.cgates">
-    <title>DIY SCI</title>
+<programme start="20270102190700 +0000" stop="20270102191300 +0000" channel="TiJi.cgates">
+    <title>Цветняшки</title>
 </programme>
-<programme start="20270101214700 +0000" stop="20270101215300 +0000" channel="Da Vinci learning.cgates">
-    <title>Futuris</title>
+<programme start="20270102191300 +0000" stop="20270102191900 +0000" channel="TiJi.cgates">
+    <title>Цветняшки</title>
 </programme>
-<programme start="20270101215300 +0000" stop="20270101215900 +0000" channel="Da Vinci learning.cgates">
-    <title>Futuris</title>
+<programme start="20270102191900 +0000" stop="20270102192500 +0000" channel="TiJi.cgates">
+    <title>Цветняшки</title>
 </programme>
-<programme start="20270101215900 +0000" stop="20270101222800 +0000" channel="Da Vinci learning.cgates">
-    <title>Junior Vets</title>
+<programme start="20270102192500 +0000" stop="20270102193200 +0000" channel="TiJi.cgates">
+    <title>Робокар Поли: Музей песен</title>
 </programme>
-<programme start="20270101222800 +0000" stop="20270101223300 +0000" channel="Da Vinci learning.cgates">
-    <title>Da Vinci Innovation Labs</title>
+<programme start="20270102193200 +0000" stop="20270102193600 +0000" channel="TiJi.cgates">
+    <title>Моланг</title>
+</programme>
+<programme start="20270102193600 +0000" stop="20270102193900 +0000" channel="TiJi.cgates">
+    <title>Моланг</title>
+</programme>
+<programme start="20270102193900 +0000" stop="20270102194300 +0000" channel="TiJi.cgates">
+    <title>Моланг</title>
+</programme>
+<programme start="20270102194300 +0000" stop="20270102194600 +0000" channel="TiJi.cgates">
+    <title>Моланг</title>
+</programme>
+<programme start="20270102194600 +0000" stop="20270102195100 +0000" channel="TiJi.cgates">
+    <title>Моланг</title>
+</programme>
+<programme start="20270102195100 +0000" stop="20270102200400 +0000" channel="TiJi.cgates">
+    <title>Пингвинёнок Пороро</title>
+</programme>
+<programme start="20270102200400 +0000" stop="20270102201800 +0000" channel="TiJi.cgates">
+    <title>Пингвинёнок Пороро</title>
+</programme>
+<programme start="20270102201800 +0000" stop="20270102203300 +0000" channel="TiJi.cgates">
+    <title>Пингвинёнок Пороро</title>
+</programme>
+<programme start="20270102203300 +0000" stop="20270102204600 +0000" channel="TiJi.cgates">
+    <title>Робокар Поли</title>
+</programme>
+<programme start="20270102204600 +0000" stop="20270102210100 +0000" channel="TiJi.cgates">
+    <title>Робокар Поли</title>
+</programme>
+<programme start="20270102210100 +0000" stop="20270102211500 +0000" channel="TiJi.cgates">
+    <title>Робокар Поли</title>
+</programme>
+<programme start="20270102211500 +0000" stop="20270102212900 +0000" channel="TiJi.cgates">
+    <title>Робокар Поли</title>
+</programme>
+<programme start="20270102212900 +0000" stop="20270102213600 +0000" channel="TiJi.cgates">
+    <title>Чупи в деревне</title>
+</programme>
+<programme start="20270102213600 +0000" stop="20270102214300 +0000" channel="TiJi.cgates">
+    <title>Чупи в деревне</title>
+</programme>
+<programme start="20270102214300 +0000" stop="20270102215000 +0000" channel="TiJi.cgates">
+    <title>Чупи в деревне</title>
+</programme>
+<programme start="20270102215000 +0000" stop="20270102215700 +0000" channel="TiJi.cgates">
+    <title>Чупи в деревне</title>
+</programme>
+<programme start="20270102215700 +0000" stop="20270102220500 +0000" channel="TiJi.cgates">
+    <title>Чупи в деревне</title>
+</programme>
+<programme start="20270102220500 +0000" stop="20270102221700 +0000" channel="TiJi.cgates">
+    <title>Диноранчо</title>
+</programme>
+<programme start="20270102221700 +0000" stop="20270102222900 +0000" channel="TiJi.cgates">
+    <title>Диноранчо</title>
+</programme>
+<programme start="20270102222900 +0000" stop="20270102224100 +0000" channel="TiJi.cgates">
+    <title>Диноранчо</title>
 </programme>
 <programme start="20270101223300 +0000" stop="20270101225600 +0000" channel="Da Vinci learning.cgates">
     <title>DIY SCI</title>
@@ -10189,89 +10057,71 @@
 <programme start="20270102163400 +0000" stop="20270102164500 +0000" channel="Da Vinci learning.cgates">
     <title>Critters TV</title>
 </programme>
-<programme start="20270101163200 +0000" stop="20270101164600 +0000" channel="Baby TV.cgates">
-    <title>Songs &amp; Rhymes</title>
+<programme start="20270102164500 +0000" stop="20270102170800 +0000" channel="Da Vinci learning.cgates">
+    <title>Awesome Adventures</title>
 </programme>
-<programme start="20270101164600 +0000" stop="20270101170700 +0000" channel="Baby TV.cgates">
-    <title>Charlie &amp; the Numbers</title>
+<programme start="20270102170800 +0000" stop="20270102173000 +0000" channel="Da Vinci learning.cgates">
+    <title>Awesome Adventures</title>
 </programme>
-<programme start="20270101170700 +0000" stop="20270101171800 +0000" channel="Baby TV.cgates">
-    <title>Charlie &amp; the Shapes</title>
+<programme start="20270102173000 +0000" stop="20270102173500 +0000" channel="Da Vinci learning.cgates">
+    <title>Fantastic Antics</title>
 </programme>
-<programme start="20270101171800 +0000" stop="20270101172600 +0000" channel="Baby TV.cgates">
-    <title>Teeny and Tiny&#039;s Classroom</title>
+<programme start="20270102173500 +0000" stop="20270102173900 +0000" channel="Da Vinci learning.cgates">
+    <title>Fantastic Antics</title>
 </programme>
-<programme start="20270101172600 +0000" stop="20270101173300 +0000" channel="Baby TV.cgates">
-    <title>Songs &amp; Rhymes</title>
+<programme start="20270102173900 +0000" stop="20270102180500 +0000" channel="Da Vinci learning.cgates">
+    <title>The Pet Rescuers</title>
 </programme>
-<programme start="20270101173300 +0000" stop="20270101174700 +0000" channel="Baby TV.cgates">
-    <title>Hippa Hippa Hey</title>
+<programme start="20270102180500 +0000" stop="20270102183500 +0000" channel="Da Vinci learning.cgates">
+    <title>Operation Ouch!</title>
 </programme>
-<programme start="20270101174700 +0000" stop="20270101175800 +0000" channel="Baby TV.cgates">
-    <title>Choopies</title>
+<programme start="20270102183500 +0000" stop="20270102184800 +0000" channel="Da Vinci learning.cgates">
+    <title>Detention Adventure</title>
 </programme>
-<programme start="20270101175800 +0000" stop="20270101180100 +0000" channel="Baby TV.cgates">
-    <title>Songs &amp; Rhymes</title>
+<programme start="20270102184800 +0000" stop="20270102191000 +0000" channel="Da Vinci learning.cgates">
+    <title>Xploration Outer Space</title>
 </programme>
-<programme start="20270101180100 +0000" stop="20270101181600 +0000" channel="Baby TV.cgates">
-    <title>Little Lola Visits the City</title>
+<programme start="20270102191000 +0000" stop="20270102193300 +0000" channel="Da Vinci learning.cgates">
+    <title>Animal Embassy</title>
 </programme>
-<programme start="20270101181600 +0000" stop="20270101182800 +0000" channel="Baby TV.cgates">
-    <title>Little Lola Visits the Farm</title>
+<programme start="20270102193300 +0000" stop="20270102195600 +0000" channel="Da Vinci learning.cgates">
+    <title>Animal Embassy</title>
 </programme>
-<programme start="20270101182800 +0000" stop="20270101183200 +0000" channel="Baby TV.cgates">
-    <title>Ahoy Lollipops</title>
+<programme start="20270102195600 +0000" stop="20270102201900 +0000" channel="Da Vinci learning.cgates">
+    <title>Gaming Show (In My Parents Garage)</title>
 </programme>
-<programme start="20270101183200 +0000" stop="20270101183700 +0000" channel="Baby TV.cgates">
-    <title>Snail Trail</title>
+<programme start="20270102201900 +0000" stop="20270102204100 +0000" channel="Da Vinci learning.cgates">
+    <title>Did I Mention Invention</title>
 </programme>
-<programme start="20270101183700 +0000" stop="20270101184400 +0000" channel="Baby TV.cgates">
-    <title>The Jungle Book</title>
+<programme start="20270102204100 +0000" stop="20270102204700 +0000" channel="Da Vinci learning.cgates">
+    <title>Futuris</title>
 </programme>
-<programme start="20270101184400 +0000" stop="20270101184700 +0000" channel="Baby TV.cgates">
-    <title>Songs &amp; Rhymes</title>
+<programme start="20270102204700 +0000" stop="20270102205200 +0000" channel="Da Vinci learning.cgates">
+    <title>Futuris</title>
 </programme>
-<programme start="20270101184700 +0000" stop="20270101185200 +0000" channel="Baby TV.cgates">
-    <title>Travelers</title>
+<programme start="20270102205200 +0000" stop="20270102211500 +0000" channel="Da Vinci learning.cgates">
+    <title>Xploration Outer Space</title>
 </programme>
-<programme start="20270101185200 +0000" stop="20270101185700 +0000" channel="Baby TV.cgates">
-    <title>Pix &amp; Leo</title>
+<programme start="20270102211500 +0000" stop="20270102212600 +0000" channel="Da Vinci learning.cgates">
+    <title>For Our Planet</title>
 </programme>
-<programme start="20270101185700 +0000" stop="20270101190000 +0000" channel="Baby TV.cgates">
-    <title>Mowgli Welcome to the Jungle</title>
+<programme start="20270102212600 +0000" stop="20270102214900 +0000" channel="Da Vinci learning.cgates">
+    <title>DIY SCI</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101191300 +0000" channel="Baby TV.cgates">
-    <title>Zeina&#039;s Detective Agency</title>
+<programme start="20270102214900 +0000" stop="20270102215600 +0000" channel="Da Vinci learning.cgates">
+    <title>Futuris</title>
 </programme>
-<programme start="20270101191300 +0000" stop="20270101191600 +0000" channel="Baby TV.cgates">
-    <title>Songs &amp; Rhymes</title>
+<programme start="20270102215600 +0000" stop="20270102220100 +0000" channel="Da Vinci learning.cgates">
+    <title>Futuris</title>
 </programme>
-<programme start="20270101191600 +0000" stop="20270101192800 +0000" channel="Baby TV.cgates">
-    <title>Mike&#039;s Bikes</title>
+<programme start="20270102220100 +0000" stop="20270102222900 +0000" channel="Da Vinci learning.cgates">
+    <title>Junior Vets</title>
 </programme>
-<programme start="20270101192800 +0000" stop="20270101194000 +0000" channel="Baby TV.cgates">
-    <title>Mona and Sketch</title>
+<programme start="20270102222900 +0000" stop="20270102223300 +0000" channel="Da Vinci learning.cgates">
+    <title>Da Vinci Innovation Labs</title>
 </programme>
-<programme start="20270101194000 +0000" stop="20270101194500 +0000" channel="Baby TV.cgates">
-    <title>Mice Builders</title>
-</programme>
-<programme start="20270101194500 +0000" stop="20270101195700 +0000" channel="Baby TV.cgates">
-    <title>Billy Bam Bam</title>
-</programme>
-<programme start="20270101195700 +0000" stop="20270101200100 +0000" channel="Baby TV.cgates">
-    <title>Songs &amp; Rhymes</title>
-</programme>
-<programme start="20270101200100 +0000" stop="20270101201800 +0000" channel="Baby TV.cgates">
-    <title>Tiny Bunch</title>
-</programme>
-<programme start="20270101201800 +0000" stop="20270101203300 +0000" channel="Baby TV.cgates">
-    <title>Bath Tubbies</title>
-</programme>
-<programme start="20270101203300 +0000" stop="20270101204800 +0000" channel="Baby TV.cgates">
-    <title>Look What I Found</title>
-</programme>
-<programme start="20270101204800 +0000" stop="20270101210000 +0000" channel="Baby TV.cgates">
-    <title>The Cuddlies</title>
+<programme start="20270102223300 +0000" stop="20270102225600 +0000" channel="Da Vinci learning.cgates">
+    <title>DIY SCI</title>
 </programme>
 <programme start="20270101210000 +0000" stop="20270101231900 +0000" channel="Baby TV.cgates">
     <title>Close Your Eyes</title>
@@ -10546,23 +10396,89 @@
 <programme start="20270102163100 +0000" stop="20270102164500 +0000" channel="Baby TV.cgates">
     <title>Songs &amp; Rhymes</title>
 </programme>
-<programme start="20270101161000 +0000" stop="20270101175500 +0000" channel="Raz 2.cgates">
-    <title>Самые опасные путешествия</title>
+<programme start="20270102164500 +0000" stop="20270102170600 +0000" channel="Baby TV.cgates">
+    <title>Charlie &amp; the Numbers</title>
 </programme>
-<programme start="20270101175500 +0000" stop="20270101184500 +0000" channel="Raz 2.cgates">
-    <title>Приключения сёрфера</title>
+<programme start="20270102170600 +0000" stop="20270102171700 +0000" channel="Baby TV.cgates">
+    <title>Charlie &amp; the Shapes</title>
 </programme>
-<programme start="20270101184500 +0000" stop="20270101193500 +0000" channel="Raz 2.cgates">
-    <title>Острова Америки с Мартином Клунсом</title>
+<programme start="20270102171700 +0000" stop="20270102172500 +0000" channel="Baby TV.cgates">
+    <title>Teeny and Tiny&#039;s Classroom</title>
 </programme>
-<programme start="20270101193500 +0000" stop="20270101203000 +0000" channel="Raz 2.cgates">
-    <title>Лучший в мире дайвинг</title>
+<programme start="20270102172500 +0000" stop="20270102173100 +0000" channel="Baby TV.cgates">
+    <title>Songs &amp; Rhymes</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="Raz 2.cgates">
-    <title>Истории об Америке</title>
+<programme start="20270102173100 +0000" stop="20270102174600 +0000" channel="Baby TV.cgates">
+    <title>Hippa Hippa Hey</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101221000 +0000" channel="Raz 2.cgates">
-    <title>Путешествие по британским каналам</title>
+<programme start="20270102174600 +0000" stop="20270102175700 +0000" channel="Baby TV.cgates">
+    <title>Choopies</title>
+</programme>
+<programme start="20270102175700 +0000" stop="20270102180100 +0000" channel="Baby TV.cgates">
+    <title>Songs &amp; Rhymes</title>
+</programme>
+<programme start="20270102180100 +0000" stop="20270102181600 +0000" channel="Baby TV.cgates">
+    <title>Little Lola Visits the City</title>
+</programme>
+<programme start="20270102181600 +0000" stop="20270102182800 +0000" channel="Baby TV.cgates">
+    <title>Little Lola Visits the Farm</title>
+</programme>
+<programme start="20270102182800 +0000" stop="20270102183300 +0000" channel="Baby TV.cgates">
+    <title>Ahoy Lollipops</title>
+</programme>
+<programme start="20270102183300 +0000" stop="20270102183800 +0000" channel="Baby TV.cgates">
+    <title>Snail Trail</title>
+</programme>
+<programme start="20270102183800 +0000" stop="20270102184500 +0000" channel="Baby TV.cgates">
+    <title>The Jungle Book</title>
+</programme>
+<programme start="20270102184500 +0000" stop="20270102184900 +0000" channel="Baby TV.cgates">
+    <title>Songs &amp; Rhymes</title>
+</programme>
+<programme start="20270102184900 +0000" stop="20270102185300 +0000" channel="Baby TV.cgates">
+    <title>Travelers</title>
+</programme>
+<programme start="20270102185300 +0000" stop="20270102185800 +0000" channel="Baby TV.cgates">
+    <title>Pix &amp; Leo</title>
+</programme>
+<programme start="20270102185800 +0000" stop="20270102190100 +0000" channel="Baby TV.cgates">
+    <title>Mowgli Welcome to the Jungle</title>
+</programme>
+<programme start="20270102190100 +0000" stop="20270102191400 +0000" channel="Baby TV.cgates">
+    <title>Zeina&#039;s Detective Agency</title>
+</programme>
+<programme start="20270102191400 +0000" stop="20270102191600 +0000" channel="Baby TV.cgates">
+    <title>Songs &amp; Rhymes</title>
+</programme>
+<programme start="20270102191600 +0000" stop="20270102193300 +0000" channel="Baby TV.cgates">
+    <title>Mike&#039;s Bikes</title>
+</programme>
+<programme start="20270102193300 +0000" stop="20270102194300 +0000" channel="Baby TV.cgates">
+    <title>Mona and Sketch</title>
+</programme>
+<programme start="20270102194300 +0000" stop="20270102194800 +0000" channel="Baby TV.cgates">
+    <title>Mice Builders</title>
+</programme>
+<programme start="20270102194800 +0000" stop="20270102195900 +0000" channel="Baby TV.cgates">
+    <title>Billy Bam Bam</title>
+</programme>
+<programme start="20270102195900 +0000" stop="20270102200200 +0000" channel="Baby TV.cgates">
+    <title>Songs &amp; Rhymes</title>
+</programme>
+<programme start="20270102200200 +0000" stop="20270102201600 +0000" channel="Baby TV.cgates">
+    <title>Tiny Bunch</title>
+</programme>
+<programme start="20270102201600 +0000" stop="20270102203100 +0000" channel="Baby TV.cgates">
+    <title>Bath Tubbies</title>
+</programme>
+<programme start="20270102203100 +0000" stop="20270102204600 +0000" channel="Baby TV.cgates">
+    <title>Look What I Found</title>
+</programme>
+<programme start="20270102204600 +0000" stop="20270102205900 +0000" channel="Baby TV.cgates">
+    <title>The Cuddlies</title>
+</programme>
+<programme start="20270102205900 +0000" stop="20270102231700 +0000" channel="Baby TV.cgates">
+    <title>Close Your Eyes</title>
 </programme>
 <programme start="20270101221000 +0000" stop="20270101235500 +0000" channel="Raz 2.cgates">
     <title>Самые опасные путешествия</title>
@@ -10621,23 +10537,23 @@
 <programme start="20270102155500 +0000" stop="20270102174000 +0000" channel="Raz 2.cgates">
     <title>Самые опасные путешествия</title>
 </programme>
-<programme start="20270101155500 +0000" stop="20270101171000 +0000" channel="Raz 1.cgates">
-    <title>Готовим с сёрфингистами</title>
+<programme start="20270102174000 +0000" stop="20270102183500 +0000" channel="Raz 2.cgates">
+    <title>Приключения сёрфера</title>
 </programme>
-<programme start="20270101171000 +0000" stop="20270101174000 +0000" channel="Raz 1.cgates">
-    <title>К плите</title>
+<programme start="20270102183500 +0000" stop="20270102192000 +0000" channel="Raz 2.cgates">
+    <title>Острова Америки с Мартином Клунсом</title>
 </programme>
-<programme start="20270101174000 +0000" stop="20270101183000 +0000" channel="Raz 1.cgates">
-    <title>Военное дело. Топ 10</title>
+<programme start="20270102192000 +0000" stop="20270102201500 +0000" channel="Raz 2.cgates">
+    <title>Лучший в мире дайвинг</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101200000 +0000" channel="Raz 1.cgates">
-    <title>В погоне за прибылью</title>
+<programme start="20270102201500 +0000" stop="20270102204000 +0000" channel="Raz 2.cgates">
+    <title>Истории об Америке</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101205000 +0000" channel="Raz 1.cgates">
-    <title>Великие композиторы</title>
+<programme start="20270102204000 +0000" stop="20270102215000 +0000" channel="Raz 2.cgates">
+    <title>Путешествие по британским каналам</title>
 </programme>
-<programme start="20270101205000 +0000" stop="20270101215500 +0000" channel="Raz 1.cgates">
-    <title>Канада с высоты птичьего полета</title>
+<programme start="20270102215000 +0000" stop="20270102233000 +0000" channel="Raz 2.cgates">
+    <title>Самые опасные путешествия</title>
 </programme>
 <programme start="20270101215500 +0000" stop="20270101231000 +0000" channel="Raz 1.cgates">
     <title>Готовим с сёрфингистами</title>
@@ -10696,14 +10612,23 @@
 <programme start="20270102155500 +0000" stop="20270102171000 +0000" channel="Raz 1.cgates">
     <title>Готовим с сёрфингистами</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101180000 +0000" channel="Kino 7.cgates">
-    <title>Жмурки</title>
+<programme start="20270102171000 +0000" stop="20270102173500 +0000" channel="Raz 1.cgates">
+    <title>К плите</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101194500 +0000" channel="Kino 7.cgates">
-    <title>Свингеры</title>
+<programme start="20270102173500 +0000" stop="20270102183000 +0000" channel="Raz 1.cgates">
+    <title>Военное дело. Топ 10</title>
 </programme>
-<programme start="20270101194500 +0000" stop="20270101221500 +0000" channel="Kino 7.cgates">
-    <title>Маленькая Вера</title>
+<programme start="20270102183000 +0000" stop="20270102200000 +0000" channel="Raz 1.cgates">
+    <title>В погоне за прибылью</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102205000 +0000" channel="Raz 1.cgates">
+    <title>Великие композиторы</title>
+</programme>
+<programme start="20270102205000 +0000" stop="20270102215500 +0000" channel="Raz 1.cgates">
+    <title>Канада с высоты птичьего полета</title>
+</programme>
+<programme start="20270102215500 +0000" stop="20270102231000 +0000" channel="Raz 1.cgates">
+    <title>Готовим с сёрфингистами</title>
 </programme>
 <programme start="20270101221500 +0000" stop="20270102003000 +0000" channel="Kino 7.cgates">
     <title>Сводишь с ума</title>
@@ -10732,23 +10657,14 @@
 <programme start="20270102162000 +0000" stop="20270102180000 +0000" channel="Kino 7.cgates">
     <title>Мой папа — медведь</title>
 </programme>
-<programme start="20270101162500 +0000" stop="20270101171500 +0000" channel="Duo 5.cgates">
-    <title>Murder for Hire</title>
+<programme start="20270102180000 +0000" stop="20270102195500 +0000" channel="Kino 7.cgates">
+    <title>Большой</title>
 </programme>
-<programme start="20270101171500 +0000" stop="20270101190000 +0000" channel="Duo 5.cgates">
-    <title>Luckless in Love</title>
+<programme start="20270102195500 +0000" stop="20270102220000 +0000" channel="Kino 7.cgates">
+    <title>Шатун</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101192500 +0000" channel="Duo 5.cgates">
-    <title>The Mick</title>
-</programme>
-<programme start="20270101192500 +0000" stop="20270101202000 +0000" channel="Duo 5.cgates">
-    <title>Holly Jolly Homicides</title>
-</programme>
-<programme start="20270101202000 +0000" stop="20270101211000 +0000" channel="Duo 5.cgates">
-    <title>Killer Relationship with Faith Jenkins</title>
-</programme>
-<programme start="20270101211000 +0000" stop="20270101220000 +0000" channel="Duo 5.cgates">
-    <title>Murder for Hire</title>
+<programme start="20270102220000 +0000" stop="20270103004000 +0000" channel="Kino 7.cgates">
+    <title>Маленькая Вера</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270102045500 +0000" channel="Duo 5.cgates">
     <title>Duo Mix</title>
@@ -10792,38 +10708,20 @@
 <programme start="20270102162500 +0000" stop="20270102171500 +0000" channel="Duo 5.cgates">
     <title>Murder for Hire</title>
 </programme>
-<programme start="20270101155000 +0000" stop="20270101164500 +0000" channel="DocuBox.cgates">
-    <title>Nomads</title>
+<programme start="20270102171500 +0000" stop="20270102190000 +0000" channel="Duo 5.cgates">
+    <title>Loving Every Minute</title>
 </programme>
-<programme start="20270101164500 +0000" stop="20270101173000 +0000" channel="DocuBox.cgates">
-    <title>Dream Journey</title>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="Duo 5.cgates">
+    <title>Mistletoe Murders</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101182500 +0000" channel="DocuBox.cgates">
-    <title>Of Boats And Men</title>
+<programme start="20270102200000 +0000" stop="20270102205000 +0000" channel="Duo 5.cgates">
+    <title>Mistletoe Murders</title>
 </programme>
-<programme start="20270101182500 +0000" stop="20270101185500 +0000" channel="DocuBox.cgates">
-    <title>New Frontier</title>
+<programme start="20270102205000 +0000" stop="20270102223000 +0000" channel="Duo 5.cgates">
+    <title>Luckless in Love</title>
 </programme>
-<programme start="20270101185500 +0000" stop="20270101192000 +0000" channel="DocuBox.cgates">
-    <title>New Frontier</title>
-</programme>
-<programme start="20270101192000 +0000" stop="20270101194500 +0000" channel="DocuBox.cgates">
-    <title>New Frontier</title>
-</programme>
-<programme start="20270101194500 +0000" stop="20270101201500 +0000" channel="DocuBox.cgates">
-    <title>Everyday Elements</title>
-</programme>
-<programme start="20270101201500 +0000" stop="20270101204000 +0000" channel="DocuBox.cgates">
-    <title>Wow, I Never Knew That!</title>
-</programme>
-<programme start="20270101204000 +0000" stop="20270101210500 +0000" channel="DocuBox.cgates">
-    <title>Wow, I Never Knew That!</title>
-</programme>
-<programme start="20270101210500 +0000" stop="20270101220000 +0000" channel="DocuBox.cgates">
-    <title>Water: H2O Stories</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="DocuBox.cgates">
-    <title>Inside Outer Space</title>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="Duo 5.cgates">
+    <title>The Mick</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="DocuBox.cgates">
     <title>Nature&#039;s Force</title>
@@ -10924,95 +10822,41 @@
 <programme start="20270102163500 +0000" stop="20270102170000 +0000" channel="DocuBox.cgates">
     <title>Blue World</title>
 </programme>
-<programme start="20270101163500 +0000" stop="20270101164000 +0000" channel="Jim Jam.cgates">
-    <title>Berry and Dolly</title>
+<programme start="20270102170000 +0000" stop="20270102172500 +0000" channel="DocuBox.cgates">
+    <title>Blue World</title>
 </programme>
-<programme start="20270101164000 +0000" stop="20270101164500 +0000" channel="Jim Jam.cgates">
-    <title>Berry and Dolly</title>
+<programme start="20270102172500 +0000" stop="20270102175000 +0000" channel="DocuBox.cgates">
+    <title>Quirky Science</title>
 </programme>
-<programme start="20270101164500 +0000" stop="20270101170800 +0000" channel="Jim Jam.cgates">
-    <title>Curious George</title>
+<programme start="20270102175000 +0000" stop="20270102181500 +0000" channel="DocuBox.cgates">
+    <title>Quirky Science</title>
 </programme>
-<programme start="20270101170800 +0000" stop="20270101173100 +0000" channel="Jim Jam.cgates">
-    <title>Curious George</title>
+<programme start="20270102181500 +0000" stop="20270102184000 +0000" channel="DocuBox.cgates">
+    <title>Wow, I Never Knew That!</title>
 </programme>
-<programme start="20270101173100 +0000" stop="20270101174200 +0000" channel="Jim Jam.cgates">
-    <title>Leo the Wildlife Ranger</title>
+<programme start="20270102184000 +0000" stop="20270102190500 +0000" channel="DocuBox.cgates">
+    <title>Wow, I Never Knew That!</title>
 </programme>
-<programme start="20270101174200 +0000" stop="20270101175500 +0000" channel="Jim Jam.cgates">
-    <title>Leo the Wildlife Ranger</title>
+<programme start="20270102190500 +0000" stop="20270102193500 +0000" channel="DocuBox.cgates">
+    <title>Inside Outer Space</title>
 </programme>
-<programme start="20270101175500 +0000" stop="20270101180600 +0000" channel="Jim Jam.cgates">
-    <title>Kate and Mim-Mim</title>
+<programme start="20270102193500 +0000" stop="20270102200500 +0000" channel="DocuBox.cgates">
+    <title>Inside Outer Space</title>
 </programme>
-<programme start="20270101180600 +0000" stop="20270101181900 +0000" channel="Jim Jam.cgates">
-    <title>Kate and Mim-Mim</title>
+<programme start="20270102200500 +0000" stop="20270102203000 +0000" channel="DocuBox.cgates">
+    <title>New Frontier</title>
 </programme>
-<programme start="20270101181900 +0000" stop="20270101182700 +0000" channel="Jim Jam.cgates">
-    <title>Tilda Appleseed</title>
+<programme start="20270102203000 +0000" stop="20270102205500 +0000" channel="DocuBox.cgates">
+    <title>New Frontier</title>
 </programme>
-<programme start="20270101182700 +0000" stop="20270101183600 +0000" channel="Jim Jam.cgates">
-    <title>Tilda Appleseed</title>
+<programme start="20270102205500 +0000" stop="20270102213500 +0000" channel="DocuBox.cgates">
+    <title>Stolen Treasures</title>
 </programme>
-<programme start="20270101183600 +0000" stop="20270101185000 +0000" channel="Jim Jam.cgates">
-    <title>Angelina Ballerina</title>
+<programme start="20270102213500 +0000" stop="20270102221000 +0000" channel="DocuBox.cgates">
+    <title>Wonder</title>
 </programme>
-<programme start="20270101185000 +0000" stop="20270101190500 +0000" channel="Jim Jam.cgates">
-    <title>Angelina Ballerina</title>
-</programme>
-<programme start="20270101190500 +0000" stop="20270101191200 +0000" channel="Jim Jam.cgates">
-    <title>Miffy and Friends</title>
-</programme>
-<programme start="20270101191200 +0000" stop="20270101192100 +0000" channel="Jim Jam.cgates">
-    <title>Miffy and Friends</title>
-</programme>
-<programme start="20270101192100 +0000" stop="20270101193200 +0000" channel="Jim Jam.cgates">
-    <title>Monkey See, Monkey Do</title>
-</programme>
-<programme start="20270101193200 +0000" stop="20270101194500 +0000" channel="Jim Jam.cgates">
-    <title>Monkey See, Monkey Do</title>
-</programme>
-<programme start="20270101194500 +0000" stop="20270101195000 +0000" channel="Jim Jam.cgates">
-    <title>Berry and Dolly</title>
-</programme>
-<programme start="20270101195000 +0000" stop="20270101195500 +0000" channel="Jim Jam.cgates">
-    <title>Berry and Dolly</title>
-</programme>
-<programme start="20270101195500 +0000" stop="20270101200100 +0000" channel="Jim Jam.cgates">
-    <title>Berry and Dolly</title>
-</programme>
-<programme start="20270101200100 +0000" stop="20270101201500 +0000" channel="Jim Jam.cgates">
-    <title>Guess How Much I Love You</title>
-</programme>
-<programme start="20270101201500 +0000" stop="20270101202500 +0000" channel="Jim Jam.cgates">
-    <title>Fireman Sam</title>
-</programme>
-<programme start="20270101202500 +0000" stop="20270101203700 +0000" channel="Jim Jam.cgates">
-    <title>Fireman Sam</title>
-</programme>
-<programme start="20270101203700 +0000" stop="20270101210000 +0000" channel="Jim Jam.cgates">
-    <title>Curious George</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101212500 +0000" channel="Jim Jam.cgates">
-    <title>Curious George</title>
-</programme>
-<programme start="20270101212500 +0000" stop="20270101213800 +0000" channel="Jim Jam.cgates">
-    <title>Chuggington</title>
-</programme>
-<programme start="20270101213800 +0000" stop="20270101215000 +0000" channel="Jim Jam.cgates">
-    <title>Thomas &amp; Friends</title>
-</programme>
-<programme start="20270101215000 +0000" stop="20270101220300 +0000" channel="Jim Jam.cgates">
-    <title>Thomas &amp; Friends</title>
-</programme>
-<programme start="20270101220300 +0000" stop="20270101221900 +0000" channel="Jim Jam.cgates">
-    <title>Heroes of the City</title>
-</programme>
-<programme start="20270101221900 +0000" stop="20270101223100 +0000" channel="Jim Jam.cgates">
-    <title>Roary the Racing Car</title>
-</programme>
-<programme start="20270101223100 +0000" stop="20270101223600 +0000" channel="Jim Jam.cgates">
-    <title>Berry and Dolly</title>
+<programme start="20270102221000 +0000" stop="20270102224500 +0000" channel="DocuBox.cgates">
+    <title>Wonder</title>
 </programme>
 <programme start="20270101223600 +0000" stop="20270101224300 +0000" channel="Jim Jam.cgates">
     <title>Berry and Dolly</title>
@@ -11314,29 +11158,95 @@
 <programme start="20270102163500 +0000" stop="20270102164000 +0000" channel="Jim Jam.cgates">
     <title>Berry and Dolly</title>
 </programme>
-<programme start="20270101162500 +0000" stop="20270101171000 +0000" channel="History Channel HD.cgates">
-    <title>The Curse of Oak Island</title>
+<programme start="20270102164000 +0000" stop="20270102164500 +0000" channel="Jim Jam.cgates">
+    <title>Berry and Dolly</title>
 </programme>
-<programme start="20270101171000 +0000" stop="20270101175000 +0000" channel="History Channel HD.cgates">
-    <title>The UnXplained with William Shatner</title>
+<programme start="20270102164500 +0000" stop="20270102170800 +0000" channel="Jim Jam.cgates">
+    <title>Curious George</title>
 </programme>
-<programme start="20270101175000 +0000" stop="20270101183500 +0000" channel="History Channel HD.cgates">
-    <title>Pawn Stars</title>
+<programme start="20270102170800 +0000" stop="20270102173100 +0000" channel="Jim Jam.cgates">
+    <title>Curious George</title>
 </programme>
-<programme start="20270101183500 +0000" stop="20270101191500 +0000" channel="History Channel HD.cgates">
-    <title>Pawn Stars</title>
+<programme start="20270102173100 +0000" stop="20270102174200 +0000" channel="Jim Jam.cgates">
+    <title>Leo the Wildlife Ranger</title>
 </programme>
-<programme start="20270101191500 +0000" stop="20270101200000 +0000" channel="History Channel HD.cgates">
-    <title>The UnXplained: Mysteries of the Universe</title>
+<programme start="20270102174200 +0000" stop="20270102175500 +0000" channel="Jim Jam.cgates">
+    <title>Leo the Wildlife Ranger</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101204500 +0000" channel="History Channel HD.cgates">
-    <title>Mysteries Unearthed with Danny Trejo</title>
+<programme start="20270102175500 +0000" stop="20270102180600 +0000" channel="Jim Jam.cgates">
+    <title>Kate and Mim-Mim</title>
 </programme>
-<programme start="20270101204500 +0000" stop="20270101213000 +0000" channel="History Channel HD.cgates">
-    <title>Mysteries Unearthed with Danny Trejo</title>
+<programme start="20270102180600 +0000" stop="20270102181900 +0000" channel="Jim Jam.cgates">
+    <title>Kate and Mim-Mim</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101221500 +0000" channel="History Channel HD.cgates">
-    <title>Ancient Aliens</title>
+<programme start="20270102181900 +0000" stop="20270102182700 +0000" channel="Jim Jam.cgates">
+    <title>Tilda Appleseed</title>
+</programme>
+<programme start="20270102182700 +0000" stop="20270102183600 +0000" channel="Jim Jam.cgates">
+    <title>Tilda Appleseed</title>
+</programme>
+<programme start="20270102183600 +0000" stop="20270102185000 +0000" channel="Jim Jam.cgates">
+    <title>Angelina Ballerina</title>
+</programme>
+<programme start="20270102185000 +0000" stop="20270102190500 +0000" channel="Jim Jam.cgates">
+    <title>Angelina Ballerina</title>
+</programme>
+<programme start="20270102190500 +0000" stop="20270102191200 +0000" channel="Jim Jam.cgates">
+    <title>Miffy and Friends</title>
+</programme>
+<programme start="20270102191200 +0000" stop="20270102192100 +0000" channel="Jim Jam.cgates">
+    <title>Miffy and Friends</title>
+</programme>
+<programme start="20270102192100 +0000" stop="20270102193200 +0000" channel="Jim Jam.cgates">
+    <title>Monkey See, Monkey Do</title>
+</programme>
+<programme start="20270102193200 +0000" stop="20270102194500 +0000" channel="Jim Jam.cgates">
+    <title>Monkey See, Monkey Do</title>
+</programme>
+<programme start="20270102194500 +0000" stop="20270102195000 +0000" channel="Jim Jam.cgates">
+    <title>Berry and Dolly</title>
+</programme>
+<programme start="20270102195000 +0000" stop="20270102195500 +0000" channel="Jim Jam.cgates">
+    <title>Berry and Dolly</title>
+</programme>
+<programme start="20270102195500 +0000" stop="20270102200100 +0000" channel="Jim Jam.cgates">
+    <title>Berry and Dolly</title>
+</programme>
+<programme start="20270102200100 +0000" stop="20270102201500 +0000" channel="Jim Jam.cgates">
+    <title>Guess How Much I Love You</title>
+</programme>
+<programme start="20270102201500 +0000" stop="20270102202500 +0000" channel="Jim Jam.cgates">
+    <title>Fireman Sam</title>
+</programme>
+<programme start="20270102202500 +0000" stop="20270102203700 +0000" channel="Jim Jam.cgates">
+    <title>Fireman Sam</title>
+</programme>
+<programme start="20270102203700 +0000" stop="20270102210000 +0000" channel="Jim Jam.cgates">
+    <title>Curious George</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102212500 +0000" channel="Jim Jam.cgates">
+    <title>Curious George</title>
+</programme>
+<programme start="20270102212500 +0000" stop="20270102213800 +0000" channel="Jim Jam.cgates">
+    <title>Chuggington</title>
+</programme>
+<programme start="20270102213800 +0000" stop="20270102215000 +0000" channel="Jim Jam.cgates">
+    <title>Thomas &amp; Friends</title>
+</programme>
+<programme start="20270102215000 +0000" stop="20270102220300 +0000" channel="Jim Jam.cgates">
+    <title>Thomas &amp; Friends</title>
+</programme>
+<programme start="20270102220300 +0000" stop="20270102221900 +0000" channel="Jim Jam.cgates">
+    <title>Heroes of the City</title>
+</programme>
+<programme start="20270102221900 +0000" stop="20270102223100 +0000" channel="Jim Jam.cgates">
+    <title>Roary the Racing Car</title>
+</programme>
+<programme start="20270102223100 +0000" stop="20270102223600 +0000" channel="Jim Jam.cgates">
+    <title>Berry and Dolly</title>
+</programme>
+<programme start="20270102223600 +0000" stop="20270102224300 +0000" channel="Jim Jam.cgates">
+    <title>Berry and Dolly</title>
 </programme>
 <programme start="20270101221500 +0000" stop="20270101230000 +0000" channel="History Channel HD.cgates">
     <title>Pawn Stars</title>
@@ -11416,77 +11326,26 @@
 <programme start="20270102162500 +0000" stop="20270102171000 +0000" channel="History Channel HD.cgates">
     <title>The Curse of Oak Island: Drilling Down</title>
 </programme>
-<programme start="20270101161900 +0000" stop="20270101164300 +0000" channel="Kidzone Mini.cgates">
-    <title>Riedulys ir jo būrys</title>
+<programme start="20270102171000 +0000" stop="20270102175000 +0000" channel="History Channel HD.cgates">
+    <title>The UnXplained with William Shatner</title>
 </programme>
-<programme start="20270101164300 +0000" stop="20270101170800 +0000" channel="Kidzone Mini.cgates">
-    <title>Gabės lėlių namai</title>
+<programme start="20270102175000 +0000" stop="20270102183500 +0000" channel="History Channel HD.cgates">
+    <title>Pawn Stars</title>
 </programme>
-<programme start="20270101170800 +0000" stop="20270101172000 +0000" channel="Kidzone Mini.cgates">
-    <title>Oktonautai</title>
+<programme start="20270102183500 +0000" stop="20270102191500 +0000" channel="History Channel HD.cgates">
+    <title>Pawn Stars</title>
 </programme>
-<programme start="20270101172000 +0000" stop="20270101173300 +0000" channel="Kidzone Mini.cgates">
-    <title>Oktonautai</title>
+<programme start="20270102191500 +0000" stop="20270102200000 +0000" channel="History Channel HD.cgates">
+    <title>The UnXplained: Mysteries of the Universe</title>
 </programme>
-<programme start="20270101173300 +0000" stop="20270101174700 +0000" channel="Kidzone Mini.cgates">
-    <title>Robotukas Poli</title>
+<programme start="20270102200000 +0000" stop="20270102213000 +0000" channel="History Channel HD.cgates">
+    <title>Ancient Aliens Special Presentation</title>
 </programme>
-<programme start="20270101174700 +0000" stop="20270101180000 +0000" channel="Kidzone Mini.cgates">
-    <title>Kalbantis katinas Tomas: Staiga super</title>
+<programme start="20270102213000 +0000" stop="20270102221500 +0000" channel="History Channel HD.cgates">
+    <title>The UnXplained Special Presentation</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101181300 +0000" channel="Kidzone Mini.cgates">
-    <title>Džonis Džetbojus</title>
-</programme>
-<programme start="20270101181300 +0000" stop="20270101182600 +0000" channel="Kidzone Mini.cgates">
-    <title>Džonis Džetbojus</title>
-</programme>
-<programme start="20270101182600 +0000" stop="20270101183900 +0000" channel="Kidzone Mini.cgates">
-    <title>Polė Poket</title>
-</programme>
-<programme start="20270101183900 +0000" stop="20270101185100 +0000" channel="Kidzone Mini.cgates">
-    <title>Polė Poket</title>
-</programme>
-<programme start="20270101185100 +0000" stop="20270101185800 +0000" channel="Kidzone Mini.cgates">
-    <title>Kiaulytė Pepa</title>
-</programme>
-<programme start="20270101185800 +0000" stop="20270101190400 +0000" channel="Kidzone Mini.cgates">
-    <title>Kiaulytė Pepa</title>
-</programme>
-<programme start="20270101190400 +0000" stop="20270101191100 +0000" channel="Kidzone Mini.cgates">
-    <title>Kiaulytė Pepa</title>
-</programme>
-<programme start="20270101191100 +0000" stop="20270101191800 +0000" channel="Kidzone Mini.cgates">
-    <title>Kiaulytė Pepa</title>
-</programme>
-<programme start="20270101191800 +0000" stop="20270101193100 +0000" channel="Kidzone Mini.cgates">
-    <title>Žaismingi Dilano nuotykiai</title>
-</programme>
-<programme start="20270101193100 +0000" stop="20270101194400 +0000" channel="Kidzone Mini.cgates">
-    <title>Žaismingi Dilano nuotykiai</title>
-</programme>
-<programme start="20270101194400 +0000" stop="20270101200700 +0000" channel="Kidzone Mini.cgates">
-    <title>Karingoji princesė Nela</title>
-</programme>
-<programme start="20270101200700 +0000" stop="20270101202100 +0000" channel="Kidzone Mini.cgates">
-    <title>Leo pasaulis</title>
-</programme>
-<programme start="20270101202100 +0000" stop="20270101203500 +0000" channel="Kidzone Mini.cgates">
-    <title>Leo pasaulis</title>
-</programme>
-<programme start="20270101203500 +0000" stop="20270101205900 +0000" channel="Kidzone Mini.cgates">
-    <title>Džetas ir žemiečiai</title>
-</programme>
-<programme start="20270101205900 +0000" stop="20270101211100 +0000" channel="Kidzone Mini.cgates">
-    <title>Meškiukai stebuklų šalyje</title>
-</programme>
-<programme start="20270101211100 +0000" stop="20270101212300 +0000" channel="Kidzone Mini.cgates">
-    <title>Meškiukai stebuklų šalyje</title>
-</programme>
-<programme start="20270101212300 +0000" stop="20270101213500 +0000" channel="Kidzone Mini.cgates">
-    <title>Meškiukai stebuklų šalyje</title>
-</programme>
-<programme start="20270101213500 +0000" stop="20270101214700 +0000" channel="Kidzone Mini.cgates">
-    <title>Meškiukai stebuklų šalyje</title>
+<programme start="20270102221500 +0000" stop="20270102230000 +0000" channel="History Channel HD.cgates">
+    <title>Pawn Stars</title>
 </programme>
 <programme start="20270101214700 +0000" stop="20270102041500 +0000" channel="Kidzone Mini.cgates">
     <title>Labos nakties!</title>
@@ -11668,23 +11527,77 @@
 <programme start="20270102161900 +0000" stop="20270102164300 +0000" channel="Kidzone Mini.cgates">
     <title>Riedulys ir jo būrys</title>
 </programme>
-<programme start="20270101161500 +0000" stop="20270101171500 +0000" channel="Eurosport 2 HD.cgates">
-    <title>FIS Cross-country skiing World Cup: Les Rousses. Classic Sprint</title>
+<programme start="20270102164300 +0000" stop="20270102170800 +0000" channel="Kidzone Mini.cgates">
+    <title>Gabės lėlių namai</title>
 </programme>
-<programme start="20270101171500 +0000" stop="20270101181500 +0000" channel="Eurosport 2 HD.cgates">
-    <title>Alpine Skiing: FIS Men&#039;s World Cup in Bormio. Downhill</title>
+<programme start="20270102170800 +0000" stop="20270102172000 +0000" channel="Kidzone Mini.cgates">
+    <title>Oktonautai</title>
 </programme>
-<programme start="20270101181500 +0000" stop="20270101190000 +0000" channel="Eurosport 2 HD.cgates">
-    <title>Alpine Skiing: FIS Women&#039;s World Cup in Gosau. Slalom, Run 2</title>
+<programme start="20270102172000 +0000" stop="20270102173300 +0000" channel="Kidzone Mini.cgates">
+    <title>Oktonautai</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="Eurosport 2 HD.cgates">
-    <title>Ski Jumping: Four Hills Tournament in Garmisch Partenkirchen. HS 142, Event 2</title>
+<programme start="20270102173300 +0000" stop="20270102174700 +0000" channel="Kidzone Mini.cgates">
+    <title>Robotukas Poli</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Eurosport 2 HD.cgates">
-    <title>FIS Cross-country skiing World Cup: Les Rousses. Classic Sprint</title>
+<programme start="20270102174700 +0000" stop="20270102180000 +0000" channel="Kidzone Mini.cgates">
+    <title>Kalbantis katinas Tomas: Staiga super</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Eurosport 2 HD.cgates">
-    <title>Cyclo-Cross X2O Badkamers Trofee Baal. Women</title>
+<programme start="20270102180000 +0000" stop="20270102181300 +0000" channel="Kidzone Mini.cgates">
+    <title>Džonis Džetbojus</title>
+</programme>
+<programme start="20270102181300 +0000" stop="20270102182600 +0000" channel="Kidzone Mini.cgates">
+    <title>Džonis Džetbojus</title>
+</programme>
+<programme start="20270102182600 +0000" stop="20270102183900 +0000" channel="Kidzone Mini.cgates">
+    <title>Polė Poket</title>
+</programme>
+<programme start="20270102183900 +0000" stop="20270102185100 +0000" channel="Kidzone Mini.cgates">
+    <title>Polė Poket</title>
+</programme>
+<programme start="20270102185100 +0000" stop="20270102185800 +0000" channel="Kidzone Mini.cgates">
+    <title>Kiaulytė Pepa</title>
+</programme>
+<programme start="20270102185800 +0000" stop="20270102190400 +0000" channel="Kidzone Mini.cgates">
+    <title>Kiaulytė Pepa</title>
+</programme>
+<programme start="20270102190400 +0000" stop="20270102191100 +0000" channel="Kidzone Mini.cgates">
+    <title>Kiaulytė Pepa</title>
+</programme>
+<programme start="20270102191100 +0000" stop="20270102191800 +0000" channel="Kidzone Mini.cgates">
+    <title>Kiaulytė Pepa</title>
+</programme>
+<programme start="20270102191800 +0000" stop="20270102193100 +0000" channel="Kidzone Mini.cgates">
+    <title>Žaismingi Dilano nuotykiai</title>
+</programme>
+<programme start="20270102193100 +0000" stop="20270102194400 +0000" channel="Kidzone Mini.cgates">
+    <title>Žaismingi Dilano nuotykiai</title>
+</programme>
+<programme start="20270102194400 +0000" stop="20270102200700 +0000" channel="Kidzone Mini.cgates">
+    <title>Karingoji princesė Nela</title>
+</programme>
+<programme start="20270102200700 +0000" stop="20270102202100 +0000" channel="Kidzone Mini.cgates">
+    <title>Leo pasaulis</title>
+</programme>
+<programme start="20270102202100 +0000" stop="20270102203500 +0000" channel="Kidzone Mini.cgates">
+    <title>Leo pasaulis</title>
+</programme>
+<programme start="20270102203500 +0000" stop="20270102205900 +0000" channel="Kidzone Mini.cgates">
+    <title>Džetas ir žemiečiai</title>
+</programme>
+<programme start="20270102205900 +0000" stop="20270102211100 +0000" channel="Kidzone Mini.cgates">
+    <title>Meškiukai stebuklų šalyje</title>
+</programme>
+<programme start="20270102211100 +0000" stop="20270102212300 +0000" channel="Kidzone Mini.cgates">
+    <title>Meškiukai stebuklų šalyje</title>
+</programme>
+<programme start="20270102212300 +0000" stop="20270102213500 +0000" channel="Kidzone Mini.cgates">
+    <title>Meškiukai stebuklų šalyje</title>
+</programme>
+<programme start="20270102213500 +0000" stop="20270102214700 +0000" channel="Kidzone Mini.cgates">
+    <title>Meškiukai stebuklų šalyje</title>
+</programme>
+<programme start="20270102214700 +0000" stop="20270103041400 +0000" channel="Kidzone Mini.cgates">
+    <title>Labos nakties!</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Eurosport 2 HD.cgates">
     <title>Cyclo-Cross X2O Badkamers Trofee Baal. Men</title>
@@ -11693,7 +11606,7 @@
     <title>Ski Jumping: Four Hills Tournament in Garmisch Partenkirchen. HS 142, Event 2</title>
 </programme>
 <programme start="20270102000000 +0000" stop="20270102020000 +0000" channel="Eurosport 2 HD.cgates">
-    <title>Snooker: Scottish Open. Zhou Yuelong - Wu Yize | Final</title>
+    <title>Snooker: Scottish Open. Zhou Yuelong - Wu Yize, Final</title>
 </programme>
 <programme start="20270102020000 +0000" stop="20270102033000 +0000" channel="Eurosport 2 HD.cgates">
     <title>FIS Cross-country skiing World Cup: Les Rousses. Classic Sprint</title>
@@ -11737,17 +11650,26 @@
 <programme start="20270102161500 +0000" stop="20270102171500 +0000" channel="Eurosport 2 HD.cgates">
     <title>Biathlon: Men&#039;s World Cup in Pokljuka. Relay</title>
 </programme>
-<programme start="20270101150000 +0000" stop="20270101174500 +0000" channel="Eurosport HD.cgates">
-    <title>Ski Jumping: Four Hills Tournament in Garmisch Partenkirchen. HS 142 | Event 2</title>
+<programme start="20270102171500 +0000" stop="20270102180000 +0000" channel="Eurosport 2 HD.cgates">
+    <title>Cross-country Skiing: Men&#039;s World Cup in Les Rousses. 20km Mass Start Classic</title>
 </programme>
-<programme start="20270101174500 +0000" stop="20270101190000 +0000" channel="Eurosport HD.cgates">
-    <title>FIS Cross-country skiing World Cup: Les Rousses. Classic Sprint</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="Eurosport 2 HD.cgates">
+    <title>Alpine Skiing: FIS Men&#039;s World Cup in Kranjska Gora. Giant Slalom, Run 1</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="Eurosport HD.cgates">
-    <title>Snooker: Scottish Open. Zhou Yuelong - Wu Yize | Final</title>
+<programme start="20270102183000 +0000" stop="20270102191500 +0000" channel="Eurosport 2 HD.cgates">
+    <title>Alpine Skiing: FIS Men&#039;s World Cup in Kranjska Gora. Giant Slalom, Run 2</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Eurosport HD.cgates">
-    <title>Ski Jumping: Four Hills Tournament in Garmisch Partenkirchen. HS 142 | Event 2</title>
+<programme start="20270102191500 +0000" stop="20270102200000 +0000" channel="Eurosport 2 HD.cgates">
+    <title>Ski Jumping: Four Hills Women&#039;s Tournament in Innsbruck. HS 128</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Eurosport 2 HD.cgates">
+    <title>Tennis: Australian Open Best of</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Eurosport 2 HD.cgates">
+    <title>Cyclo-Cross: Women&#039;s Superprestige in Gullegem. Highlights</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="Eurosport 2 HD.cgates">
+    <title>Cyclo-Cross: Men&#039;s Superprestige in Gullegem</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Eurosport HD.cgates">
     <title>FIS Cross-country skiing World Cup: Les Rousses. Classic Sprint</title>
@@ -11789,7 +11711,7 @@
     <title>Biathlon: Men&#039;s World Cup in Pokljuka. Relay</title>
 </programme>
 <programme start="20270102114500 +0000" stop="20270102130000 +0000" channel="Eurosport HD.cgates">
-    <title>Alpine Skiing: FIS Men&#039;s World Cup in Kranjska Gora. Giant Slalom | Run 2</title>
+    <title>Alpine Skiing: FIS Men&#039;s World Cup in Kranjska Gora. Giant Slalom, Run 2</title>
 </programme>
 <programme start="20270102130000 +0000" stop="20270102142500 +0000" channel="Eurosport HD.cgates">
     <title>Biathlon: Womens World Cup in Pokljuka. Relay</title>
@@ -11803,23 +11725,20 @@
 <programme start="20270102163000 +0000" stop="20270102180000 +0000" channel="Eurosport HD.cgates">
     <title>Ski Jumping: Four Hills Tournament in Innsbruck. HS 128</title>
 </programme>
-<programme start="20270101154000 +0000" stop="20270101165000 +0000" channel="BBC Earth.cgates">
-    <title>Evolution</title>
+<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="Eurosport HD.cgates">
+    <title>Biathlon: Men&#039;s World Cup in Pokljuka. Relay</title>
 </programme>
-<programme start="20270101165000 +0000" stop="20270101175000 +0000" channel="BBC Earth.cgates">
-    <title>Evolution</title>
+<programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="Eurosport HD.cgates">
+    <title>Snooker: Shanghai Masters. Final, Kyren Wilson - Judd Trump</title>
 </programme>
-<programme start="20270101175000 +0000" stop="20270101185000 +0000" channel="BBC Earth.cgates">
-    <title>Evolution</title>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Eurosport HD.cgates">
+    <title>Ski Jumping: Four Hills Women&#039;s Tournament in Innsbruck. HS 128</title>
 </programme>
-<programme start="20270101185000 +0000" stop="20270101200000 +0000" channel="BBC Earth.cgates">
-    <title>Evolution</title>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="Eurosport HD.cgates">
+    <title>Alpine Skiing: FIS Men&#039;s World Cup in Kranjska Gora. Giant Slalom | Run 1</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101211500 +0000" channel="BBC Earth.cgates">
-    <title>Fishing Impossible</title>
-</programme>
-<programme start="20270101211500 +0000" stop="20270101223500 +0000" channel="BBC Earth.cgates">
-    <title>Wilderness with Simon Reeve</title>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="Eurosport HD.cgates">
+    <title>Alpine Skiing: FIS Men&#039;s World Cup in Kranjska Gora. Giant Slalom, Run 2</title>
 </programme>
 <programme start="20270101223500 +0000" stop="20270101233500 +0000" channel="BBC Earth.cgates">
     <title>Dangerous Roads</title>
@@ -11875,26 +11794,23 @@
 <programme start="20270102153500 +0000" stop="20270102165000 +0000" channel="BBC Earth.cgates">
     <title>Great Continental Railway Journeys</title>
 </programme>
-<programme start="20270101161000 +0000" stop="20270101170000 +0000" channel="Fx HD.cgates">
-    <title>Nusikalstami protai</title>
+<programme start="20270102165000 +0000" stop="20270102180000 +0000" channel="BBC Earth.cgates">
+    <title>Asia</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="Fx HD.cgates">
-    <title>Willas Trentas</title>
+<programme start="20270102180000 +0000" stop="20270102190500 +0000" channel="BBC Earth.cgates">
+    <title>Asia</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101185500 +0000" channel="Fx HD.cgates">
-    <title>Kastlas</title>
+<programme start="20270102190500 +0000" stop="20270102201000 +0000" channel="BBC Earth.cgates">
+    <title>Life Below Zero</title>
 </programme>
-<programme start="20270101185500 +0000" stop="20270101200000 +0000" channel="Fx HD.cgates">
-    <title>Kastlas</title>
+<programme start="20270102201000 +0000" stop="20270102211000 +0000" channel="BBC Earth.cgates">
+    <title>Ben Fogle: Return to the Wild</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101205000 +0000" channel="Fx HD.cgates">
-    <title>Kastlas</title>
+<programme start="20270102211000 +0000" stop="20270102223000 +0000" channel="BBC Earth.cgates">
+    <title>Earth</title>
 </programme>
-<programme start="20270101205000 +0000" stop="20270101214000 +0000" channel="Fx HD.cgates">
-    <title>Nusikalstami protai</title>
-</programme>
-<programme start="20270101214000 +0000" stop="20270101223000 +0000" channel="Fx HD.cgates">
-    <title>Kastlas</title>
+<programme start="20270102223000 +0000" stop="20270102234500 +0000" channel="BBC Earth.cgates">
+    <title>The Misadventures of Romesh Ranganathan</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101231500 +0000" channel="Fx HD.cgates">
     <title>Nusikalstami protai</title>
@@ -11965,23 +11881,26 @@
 <programme start="20270102161000 +0000" stop="20270102170000 +0000" channel="Fx HD.cgates">
     <title>Kastlas</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="LRT Lituanica.cgates">
-    <title>Žinios. Sportas. Orai</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Fx HD.cgates">
+    <title>Kastlas</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101183000 +0000" channel="LRT Lituanica.cgates">
-    <title>Edgaras Montvidas ir LVSO: Kalėdų žvaigždė</title>
+<programme start="20270102180000 +0000" stop="20270102185500 +0000" channel="Fx HD.cgates">
+    <title>Kaulai</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101185200 +0000" channel="LRT Lituanica.cgates">
-    <title>Panorama</title>
+<programme start="20270102185500 +0000" stop="20270102200000 +0000" channel="Fx HD.cgates">
+    <title>Willas Trentas</title>
 </programme>
-<programme start="20270101185200 +0000" stop="20270101190000 +0000" channel="LRT Lituanica.cgates">
-    <title>Sportas. Orai</title>
+<programme start="20270102200000 +0000" stop="20270102205000 +0000" channel="Fx HD.cgates">
+    <title>Nusikalstami protai</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101201500 +0000" channel="LRT Lituanica.cgates">
-    <title>Auksinis protas</title>
+<programme start="20270102205000 +0000" stop="20270102214000 +0000" channel="Fx HD.cgates">
+    <title>Nusikalstami protai</title>
 </programme>
-<programme start="20270101201500 +0000" stop="20270101220000 +0000" channel="LRT Lituanica.cgates">
-    <title>Monika Liu su LNOBT simfoniniu orkestru</title>
+<programme start="20270102214000 +0000" stop="20270102223000 +0000" channel="Fx HD.cgates">
+    <title>Kaulai</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102231500 +0000" channel="Fx HD.cgates">
+    <title>Kaulai</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101225500 +0000" channel="LRT Lituanica.cgates">
     <title>Vakare su Audrium Giržadu</title>
@@ -12058,17 +11977,32 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="LRT Lituanica.cgates">
     <title>Žinios. Sportas. Orai</title>
 </programme>
-<programme start="20270101152000 +0000" stop="20270101171000 +0000" channel="Balticum Platinum HD.cgates">
-    <title>Pašėlusios vestuvės 2</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="LRT Lituanica.cgates">
+    <title>Euromaxx</title>
 </programme>
-<programme start="20270101171000 +0000" stop="20270101190000 +0000" channel="Balticum Platinum HD.cgates">
-    <title>Pašėlusios vestuvės 3</title>
+<programme start="20270102173000 +0000" stop="20270102183000 +0000" channel="LRT Lituanica.cgates">
+    <title>Stilius</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="Balticum Platinum HD.cgates">
-    <title>Tarnaitė</title>
+<programme start="20270102183000 +0000" stop="20270102185200 +0000" channel="LRT Lituanica.cgates">
+    <title>Panorama</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Balticum Platinum HD.cgates">
-    <title>Naujametinė magija</title>
+<programme start="20270102185200 +0000" stop="20270102190000 +0000" channel="LRT Lituanica.cgates">
+    <title>Sportas. Orai</title>
+</programme>
+<programme start="20270102190000 +0000" stop="20270102202500 +0000" channel="LRT Lituanica.cgates">
+    <title>Koncertuoja grupė &quot;Žemaitukai&quot;</title>
+</programme>
+<programme start="20270102202500 +0000" stop="20270102211000 +0000" channel="LRT Lituanica.cgates">
+    <title>Be kaukių</title>
+</programme>
+<programme start="20270102211000 +0000" stop="20270102212500 +0000" channel="LRT Lituanica.cgates">
+    <title>Edgaras Montvidas ir LVSO: Kalėdų žvaigždė</title>
+</programme>
+<programme start="20270102212500 +0000" stop="20270102221000 +0000" channel="LRT Lituanica.cgates">
+    <title>Edgaras Montvidas ir LVSO: Kalėdų žvaigždė</title>
+</programme>
+<programme start="20270102221000 +0000" stop="20270102224000 +0000" channel="LRT Lituanica.cgates">
+    <title>Duokim garo!</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Balticum Platinum HD.cgates">
     <title>Naujametinė magija</title>
@@ -12115,38 +12049,17 @@
 <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="Balticum Platinum HD.cgates">
     <title>Gydytoja iš pašaukimo</title>
 </programme>
-<programme start="20270101163500 +0000" stop="20270101172000 +0000" channel="Smartzone HD.cgates">
-    <title>Junior Bake Off</title>
+<programme start="20270102170000 +0000" stop="20270102190000 +0000" channel="Balticum Platinum HD.cgates">
+    <title>Šunyčiai</title>
 </programme>
-<programme start="20270101172000 +0000" stop="20270101172500 +0000" channel="Smartzone HD.cgates">
-    <title>MathXplosion</title>
+<programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="Balticum Platinum HD.cgates">
+    <title>Maksymas Osa</title>
 </programme>
-<programme start="20270101172500 +0000" stop="20270101175500 +0000" channel="Smartzone HD.cgates">
-    <title>Horrible Histories</title>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Balticum Platinum HD.cgates">
+    <title>Naujokė</title>
 </programme>
-<programme start="20270101175500 +0000" stop="20270101182000 +0000" channel="Smartzone HD.cgates">
-    <title>Brainbuzz</title>
-</programme>
-<programme start="20270101182000 +0000" stop="20270101184500 +0000" channel="Smartzone HD.cgates">
-    <title>Science Max</title>
-</programme>
-<programme start="20270101184500 +0000" stop="20270101185500 +0000" channel="Smartzone HD.cgates">
-    <title>Will Sliney&#039;s Storytellers</title>
-</programme>
-<programme start="20270101185500 +0000" stop="20270101191000 +0000" channel="Smartzone HD.cgates">
-    <title>Andy&#039;s Safari Adventures</title>
-</programme>
-<programme start="20270101191000 +0000" stop="20270101193500 +0000" channel="Smartzone HD.cgates">
-    <title>Meet the Menagerie</title>
-</programme>
-<programme start="20270101193500 +0000" stop="20270101195000 +0000" channel="Smartzone HD.cgates">
-    <title>Robobattle</title>
-</programme>
-<programme start="20270101195000 +0000" stop="20270101200000 +0000" channel="Smartzone HD.cgates">
-    <title>Hungry Brain</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101202500 +0000" channel="Smartzone HD.cgates">
-    <title>Operation Hero</title>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="Balticum Platinum HD.cgates">
+    <title>Naujokė</title>
 </programme>
 <programme start="20270101202500 +0000" stop="20270102044500 +0000" channel="Smartzone HD.cgates">
     <title>SmartMix</title>
@@ -12271,26 +12184,41 @@
 <programme start="20270102161500 +0000" stop="20270102164000 +0000" channel="Smartzone HD.cgates">
     <title>Xploration DIY</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="Discovery Channel HD.cgates">
-    <title>Roadworthy Rescues</title>
+<programme start="20270102164000 +0000" stop="20270102172500 +0000" channel="Smartzone HD.cgates">
+    <title>Junior Bake Off</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="Discovery Channel HD.cgates">
-    <title>How It&#039;s Made</title>
+<programme start="20270102172500 +0000" stop="20270102173000 +0000" channel="Smartzone HD.cgates">
+    <title>MathXplosion</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="Discovery Channel HD.cgates">
-    <title>How It&#039;s Made</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="Smartzone HD.cgates">
+    <title>Horrible Histories</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="Discovery Channel HD.cgates">
-    <title>Alaska: The Last Frontier</title>
+<programme start="20270102180000 +0000" stop="20270102182500 +0000" channel="Smartzone HD.cgates">
+    <title>Brainbuzz</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101200000 +0000" channel="Discovery Channel HD.cgates">
-    <title>Alaska: The Last Frontier</title>
+<programme start="20270102182500 +0000" stop="20270102185000 +0000" channel="Smartzone HD.cgates">
+    <title>Science Max</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Discovery Channel HD.cgates">
-    <title>Who Killed Biggie and Tupac?</title>
+<programme start="20270102185000 +0000" stop="20270102190000 +0000" channel="Smartzone HD.cgates">
+    <title>Will Sliney&#039;s Storytellers</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Discovery Channel HD.cgates">
-    <title>Who Killed Biggie and Tupac?</title>
+<programme start="20270102190000 +0000" stop="20270102191500 +0000" channel="Smartzone HD.cgates">
+    <title>Andy&#039;s Safari Adventures</title>
+</programme>
+<programme start="20270102191500 +0000" stop="20270102194000 +0000" channel="Smartzone HD.cgates">
+    <title>Meet the Menagerie</title>
+</programme>
+<programme start="20270102194000 +0000" stop="20270102195500 +0000" channel="Smartzone HD.cgates">
+    <title>Robobattle</title>
+</programme>
+<programme start="20270102195500 +0000" stop="20270102200500 +0000" channel="Smartzone HD.cgates">
+    <title>Hungry Brain</title>
+</programme>
+<programme start="20270102200500 +0000" stop="20270102203000 +0000" channel="Smartzone HD.cgates">
+    <title>Operation Hero</title>
+</programme>
+<programme start="20270102203000 +0000" stop="20270103044500 +0000" channel="Smartzone HD.cgates">
+    <title>SmartMix</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270102000000 +0000" channel="Discovery Channel HD.cgates">
     <title>Naked and Afraid</title>
@@ -12370,32 +12298,20 @@
 <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="Discovery Channel HD.cgates">
     <title>Gold Rush</title>
 </programme>
-<programme start="20270101163500 +0000" stop="20270101172500 +0000" channel="TVP Wilno.cgates">
-    <title>Kręci mnie ten świat - jubileusz 75-lecia pracy artystycznej Ireny Santor</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Discovery Channel HD.cgates">
+    <title>Gold Rush</title>
 </programme>
-<programme start="20270101172500 +0000" stop="20270101181500 +0000" channel="TVP Wilno.cgates">
-    <title>Kręci mnie ten świat - jubileusz 75-lecia pracy artystycznej Ireny Santor</title>
+<programme start="20270102180000 +0000" stop="20270102200000 +0000" channel="Discovery Channel HD.cgates">
+    <title>Gold Rush</title>
 </programme>
-<programme start="20270101181500 +0000" stop="20270101183000 +0000" channel="TVP Wilno.cgates">
-    <title>Muzeum polskiej piosenki</title>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Discovery Channel HD.cgates">
+    <title>Expedition X</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101185500 +0000" channel="TVP Wilno.cgates">
-    <title>19.30</title>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Discovery Channel HD.cgates">
+    <title>NASA&#039;s Unexplained Files</title>
 </programme>
-<programme start="20270101185500 +0000" stop="20270101190500 +0000" channel="TVP Wilno.cgates">
-    <title>Pytanie dnia</title>
-</programme>
-<programme start="20270101190500 +0000" stop="20270101203000 +0000" channel="TVP Wilno.cgates">
-    <title>Moje córki krowy</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="TVP Wilno.cgates">
-    <title>Hity 2026</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101211500 +0000" channel="TVP Wilno.cgates">
-    <title>Kryminalna Wileńszczyzna</title>
-</programme>
-<programme start="20270101211500 +0000" stop="20270101220000 +0000" channel="TVP Wilno.cgates">
-    <title>Ojciec Mateusz</title>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="Discovery Channel HD.cgates">
+    <title>Naked and Afraid</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="TVP Wilno.cgates">
     <title>T jak TEY</title>
@@ -12493,32 +12409,44 @@
 <programme start="20270102161000 +0000" stop="20270102170000 +0000" channel="TVP Wilno.cgates">
     <title>Czas honoru</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="HGTV HD.cgates">
-    <title>Cheap A$$ Beach Houses</title>
+<programme start="20270102170000 +0000" stop="20270102171500 +0000" channel="TVP Wilno.cgates">
+    <title>Reportaże TVP Wilno</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="HGTV HD.cgates">
-    <title>My Lottery Dream Home</title>
+<programme start="20270102171500 +0000" stop="20270102173500 +0000" channel="TVP Wilno.cgates">
+    <title>Ewangeliarz Litewski</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="HGTV HD.cgates">
-    <title>My Lottery Dream Home</title>
+<programme start="20270102173500 +0000" stop="20270102180500 +0000" channel="TVP Wilno.cgates">
+    <title>Rozmowy w Mackiewiczówce</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="HGTV HD.cgates">
-    <title>Mexico Life</title>
+<programme start="20270102180500 +0000" stop="20270102181500 +0000" channel="TVP Wilno.cgates">
+    <title>Notacje</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="HGTV HD.cgates">
-    <title>Mexico Life</title>
+<programme start="20270102181500 +0000" stop="20270102183000 +0000" channel="TVP Wilno.cgates">
+    <title>Jeden dzień z życia</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="HGTV HD.cgates">
-    <title>Neighborhood Watch</title>
+<programme start="20270102183000 +0000" stop="20270102185500 +0000" channel="TVP Wilno.cgates">
+    <title>19.30</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="HGTV HD.cgates">
-    <title>Neighborhood Watch</title>
+<programme start="20270102185500 +0000" stop="20270102190000 +0000" channel="TVP Wilno.cgates">
+    <title>Pytanie dnia</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="HGTV HD.cgates">
-    <title>Motel Rescue</title>
+<programme start="20270102190000 +0000" stop="20270102200000 +0000" channel="TVP Wilno.cgates">
+    <title>The Voice Senior</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="HGTV HD.cgates">
-    <title>Botched Homes</title>
+<programme start="20270102200000 +0000" stop="20270102201000 +0000" channel="TVP Wilno.cgates">
+    <title>Obłęd - 25-lecie Patrycji Markowskiej</title>
+</programme>
+<programme start="20270102201000 +0000" stop="20270102211500 +0000" channel="TVP Wilno.cgates">
+    <title>The Voice Senior</title>
+</programme>
+<programme start="20270102211500 +0000" stop="20270102213500 +0000" channel="TVP Wilno.cgates">
+    <title>Raz na milion lat - piosenki zespołu Republika</title>
+</programme>
+<programme start="20270102213500 +0000" stop="20270102222500 +0000" channel="TVP Wilno.cgates">
+    <title>Muzyka na dobry wieczór</title>
+</programme>
+<programme start="20270102222500 +0000" stop="20270102224500 +0000" channel="TVP Wilno.cgates">
+    <title>Pożyteczni.pl</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="HGTV HD.cgates">
     <title>My Lottery Dream Home: Where Are They Now?</title>
@@ -12601,14 +12529,29 @@
 <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="HGTV HD.cgates">
     <title>Restoration Road with Clint Harp</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101173000 +0000" channel="LNK HD.cgates">
-    <title>Žinios. Sportas. Orai</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="HGTV HD.cgates">
+    <title>House Shock</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101183000 +0000" channel="LNK HD.cgates">
-    <title>TAIP ir NE</title>
+<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="HGTV HD.cgates">
+    <title>Motel Rescue</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101202500 +0000" channel="LNK HD.cgates">
-    <title>Šeima</title>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="HGTV HD.cgates">
+    <title>Capturing Home</title>
+</programme>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="HGTV HD.cgates">
+    <title>Capturing Home</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="HGTV HD.cgates">
+    <title>My Lottery Dream Home: Where Are They Now?</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="HGTV HD.cgates">
+    <title>Capturing Home</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="HGTV HD.cgates">
+    <title>Capturing Home</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="HGTV HD.cgates">
+    <title>Living Aloha</title>
 </programme>
 <programme start="20270101202500 +0000" stop="20270101225000 +0000" channel="LNK HD.cgates">
     <title>Dar viena paslaugėlė</title>
@@ -12649,29 +12592,14 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="LNK HD.cgates">
     <title>Žinios. Sportas. Orai</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="Vivid touch.cgates">
-    <title>I Am Craving For Black Shaft</title>
+<programme start="20270102170000 +0000" stop="20270102193000 +0000" channel="LNK HD.cgates">
+    <title>Citadelė KMT. ketvirtfinaliai: Jonavos &quot;Hipocredit&quot; - Gargždų &quot;Gargždai&quot;</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="Vivid touch.cgates">
-    <title>From Beyond</title>
+<programme start="20270102193000 +0000" stop="20270102214000 +0000" channel="LNK HD.cgates">
+    <title>Asmeninis šnipas. Nuotykiai Romoje</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101181900 +0000" channel="Vivid touch.cgates">
-    <title>Behind Her Mask</title>
-</programme>
-<programme start="20270101181900 +0000" stop="20270101191900 +0000" channel="Vivid touch.cgates">
-    <title>A strong desire 3</title>
-</programme>
-<programme start="20270101191900 +0000" stop="20270101194000 +0000" channel="Vivid touch.cgates">
-    <title>Hairy Milf</title>
-</programme>
-<programme start="20270101194000 +0000" stop="20270101200000 +0000" channel="Vivid touch.cgates">
-    <title>Hot Babes In Stocking</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="Vivid touch.cgates">
-    <title>Porn Auditions 2</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Vivid touch.cgates">
-    <title>The Slut Inside</title>
+<programme start="20270102214000 +0000" stop="20270103000000 +0000" channel="LNK HD.cgates">
+    <title>Snaiperis</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Vivid touch.cgates">
     <title>Off Limits</title>
@@ -12742,26 +12670,29 @@
 <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="Vivid touch.cgates">
     <title>Afternoon Pleasures</title>
 </programme>
-<programme start="20270101162000 +0000" stop="20270101170000 +0000" channel="Inter.cgates">
-    <title>Марафон 24 канала</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="Vivid touch.cgates">
+    <title>Busty MILFs Are Craving For Sex</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101172000 +0000" channel="Inter.cgates">
-    <title>Реалии. Все о войне</title>
+<programme start="20270102180000 +0000" stop="20270102181900 +0000" channel="Vivid touch.cgates">
+    <title>Date swap</title>
 </programme>
-<programme start="20270101172000 +0000" stop="20270101180000 +0000" channel="Inter.cgates">
-    <title>Марафон 24 канала</title>
+<programme start="20270102181900 +0000" stop="20270102191900 +0000" channel="Vivid touch.cgates">
+    <title>Passion Canvas</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101182000 +0000" channel="Inter.cgates">
-    <title>Реалии. Все о войне</title>
+<programme start="20270102191900 +0000" stop="20270102194000 +0000" channel="Vivid touch.cgates">
+    <title>Pleasure From Behind</title>
 </programme>
-<programme start="20270101182000 +0000" stop="20270101190000 +0000" channel="Inter.cgates">
-    <title>Марафон 24 канала</title>
+<programme start="20270102194000 +0000" stop="20270102200000 +0000" channel="Vivid touch.cgates">
+    <title>All Black Pleasure</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="Inter.cgates">
-    <title>Реалии. Все о войне</title>
+<programme start="20270102200000 +0000" stop="20270102210000 +0000" channel="Vivid touch.cgates">
+    <title>Bounce</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="Inter.cgates">
-    <title>Реалии. Все о войне</title>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Vivid touch.cgates">
+    <title>Teens Undressed</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102230000 +0000" channel="Vivid touch.cgates">
+    <title>I love his juice</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270102000000 +0000" channel="Inter.cgates">
     <title>Ночной эфир</title>
@@ -12841,29 +12772,26 @@
 <programme start="20270102162000 +0000" stop="20270102170000 +0000" channel="Inter.cgates">
     <title>Марафон 24 канала</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101165000 +0000" channel="1 Plus 2.cgates">
-    <title>Исчезнувшая</title>
+<programme start="20270102170000 +0000" stop="20270102172000 +0000" channel="Inter.cgates">
+    <title>Реалии. Все о войне</title>
 </programme>
-<programme start="20270101165000 +0000" stop="20270101175000 +0000" channel="1 Plus 2.cgates">
-    <title>Исчезнувшая</title>
+<programme start="20270102172000 +0000" stop="20270102180000 +0000" channel="Inter.cgates">
+    <title>Марафон 24 канала</title>
 </programme>
-<programme start="20270101175000 +0000" stop="20270101185000 +0000" channel="1 Plus 2.cgates">
-    <title>Исчезнувшая</title>
+<programme start="20270102180000 +0000" stop="20270102182000 +0000" channel="Inter.cgates">
+    <title>Реалии. Все о войне</title>
 </programme>
-<programme start="20270101185000 +0000" stop="20270101192000 +0000" channel="1 Plus 2.cgates">
-    <title>Порча</title>
+<programme start="20270102182000 +0000" stop="20270102190000 +0000" channel="Inter.cgates">
+    <title>Марафон 24 канала</title>
 </programme>
-<programme start="20270101192000 +0000" stop="20270101195000 +0000" channel="1 Plus 2.cgates">
-    <title>Порча</title>
+<programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="Inter.cgates">
+    <title>Реалии. Все о войне</title>
 </programme>
-<programme start="20270101195000 +0000" stop="20270101202000 +0000" channel="1 Plus 2.cgates">
-    <title>Порча</title>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Inter.cgates">
+    <title>Реалии. Все о войне</title>
 </programme>
-<programme start="20270101202000 +0000" stop="20270101213000 +0000" channel="1 Plus 2.cgates">
-    <title>Вернувшиеся</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="1 Plus 2.cgates">
-    <title>Святые</title>
+<programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="Inter.cgates">
+    <title>Ночной эфир</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270102040000 +0000" channel="1 Plus 2.cgates">
     <title>Музыка</title>
@@ -12925,41 +12853,32 @@
 <programme start="20270102163000 +0000" stop="20270102172000 +0000" channel="1 Plus 2.cgates">
     <title>Приворот</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="1.cgates">
-    <title>Designers</title>
+<programme start="20270102172000 +0000" stop="20270102181500 +0000" channel="1 Plus 2.cgates">
+    <title>Приворот</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="1.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102181500 +0000" stop="20270102184500 +0000" channel="1 Plus 2.cgates">
+    <title>Знаки судьбы</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="1.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102184500 +0000" stop="20270102191500 +0000" channel="1 Plus 2.cgates">
+    <title>Знаки судьбы</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="1.cgates">
-    <title>Most Watched</title>
+<programme start="20270102191500 +0000" stop="20270102194500 +0000" channel="1 Plus 2.cgates">
+    <title>Знаки судьбы</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="1.cgates">
-    <title>Most Watched</title>
+<programme start="20270102194500 +0000" stop="20270102201500 +0000" channel="1 Plus 2.cgates">
+    <title>Знаки судьбы</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="1.cgates">
-    <title>Fashion News</title>
+<programme start="20270102201500 +0000" stop="20270102204500 +0000" channel="1 Plus 2.cgates">
+    <title>Знаки судьбы</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="1.cgates">
-    <title>Fashion News</title>
+<programme start="20270102204500 +0000" stop="20270102211500 +0000" channel="1 Plus 2.cgates">
+    <title>Знаки судьбы</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="1.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102211500 +0000" stop="20270102220000 +0000" channel="1 Plus 2.cgates">
+    <title>Знаки судьбы</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="1.cgates">
-    <title>Hailey Bieber</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="1.cgates">
-    <title>Fashion Magazines</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="1.cgates">
-    <title>Fashion Magazines</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="1.cgates">
-    <title>Top Models</title>
+<programme start="20270102220000 +0000" stop="20270103040000 +0000" channel="1 Plus 2.cgates">
+    <title>Музыка</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="1.cgates">
     <title>Top Models</title>
@@ -13072,20 +12991,41 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="1.cgates">
     <title>Top Models</title>
 </programme>
-<programme start="20270101153800 +0000" stop="20270101164300 +0000" channel="Barely legal.cgates">
-    <title>MILFs &amp; Maids Lez Out!</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="1.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101164300 +0000" stop="20270101175100 +0000" channel="Barely legal.cgates">
-    <title>0-Shame: Secret Asian Hookups</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="1.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101175100 +0000" stop="20270101190000 +0000" channel="Barely legal.cgates">
-    <title>20YO Naturals Drain Black Nuts</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="1.cgates">
+    <title>Most Watched</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101202500 +0000" channel="Barely legal.cgates">
-    <title>Hot College Girls Seduce Studs!</title>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="1.cgates">
+    <title>Most Watched</title>
 </programme>
-<programme start="20270101202500 +0000" stop="20270101215300 +0000" channel="Barely legal.cgates">
-    <title>1-900-3Way-Maids: Using 2 Tools</title>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="1.cgates">
+    <title>Fashion News</title>
+</programme>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="1.cgates">
+    <title>Fashion News</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="1.cgates">
+    <title>Roberto Cavalli</title>
+</programme>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="1.cgates">
+    <title>Roberto Cavalli</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="1.cgates">
+    <title>Fashion Magazines</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="1.cgates">
+    <title>Fashion Magazines</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="1.cgates">
+    <title>Fashion Films</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="1.cgates">
+    <title>Fashion Films</title>
 </programme>
 <programme start="20270101215300 +0000" stop="20270101225500 +0000" channel="Barely legal.cgates">
     <title>Barely Legal Girlz Rule</title>
@@ -13135,41 +13075,20 @@
 <programme start="20270102153300 +0000" stop="20270102164100 +0000" channel="Barely legal.cgates">
     <title>1-On-1 18YO Rookie Romps</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="Sol TV.cgates">
-    <title>Кулинарные жемчужины Европы</title>
+<programme start="20270102164100 +0000" stop="20270102174700 +0000" channel="Barely legal.cgates">
+    <title>Lesbian Perverts</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101172500 +0000" channel="Sol TV.cgates">
-    <title>Исчезающая еда</title>
+<programme start="20270102174700 +0000" stop="20270102190000 +0000" channel="Barely legal.cgates">
+    <title>Ebony Stepbrothers Plow Cuties</title>
 </programme>
-<programme start="20270101172500 +0000" stop="20270101174500 +0000" channel="Sol TV.cgates">
-    <title>Гастротревел сестёр-поваров</title>
+<programme start="20270102190000 +0000" stop="20270102201400 +0000" channel="Barely legal.cgates">
+    <title>Wayward 19YO Nannys Bury Big Rods</title>
 </programme>
-<programme start="20270101174500 +0000" stop="20270101181000 +0000" channel="Sol TV.cgates">
-    <title>Мир Чака</title>
+<programme start="20270102201400 +0000" stop="20270102213800 +0000" channel="Barely legal.cgates">
+    <title>18YO University Girls Plowed</title>
 </programme>
-<programme start="20270101181000 +0000" stop="20270101183000 +0000" channel="Sol TV.cgates">
-    <title>С ложкой по свету</title>
-</programme>
-<programme start="20270101183000 +0000" stop="20270101191500 +0000" channel="Sol TV.cgates">
-    <title>Семейные рецепты Нади</title>
-</programme>
-<programme start="20270101191500 +0000" stop="20270101194500 +0000" channel="Sol TV.cgates">
-    <title>К плите</title>
-</programme>
-<programme start="20270101194500 +0000" stop="20270101200500 +0000" channel="Sol TV.cgates">
-    <title>С фермы на стол</title>
-</programme>
-<programme start="20270101200500 +0000" stop="20270101203000 +0000" channel="Sol TV.cgates">
-    <title>Готовим с сёрфингистами</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101205500 +0000" channel="Sol TV.cgates">
-    <title>Рэйчел Кху. Моя шведская кухня</title>
-</programme>
-<programme start="20270101205500 +0000" stop="20270101211500 +0000" channel="Sol TV.cgates">
-    <title>Вкус путешествий</title>
-</programme>
-<programme start="20270101211500 +0000" stop="20270101220000 +0000" channel="Sol TV.cgates">
-    <title>Красивая выпечка с Джулиет</title>
+<programme start="20270102213800 +0000" stop="20270102224300 +0000" channel="Barely legal.cgates">
+    <title>Barely Legal Boot Camp: New Recruits</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Sol TV.cgates">
     <title>Кулинарные жемчужины Европы</title>
@@ -13282,38 +13201,41 @@
 <programme start="20270102161000 +0000" stop="20270102171000 +0000" channel="Sol TV.cgates">
     <title>Кулинарные жемчужины Европы</title>
 </programme>
-<programme start="20270101161500 +0000" stop="20270101170500 +0000" channel="Chemodan TV.cgates">
-    <title>Острова Королевы</title>
+<programme start="20270102171000 +0000" stop="20270102173500 +0000" channel="Sol TV.cgates">
+    <title>Исчезающая еда</title>
 </programme>
-<programme start="20270101170500 +0000" stop="20270101173000 +0000" channel="Chemodan TV.cgates">
-    <title>Путешествие по Малайзии с Джоном Тородом</title>
+<programme start="20270102173500 +0000" stop="20270102180000 +0000" channel="Sol TV.cgates">
+    <title>Гастротревел сестёр-поваров</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101175000 +0000" channel="Chemodan TV.cgates">
-    <title>Удачная рыбалка</title>
+<programme start="20270102180000 +0000" stop="20270102182000 +0000" channel="Sol TV.cgates">
+    <title>Мир Чака</title>
 </programme>
-<programme start="20270101175000 +0000" stop="20270101183500 +0000" channel="Chemodan TV.cgates">
-    <title>Пустите строителей в дом</title>
+<programme start="20270102182000 +0000" stop="20270102184500 +0000" channel="Sol TV.cgates">
+    <title>С ложкой по свету</title>
 </programme>
-<programme start="20270101183500 +0000" stop="20270101190000 +0000" channel="Chemodan TV.cgates">
-    <title>Лучшие каналы Британии</title>
+<programme start="20270102184500 +0000" stop="20270102193000 +0000" channel="Sol TV.cgates">
+    <title>Семейные рецепты Нади</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101192500 +0000" channel="Chemodan TV.cgates">
-    <title>Тайные сокровища Тихого Океана</title>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="Sol TV.cgates">
+    <title>К плите</title>
 </programme>
-<programme start="20270101192500 +0000" stop="20270101201500 +0000" channel="Chemodan TV.cgates">
-    <title>Военное дело ТОП 10</title>
+<programme start="20270102200000 +0000" stop="20270102202000 +0000" channel="Sol TV.cgates">
+    <title>С фермы на стол</title>
 </programme>
-<programme start="20270101201500 +0000" stop="20270101204500 +0000" channel="Chemodan TV.cgates">
-    <title>Самобытные культуры</title>
+<programme start="20270102202000 +0000" stop="20270102204500 +0000" channel="Sol TV.cgates">
+    <title>Готовим с сёрфингистами</title>
 </programme>
-<programme start="20270101204500 +0000" stop="20270101211000 +0000" channel="Chemodan TV.cgates">
-    <title>Спортивная выставка</title>
+<programme start="20270102204500 +0000" stop="20270102211000 +0000" channel="Sol TV.cgates">
+    <title>Рэйчел Кху. Моя шведская кухня</title>
 </programme>
-<programme start="20270101211000 +0000" stop="20270101213500 +0000" channel="Chemodan TV.cgates">
-    <title>Лучшие места для дайвинга</title>
+<programme start="20270102211000 +0000" stop="20270102213000 +0000" channel="Sol TV.cgates">
+    <title>Вкус путешествий</title>
 </programme>
-<programme start="20270101213500 +0000" stop="20270101222000 +0000" channel="Chemodan TV.cgates">
-    <title>В погоне за прибылью</title>
+<programme start="20270102213000 +0000" stop="20270102221500 +0000" channel="Sol TV.cgates">
+    <title>Красивая выпечка с Джулиет</title>
+</programme>
+<programme start="20270102221500 +0000" stop="20270102231500 +0000" channel="Sol TV.cgates">
+    <title>Кулинарные жемчужины Европы</title>
 </programme>
 <programme start="20270101222000 +0000" stop="20270101231000 +0000" channel="Chemodan TV.cgates">
     <title>Острова Америки с Мартином Клунсом</title>
@@ -13417,32 +13339,35 @@
 <programme start="20270102163000 +0000" stop="20270102172500 +0000" channel="Chemodan TV.cgates">
     <title>Острова Королевы</title>
 </programme>
-<programme start="20270101161000 +0000" stop="20270101165500 +0000" channel="Kino 1.cgates">
-    <title>Pека страсти</title>
+<programme start="20270102172500 +0000" stop="20270102174500 +0000" channel="Chemodan TV.cgates">
+    <title>Путешествие по Малайзии с Джоном Тородом</title>
 </programme>
-<programme start="20270101165500 +0000" stop="20270101173500 +0000" channel="Kino 1.cgates">
-    <title>Проклятые изумруды</title>
+<programme start="20270102174500 +0000" stop="20270102181000 +0000" channel="Chemodan TV.cgates">
+    <title>Удачная рыбалка</title>
 </programme>
-<programme start="20270101173500 +0000" stop="20270101182000 +0000" channel="Kino 1.cgates">
-    <title>Проклятые изумруды</title>
+<programme start="20270102181000 +0000" stop="20270102185500 +0000" channel="Chemodan TV.cgates">
+    <title>Пустите строителей в дом</title>
 </programme>
-<programme start="20270101182000 +0000" stop="20270101190000 +0000" channel="Kino 1.cgates">
-    <title>Проклятые изумруды</title>
+<programme start="20270102185500 +0000" stop="20270102191500 +0000" channel="Chemodan TV.cgates">
+    <title>Лучшие каналы Британии</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101194000 +0000" channel="Kino 1.cgates">
-    <title>Секретарь</title>
+<programme start="20270102191500 +0000" stop="20270102194500 +0000" channel="Chemodan TV.cgates">
+    <title>Тайные сокровища Тихого Океана</title>
 </programme>
-<programme start="20270101194000 +0000" stop="20270101202500 +0000" channel="Kino 1.cgates">
-    <title>Секретарь</title>
+<programme start="20270102194500 +0000" stop="20270102204000 +0000" channel="Chemodan TV.cgates">
+    <title>Военное дело ТОП 10</title>
 </programme>
-<programme start="20270101202500 +0000" stop="20270101211000 +0000" channel="Kino 1.cgates">
-    <title>Секретарь</title>
+<programme start="20270102204000 +0000" stop="20270102210500 +0000" channel="Chemodan TV.cgates">
+    <title>Самобытные культуры</title>
 </programme>
-<programme start="20270101211000 +0000" stop="20270101215500 +0000" channel="Kino 1.cgates">
-    <title>Pека страсти</title>
+<programme start="20270102210500 +0000" stop="20270102213500 +0000" channel="Chemodan TV.cgates">
+    <title>Спортивная выставка</title>
 </programme>
-<programme start="20270101215500 +0000" stop="20270101223500 +0000" channel="Kino 1.cgates">
-    <title>Pека страсти</title>
+<programme start="20270102213500 +0000" stop="20270102221500 +0000" channel="Chemodan TV.cgates">
+    <title>В погоне за прибылью</title>
+</programme>
+<programme start="20270102221500 +0000" stop="20270102231000 +0000" channel="Chemodan TV.cgates">
+    <title>Острова Королевы</title>
 </programme>
 <programme start="20270101223500 +0000" stop="20270101232000 +0000" channel="Kino 1.cgates">
     <title>Pека страсти</title>
@@ -13522,17 +13447,32 @@
 <programme start="20270102161000 +0000" stop="20270102165000 +0000" channel="Kino 1.cgates">
     <title>Секретарь</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101183000 +0000" channel="Sport 1 Baltic.cgates">
-    <title>Футбол. Лига Чемпионов. Азия. Аль-Насср (KSA) - Аль-Васл (UAE)</title>
+<programme start="20270102165000 +0000" stop="20270102173000 +0000" channel="Kino 1.cgates">
+    <title>Проклятые изумруды</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="Sport 1 Baltic.cgates">
-    <title>1000 памп-треков</title>
+<programme start="20270102173000 +0000" stop="20270102181000 +0000" channel="Kino 1.cgates">
+    <title>Проклятые изумруды</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101204000 +0000" channel="Sport 1 Baltic.cgates">
-    <title>Футбол. Чемпионат Швейцарии. Суперлига. Лугано - Базель</title>
+<programme start="20270102181000 +0000" stop="20270102185500 +0000" channel="Kino 1.cgates">
+    <title>Проклятые изумруды</title>
 </programme>
-<programme start="20270101204000 +0000" stop="20270101220000 +0000" channel="Sport 1 Baltic.cgates">
-    <title>Автоспорт. GT World Challenge Europe</title>
+<programme start="20270102185500 +0000" stop="20270102193500 +0000" channel="Kino 1.cgates">
+    <title>Проклятые изумруды</title>
+</programme>
+<programme start="20270102193500 +0000" stop="20270102201500 +0000" channel="Kino 1.cgates">
+    <title>Проклятые изумруды</title>
+</programme>
+<programme start="20270102201500 +0000" stop="20270102205500 +0000" channel="Kino 1.cgates">
+    <title>Проклятые изумруды</title>
+</programme>
+<programme start="20270102205500 +0000" stop="20270102213500 +0000" channel="Kino 1.cgates">
+    <title>Проклятые изумруды</title>
+</programme>
+<programme start="20270102213500 +0000" stop="20270102221500 +0000" channel="Kino 1.cgates">
+    <title>Проклятые изумруды</title>
+</programme>
+<programme start="20270102221500 +0000" stop="20270102225500 +0000" channel="Kino 1.cgates">
+    <title>Проклятые изумруды</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270102000000 +0000" channel="Sport 1 Baltic.cgates">
     <title>Футбол. Экстракласа. Чемпионат Польши. Краковия - Легия</title>
@@ -13567,14 +13507,17 @@
 <programme start="20270102160000 +0000" stop="20270102165000 +0000" channel="Sport 1 Baltic.cgates">
     <title>Ралли-рейд W2RC. Final program of the season</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101181000 +0000" channel="Sport 2 Baltic.cgates">
-    <title>Хоккей. Чемпионат Чехии. Экстралига. Тржинец - Плзень</title>
-</programme>
-<programme start="20270101181000 +0000" stop="20270101200000 +0000" channel="Sport 2 Baltic.cgates">
+<programme start="20270102165000 +0000" stop="20270102185000 +0000" channel="Sport 1 Baltic.cgates">
     <title>Футбол. Национальный чемпионат Eliteserien. Плей-офф за место в Eliteserien. Финал. Ответный матч. Хам-Кам - Консвингер</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101220000 +0000" channel="Sport 2 Baltic.cgates">
-    <title>Футбол. Лига Чемпионов. Азия. Аль-Насср (KSA) - Аль-Васл (UAE)</title>
+<programme start="20270102185000 +0000" stop="20270102195000 +0000" channel="Sport 1 Baltic.cgates">
+    <title>Серия турниров Triton Poker</title>
+</programme>
+<programme start="20270102195000 +0000" stop="20270102220000 +0000" channel="Sport 1 Baltic.cgates">
+    <title>Баскетбол. Кубок Германии. 1/8 финала. Ольденбург - Бонн</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="Sport 1 Baltic.cgates">
+    <title>Хоккей. Чемпионат Чехии. Экстралига. Тржинец - Кладно</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101235000 +0000" channel="Sport 2 Baltic.cgates">
     <title>Футбол. Национальный чемпионат Eliteserien. Будё-Глимт - Валеренга</title>
@@ -13609,29 +13552,14 @@
 <programme start="20270102160000 +0000" stop="20270102190000 +0000" channel="Sport 2 Baltic.cgates">
     <title>Автогонки на выносливость: Кубок Ле-Мана. Portimao Round</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101165500 +0000" channel="Sport 4.cgates">
-    <title>Wbc. Омар Ромеро - Брайн Вилория</title>
+<programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="Sport 2 Baltic.cgates">
+    <title>Баскетбол. Чемпионат Германии. Росток - Бонн</title>
 </programme>
-<programme start="20270101165500 +0000" stop="20270101175000 +0000" channel="Sport 4.cgates">
-    <title>Wbo. Рикардо Торрес - Майк Арнаутис</title>
+<programme start="20270102210000 +0000" stop="20270102220000 +0000" channel="Sport 2 Baltic.cgates">
+    <title>Cape to Cape. Обзор</title>
 </programme>
-<programme start="20270101175000 +0000" stop="20270101181500 +0000" channel="Sport 4.cgates">
-    <title>Wbc. Менни Пакьяо - Эрик Моралес. Третий бой</title>
-</programme>
-<programme start="20270101181500 +0000" stop="20270101185500 +0000" channel="Sport 4.cgates">
-    <title>Бокс. Энтони Томпсон - Джейсон Ноглер</title>
-</programme>
-<programme start="20270101185500 +0000" stop="20270101193000 +0000" channel="Sport 4.cgates">
-    <title>Бокс. Дмитрий Салита - Рей Мартинес</title>
-</programme>
-<programme start="20270101193000 +0000" stop="20270101203000 +0000" channel="Sport 4.cgates">
-    <title>Wbc. Флойд Мейвезер - ДеМаркус Корли</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101212000 +0000" channel="Sport 4.cgates">
-    <title>Бокс. Хоан Гусман - Джо Моралес</title>
-</programme>
-<programme start="20270101212000 +0000" stop="20270101220000 +0000" channel="Sport 4.cgates">
-    <title>Ibf. Костя Цзю - Шамбра Митчелл. Второй бой</title>
+<programme start="20270102220000 +0000" stop="20270103000000 +0000" channel="Sport 2 Baltic.cgates">
+    <title>Баскетбол. Чемпионат Германии. Росток - Ульм</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101225500 +0000" channel="Sport 4.cgates">
     <title>Бокс: Чемпионат мира IBF. Деметриус Хопкинс - Рохель Кастаньеда</title>
@@ -13729,11 +13657,41 @@
 <programme start="20270102162000 +0000" stop="20270102165500 +0000" channel="Sport 4.cgates">
     <title>Бокс. Хосе Андрес Эрнандес - Джейсон Лицау</title>
 </programme>
-<programme start="20270101120000 +0000" stop="20270101170000 +0000" channel="Kvartal TV.cgates">
-    <title>Вечерний квартал</title>
+<programme start="20270102165500 +0000" stop="20270102170500 +0000" channel="Sport 4.cgates">
+    <title>Бокс. Эдисон Миранда - Вилли Гиббс</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101220000 +0000" channel="Kvartal TV.cgates">
-    <title>Вечерний квартал</title>
+<programme start="20270102170500 +0000" stop="20270102173500 +0000" channel="Sport 4.cgates">
+    <title>Бокс. Ванес Мартиросян - Герардо Сасар Прието</title>
+</programme>
+<programme start="20270102173500 +0000" stop="20270102174500 +0000" channel="Sport 4.cgates">
+    <title>Бокс. Рей Баутиста - Феликс Флорес Мурилло</title>
+</programme>
+<programme start="20270102174500 +0000" stop="20270102180000 +0000" channel="Sport 4.cgates">
+    <title>Wbc. Брайн Вилориа - Эрик Ортис</title>
+</programme>
+<programme start="20270102180000 +0000" stop="20270102183500 +0000" channel="Sport 4.cgates">
+    <title>Wbc. менни ПакьЯо - Эктор Веласкес</title>
+</programme>
+<programme start="20270102183500 +0000" stop="20270102193000 +0000" channel="Sport 4.cgates">
+    <title>Wbc. Захир Рахим - Эрик Моралес</title>
+</programme>
+<programme start="20270102193000 +0000" stop="20270102203500 +0000" channel="Sport 4.cgates">
+    <title>Ibf. Вик Дарчиньян - Виктор Баргос</title>
+</programme>
+<programme start="20270102203500 +0000" stop="20270102212500 +0000" channel="Sport 4.cgates">
+    <title>Wbc. Исраель Васкес - Рафаель Маркес</title>
+</programme>
+<programme start="20270102212500 +0000" stop="20270102220000 +0000" channel="Sport 4.cgates">
+    <title>Бокс. Александр Петкович - Гарри Двайн</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102220500 +0000" channel="Sport 4.cgates">
+    <title>Бокс. Джон Ибботсон - Шеннон Андерсон</title>
+</programme>
+<programme start="20270102220500 +0000" stop="20270102223000 +0000" channel="Sport 4.cgates">
+    <title>Ibf. Меттью Хаттон - Френк Хоугталинг</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102232500 +0000" channel="Sport 4.cgates">
+    <title>Бокс. Североамериканская боксерская федерация. NABF. Хосе Луис Кастилло - Герман Нгоуджо</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="Kvartal TV.cgates">
     <title>Дом Бобринских</title>
@@ -13777,11 +13735,14 @@
 <programme start="20270102120000 +0000" stop="20270102170000 +0000" channel="Kvartal TV.cgates">
     <title>Вечерний квартал</title>
 </programme>
-<programme start="20270101143000 +0000" stop="20270101173000 +0000" channel="Super Baltic.cgates">
-    <title>Чародеи</title>
+<programme start="20270102170000 +0000" stop="20270102190000 +0000" channel="Kvartal TV.cgates">
+    <title>Вечерний квартал</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101202000 +0000" channel="Super Baltic.cgates">
-    <title>Покровские ворота</title>
+<programme start="20270102190000 +0000" stop="20270102210000 +0000" channel="Kvartal TV.cgates">
+    <title>Вечерний квартал</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102230000 +0000" channel="Kvartal TV.cgates">
+    <title>Лига смеха</title>
 </programme>
 <programme start="20270101202000 +0000" stop="20270101225500 +0000" channel="Super Baltic.cgates">
     <title>По семейным обстоятельствам</title>
@@ -13828,14 +13789,26 @@
 <programme start="20270102155500 +0000" stop="20270102165500 +0000" channel="Super Baltic.cgates">
     <title>Лихач</title>
 </programme>
-<programme start="20270101140000 +0000" stop="20270101175000 +0000" channel="Super Plus.cgates">
-    <title>Ирония судьбы, или С легким паром!</title>
+<programme start="20270102165500 +0000" stop="20270102175500 +0000" channel="Super Baltic.cgates">
+    <title>Лихач</title>
 </programme>
-<programme start="20270101175000 +0000" stop="20270101195000 +0000" channel="Super Plus.cgates">
-    <title>Гараж</title>
+<programme start="20270102175500 +0000" stop="20270102190000 +0000" channel="Super Baltic.cgates">
+    <title>Лихач</title>
 </programme>
-<programme start="20270101195000 +0000" stop="20270101214500 +0000" channel="Super Plus.cgates">
-    <title>Девчата</title>
+<programme start="20270102190000 +0000" stop="20270102195000 +0000" channel="Super Baltic.cgates">
+    <title>След</title>
+</programme>
+<programme start="20270102195000 +0000" stop="20270102203500 +0000" channel="Super Baltic.cgates">
+    <title>След</title>
+</programme>
+<programme start="20270102203500 +0000" stop="20270102213000 +0000" channel="Super Baltic.cgates">
+    <title>След</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102222500 +0000" channel="Super Baltic.cgates">
+    <title>След</title>
+</programme>
+<programme start="20270102222500 +0000" stop="20270102230500 +0000" channel="Super Baltic.cgates">
+    <title>След</title>
 </programme>
 <programme start="20270101214500 +0000" stop="20270101233500 +0000" channel="Super Plus.cgates">
     <title>Гусарская баллада</title>
@@ -13882,41 +13855,23 @@
 <programme start="20270102162000 +0000" stop="20270102170500 +0000" channel="Super Plus.cgates">
     <title>След</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="2.cgates">
-    <title>Designers</title>
+<programme start="20270102170500 +0000" stop="20270102180000 +0000" channel="Super Plus.cgates">
+    <title>След</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="2.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102180000 +0000" stop="20270102190500 +0000" channel="Super Plus.cgates">
+    <title>Экстренная помощь</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="2.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102190500 +0000" stop="20270102200500 +0000" channel="Super Plus.cgates">
+    <title>Экстренная помощь</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="2.cgates">
-    <title>Most Watched</title>
+<programme start="20270102200500 +0000" stop="20270102211000 +0000" channel="Super Plus.cgates">
+    <title>Экстренная помощь</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="2.cgates">
-    <title>Most Watched</title>
+<programme start="20270102211000 +0000" stop="20270102221000 +0000" channel="Super Plus.cgates">
+    <title>Экстренная помощь</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="2.cgates">
-    <title>Fashion News</title>
-</programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="2.cgates">
-    <title>Fashion News</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="2.cgates">
-    <title>Hailey Bieber</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="2.cgates">
-    <title>Hailey Bieber</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="2.cgates">
-    <title>Fashion Magazines</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="2.cgates">
-    <title>Fashion Magazines</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="2.cgates">
-    <title>Top Models</title>
+<programme start="20270102221000 +0000" stop="20270102231500 +0000" channel="Super Plus.cgates">
+    <title>Экстренная помощь</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="2.cgates">
     <title>Top Models</title>
@@ -14029,14 +13984,41 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="2.cgates">
     <title>Top Models</title>
 </programme>
-<programme start="20270101140000 +0000" stop="20270101175000 +0000" channel="3.cgates">
-    <title>Ирония судьбы, или С легким паром!</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="2.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101175000 +0000" stop="20270101195000 +0000" channel="3.cgates">
-    <title>Гараж</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="2.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101195000 +0000" stop="20270101214500 +0000" channel="3.cgates">
-    <title>Девчата</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="2.cgates">
+    <title>Most Watched</title>
+</programme>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="2.cgates">
+    <title>Most Watched</title>
+</programme>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="2.cgates">
+    <title>Fashion News</title>
+</programme>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="2.cgates">
+    <title>Fashion News</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="2.cgates">
+    <title>Roberto Cavalli</title>
+</programme>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="2.cgates">
+    <title>Roberto Cavalli</title>
+</programme>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="2.cgates">
+    <title>Fashion Magazines</title>
+</programme>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="2.cgates">
+    <title>Fashion Magazines</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="2.cgates">
+    <title>Fashion Films</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="2.cgates">
+    <title>Fashion Films</title>
 </programme>
 <programme start="20270101214500 +0000" stop="20270101233500 +0000" channel="3.cgates">
     <title>Гусарская баллада</title>
@@ -14083,11 +14065,23 @@
 <programme start="20270102162000 +0000" stop="20270102170500 +0000" channel="3.cgates">
     <title>След</title>
 </programme>
-<programme start="20270101143000 +0000" stop="20270101173000 +0000" channel="4.cgates">
-    <title>Чародеи</title>
+<programme start="20270102170500 +0000" stop="20270102180000 +0000" channel="3.cgates">
+    <title>След</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101202000 +0000" channel="4.cgates">
-    <title>Покровские ворота</title>
+<programme start="20270102180000 +0000" stop="20270102190500 +0000" channel="3.cgates">
+    <title>Экстренная помощь</title>
+</programme>
+<programme start="20270102190500 +0000" stop="20270102200500 +0000" channel="3.cgates">
+    <title>Экстренная помощь</title>
+</programme>
+<programme start="20270102200500 +0000" stop="20270102211000 +0000" channel="3.cgates">
+    <title>Экстренная помощь</title>
+</programme>
+<programme start="20270102211000 +0000" stop="20270102221000 +0000" channel="3.cgates">
+    <title>Экстренная помощь</title>
+</programme>
+<programme start="20270102221000 +0000" stop="20270102231500 +0000" channel="3.cgates">
+    <title>Экстренная помощь</title>
 </programme>
 <programme start="20270101202000 +0000" stop="20270101225500 +0000" channel="4.cgates">
     <title>По семейным обстоятельствам</title>
@@ -14134,41 +14128,26 @@
 <programme start="20270102155500 +0000" stop="20270102165500 +0000" channel="4.cgates">
     <title>Лихач</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="5.cgates">
-    <title>Designers</title>
+<programme start="20270102165500 +0000" stop="20270102175500 +0000" channel="4.cgates">
+    <title>Лихач</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="5.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102175500 +0000" stop="20270102190000 +0000" channel="4.cgates">
+    <title>Лихач</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="5.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102190000 +0000" stop="20270102195000 +0000" channel="4.cgates">
+    <title>След</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="5.cgates">
-    <title>Most Watched</title>
+<programme start="20270102195000 +0000" stop="20270102203500 +0000" channel="4.cgates">
+    <title>След</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="5.cgates">
-    <title>Most Watched</title>
+<programme start="20270102203500 +0000" stop="20270102213000 +0000" channel="4.cgates">
+    <title>След</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="5.cgates">
-    <title>Fashion News</title>
+<programme start="20270102213000 +0000" stop="20270102222500 +0000" channel="4.cgates">
+    <title>След</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="5.cgates">
-    <title>Fashion News</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="5.cgates">
-    <title>Hailey Bieber</title>
-</programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="5.cgates">
-    <title>Hailey Bieber</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="5.cgates">
-    <title>Fashion Magazines</title>
-</programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="5.cgates">
-    <title>Fashion Magazines</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="5.cgates">
-    <title>Top Models</title>
+<programme start="20270102222500 +0000" stop="20270102230500 +0000" channel="4.cgates">
+    <title>След</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="5.cgates">
     <title>Top Models</title>
@@ -14281,41 +14260,41 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="5.cgates">
     <title>Top Models</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="6.cgates">
-    <title>Designers</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="5.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="6.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="5.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="6.cgates">
-    <title>Fashion From South Africa</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="6.cgates">
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="5.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="6.cgates">
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="5.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="6.cgates">
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="5.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="6.cgates">
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="5.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="6.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="5.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="6.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="5.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="6.cgates">
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="5.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="6.cgates">
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="5.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="6.cgates">
-    <title>Top Models</title>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="5.cgates">
+    <title>Fashion Films</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="5.cgates">
+    <title>Fashion Films</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="6.cgates">
     <title>Top Models</title>
@@ -14428,41 +14407,41 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="6.cgates">
     <title>Top Models</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="7.cgates">
-    <title>Designers</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="6.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="7.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="6.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="7.cgates">
-    <title>Fashion From South Africa</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="7.cgates">
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="6.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="7.cgates">
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="6.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="7.cgates">
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="6.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="7.cgates">
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="6.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="7.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="6.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="7.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="6.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="7.cgates">
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="6.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="7.cgates">
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="6.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="7.cgates">
-    <title>Top Models</title>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="6.cgates">
+    <title>Fashion Films</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="6.cgates">
+    <title>Fashion Films</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="7.cgates">
     <title>Top Models</title>
@@ -14575,41 +14554,41 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="7.cgates">
     <title>Top Models</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="8.cgates">
-    <title>Designers</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="7.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="8.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="7.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="8.cgates">
-    <title>Fashion From South Africa</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="8.cgates">
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="7.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="8.cgates">
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="7.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="8.cgates">
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="7.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="8.cgates">
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="7.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="8.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="7.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="8.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="7.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="8.cgates">
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="7.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="8.cgates">
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="7.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="8.cgates">
-    <title>Top Models</title>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="7.cgates">
+    <title>Fashion Films</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="7.cgates">
+    <title>Fashion Films</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="8.cgates">
     <title>Top Models</title>
@@ -14722,41 +14701,41 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="8.cgates">
     <title>Top Models</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="9.cgates">
-    <title>Designers</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="8.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="9.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="8.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="9.cgates">
-    <title>Fashion From South Africa</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="9.cgates">
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="8.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="9.cgates">
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="8.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="9.cgates">
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="8.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="9.cgates">
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="8.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="9.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="8.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="9.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="8.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="9.cgates">
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="8.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="9.cgates">
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="8.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="9.cgates">
-    <title>Top Models</title>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="8.cgates">
+    <title>Fashion Films</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="8.cgates">
+    <title>Fashion Films</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="9.cgates">
     <title>Top Models</title>
@@ -14869,41 +14848,41 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="9.cgates">
     <title>Top Models</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="10.cgates">
-    <title>Designers</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="9.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="10.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="9.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="10.cgates">
-    <title>Fashion From South Africa</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="10.cgates">
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="9.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="10.cgates">
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="9.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="10.cgates">
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="9.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="10.cgates">
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="9.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="10.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="9.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="10.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="9.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="10.cgates">
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="9.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="10.cgates">
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="9.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="10.cgates">
-    <title>Top Models</title>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="9.cgates">
+    <title>Fashion Films</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="9.cgates">
+    <title>Fashion Films</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="10.cgates">
     <title>Top Models</title>
@@ -15016,41 +14995,41 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="10.cgates">
     <title>Top Models</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="11.cgates">
-    <title>Designers</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="10.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="11.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="10.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="11.cgates">
-    <title>Fashion From South Africa</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="11.cgates">
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="10.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="11.cgates">
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="10.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="11.cgates">
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="10.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="11.cgates">
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="10.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="11.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="10.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="11.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="10.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="11.cgates">
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="10.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="11.cgates">
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="10.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="11.cgates">
-    <title>Top Models</title>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="10.cgates">
+    <title>Fashion Films</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="10.cgates">
+    <title>Fashion Films</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="11.cgates">
     <title>Top Models</title>
@@ -15163,41 +15142,41 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="11.cgates">
     <title>Top Models</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="12.cgates">
-    <title>Designers</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="11.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="12.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="11.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="12.cgates">
-    <title>Fashion From South Africa</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="12.cgates">
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="11.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="12.cgates">
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="11.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="12.cgates">
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="11.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="12.cgates">
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="11.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="12.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="11.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="12.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="11.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="12.cgates">
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="11.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="12.cgates">
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="11.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="12.cgates">
-    <title>Top Models</title>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="11.cgates">
+    <title>Fashion Films</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="11.cgates">
+    <title>Fashion Films</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="12.cgates">
     <title>Top Models</title>
@@ -15310,41 +15289,41 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="12.cgates">
     <title>Top Models</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="13.cgates">
-    <title>Designers</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="12.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="13.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="12.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="13.cgates">
-    <title>Fashion From South Africa</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="13.cgates">
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="12.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="13.cgates">
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="12.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="13.cgates">
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="12.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="13.cgates">
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="12.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="13.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="12.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="13.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="12.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="13.cgates">
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="12.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="13.cgates">
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="12.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="13.cgates">
-    <title>Top Models</title>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="12.cgates">
+    <title>Fashion Films</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="12.cgates">
+    <title>Fashion Films</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="13.cgates">
     <title>Top Models</title>
@@ -15457,41 +15436,41 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="13.cgates">
     <title>Top Models</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="14.cgates">
-    <title>Designers</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="13.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="14.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="13.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="14.cgates">
-    <title>Fashion From South Africa</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="14.cgates">
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="13.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="14.cgates">
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="13.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="14.cgates">
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="13.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="14.cgates">
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="13.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="14.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="13.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="14.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="13.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="14.cgates">
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="13.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="14.cgates">
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="13.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="14.cgates">
-    <title>Top Models</title>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="13.cgates">
+    <title>Fashion Films</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="13.cgates">
+    <title>Fashion Films</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="14.cgates">
     <title>Top Models</title>
@@ -15604,41 +15583,41 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="14.cgates">
     <title>Top Models</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101170000 +0000" channel="15.cgates">
-    <title>Designers</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="14.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101173000 +0000" channel="15.cgates">
-    <title>Fashion From South Africa</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="14.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101180000 +0000" channel="15.cgates">
-    <title>Fashion From South Africa</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101183000 +0000" channel="15.cgates">
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="14.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="15.cgates">
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="14.cgates">
     <title>Most Watched</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="15.cgates">
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="14.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="15.cgates">
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="14.cgates">
     <title>Fashion News</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101203000 +0000" channel="15.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="14.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101210000 +0000" channel="15.cgates">
-    <title>Hailey Bieber</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="14.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101213000 +0000" channel="15.cgates">
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="14.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101220000 +0000" channel="15.cgates">
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="14.cgates">
     <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101220000 +0000" stop="20270101223000 +0000" channel="15.cgates">
-    <title>Top Models</title>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="14.cgates">
+    <title>Fashion Films</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="14.cgates">
+    <title>Fashion Films</title>
 </programme>
 <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="15.cgates">
     <title>Top Models</title>
@@ -15751,38 +15730,41 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="15.cgates">
     <title>Top Models</title>
 </programme>
-<programme start="20270101151000 +0000" stop="20270101164000 +0000" channel="Disney channel.cgates">
-    <title>Camp Rock 3</title>
+<programme start="20270102170000 +0000" stop="20270102173000 +0000" channel="15.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101164000 +0000" stop="20270101173000 +0000" channel="Disney channel.cgates">
-    <title>Miraculous World: Tokyo Stellar Force</title>
+<programme start="20270102173000 +0000" stop="20270102180000 +0000" channel="15.cgates">
+    <title>Fashion From South Korea</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101175500 +0000" channel="Disney channel.cgates">
-    <title>Miraculous Tales of Ladybug &amp; Cat Noir</title>
+<programme start="20270102180000 +0000" stop="20270102183000 +0000" channel="15.cgates">
+    <title>Most Watched</title>
 </programme>
-<programme start="20270101175500 +0000" stop="20270101182000 +0000" channel="Disney channel.cgates">
-    <title>Miraculous Tales of Ladybug &amp; Cat Noir</title>
+<programme start="20270102183000 +0000" stop="20270102190000 +0000" channel="15.cgates">
+    <title>Most Watched</title>
 </programme>
-<programme start="20270101182000 +0000" stop="20270101195500 +0000" channel="Disney channel.cgates">
-    <title>Descendants: Wicked Wonderland</title>
+<programme start="20270102190000 +0000" stop="20270102193000 +0000" channel="15.cgates">
+    <title>Fashion News</title>
 </programme>
-<programme start="20270101195500 +0000" stop="20270101202000 +0000" channel="Disney channel.cgates">
-    <title>The Doomies</title>
+<programme start="20270102193000 +0000" stop="20270102200000 +0000" channel="15.cgates">
+    <title>Fashion News</title>
 </programme>
-<programme start="20270101202000 +0000" stop="20270101204500 +0000" channel="Disney channel.cgates">
-    <title>Vampirina: Teenage Vampire</title>
+<programme start="20270102200000 +0000" stop="20270102203000 +0000" channel="15.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101204500 +0000" stop="20270101211000 +0000" channel="Disney channel.cgates">
-    <title>Vampirina: Teenage Vampire</title>
+<programme start="20270102203000 +0000" stop="20270102210000 +0000" channel="15.cgates">
+    <title>Roberto Cavalli</title>
 </programme>
-<programme start="20270101211000 +0000" stop="20270101213000 +0000" channel="Disney channel.cgates">
-    <title>Big City Greens</title>
+<programme start="20270102210000 +0000" stop="20270102213000 +0000" channel="15.cgates">
+    <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101213000 +0000" stop="20270101215500 +0000" channel="Disney channel.cgates">
-    <title>Kiff</title>
+<programme start="20270102213000 +0000" stop="20270102220000 +0000" channel="15.cgates">
+    <title>Fashion Magazines</title>
 </programme>
-<programme start="20270101215500 +0000" stop="20270101222000 +0000" channel="Disney channel.cgates">
-    <title>Phineas and Ferb</title>
+<programme start="20270102220000 +0000" stop="20270102223000 +0000" channel="15.cgates">
+    <title>Fashion Films</title>
+</programme>
+<programme start="20270102223000 +0000" stop="20270102230000 +0000" channel="15.cgates">
+    <title>Fashion Films</title>
 </programme>
 <programme start="20270101222000 +0000" stop="20270101224000 +0000" channel="Disney channel.cgates">
     <title>Phineas and Ferb</title>
@@ -15928,74 +15910,50 @@
 <programme start="20270102162000 +0000" stop="20270102164500 +0000" channel="Disney channel.cgates">
     <title>Kiff</title>
 </programme>
-<programme start="20270101163500 +0000" stop="20270101170000 +0000" channel="Disney Jr.cgates">
-    <title>Superkitties</title>
+<programme start="20270102164500 +0000" stop="20270102171000 +0000" channel="Disney channel.cgates">
+    <title>The Doomies</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101172500 +0000" channel="Disney Jr.cgates">
-    <title>Mickey Mouse Clubhouse+</title>
+<programme start="20270102171000 +0000" stop="20270102173000 +0000" channel="Disney channel.cgates">
+    <title>Big City Greens</title>
 </programme>
-<programme start="20270101172500 +0000" stop="20270101173500 +0000" channel="Disney Jr.cgates">
-    <title>Bluey</title>
+<programme start="20270102173000 +0000" stop="20270102175500 +0000" channel="Disney channel.cgates">
+    <title>Big City Greens</title>
 </programme>
-<programme start="20270101173500 +0000" stop="20270101174000 +0000" channel="Disney Jr.cgates">
-    <title>Bluey</title>
+<programme start="20270102175500 +0000" stop="20270102182000 +0000" channel="Disney channel.cgates">
+    <title>Phineas and Ferb</title>
 </programme>
-<programme start="20270101174000 +0000" stop="20270101175500 +0000" channel="Disney Jr.cgates">
-    <title>Bluey</title>
+<programme start="20270102182000 +0000" stop="20270102184500 +0000" channel="Disney channel.cgates">
+    <title>Phineas and Ferb</title>
 </programme>
-<programme start="20270101175500 +0000" stop="20270101180500 +0000" channel="Disney Jr.cgates">
-    <title>Bluey</title>
+<programme start="20270102184500 +0000" stop="20270102191000 +0000" channel="Disney channel.cgates">
+    <title>Miraculous Tales of Ladybug &amp; Cat Noir</title>
 </programme>
-<programme start="20270101180500 +0000" stop="20270101181000 +0000" channel="Disney Jr.cgates">
-    <title>Bluey</title>
+<programme start="20270102191000 +0000" stop="20270102193000 +0000" channel="Disney channel.cgates">
+    <title>Miraculous Tales of Ladybug &amp; Cat Noir</title>
 </programme>
-<programme start="20270101181000 +0000" stop="20270101182500 +0000" channel="Disney Jr.cgates">
-    <title>Bluey</title>
+<programme start="20270102193000 +0000" stop="20270102195500 +0000" channel="Disney channel.cgates">
+    <title>Miraculous Tales of Ladybug &amp; Cat Noir</title>
 </programme>
-<programme start="20270101182500 +0000" stop="20270101185000 +0000" channel="Disney Jr.cgates">
-    <title>Spidey and His Amazing Friends</title>
+<programme start="20270102195500 +0000" stop="20270102202000 +0000" channel="Disney channel.cgates">
+    <title>The Doomies</title>
 </programme>
-<programme start="20270101185000 +0000" stop="20270101191500 +0000" channel="Disney Jr.cgates">
-    <title>Sofia the First: Royal Magic Friends (Shorts)</title>
+<programme start="20270102202000 +0000" stop="20270102204500 +0000" channel="Disney channel.cgates">
+    <title>Vampirina: Teenage Vampire</title>
 </programme>
-<programme start="20270101191500 +0000" stop="20270101194000 +0000" channel="Disney Jr.cgates">
-    <title>Superkitties</title>
+<programme start="20270102204500 +0000" stop="20270102210500 +0000" channel="Disney channel.cgates">
+    <title>Wizards Beyond Waverly Place</title>
 </programme>
-<programme start="20270101194000 +0000" stop="20270101200500 +0000" channel="Disney Jr.cgates">
-    <title>Superkitties</title>
+<programme start="20270102210500 +0000" stop="20270102213000 +0000" channel="Disney channel.cgates">
+    <title>Big City Greens</title>
 </programme>
-<programme start="20270101200500 +0000" stop="20270101203000 +0000" channel="Disney Jr.cgates">
-    <title>Pupstruction</title>
+<programme start="20270102213000 +0000" stop="20270102215500 +0000" channel="Disney channel.cgates">
+    <title>Kiff</title>
 </programme>
-<programme start="20270101203000 +0000" stop="20270101204000 +0000" channel="Disney Jr.cgates">
-    <title>Bluey</title>
+<programme start="20270102215500 +0000" stop="20270102222000 +0000" channel="Disney channel.cgates">
+    <title>Phineas and Ferb</title>
 </programme>
-<programme start="20270101204000 +0000" stop="20270101204500 +0000" channel="Disney Jr.cgates">
-    <title>Bluey</title>
-</programme>
-<programme start="20270101204500 +0000" stop="20270101205500 +0000" channel="Disney Jr.cgates">
-    <title>Bluey</title>
-</programme>
-<programme start="20270101205500 +0000" stop="20270101210000 +0000" channel="Disney Jr.cgates">
-    <title>Bluey</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101211000 +0000" channel="Disney Jr.cgates">
-    <title>Bluey</title>
-</programme>
-<programme start="20270101211000 +0000" stop="20270101211500 +0000" channel="Disney Jr.cgates">
-    <title>Bluey</title>
-</programme>
-<programme start="20270101211500 +0000" stop="20270101212500 +0000" channel="Disney Jr.cgates">
-    <title>Bluey</title>
-</programme>
-<programme start="20270101212500 +0000" stop="20270101215000 +0000" channel="Disney Jr.cgates">
-    <title>Mickey Mouse Clubhouse+</title>
-</programme>
-<programme start="20270101215000 +0000" stop="20270101221500 +0000" channel="Disney Jr.cgates">
-    <title>Mickey Mouse Clubhouse+</title>
-</programme>
-<programme start="20270101221500 +0000" stop="20270101223500 +0000" channel="Disney Jr.cgates">
-    <title>Superkitties</title>
+<programme start="20270102222000 +0000" stop="20270102224000 +0000" channel="Disney channel.cgates">
+    <title>Phineas and Ferb</title>
 </programme>
 <programme start="20270101223500 +0000" stop="20270101225500 +0000" channel="Disney Jr.cgates">
     <title>SuperKitties: Su-Purr Charged</title>
@@ -16180,62 +16138,80 @@
 <programme start="20270102162000 +0000" stop="20270102164500 +0000" channel="Disney Jr.cgates">
     <title>Mickey Mouse Clubhouse+</title>
 </programme>
-<programme start="20270101162900 +0000" stop="20270101164300 +0000" channel="Museum TV 4K.cgates">
-    <title>Artist&#039;s Workshop</title>
+<programme start="20270102164500 +0000" stop="20270102171000 +0000" channel="Disney Jr.cgates">
+    <title>Mickey Mouse Clubhouse+</title>
 </programme>
-<programme start="20270101164300 +0000" stop="20270101171200 +0000" channel="Museum TV 4K.cgates">
-    <title>When I Grow up I will Be a photographer</title>
+<programme start="20270102171000 +0000" stop="20270102172000 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
 </programme>
-<programme start="20270101171200 +0000" stop="20270101172100 +0000" channel="Museum TV 4K.cgates">
-    <title>Origami</title>
+<programme start="20270102172000 +0000" stop="20270102172500 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
 </programme>
-<programme start="20270101172100 +0000" stop="20270101172500 +0000" channel="Museum TV 4K.cgates">
-    <title>Graffiti World</title>
+<programme start="20270102172500 +0000" stop="20270102173500 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
 </programme>
-<programme start="20270101172500 +0000" stop="20270101175300 +0000" channel="Museum TV 4K.cgates">
-    <title>China - Masters of the Arts</title>
+<programme start="20270102173500 +0000" stop="20270102174000 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
 </programme>
-<programme start="20270101175300 +0000" stop="20270101180700 +0000" channel="Museum TV 4K.cgates">
-    <title>Private Tour</title>
+<programme start="20270102174000 +0000" stop="20270102175500 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
 </programme>
-<programme start="20270101180700 +0000" stop="20270101182800 +0000" channel="Museum TV 4K.cgates">
-    <title>Within the Frame</title>
+<programme start="20270102175500 +0000" stop="20270102180500 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
 </programme>
-<programme start="20270101182800 +0000" stop="20270101185400 +0000" channel="Museum TV 4K.cgates">
-    <title>Sketchbook</title>
+<programme start="20270102180500 +0000" stop="20270102181000 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
 </programme>
-<programme start="20270101185400 +0000" stop="20270101190900 +0000" channel="Museum TV 4K.cgates">
-    <title>The Decisive Moment</title>
+<programme start="20270102181000 +0000" stop="20270102182500 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
 </programme>
-<programme start="20270101190900 +0000" stop="20270101191300 +0000" channel="Museum TV 4K.cgates">
-    <title>Graffiti World</title>
+<programme start="20270102182500 +0000" stop="20270102185000 +0000" channel="Disney Jr.cgates">
+    <title>Spidey and His Amazing Friends</title>
 </programme>
-<programme start="20270101191300 +0000" stop="20270101194100 +0000" channel="Museum TV 4K.cgates">
-    <title>Sketchbook</title>
+<programme start="20270102185000 +0000" stop="20270102191500 +0000" channel="Disney Jr.cgates">
+    <title>Sofia the First: Royal Magic</title>
 </programme>
-<programme start="20270101194100 +0000" stop="20270101200700 +0000" channel="Museum TV 4K.cgates">
-    <title>Museum Stories</title>
+<programme start="20270102191500 +0000" stop="20270102194000 +0000" channel="Disney Jr.cgates">
+    <title>Superkitties</title>
 </programme>
-<programme start="20270101200700 +0000" stop="20270101202100 +0000" channel="Museum TV 4K.cgates">
-    <title>Artist&#039;s Workshop</title>
+<programme start="20270102194000 +0000" stop="20270102200500 +0000" channel="Disney Jr.cgates">
+    <title>Superkitties</title>
 </programme>
-<programme start="20270101202100 +0000" stop="20270101203100 +0000" channel="Museum TV 4K.cgates">
-    <title>Origami</title>
+<programme start="20270102200500 +0000" stop="20270102203000 +0000" channel="Disney Jr.cgates">
+    <title>Pupstruction</title>
 </programme>
-<programme start="20270101203100 +0000" stop="20270101205800 +0000" channel="Museum TV 4K.cgates">
-    <title>Sketchbook</title>
+<programme start="20270102203000 +0000" stop="20270102204000 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
 </programme>
-<programme start="20270101205800 +0000" stop="20270101211900 +0000" channel="Museum TV 4K.cgates">
-    <title>Within the Frame</title>
+<programme start="20270102204000 +0000" stop="20270102204500 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
 </programme>
-<programme start="20270101211900 +0000" stop="20270101212300 +0000" channel="Museum TV 4K.cgates">
-    <title>Graffiti World</title>
+<programme start="20270102204500 +0000" stop="20270102205500 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
 </programme>
-<programme start="20270101212300 +0000" stop="20270101221800 +0000" channel="Museum TV 4K.cgates">
-    <title>The Real Thing</title>
+<programme start="20270102205500 +0000" stop="20270102210000 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
 </programme>
-<programme start="20270101221800 +0000" stop="20270101223300 +0000" channel="Museum TV 4K.cgates">
-    <title>The Decisive Moment</title>
+<programme start="20270102210000 +0000" stop="20270102211000 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
+</programme>
+<programme start="20270102211000 +0000" stop="20270102211500 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
+</programme>
+<programme start="20270102211500 +0000" stop="20270102212500 +0000" channel="Disney Jr.cgates">
+    <title>Bluey</title>
+</programme>
+<programme start="20270102212500 +0000" stop="20270102215000 +0000" channel="Disney Jr.cgates">
+    <title>Mickey Mouse Clubhouse+</title>
+</programme>
+<programme start="20270102215000 +0000" stop="20270102221500 +0000" channel="Disney Jr.cgates">
+    <title>Mickey Mouse Clubhouse+</title>
+</programme>
+<programme start="20270102221500 +0000" stop="20270102223500 +0000" channel="Disney Jr.cgates">
+    <title>SuperKitties: Su-Purr Charged</title>
+</programme>
+<programme start="20270102223500 +0000" stop="20270102225500 +0000" channel="Disney Jr.cgates">
+    <title>SuperKitties: Su-Purr Charged</title>
 </programme>
 <programme start="20270101223300 +0000" stop="20270101224600 +0000" channel="Museum TV 4K.cgates">
     <title>Private Tour</title>
@@ -16384,11 +16360,56 @@
 <programme start="20270102162900 +0000" stop="20270102165600 +0000" channel="Museum TV 4K.cgates">
     <title>Museum Stories</title>
 </programme>
-<programme start="20270101163000 +0000" stop="20270101190000 +0000" channel="Setanta Sports 2.cgates">
-    <title>Football: Saudi Pro League. Al Nassr - Al Hilal</title>
+<programme start="20270102165600 +0000" stop="20270102170500 +0000" channel="Museum TV 4K.cgates">
+    <title>Origami</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="Setanta Sports 2.cgates">
-    <title>Football: LaLiga. Sevilla - Racing Santander</title>
+<programme start="20270102170500 +0000" stop="20270102172600 +0000" channel="Museum TV 4K.cgates">
+    <title>Within the Frame</title>
+</programme>
+<programme start="20270102172600 +0000" stop="20270102174100 +0000" channel="Museum TV 4K.cgates">
+    <title>The Decisive Moment</title>
+</programme>
+<programme start="20270102174100 +0000" stop="20270102175400 +0000" channel="Museum TV 4K.cgates">
+    <title>Private Tour</title>
+</programme>
+<programme start="20270102175400 +0000" stop="20270102181500 +0000" channel="Museum TV 4K.cgates">
+    <title>Within the Frame</title>
+</programme>
+<programme start="20270102181500 +0000" stop="20270102184200 +0000" channel="Museum TV 4K.cgates">
+    <title>Sketchbook</title>
+</programme>
+<programme start="20270102184200 +0000" stop="20270102185100 +0000" channel="Museum TV 4K.cgates">
+    <title>Origami</title>
+</programme>
+<programme start="20270102185100 +0000" stop="20270102190600 +0000" channel="Museum TV 4K.cgates">
+    <title>Artist&#039;s Workshop</title>
+</programme>
+<programme start="20270102190600 +0000" stop="20270102193300 +0000" channel="Museum TV 4K.cgates">
+    <title>Sketchbook</title>
+</programme>
+<programme start="20270102193300 +0000" stop="20270102193700 +0000" channel="Museum TV 4K.cgates">
+    <title>Graffiti World</title>
+</programme>
+<programme start="20270102193700 +0000" stop="20270102202900 +0000" channel="Museum TV 4K.cgates">
+    <title>We are Artists not Vandals</title>
+</programme>
+<programme start="20270102202900 +0000" stop="20270102205000 +0000" channel="Museum TV 4K.cgates">
+    <title>Within the Frame</title>
+</programme>
+<programme start="20270102205000 +0000" stop="20270102211700 +0000" channel="Museum TV 4K.cgates">
+    <title>China - Masters of the Arts</title>
+</programme>
+<programme start="20270102211700 +0000" stop="20270102212100 +0000" channel="Museum TV 4K.cgates">
+    <title>Graffiti World</title>
+</programme>
+<programme start="20270102212100 +0000" stop="20270102213600 +0000" channel="Museum TV 4K.cgates">
+    <title>The Decisive Moment</title>
+</programme>
+<programme start="20270102213600 +0000" stop="20270102215000 +0000" channel="Museum TV 4K.cgates">
+    <title>Private Tour</title>
+</programme>
+<programme start="20270102215000 +0000" stop="20270102224300 +0000" channel="Museum TV 4K.cgates">
+    <title>Secret Treasures</title>
 </programme>
 <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="Setanta Sports 2.cgates">
     <title>Football: Bundesliga. Bayern Munich - Werder Bremen</title>
@@ -16420,11 +16441,11 @@
 <programme start="20270102151500 +0000" stop="20270102173000 +0000" channel="Setanta Sports 2.cgates">
     <title>Football: LaLiga. Levante - Valencia</title>
 </programme>
-<programme start="20270101113500 +0000" stop="20270101170000 +0000" channel="Prime Fight.cgates">
-    <title>Octagon MMA</title>
+<programme start="20270102173000 +0000" stop="20270102194500 +0000" channel="Setanta Sports 2.cgates">
+    <title>Football: LaLiga. Real Sociedad - Osasuna</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101205500 +0000" channel="Prime Fight.cgates">
-    <title>Dream Boxing In Ingolstadt</title>
+<programme start="20270102194500 +0000" stop="20270102230000 +0000" channel="Setanta Sports 2.cgates">
+    <title>Football: Serie A. Monza - Milan</title>
 </programme>
 <programme start="20270101205500 +0000" stop="20270101232000 +0000" channel="Prime Fight.cgates">
     <title>Kickboxing: KOK World Series. Mineiro - Dzavadovs</title>
@@ -16450,47 +16471,14 @@
 <programme start="20270102160500 +0000" stop="20270102170000 +0000" channel="Prime Fight.cgates">
     <title>Mixed martial arts: UFA</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="LRT Radijas.cgates">
-    <title>Siennos Spiro koncertas festivalyje &quot;SWR 3 New Pop&quot;</title>
+<programme start="20270102170000 +0000" stop="20270102191000 +0000" channel="Prime Fight.cgates">
+    <title>Hexagone MMA</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101170500 +0000" channel="LRT Radijas.cgates">
-    <title>Žinios. Orai</title>
+<programme start="20270102191000 +0000" stop="20270102220500 +0000" channel="Prime Fight.cgates">
+    <title>Kickboxing: KOK World Series. Alt - Galestyan</title>
 </programme>
-<programme start="20270101170500 +0000" stop="20270101180000 +0000" channel="LRT Radijas.cgates">
-    <title>Lietuvos dainų 100-tukas</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101180500 +0000" channel="LRT Radijas.cgates">
-    <title>Žinios. Orai</title>
-</programme>
-<programme start="20270101180500 +0000" stop="20270101190000 +0000" channel="LRT Radijas.cgates">
-    <title>Lietuvos dainų 100-tukas</title>
-</programme>
-<programme start="20270101190000 +0000" stop="20270101190500 +0000" channel="LRT Radijas.cgates">
-    <title>Žinios. Orai</title>
-</programme>
-<programme start="20270101190500 +0000" stop="20270101200000 +0000" channel="LRT Radijas.cgates">
-    <title>Lietuvos dainų 100-tukas</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101201000 +0000" channel="LRT Radijas.cgates">
-    <title>Žinios. Orai</title>
-</programme>
-<programme start="20270101201000 +0000" stop="20270101205000 +0000" channel="LRT Radijas.cgates">
-    <title>Žvaigždės žiūri į žemę</title>
-</programme>
-<programme start="20270101205000 +0000" stop="20270101210000 +0000" channel="LRT Radijas.cgates">
-    <title>Vakaro lyrika</title>
-</programme>
-<programme start="20270101210000 +0000" stop="20270101210500 +0000" channel="LRT Radijas.cgates">
-    <title>Žinios. Orai</title>
-</programme>
-<programme start="20270101210500 +0000" stop="20270101215800 +0000" channel="LRT Radijas.cgates">
-    <title>Žvaigždės žiūri į žemę</title>
-</programme>
-<programme start="20270101215800 +0000" stop="20270101220000 +0000" channel="LRT Radijas.cgates">
-    <title>Lietuvos Respublikos himnas</title>
-</programme>
-<programme start="20270101220000 +0000" stop="20270101220500 +0000" channel="LRT Radijas.cgates">
-    <title>Žinios. Orai</title>
+<programme start="20270102220500 +0000" stop="20270103003000 +0000" channel="Prime Fight.cgates">
+    <title>WKS In Kyiv. Soikin - Inanir</title>
 </programme>
 <programme start="20270101220500 +0000" stop="20270101230000 +0000" channel="LRT Radijas.cgates">
     <title>Kas ten dedasi?</title>
@@ -16609,32 +16597,53 @@
 <programme start="20270102163000 +0000" stop="20270102170000 +0000" channel="LRT Radijas.cgates">
     <title>Gera girdėti</title>
 </programme>
-<programme start="20270101161000 +0000" stop="20270101170000 +0000" channel="LRT Klasika.cgates">
-    <title>Sėsk į traukinį A</title>
+<programme start="20270102170000 +0000" stop="20270102170500 +0000" channel="LRT Radijas.cgates">
+    <title>Žinios. Orai</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101181400 +0000" channel="LRT Klasika.cgates">
-    <title>Klasikos koncertų salė</title>
+<programme start="20270102170500 +0000" stop="20270102180000 +0000" channel="LRT Radijas.cgates">
+    <title>Sveikinimų ratas</title>
 </programme>
-<programme start="20270101181400 +0000" stop="20270101190000 +0000" channel="LRT Klasika.cgates">
-    <title>Intermezzo</title>
+<programme start="20270102180000 +0000" stop="20270102180500 +0000" channel="LRT Radijas.cgates">
+    <title>Žinios. Orai</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101193100 +0000" channel="LRT Klasika.cgates">
-    <title>Vakaras su knyga</title>
+<programme start="20270102180500 +0000" stop="20270102182200 +0000" channel="LRT Radijas.cgates">
+    <title>Vakaro pasaka</title>
 </programme>
-<programme start="20270101193100 +0000" stop="20270101200000 +0000" channel="LRT Klasika.cgates">
-    <title>Vakaro andante</title>
+<programme start="20270102182200 +0000" stop="20270102184400 +0000" channel="LRT Radijas.cgates">
+    <title>Gera girdėti</title>
 </programme>
-<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="LRT Klasika.cgates">
-    <title>Penkių epochų grojaraštis</title>
+<programme start="20270102184400 +0000" stop="20270102190000 +0000" channel="LRT Radijas.cgates">
+    <title>Mažoji studija. Dievo žodis</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101215300 +0000" channel="LRT Klasika.cgates">
-    <title>Intermezzo</title>
+<programme start="20270102190000 +0000" stop="20270102190500 +0000" channel="LRT Radijas.cgates">
+    <title>Žinios. Orai</title>
 </programme>
-<programme start="20270101215300 +0000" stop="20270101215500 +0000" channel="LRT Klasika.cgates">
+<programme start="20270102190500 +0000" stop="20270102200000 +0000" channel="LRT Radijas.cgates">
+    <title>Čia ir dabar</title>
+</programme>
+<programme start="20270102200000 +0000" stop="20270102201000 +0000" channel="LRT Radijas.cgates">
+    <title>Žinios. Orai</title>
+</programme>
+<programme start="20270102201000 +0000" stop="20270102205000 +0000" channel="LRT Radijas.cgates">
+    <title>Žvaigždės žiūri į žemę</title>
+</programme>
+<programme start="20270102205000 +0000" stop="20270102210000 +0000" channel="LRT Radijas.cgates">
     <title>Vakaro lyrika</title>
 </programme>
-<programme start="20270101215500 +0000" stop="20270101220300 +0000" channel="LRT Klasika.cgates">
-    <title>Pakeliui su klasika</title>
+<programme start="20270102210000 +0000" stop="20270102210500 +0000" channel="LRT Radijas.cgates">
+    <title>Žinios. Orai</title>
+</programme>
+<programme start="20270102210500 +0000" stop="20270102215800 +0000" channel="LRT Radijas.cgates">
+    <title>Žvaigždės žiūri į žemę</title>
+</programme>
+<programme start="20270102215800 +0000" stop="20270102220000 +0000" channel="LRT Radijas.cgates">
+    <title>Lietuvos Respublikos himnas</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102220500 +0000" channel="LRT Radijas.cgates">
+    <title>Žinios. Orai</title>
+</programme>
+<programme start="20270102220500 +0000" stop="20270103000000 +0000" channel="LRT Radijas.cgates">
+    <title>Kultūros savaitė</title>
 </programme>
 <programme start="20270101220300 +0000" stop="20270101224200 +0000" channel="LRT Klasika.cgates">
     <title>Laikas kultūrai</title>
@@ -16735,20 +16744,26 @@
 <programme start="20270102161000 +0000" stop="20270102190000 +0000" channel="LRT Klasika.cgates">
     <title>Operos vakaras</title>
 </programme>
-<programme start="20270101160000 +0000" stop="20270101170000 +0000" channel="LRT Opus.cgates">
-    <title>Vakarų musonas</title>
+<programme start="20270102190000 +0000" stop="20270102192600 +0000" channel="LRT Klasika.cgates">
+    <title>Vakaras su knyga</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101180000 +0000" channel="LRT Opus.cgates">
-    <title>Elektrolankos</title>
+<programme start="20270102192600 +0000" stop="20270102200000 +0000" channel="LRT Klasika.cgates">
+    <title>Vakaro andante</title>
 </programme>
-<programme start="20270101180000 +0000" stop="20270101190000 +0000" channel="LRT Opus.cgates">
-    <title>Ritmoganda</title>
+<programme start="20270102200000 +0000" stop="20270102205500 +0000" channel="LRT Klasika.cgates">
+    <title>Modus</title>
 </programme>
-<programme start="20270101190000 +0000" stop="20270101210000 +0000" channel="LRT Opus.cgates">
-    <title>Baltijos čempionai</title>
+<programme start="20270102205500 +0000" stop="20270102210500 +0000" channel="LRT Klasika.cgates">
+    <title>Vakaro lyrika</title>
 </programme>
-<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="LRT Opus.cgates">
-    <title>LRT OPUS muzika</title>
+<programme start="20270102210500 +0000" stop="20270102220000 +0000" channel="LRT Klasika.cgates">
+    <title>Euroradijo koncertas</title>
+</programme>
+<programme start="20270102220000 +0000" stop="20270102222500 +0000" channel="LRT Klasika.cgates">
+    <title>Pašnekesiai apie tave ir kitus</title>
+</programme>
+<programme start="20270102222500 +0000" stop="20270102230500 +0000" channel="LRT Klasika.cgates">
+    <title>Ars musica</title>
 </programme>
 <programme start="20270101220000 +0000" stop="20270102040000 +0000" channel="LRT Opus.cgates">
     <title>Naktis su LRT OPUS</title>
@@ -16768,56 +16783,23 @@
 <programme start="20270102160000 +0000" stop="20270102170000 +0000" channel="LRT Opus.cgates">
     <title>Vakarų musonas</title>
 </programme>
-<programme start="20270101160800 +0000" stop="20270101163700 +0000" channel="TV5 Monde.cgates">
-    <title>Passage secret</title>
+<programme start="20270102170000 +0000" stop="20270102180000 +0000" channel="LRT Opus.cgates">
+    <title>Kur teka garsai</title>
 </programme>
-<programme start="20270101163700 +0000" stop="20270101165200 +0000" channel="TV5 Monde.cgates">
-    <title>Château !</title>
+<programme start="20270102180000 +0000" stop="20270102190000 +0000" channel="LRT Opus.cgates">
+    <title>Sintetinė danga</title>
 </programme>
-<programme start="20270101165200 +0000" stop="20270101170000 +0000" channel="TV5 Monde.cgates">
-    <title>Tendance XXI express</title>
+<programme start="20270102190000 +0000" stop="20270102195000 +0000" channel="LRT Opus.cgates">
+    <title>LRT OPUS koncertas</title>
 </programme>
-<programme start="20270101170000 +0000" stop="20270101172600 +0000" channel="TV5 Monde.cgates">
-    <title>64&#039; Actu</title>
+<programme start="20270102195000 +0000" stop="20270102200000 +0000" channel="LRT Opus.cgates">
+    <title>LRT OPUS muzika</title>
 </programme>
-<programme start="20270101172600 +0000" stop="20270101173000 +0000" channel="TV5 Monde.cgates">
-    <title>Météo</title>
+<programme start="20270102200000 +0000" stop="20270102220000 +0000" channel="LRT Opus.cgates">
+    <title>LRT OPUS muzika</title>
 </programme>
-<programme start="20270101173000 +0000" stop="20270101175400 +0000" channel="TV5 Monde.cgates">
-    <title>Allons-y franco !</title>
-</programme>
-<programme start="20270101175400 +0000" stop="20270101180300 +0000" channel="TV5 Monde.cgates">
-    <title>L&#039;invité</title>
-</programme>
-<programme start="20270101180300 +0000" stop="20270101182500 +0000" channel="TV5 Monde.cgates">
-    <title>Un si grand soleil</title>
-</programme>
-<programme start="20270101182500 +0000" stop="20270101184800 +0000" channel="TV5 Monde.cgates">
-    <title>Un si grand soleil</title>
-</programme>
-<programme start="20270101184800 +0000" stop="20270101185100 +0000" channel="TV5 Monde.cgates">
-    <title>Tendance XXI express</title>
-</programme>
-<programme start="20270101185100 +0000" stop="20270101190000 +0000" channel="TV5 Monde.cgates">
-    <title>Tendance XXI express</title>
-</programme>
-<programme start="20270101190000 +0000" stop="20270101192700 +0000" channel="TV5 Monde.cgates">
-    <title>Le Journal de la RTS</title>
-</programme>
-<programme start="20270101192700 +0000" stop="20270101193000 +0000" channel="TV5 Monde.cgates">
-    <title>Merci Professeur</title>
-</programme>
-<programme start="20270101193000 +0000" stop="20270101195700 +0000" channel="TV5 Monde.cgates">
-    <title>Le Journal de France 2</title>
-</programme>
-<programme start="20270101195700 +0000" stop="20270101200000 +0000" channel="TV5 Monde.cgates">
-    <title>Météo</title>
-</programme>
-<programme start="20270101200000 +0000" stop="20270101211200 +0000" channel="TV5 Monde.cgates">
-    <title>Les caméras cachées de Lux : l&#039;employé de l&#039;année</title>
-</programme>
-<programme start="20270101211200 +0000" stop="20270101223700 +0000" channel="TV5 Monde.cgates">
-    <title>Des airs de fête 2026</title>
+<programme start="20270102220000 +0000" stop="20270103040000 +0000" channel="LRT Opus.cgates">
+    <title>Naktis su LRT OPUS</title>
 </programme>
 <programme start="20270101223700 +0000" stop="20270101230700 +0000" channel="TV5 Monde.cgates">
     <title>L&#039;actu</title>
@@ -16941,4 +16923,43 @@
 </programme>
 <programme start="20270102160600 +0000" stop="20270102170000 +0000" channel="TV5 Monde.cgates">
     <title>15 000 hommes pour un tunnel</title>
+</programme>
+<programme start="20270102170000 +0000" stop="20270102172400 +0000" channel="TV5 Monde.cgates">
+    <title>64&#039; Actu</title>
+</programme>
+<programme start="20270102172400 +0000" stop="20270102172600 +0000" channel="TV5 Monde.cgates">
+    <title>Météo</title>
+</programme>
+<programme start="20270102172600 +0000" stop="20270102173000 +0000" channel="TV5 Monde.cgates">
+    <title>Mémoires de Julien Cohen</title>
+</programme>
+<programme start="20270102173000 +0000" stop="20270102175400 +0000" channel="TV5 Monde.cgates">
+    <title>64&#039; Débat</title>
+</programme>
+<programme start="20270102175400 +0000" stop="20270102180200 +0000" channel="TV5 Monde.cgates">
+    <title>L&#039;invité</title>
+</programme>
+<programme start="20270102180200 +0000" stop="20270102182900 +0000" channel="TV5 Monde.cgates">
+    <title>Ma petite escapade</title>
+</programme>
+<programme start="20270102182900 +0000" stop="20270102185700 +0000" channel="TV5 Monde.cgates">
+    <title>Rassemblance</title>
+</programme>
+<programme start="20270102185700 +0000" stop="20270102190000 +0000" channel="TV5 Monde.cgates">
+    <title>Merci Professeur</title>
+</programme>
+<programme start="20270102190000 +0000" stop="20270102192600 +0000" channel="TV5 Monde.cgates">
+    <title>Le Journal de la RTS</title>
+</programme>
+<programme start="20270102192600 +0000" stop="20270102193000 +0000" channel="TV5 Monde.cgates">
+    <title>Météo</title>
+</programme>
+<programme start="20270102193000 +0000" stop="20270102195700 +0000" channel="TV5 Monde.cgates">
+    <title>Le Journal de France 2</title>
+</programme>
+<programme start="20270102195700 +0000" stop="20270102215900 +0000" channel="TV5 Monde.cgates">
+    <title>Football : Ligue 1 McDonald&#039;s. 15e journée : Monaco - Nice</title>
+</programme>
+<programme start="20270102215900 +0000" stop="20270102232800 +0000" channel="TV5 Monde.cgates">
+    <title>Les nouveaux boss</title>
 </programme>

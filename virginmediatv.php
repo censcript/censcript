@@ -50,7 +50,7 @@
     <title>Euronews</title>
 </programme>
 <programme start="20270101101500 +0000" stop="20270101124500 +0000" channel="RTE_One_HD.virginmediatv">
-    <title>Vienna Philharmonic&#039;s New Year&#039;s Concert 2026</title>
+    <title>Vienna Philharmonic&#039;s New Year&#039;s Concert 2027</title>
 </programme>
 <programme start="20270101124500 +0000" stop="20270101130000 +0000" channel="RTE_One_HD.virginmediatv">
     <title>Telly Bingo</title>
@@ -269,7 +269,7 @@
     <title>Euronews</title>
 </programme>
 <programme start="20270101111500 +0000" stop="20270101134500 +0000" channel="RTE_One_+1.virginmediatv">
-    <title>Vienna Philharmonic&#039;s New Year&#039;s Concert 2026</title>
+    <title>Vienna Philharmonic&#039;s New Year&#039;s Concert 2027</title>
 </programme>
 <programme start="20270101134500 +0000" stop="20270101140000 +0000" channel="RTE_One_+1.virginmediatv">
     <title>Telly Bingo</title>
@@ -3868,7 +3868,7 @@
 <programme start="20270101113000 +0000" stop="20270101171500 +0000" channel="Racing_UK.virginmediatv">
     <title>Live: Racing</title>
 </programme>
-<programme start="20270101171500 +0000" stop="20270101204500 +0000" channel="Racing_UK.virginmediatv">
+<programme start="20270101171500 +0000" stop="20270101190000 +0000" channel="Racing_UK.virginmediatv">
     <title>Racing Replay</title>
 </programme>
 <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="Racing_TV_HD.virginmediatv">
@@ -3889,7 +3889,7 @@
 <programme start="20270101113000 +0000" stop="20270101171500 +0000" channel="Racing_TV_HD.virginmediatv">
     <title>Live: Racing</title>
 </programme>
-<programme start="20270101171500 +0000" stop="20270101204500 +0000" channel="Racing_TV_HD.virginmediatv">
+<programme start="20270101171500 +0000" stop="20270101190000 +0000" channel="Racing_TV_HD.virginmediatv">
     <title>Racing Replay</title>
 </programme>
 <programme start="20270101000000 +0000" stop="20270101003000 +0000" channel="MUTV.virginmediatv">
@@ -4090,16 +4090,10 @@
 <programme start="20270101055500 +0000" stop="20270101080000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>Live: A-League Women - Newcastle Jets v Wellington Phoenix</title>
 </programme>
-<programme start="20270101120000 +0000" stop="20270101140000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
+<programme start="20270101120000 +0000" stop="20270101134500 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>Test Cricket - Australia v New Zealand: 3rd Test Review</title>
 </programme>
-<programme start="20270101140000 +0000" stop="20270101143000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
-    <title>FIS Four Hills Tournament - Garmisch-Partenkirchen: Women&#039;s HS142</title>
-</programme>
-<programme start="20270101143000 +0000" stop="20270101150000 +0000" channel="TNT_Sports_2_HD.virginmediatv">
-    <title>FIS Four Hills Tournament - Garmisch-Partenkirchen: Men&#039;s HS142 Qualification</title>
-</programme>
-<programme start="20270101150000 +0000" stop="20270101174500 +0000" channel="TNT_Sports_2_HD.virginmediatv">
+<programme start="20270101134500 +0000" stop="20270101174500 +0000" channel="TNT_Sports_2_HD.virginmediatv">
     <title>Live: FIS Four Hills Tournament - Garmisch-Partenkirchen: Men&#039;s HS142</title>
 </programme>
 <programme start="20270101174500 +0000" stop="20270101180000 +0000" channel="TNT_Sports_2_HD.virginmediatv">

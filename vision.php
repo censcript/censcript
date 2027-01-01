@@ -460,15 +460,6 @@
 <programme start="20270101013000 +0000" stop="20270101023000 +0000" channel="Trans 7.vision">
 <title>FYP (For Your Pagi)</title>
 </programme>
-<programme start="20270101150000 +0000" stop="20270101180000 +0000" channel="Trans 7.vision">
-<title>Pabrik Gula</title>
-</programme>
-<programme start="20270101180000 +0000" stop="20270101194500 +0000" channel="Trans 7.vision">
-<title>Aku Tahu Kapan Kamu Mati</title>
-</programme>
-<programme start="20270101194500 +0000" stop="20270101211500 +0000" channel="Trans 7.vision">
-<title>Titip Surat Untuk Tuhan</title>
-</programme>
 <programme start="20270101211500 +0000" stop="20270101223000 +0000" channel="Trans 7.vision">
 <title>Theater Malam</title>
 </programme>
@@ -517,17 +508,8 @@
 <programme start="20270101003000 +0000" stop="20270101033000 +0000" channel="ANTV.vision">
 <title>Cirkus</title>
 </programme>
-<programme start="20270101150000 +0000" stop="20270101170000 +0000" channel="ANTV.vision">
-<title>Godzila</title>
-</programme>
-<programme start="20270101170000 +0000" stop="20270101183000 +0000" channel="ANTV.vision">
-<title>Lucky Stars Go Places</title>
-</programme>
 <programme start="20270101183000 +0000" stop="20270101193000 +0000" channel="ANTV.vision">
 <title>Garis Tangan</title>
-</programme>
-<programme start="20270101193000 +0000" stop="20270101210000 +0000" channel="ANTV.vision">
-<title>Karma Baik</title>
 </programme>
 <programme start="20270101210000 +0000" stop="20270101230000 +0000" channel="ANTV.vision">
 <title>Bikin Mewek</title>
@@ -1497,4 +1479,22 @@
 </programme>
 <programme start="20270101173000 +0000" stop="20270101182700 +0000" channel="BTV.vision">
 <title>UIPM 2026</title>
+</programme>
+<programme start="20270101182700 +0000" stop="20270101183000 +0000" channel="BTV.vision">
+<title>Tanah Airku</title>
+</programme>
+<programme start="20270101183000 +0000" stop="20270101190000 +0000" channel="BTV.vision">
+<title>Jendela Dunia</title>
+</programme>
+<programme start="20270101190000 +0000" stop="20270101193000 +0000" channel="BTV.vision">
+<title>Saksi Mata</title>
+</programme>
+<programme start="20270101193000 +0000" stop="20270101200000 +0000" channel="BTV.vision">
+<title>Indonesia Update: Ekspos</title>
+</programme>
+<programme start="20270101200000 +0000" stop="20270101210000 +0000" channel="BTV.vision">
+<title>Berita Satu Malam</title>
+</programme>
+<programme start="20270101210000 +0000" stop="20270101220000 +0000" channel="BTV.vision">
+<title>Berita Satu Utama</title>
 </programme>
