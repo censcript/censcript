@@ -460,18 +460,6 @@
 <programme start="20270101013000 +0000" stop="20270101023000 +0000" channel="Trans 7.vision">
 <title>FYP (For Your Pagi)</title>
 </programme>
-<programme start="20270101070000 +0000" stop="20270101090000 +0000" channel="Trans 7.vision">
-<title>Dasim</title>
-</programme>
-<programme start="20270101090000 +0000" stop="20270101110000 +0000" channel="Trans 7.vision">
-<title>Waktu Maghrib</title>
-</programme>
-<programme start="20270101110000 +0000" stop="20270101133000 +0000" channel="Trans 7.vision">
-<title>Jumbo</title>
-</programme>
-<programme start="20270101133000 +0000" stop="20270101150000 +0000" channel="Trans 7.vision">
-<title>Arisan Episode Tahun Baru</title>
-</programme>
 <programme start="20270101150000 +0000" stop="20270101180000 +0000" channel="Trans 7.vision">
 <title>Pabrik Gula</title>
 </programme>
@@ -528,18 +516,6 @@
 </programme>
 <programme start="20270101003000 +0000" stop="20270101033000 +0000" channel="ANTV.vision">
 <title>Cirkus</title>
-</programme>
-<programme start="20270101070000 +0000" stop="20270101090000 +0000" channel="ANTV.vision">
-<title>Johnny English Strikes Again</title>
-</programme>
-<programme start="20270101090000 +0000" stop="20270101110000 +0000" channel="ANTV.vision">
-<title>Sosok Ketiga: Lintrik</title>
-</programme>
-<programme start="20270101110000 +0000" stop="20270101131500 +0000" channel="ANTV.vision">
-<title>Jin Khodam</title>
-</programme>
-<programme start="20270101131500 +0000" stop="20270101150000 +0000" channel="ANTV.vision">
-<title>Thagut</title>
 </programme>
 <programme start="20270101150000 +0000" stop="20270101170000 +0000" channel="ANTV.vision">
 <title>Godzila</title>
@@ -1497,4 +1473,28 @@
 </programme>
 <programme start="20270101070000 +0000" stop="20270101073000 +0000" channel="BTV.vision">
 <title>Jalan Dakwah</title>
+</programme>
+<programme start="20270101090000 +0000" stop="20270101110000 +0000" channel="BTV.vision">
+<title>Berita Satu Utama</title>
+</programme>
+<programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="BTV.vision">
+<title>Berita Satu Malam</title>
+</programme>
+<programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="BTV.vision">
+<title>Jendela Dunia</title>
+</programme>
+<programme start="20270101130000 +0000" stop="20270101143000 +0000" channel="BTV.vision">
+<title>Berita Satu Utama</title>
+</programme>
+<programme start="20270101143000 +0000" stop="20270101153000 +0000" channel="BTV.vision">
+<title>Berita Satu Malam</title>
+</programme>
+<programme start="20270101153000 +0000" stop="20270101163000 +0000" channel="BTV.vision">
+<title>Mitos Tengah Malam</title>
+</programme>
+<programme start="20270101163000 +0000" stop="20270101173000 +0000" channel="BTV.vision">
+<title>TCR World Tour</title>
+</programme>
+<programme start="20270101173000 +0000" stop="20270101182700 +0000" channel="BTV.vision">
+<title>UIPM 2026</title>
 </programme>
